@@ -101,26 +101,25 @@
     }
   }
   .brand_logos {
-      overflow: hidden;
-      background-color: #fff;
-      padding: 1rem;
-      border-radius: 1rem;
-      .slider {
-        animation: slidein 30s linear infinite;
-        white-space: nowrap;
-        .logos {
-          width: 100%;
-          display: inline-block;
-          margin: 0px 0px;
-          img {
-            width: calc(100% / 7);
-            padding: 15px;
-            animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
-              forwards;
-          }
+    overflow: hidden;
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 1rem;
+    .slider {
+      animation: slidein 30s linear infinite;
+      white-space: nowrap;
+      .logos {
+        width: 100%;
+        display: inline-block;
+        margin: 0px 0px;
+        img {
+          width: calc(100% / 7);
+          padding: 15px;
+          animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
+            forwards;
         }
       }
-
+    }
 
     @keyframes slidein {
       from {
@@ -203,6 +202,15 @@
       }
       #card-box {
         margin-bottom: 20px;
+      }
+    }
+  }
+  .brand_logos {
+    .slider {
+      .logos {
+        img {
+          width: calc(100% / 2) !important;
+        }
       }
     }
   }
