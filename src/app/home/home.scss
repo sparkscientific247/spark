@@ -101,20 +101,42 @@
     }
   }
   .brand_logos {
-    background-color: #fff;
-    border-radius: 1rem;
-    padding: 10px 30px;
-    .mySwiper {
-      width: 100%;
-      padding: 20px 0;
-      .swiper-slide {
-        display: flex;
-        align-items: center;
-        justify-content: center;
+      overflow: hidden;
+      background-color: #fff;
+      padding: 1rem;
+      border-radius: 1rem;
+      .slider {
+        animation: slidein 30s linear infinite;
+        white-space: nowrap;
+        .logos {
+          width: 100%;
+          display: inline-block;
+          margin: 0px 0px;
+          img {
+            width: calc(100% / 7);
+            padding: 15px;
+            animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
+              forwards;
+          }
+        }
       }
-      .swiper-slide img {
-        max-width: 100%;
-        height: auto;
+
+
+    @keyframes slidein {
+      from {
+        transform: translate3d(0, 0, 0);
+      }
+      to {
+        transform: translate3d(-100%, 0, 0);
+      }
+    }
+
+    @keyframes fade-in {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
       }
     }
   }
