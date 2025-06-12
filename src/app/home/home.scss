@@ -1,5 +1,5 @@
 .home-page {
-  margin-top: 120px;
+  margin-top: 135px;
 
   .left-first {
     background-color: #333;
@@ -67,6 +67,15 @@
       gap: 1rem;
       white-space: nowrap;
     }
+    a.btn{
+      background-color: #ff0020;
+      border: #ff0020;
+      color: #f4faff;
+
+    :hover{
+      background-color: #f4faff !important;
+    }
+  }
   }
 
   .linked-body,
