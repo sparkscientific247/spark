@@ -1,31 +1,33 @@
 .home-page {
   margin-top: 135px;
-
-  .left-first {
-    background-color: #333;
-    padding: 40px 20px;
-    height: 100%;
+  .future {
+    .left-first {
+      background-color: #333;
+      padding: 40px 20px;
+      height: 100%;
+    }
+    h1 {
+      font-weight: bold;
+      font-size: 60px;
+    }
+    h3 {
+      font-size: 25px;
+      font-weight: 300;
+      padding: 8px 0px;
+      width: 500px;
+    }
+    p {
+      padding: 8px 0px;
+    }
+    .btn.explore {
+      background-color: #fff;
+      padding: 10px 30px;
+      margin-top: 10px;
+      font-weight: 500;
+      font-size: 15px;
+      color: #000;
+    }
   }
-  h1 {
-    font-weight: bold;
-    font-size: 60px;
-  }
-  h3{
-    font-size: 25px;
-    font-weight: 300;
-    padding: 8px 0px;
-  }
-  p{
-     padding: 8px 0px;
-  }
-  .btn.explore {
-    background-color: #fff;
-    padding: 10px 30px;
-    font-weight: 500;
-    font-size: 15px;
-    color: #000;
-  }
-
   .mt_10 {
     margin-top: 20px;
   }
@@ -35,12 +37,18 @@
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     display: flex;
   }
-  .about-section .container-fluid .shadow {
-    padding: 2% 2%;
-  }
-  .about-section .container-fluid .shadow p {
-    padding-right: 40px;
-    text-align: justify;
+  .about-section {
+    .container-fluid .shadow {
+      padding: 2% 2%;
+    }
+    .container-fluid .shadow p {
+      padding-right: 40px;
+      text-align: justify;
+    }
+    img {
+      height: 400px;
+      width: 100%;
+    }
   }
   p.lead {
     text-align: center;
@@ -67,15 +75,15 @@
       gap: 1rem;
       white-space: nowrap;
     }
-    a.btn{
+    a.btn {
       background-color: #ff0020;
       border: #ff0020;
       color: #f4faff;
 
-    :hover{
-      background-color: #f4faff !important;
+      :hover {
+        background-color: #f4faff !important;
+      }
     }
-  }
   }
 
   .linked-body,
@@ -179,9 +187,11 @@
       top: 20px;
       left: 4px;
       color: #000;
-
+      text-align: left;
+      padding-left: 14px;
+      padding-right: 14px;
       h5 {
-        font-size: 16px;
+        font-size: 18px;
         font-weight: 600;
         margin-bottom: 5px;
       }
