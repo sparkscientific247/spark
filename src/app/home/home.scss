@@ -1,5 +1,6 @@
 .home-page {
   margin-top: 135px;
+
   .future {
     .left-first {
       background-color: #333;
@@ -169,12 +170,12 @@
     overflow: hidden;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
     background: #f4faff;
-    // transition: transform 0.3s ease;
+    transition: transform 0.3s ease;
     width: 100%;
 
-    // &:hover {
-    //   transform: translateY(-5px);
-    // }
+    &:hover {
+      transform: translateY(-8px);
+    }
 
     .card-image {
       width: 100%;
