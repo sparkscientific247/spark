@@ -231,14 +231,29 @@
         margin-bottom: 20px;
       }
     }
-  }
-  .brand_logos {
-    .slider {
-      .logos {
-        img {
-          width: calc(100% / 2) !important;
+    .brand_logos {
+      .slider {
+        .logos {
+          img {
+            width: calc(100% / 2) !important;
+          }
         }
       }
+    }
+    .verticals-section {
+      .macbook-card {
+        margin-top: 30px;
+      }
+    }
+    .future {
+      .left-first {
+        h3{
+          width: 100%;
+        }
+      }
+    }
+    .about-section .shadow{
+      padding: 20px !important;
     }
   }
 }
