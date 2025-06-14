@@ -7,19 +7,23 @@
       padding: 40px 20px;
       height: 100%;
     }
+
     h1 {
       font-weight: bold;
       font-size: 60px;
     }
+
     h3 {
       font-size: 25px;
       font-weight: 300;
       padding: 8px 0px;
       width: 500px;
     }
+
     p {
       padding: 8px 0px;
     }
+
     .btn.explore {
       background-color: #fff;
       padding: 10px 30px;
@@ -29,32 +33,39 @@
       color: #000;
     }
   }
+
   .mt_10 {
     margin-top: 20px;
   }
+
   .brand-slider {
     background: #fff;
     padding: 20px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     display: flex;
   }
+
   .about-section {
     .container-fluid .shadow {
       padding: 2% 2%;
     }
+
     .container-fluid .shadow p {
       padding-right: 40px;
       text-align: justify;
     }
+
     img {
       height: 400px;
       width: 100%;
     }
   }
+
   p.lead {
     text-align: center;
     font-weight: 600;
   }
+
   .products-pick {
     .product-nav-item {
       padding: 8px 25px;
@@ -66,16 +77,19 @@
       text-decoration: none;
       transition: all 0.3s ease;
     }
+
     .product-nav-item.active,
     .product-nav-item:hover {
       background-color: #ff0020;
       color: #fff;
       border-radius: 0px;
     }
+
     .product-nav {
       gap: 1rem;
       white-space: nowrap;
     }
+
     a.btn {
       background-color: #ff0020;
       border: #ff0020;
@@ -93,6 +107,7 @@
     padding: 20px;
     margin-top: 30px;
   }
+
   .Contact-us a.btn,
   .social-section a.btn {
     background-color: #ff0020;
@@ -101,6 +116,7 @@
     font-weight: 600;
     // border-radius: 10px !important;
   }
+
   .social-section {
     a.btn {
       background-color: #ff0020;
@@ -110,6 +126,7 @@
       // border-radius: 10px !important;
     }
   }
+
   .Contact-us {
     .content {
       // margin-top: 40px;
@@ -117,6 +134,7 @@
       color: #fff;
       padding: 20px;
     }
+
     .Contact-us a.btn {
       background-color: #ff0020;
       color: #fff;
@@ -125,23 +143,26 @@
       // border-radius: 10px !important;
     }
   }
+
   .brand_logos {
     overflow: hidden;
     background-color: #fff;
     padding: 1rem;
     border-radius: 1rem;
+
     .slider {
       animation: slidein 30s linear infinite;
       white-space: nowrap;
+
       .logos {
         width: 100%;
         display: inline-block;
         margin: 0px 0px;
+
         img {
           width: calc(100% / 7);
           padding: 15px;
-          animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
-            forwards;
+          animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) forwards;
         }
       }
     }
@@ -150,6 +171,7 @@
       from {
         transform: translate3d(0, 0, 0);
       }
+
       to {
         transform: translate3d(-100%, 0, 0);
       }
@@ -159,11 +181,13 @@
       0% {
         opacity: 0;
       }
+
       100% {
         opacity: 1;
       }
     }
   }
+
   .macbook-card {
     position: relative;
     border-radius: 1rem;
@@ -191,6 +215,7 @@
       text-align: left;
       padding-left: 14px;
       padding-right: 14px;
+
       h5 {
         font-size: 18px;
         font-weight: 600;
@@ -208,24 +233,28 @@
       }
     }
   }
-  .linkedin-post{
-    h4{
+
+  .linkedin-post {
+    h4 {
       text-align: center;
       padding-top: 30px;
       padding-bottom: 10px;
     }
   }
 }
+
 @media screen and (max-width: 765px) {
   .home-page {
     .h2_28 {
       font-size: 35px;
     }
+
     .future {
       .right-column {
         margin-top: 20px;
       }
     }
+
     .about-section .container-fluid .shadow p {
       padding-right: 0px;
     }
@@ -234,10 +263,12 @@
       .single-img {
         height: 100%;
       }
+
       #card-box {
         margin-bottom: 20px;
       }
     }
+
     .brand_logos {
       .slider {
         .logos {
@@ -247,20 +278,60 @@
         }
       }
     }
+
     .verticals-section {
       .macbook-card {
         margin-top: 30px;
       }
     }
+
     .future {
       .left-first {
-        h3{
+        h3 {
           width: 100%;
         }
       }
     }
-    .about-section .shadow{
+
+    .about-section .shadow {
       padding: 20px !important;
     }
   }
+}
+
+@keyframes fadeUpMixed {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(4px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+[data-aos="fade-up-mixed"] {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  filter: blur(4px);
+}
+
+[data-aos="fade-up-mixed"].aos-animate {
+  animation: fadeUpMixed 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Dynamically use delay from AOS attribute */
+[data-aos="fade-up-mixed"][data-aos-delay="100"].aos-animate {
+  animation-delay: 0.1s;
+}
+
+[data-aos="fade-up-mixed"][data-aos-delay="200"].aos-animate {
+  animation-delay: 0.2s;
+}
+
+[data-aos="fade-up-mixed"][data-aos-delay="300"].aos-animate {
+  animation-delay: 0.3s;
 }

@@ -13,6 +13,7 @@ export class Home implements OnInit, AfterViewInit {
       duration: 1000,
       once: false,
       mirror: true,
+      easing: 'ease-out-cubic'
     });
   }
 
