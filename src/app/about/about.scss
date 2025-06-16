@@ -1,0 +1,29 @@
+.about-us {
+  margin-top: 135px;
+  .who-we-are {
+    padding-top: 30px;
+  }
+  .our-team .heading {
+    justify-content: center;
+    margin: auto;
+    padding-top: 30px;
+  }
+  .bg_layer {
+    padding: 40px;
+  }
+  .our-team {
+    .team-members {
+      padding: 0px 200px;
+    }
+    img{
+      // height: 400px;
+      width: 100%;
+    }
+  }
+  .who-we-are {
+    .left-content,
+    .image img {
+      height: 460px;
+    }
+  }
+}
