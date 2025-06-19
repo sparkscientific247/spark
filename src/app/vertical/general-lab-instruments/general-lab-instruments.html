@@ -1,0 +1,203 @@
+<div class="vertical-page">
+  <div class="container-fluid">
+    <div class="verticals-banner">
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpg"
+        width="100%"
+        class="rounded-4"
+        alt=""
+        data-aos="fade-up"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="all-categories mt_20">
+      <div class="container">
+        <div class="row clearfix">
+          <div class="col-lg-3 col-md-12 cols-sm-12 sidebar-side">
+            <!-- Sidebar -->
+            <div class="sidebar" data-aos="flip-right">
+              <div class="widget-title">
+                <h4 class="fs_20 lh_30" data-aos="fade-up" data-aos-delay="300">
+                  Product Categories
+                </h4>
+              </div>
+              <div
+                data-aos="fade-up"
+                data-aos-delay="500"
+                class="menu-item"
+                [class.active]="isActive('all-categories')"
+                (click)="setActiveCategory('all-categories')"
+              >
+                <div class="left">
+                  <img
+                    data-aos="fade-up"
+                    data-aos-delay="500"
+                    class="icon"
+                    src="/images/vertical/vertical-categ-icons/all-categories1.svg"
+                    alt="All Categories"
+                  />
+                  <span data-aos="fade-up" data-aos-delay="500"
+                    >All Categories</span
+                  >
+                </div>
+                <img
+                  class="arrow-icon"
+                  data-aos="fade-up"
+                  data-aos-delay="500"
+                  src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+                />
+              </div>
+
+              <div
+                class="menu-item"
+                *ngFor="let vertical of verticals"
+                [class.active]="isActive(vertical.name)"
+                (click)="setActiveCategory(vertical.name)"
+              >
+                <div class="left">
+                  <img
+                    data-aos="fade-up"
+                    data-aos-delay="600"
+                    class="icon"
+                    [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
+                    [alt]="vertical.display"
+                  />
+                  <span data-aos="fade-up" data-aos-delay="600"
+                    >{{ vertical.display }}</span
+                  >
+                </div>
+                <img
+                  class="arrow-icon"
+                  data-aos="fade-up"
+                  data-aos-delay="600"
+                  src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Content Area -->
+          <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
+            <div class="our-shop" data-aos="fade-up" data-aos-delay="300">
+              <h5>
+                <h5>{{ getActiveCategoryDisplay() }}</h5>
+              </h5>
+              <p>
+                Explore our range of high-quality General Laboratory Instruments
+              </p>
+            </div>
+            <div class="content">
+              <div class="row g-4" data-aos="fade-up" data-aos-delay="500">
+                <!-- Bootstrap gap class -->
+                <ng-container *ngFor="let vertical of verticals">
+                  <div
+                    *ngIf="activeCategory === 'all-categories' || isActive(vertical.name)"
+                    class="col-lg-4 col-md-6 col-sm-12"
+                    data-aos="fade-up"
+                    data-aos-delay="500"
+                  >
+                    <div class="category-card shadow-sm bg-white h-100">
+                      <div class="d-flex align-items-center mb-3">
+                        <div
+                          class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                        >
+                          <img
+                            data-aos="fade-up"
+                            data-aos-delay="600"
+                            [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
+                            [alt]="vertical.display"
+                          />
+                        </div>
+                        <h5
+                          data-aos="fade-up"
+                          data-aos-delay="600"
+                          class="mb-0"
+                        >
+                          {{ vertical.display }}
+                        </h5>
+                      </div>
+
+                      <ul class="ps-3 mb-0">
+                        <li
+                          data-aos="fade-up"
+                          data-aos-delay="600"
+                          *ngFor="let sub of vertical.subcategories"
+                          class="mb-1"
+                        >
+                          {{ sub }}
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </ng-container>
+              </div>
+              <div *ngIf="getActiveCategoryInfo()" class="row mt-5">
+                <div class="info">
+                  <div
+                    class="col-md-4"
+                    data-aos="fade-up"
+                    data-aos-delay="600"
+                    *ngIf="getActiveCategoryInfo()?.instruments"
+                  >
+                    <div class="text-center">
+                      <div class="icon-box mb-2">
+                        <img
+                          src="/images/vertical/vertical-categ-icons/laboratory-instruments.svg"
+                          alt="Lab Instruments"
+                        />
+                      </div>
+                      <h5 class="fw-bold">
+                        {{ getActiveCategoryInfo()?.instruments }}
+                      </h5>
+                      <p>Laboratory Instruments</p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="col-md-4"
+                    data-aos="fade-up"
+                    data-aos-delay="600"
+                    *ngIf="getActiveCategoryInfo()?.categories"
+                  >
+                    <div class="text-center">
+                      <div class="icon-box mb-2">
+                        <img
+                          src="/images/vertical/vertical-categ-icons/product-categories.svg"
+                          alt="Categories"
+                        />
+                      </div>
+                      <h5 class="fw-bold">
+                        {{ getActiveCategoryInfo()?.categories }}
+                      </h5>
+                      <p>Product Categories</p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="col-md-4"
+                    data-aos="fade-up"
+                    data-aos-delay="600"
+                    *ngIf="getActiveCategoryInfo()?.support"
+                  >
+                    <div class="text-center">
+                      <div class="icon-box mb-2">
+                        <img
+                          src="/images/vertical/vertical-categ-icons/techinal-support.svg"
+                          alt="Support"
+                        />
+                      </div>
+                      <h5 class="fw-bold">
+                        {{ getActiveCategoryInfo()?.support }}
+                      </h5>
+                      <p>Support</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

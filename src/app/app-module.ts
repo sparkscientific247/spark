@@ -8,6 +8,8 @@ import { Home } from './home/home';
 import { About } from './about/about';
 import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
+import { GeneralLabInstruments } from './vertical/general-lab-instruments/general-lab-instruments';
+import { HealthCare } from './vertical/health-care/health-care';
 
 @NgModule({
   declarations: [
@@ -15,7 +17,9 @@ import { ContactUs } from './contact-us/contact-us';
     Home,
     About,
     Careers,
-    ContactUs
+    ContactUs,
+    GeneralLabInstruments,
+    HealthCare
   ],
   imports: [
     BrowserModule,

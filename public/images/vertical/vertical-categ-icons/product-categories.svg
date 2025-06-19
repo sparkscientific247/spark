@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tube body -->
+  <path d="M32 14v30c0 6 4 10 8 10s8-4 8-10V14" fill="none" stroke="#D84315" stroke-width="2"></path>
+  <!-- Cap -->
+  <rect x="30" y="10" width="20" height="4" rx="1" fill="#D84315"></rect>
+</svg>

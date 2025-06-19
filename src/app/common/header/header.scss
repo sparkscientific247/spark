@@ -24,7 +24,11 @@
           transition: color 0.3s ease;
 
           &:hover {
-            color: #d10000;
+            color: #ff0000;
+          }
+
+          &:active {
+            color: #ff0000;
           }
         }
 
@@ -38,6 +42,35 @@
           width: 1px;
           background-color: #000;
         }
+
+        // 👉 Show dropdown on hover
+        &.dropdown:hover .dropdown-menu {
+          display: block;
+          margin-top: 0;
+        }
+      }
+
+      .dropdown-menu {
+        .dropdown-item {
+          transition: background-color 0.3s ease;
+
+          &:hover,
+          &:active,
+          &.active {
+            background-color: #ff0000 !important;
+            color: #000 !important;
+            text-decoration: none !important;
+            // margin: 4px 0px;
+          }
+        }
+      }
+
+      // Forcefully remove Bootstrap default active styles
+      .dropdown-item.active,
+      .dropdown-item:active {
+        color: #000 !important;
+        background-color: #ff0000 !important;
+        text-decoration: none !important;
       }
     }
   }

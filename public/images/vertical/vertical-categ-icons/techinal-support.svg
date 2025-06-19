@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Arc -->
+  <path d="M20 44a12 12 0 0 1 24 0" fill="none" stroke="#D84315" stroke-width="2"></path>
+  <!-- Needle -->
+  <line x1="32" y1="44" x2="38" y2="32" stroke="#D84315" stroke-width="2"></line>
+</svg>
