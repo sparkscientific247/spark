@@ -10,18 +10,21 @@
         border-radius: 12px;
         padding: 20px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
-
+        .widget-title {
+         padding: 10px;
+        }
         .menu-item {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          gap: 12px;
-          padding: 10px 15px;
+          gap: 2px;
+          padding: 10px 10px;
           margin-bottom: 10px;
           border-radius: 8px;
           cursor: pointer;
           transition: background 0.2s ease;
           color: #333;
+          font-weight: 600;
           font-size: 15px;
 
           .left {
@@ -78,24 +81,32 @@
     }
 
     .content-side {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 100vh; /* or your required height */
       .our-shop {
         margin-top: 20px;
+        h3{
+          color: #fff;
+        }
         h5 {
-          font-size: 19px;
+          // font-size: 19px;
           font-weight: 600;
           color: #fff;
           margin-bottom: 10px;
         }
         p {
           color: #fff;
-          font-size: 14px;
+          // font-size: 14px;
           font-family: "Open Sans", sans-serif;
         }
       }
       .content {
         // background: #fff;
         border-radius: 12px;
-        padding: 30px;
+        padding: 20px;
+        flex-grow: 1;
         box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
 
         .category-card {
@@ -119,7 +130,7 @@
           }
 
           h5 {
-            font-size: 19px;
+            // font-size: 19px;
             font-weight: 600;
             margin-bottom: 10px;
             color: #333;
@@ -177,6 +188,7 @@
       background-color: #fff;
       display: flex;
       border-radius: 1rem;
+      margin-top: auto;
       padding: 20px;
       .icon-box {
         width: 48px;
@@ -187,11 +199,16 @@
         align-items: center;
         justify-content: center;
         border-radius: 10px;
+        position: relative;
 
         img {
           width: 40px;
           height: 40px;
           display: block;
+        }
+        img.info-categories{
+          position: absolute;
+          left: 0;
         }
       }
     }
@@ -202,8 +219,19 @@
 @media (max-width: 991.98px) {
   .vertical-page {
     .all-categories {
+      .menu-item{
+        margin-bottom: 5px !important;
+      }
       .content-side {
         padding-top: 20px;
+        .content{
+          padding: 10px;
+        }
+        .our-shop{
+          h3, p{
+            text-align: center;
+          }
+        }
       }
     }
   }

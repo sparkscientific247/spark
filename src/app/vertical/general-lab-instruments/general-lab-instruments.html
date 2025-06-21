@@ -18,7 +18,7 @@
             <!-- Sidebar -->
             <div class="sidebar" data-aos="flip-right">
               <div class="widget-title">
-                <h4 class="fs_20 lh_30" data-aos="fade-up" data-aos-delay="300">
+                <h4 class="h4_20 lh_30" data-aos="fade-up" data-aos-delay="300">
                   Product Categories
                 </h4>
               </div>
@@ -31,20 +31,16 @@
               >
                 <div class="left">
                   <img
-                    data-aos="fade-up"
-                    data-aos-delay="500"
                     class="icon"
                     src="/images/vertical/vertical-categ-icons/all-categories1.svg"
                     alt="All Categories"
                   />
-                  <span data-aos="fade-up" data-aos-delay="500"
+                  <span
                     >All Categories</span
                   >
                 </div>
                 <img
                   class="arrow-icon"
-                  data-aos="fade-up"
-                  data-aos-delay="500"
                   src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg"
                 />
               </div>
@@ -57,20 +53,16 @@
               >
                 <div class="left">
                   <img
-                    data-aos="fade-up"
-                    data-aos-delay="600"
+
                     class="icon"
                     [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
                     [alt]="vertical.display"
                   />
-                  <span data-aos="fade-up" data-aos-delay="600"
-                    >{{ vertical.display }}</span
+                  <span>{{ vertical.display }}</span
                   >
                 </div>
                 <img
                   class="arrow-icon"
-                  data-aos="fade-up"
-                  data-aos-delay="600"
                   src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg"
                 />
               </div>
@@ -79,9 +71,9 @@
           <!-- Content Area -->
           <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
             <div class="our-shop" data-aos="fade-up" data-aos-delay="300">
-              <h5>
-                <h5>{{ getActiveCategoryDisplay() }}</h5>
-              </h5>
+
+                <h3 class="h4_20">{{ getActiveCategoryDisplay() }}</h3>
+
               <p>
                 Explore our range of high-quality General Laboratory Instruments
               </p>
@@ -111,7 +103,7 @@
                         <h5
                           data-aos="fade-up"
                           data-aos-delay="600"
-                          class="mb-0"
+                          class="h5_20 mb-0"
                         >
                           {{ vertical.display }}
                         </h5>
@@ -142,11 +134,11 @@
                     <div class="text-center">
                       <div class="icon-box mb-2">
                         <img
-                          src="/images/vertical/vertical-categ-icons/laboratory-instruments.svg"
+                          src="/images/vertical/vertical-categ-icons/laboratory-instruments-01.png"
                           alt="Lab Instruments"
                         />
                       </div>
-                      <h5 class="fw-bold">
+                      <h5 class="fw-bold h5_20">
                         {{ getActiveCategoryInfo()?.instruments }}
                       </h5>
                       <p>Laboratory Instruments</p>
@@ -161,12 +153,12 @@
                   >
                     <div class="text-center">
                       <div class="icon-box mb-2">
-                        <img
-                          src="/images/vertical/vertical-categ-icons/product-categories.svg"
+                        <img class="info-categories"
+                          src="/images/vertical/vertical-categ-icons/product-categories-01.png"
                           alt="Categories"
                         />
                       </div>
-                      <h5 class="fw-bold">
+                      <h5 class="fw-bold h5_20">
                         {{ getActiveCategoryInfo()?.categories }}
                       </h5>
                       <p>Product Categories</p>
@@ -182,11 +174,11 @@
                     <div class="text-center">
                       <div class="icon-box mb-2">
                         <img
-                          src="/images/vertical/vertical-categ-icons/techinal-support.svg"
+                          src="/images/vertical/vertical-categ-icons/techinal-support-01.png"
                           alt="Support"
                         />
                       </div>
-                      <h5 class="fw-bold">
+                      <h5 class="fw-bold h5_20">
                         {{ getActiveCategoryInfo()?.support }}
                       </h5>
                       <p>Support</p>
