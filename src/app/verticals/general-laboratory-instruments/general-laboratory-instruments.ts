@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ElementRef, ViewChild } from '@angular/core';
 import Aos from 'aos';
 
 @Component({
@@ -8,6 +8,9 @@ import Aos from 'aos';
   styleUrl: './general-laboratory-instruments.scss'
 })
 export class GeneralLaboratoryInstruments {
+
+    @ViewChild('ourShopSection') ourShopSection!: ElementRef;
+
 
  activeCategory = 'all-categories';
   verticals = [
@@ -153,8 +156,11 @@ export class GeneralLaboratoryInstruments {
 
   setActiveCategory(name: string) {
     this.activeCategory = name;
+    // Scroll to the our-shop section
+    setTimeout(() => {
+      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
   }
-
   isActive(name: string): boolean {
     return this.activeCategory === name;
   }
