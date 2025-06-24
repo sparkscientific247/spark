@@ -11,7 +11,7 @@ export class About implements OnInit, AfterViewInit {
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
-      once: false,
+      once: true,
       mirror: true,
       easing: 'ease-out-cubic'
     });

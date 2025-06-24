@@ -1,14 +1,18 @@
 <div class="vertical-page">
   <div class="container-fluid">
-    <div class="verticals-banner">
+    <div class="verticals-banner  position-relative">
       <img
-        src="/images/vertical/vertical-laboratory-banner.jpg"
+        src="/images/vertical/vertical-laboratory-banner.webp"
         width="100%"
         class="rounded-4"
         alt=""
         data-aos="fade-up"
         data-aos-delay="300"
       />
+       <div class="banner-text"   data-aos="fade-up"
+        data-aos-delay="400">
+  Simplify Lab Work with Trusted Equipment banner
+  </div>
     </div>
 
     <div class="all-categories mt_20">
@@ -18,7 +22,7 @@
             <!-- Sidebar -->
             <div class="sidebar" data-aos="flip-right">
               <div class="widget-title">
-                <h4 class="h4_20 lh_30" data-aos="fade-up" data-aos-delay="300">
+                <h4 class="h4_20 lh_30">
                   Product Categories
                 </h4>
               </div>
@@ -35,9 +39,7 @@
                     src="/images/vertical/vertical-categ-icons/all-categories1.svg"
                     alt="All Categories"
                   />
-                  <span
-                    >All Categories</span
-                  >
+                  <span>All Categories</span>
                 </div>
                 <img
                   class="arrow-icon"
@@ -53,13 +55,11 @@
               >
                 <div class="left">
                   <img
-
                     class="icon"
                     [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
                     [alt]="vertical.display"
                   />
-                  <span>{{ vertical.display }}</span
-                  >
+                  <span>{{ vertical.display }}</span>
                 </div>
                 <img
                   class="arrow-icon"
@@ -71,8 +71,7 @@
           <!-- Content Area -->
           <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
             <div class="our-shop" data-aos="fade-up" data-aos-delay="300">
-
-                <h3 class="h4_20">{{ getActiveCategoryDisplay() }}</h3>
+              <h3 class="h4_20">{{ getActiveCategoryDisplay() }}</h3>
 
               <p>
                 Explore our range of high-quality General Laboratory Instruments
@@ -116,7 +115,16 @@
                           *ngFor="let sub of vertical.subcategories"
                           class="mb-1"
                         >
-                          {{ sub }}
+                          <a
+                            *ngIf="sub === 'Magnetic Hotplate Stirrer'; else normalSubcategory"
+                            [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
+                            class="subcategory-link"
+                          >
+                            {{ sub }}
+                          </a>
+                          <ng-template #normalSubcategory>
+                            {{ sub }}
+                          </ng-template>
                         </li>
                       </ul>
                     </div>
@@ -153,7 +161,8 @@
                   >
                     <div class="text-center">
                       <div class="icon-box mb-2">
-                        <img class="info-categories"
+                        <img
+                          class="info-categories"
                           src="/images/vertical/vertical-categ-icons/product-categories-01.png"
                           alt="Categories"
                         />

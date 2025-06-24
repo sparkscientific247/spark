@@ -15,6 +15,12 @@ body {
 .color {
   color: #ff0020 !important;
 }
+.p_t{
+  padding-top: 10px;
+}
+.p_b{
+  padding-bottom: 10px;
+}
 h1,
 .fs_30 {
   font-size: 30px;
@@ -44,6 +50,11 @@ p {
   font-family: "Open Sans", sans-serif;
   font-size: 15px;
 }
+.para_c{
+    font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  color: #fff;
+}
 .mt_20 {
   margin-top: 28px;
 }
@@ -60,5 +71,9 @@ p {
   background-color: #333;
   padding: 40px 20px;
   height: auto;
+  border-radius: 1rem;
+}
+.gray-bg{
+  background-color: #333;
   border-radius: 1rem;
 }

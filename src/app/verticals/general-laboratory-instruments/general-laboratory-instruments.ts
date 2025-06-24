@@ -2,13 +2,14 @@ import { Component } from '@angular/core';
 import Aos from 'aos';
 
 @Component({
-  selector: 'app-general-lab-instruments',
+  selector: 'app-general-laboratory-instruments',
   standalone: false,
-  templateUrl: './general-lab-instruments.html',
-  styleUrl: './general-lab-instruments.scss',
+  templateUrl: './general-laboratory-instruments.html',
+  styleUrl: './general-laboratory-instruments.scss'
 })
-export class GeneralLabInstruments {
-  activeCategory = 'all-categories';
+export class GeneralLaboratoryInstruments {
+
+ activeCategory = 'all-categories';
   verticals = [
     {
       name: 'hotplate-magnetic-stirrers',
@@ -174,7 +175,7 @@ export class GeneralLabInstruments {
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
-      once: false,
+      once: true,
       mirror: true,
       easing: 'ease-out-cubic',
     });
@@ -186,3 +187,4 @@ export class GeneralLabInstruments {
     }, 100);
   }
 }
+

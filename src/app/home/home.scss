@@ -49,12 +49,13 @@
     .container-fluid .shadow {
       padding: 2% 2%;
     }
-
-    .container-fluid .shadow p {
-      padding-right: 40px;
+    .para {
+      padding-right: 38px;
       text-align: justify;
+      .shadow p {
+        text-align: justify;
+      }
     }
-
     img {
       height: 400px;
       width: 100%;
@@ -67,37 +68,66 @@
   }
 
   .products-pick {
-    .product-nav-item {
-      padding: 8px 25px;
-      font-size: 20px;
-      cursor: pointer;
-      background-color: transparent;
-      color: #000;
-      font-weight: 500;
-      text-decoration: none;
-      transition: all 0.3s ease;
-    }
+    .product {
+      background-color: #fff;
 
-    .product-nav-item.active,
-    .product-nav-item:hover {
-      background-color: #ff0020;
-      color: #fff;
-      border-radius: 0px;
-    }
+      p,
+      li {
+        color: #333;
+      }
 
-    .product-nav {
-      gap: 1rem;
-      white-space: nowrap;
+      .product-menu {
+        display: flex;
+        background-color: #333;
+        align-items: center;
+        justify-content: center; // Fix: Center the whole menu
+        width: 78%;
+        margin: auto;
+        margin-bottom: 20px;
+        position: relative;
+
+        .product-nav-arrow {
+          cursor: pointer;
+          padding: 0 12px; // Add padding to arrows
+        }
+
+        .product-nav {
+          display: flex;
+          overflow-x: auto;
+          gap: 1rem;
+          white-space: nowrap;
+          scrollbar-width: none;
+
+          &::-webkit-scrollbar {
+            display: none;
+          }
+
+          .product-nav-item {
+            padding: 8px 10px;
+            font-size: 20px;
+            cursor: pointer;
+            background-color: transparent;
+            color: #fff;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+          }
+
+          .product-nav-item.active,
+          .product-nav-item:hover {
+            background-color: #ff0020;
+            color: #fff;
+            border-radius: 0;
+          }
+        }
+      }
     }
 
     a.btn {
       background-color: #ff0020;
       border: #ff0020;
-      color: #f4faff;
-
-      :hover {
-        background-color: #f4faff !important;
-      }
+      color: #fff;
     }
   }
 
@@ -154,7 +184,7 @@
       height: 100%;
       box-shadow: 0 0 20px #333333b5;
       // background-color: #000;
-       /* for top text section */
+      /* for top text section */
     }
 
     .vertical-card:hover {

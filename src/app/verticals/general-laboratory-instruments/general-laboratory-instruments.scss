@@ -1,6 +1,22 @@
 .vertical-page {
   margin-top: 135px;
+   .verticals-banner {
+    position: relative;
+    text-align: center;
 
+    .banner-text {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+     transform: translateY(-50%);
+      color: #333; // Change as per your design
+      font-size: 32px; // Adjust size as needed
+      font-weight: bold;
+      padding: 10px 20px;
+      text-align: center;
+      max-width: 90%; // Responsive text wrapping
+    }
+  }
   .all-categories {
     .sidebar-side {
       margin-bottom: 20px;
@@ -11,7 +27,7 @@
         padding: 20px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
         .widget-title {
-         padding: 10px;
+          padding: 10px;
         }
         .menu-item {
           display: flex;
@@ -87,7 +103,7 @@
       min-height: 100vh; /* or your required height */
       .our-shop {
         margin-top: 20px;
-        h3{
+        h3 {
           color: #fff;
         }
         h5 {
@@ -148,13 +164,13 @@
         ul {
           padding-left: 20px;
           margin-bottom: 0;
-
           li {
             position: relative;
             padding-left: 25px;
             padding-bottom: 8px;
             color: #333;
             font-size: 16px;
+            text-decoration: none;
             font-family: "Open Sans", sans-serif;
             list-style: none; // remove default bullet
 
@@ -181,6 +197,19 @@
               }
             }
           }
+           a {
+              text-decoration: none;
+                   color: #333;
+            font-size: 16px;
+              &:hover {
+              color: #ff0000;
+              background-color: #fdecec;
+              border-radius: 10px;
+              padding-top: 5px;
+              padding-bottom: 5px;
+              }
+            }
+
         }
       }
     }
@@ -206,7 +235,7 @@
           height: 40px;
           display: block;
         }
-        img.info-categories{
+        img.info-categories {
           position: absolute;
           left: 0;
         }
@@ -219,16 +248,17 @@
 @media (max-width: 991.98px) {
   .vertical-page {
     .all-categories {
-      .menu-item{
+      .menu-item {
         margin-bottom: 5px !important;
       }
       .content-side {
         padding-top: 20px;
-        .content{
+        .content {
           padding: 10px;
         }
-        .our-shop{
-          h3, p{
+        .our-shop {
+          h3,
+          p {
             text-align: center;
           }
         }

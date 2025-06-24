@@ -4,9 +4,6 @@ import { Home } from './home/home';
 import { About } from './about/about';
 import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
-import { GeneralLabInstruments } from './vertical/general-lab-instruments/general-lab-instruments';
-import { HealthCare } from './vertical/health-care/health-care';
-HealthCare;
 
 const routes: Routes = [
   {
@@ -18,12 +15,9 @@ const routes: Routes = [
     component: About,
   },
   {
-    path: 'vertical/general-lab-instruments',
-    component: GeneralLabInstruments,
-  },
-  {
-     path: 'vertical/health-care',
-    component: HealthCare,
+    path: 'verticals',
+   loadChildren: () => import('./verticals/verticals-module').then(m => m.VerticalsModule)
+
   },
   {
     path: 'careers',

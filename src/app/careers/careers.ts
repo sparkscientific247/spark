@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
+import Aos from 'aos';
 
 @Component({
   selector: 'app-careers',
@@ -6,6 +7,19 @@ import { Component } from '@angular/core';
   templateUrl: './careers.html',
   styleUrl: './careers.scss'
 })
-export class Careers {
+export class Careers implements OnInit, AfterViewInit{
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic'
+    });
+  }
 
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+    }, 100);
+  }
 }
