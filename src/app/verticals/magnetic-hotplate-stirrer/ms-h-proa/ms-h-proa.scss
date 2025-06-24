@@ -1,0 +1,88 @@
+.product-page {
+  margin-top: 155px;
+  .news-section {
+    // padding: 40px;
+.product-details{
+  padding: 20px 40px;
+    .breadcrumb {
+      background: none;
+      padding: 0;
+      margin-bottom: 1.5rem;
+
+      a {
+        text-decoration: none;
+        color: #fff;
+
+        &:hover {
+          text-decoration: underline;
+          color: #e60000;
+        }
+      }
+
+      .breadcrumb-item.active {
+        color: #e60000;
+        font-weight: bold;
+      }
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .btn-danger {
+      background-color: #e60000;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      font-weight: 500;
+
+      &:hover {
+        background-color: #e60000;
+      }
+    }
+  }
+    .product_image {
+      background-color: #fff;
+      border-bottom-right-radius: 16px;
+      border-top-right-radius: 16px;
+      .img-fluid {
+        max-width: 100%;
+        height: auto;
+        border-radius: 1rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+    }
+  }
+  .action-box {
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    i {
+      display: block;
+      font-size: 2rem;
+    }
+
+    h5 {
+      margin-top: 0.5rem;
+      font-weight: 600;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    &.bg-danger:hover {
+      background-color: #e60000;
+    }
+
+    &.bg-dark:hover {
+      background-color: #333;
+    }
+  }
+}

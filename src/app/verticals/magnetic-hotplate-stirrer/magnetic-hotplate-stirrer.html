@@ -1,0 +1,66 @@
+<div class="magnetic-hotplate-sirrer">
+  <div class="container-fluid">
+    <div class="verticals-banner">
+      <img
+        src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner.jpg"
+        width="100%"
+        class="rounded-4"
+        alt=""
+        data-aos="fade-up"
+        data-aos-delay="300"
+      />
+    </div>
+    <!-- <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a routerLink="/home">Home</a></li>
+        <li class="breadcrumb-item">
+          <a routerLink="/verticals/general-laboratory-instruments"
+            >General Lab Instruments</a
+          >
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">
+          Magnetic Hotplate Stirrer
+        </li>
+      </ol>
+    </nav> -->
+
+    <div class="container mt-4">
+      <h1 class="h3_20 p_b">Magnetic Hotplate Stirrer</h1>
+      <p class="para_c">
+        We offer a wide range of high-quality hotplate stirrers, including LCD
+        digital hotplate stirrers LED digital hotplate stirrers, analog
+        stirrers, and multi-position hotplate stirrers, for every conceivable
+        laboratory need. Circular and square models are available.
+      </p>
+      <p class="para_c">
+        Our magnetic hotplate stirrers generally offer a rotation speed of up to
+        1500 rpm (depending on the model chosen) which is more than sufficient
+        for most laboratory applications. The maximum temperature of 550 °C
+        offered by our 7x7 hotplate stirrers is also well within the range of
+        most laboratory requirements. Our LCD digital hotplate stirrers have an
+        easy-to-read, back-lit display which displays speed and temperature
+        readings in real-time. LCD models also allow data to be controlled and
+        logged by connection with a PC.
+      </p>
+    </div>
+  </div>
+  <div class="container mt-4">
+    <div class="row g-4">
+      <div class="col-md-3 col-sm-6" *ngFor="let product of products">
+        <a
+          [routerLink]="['/verticals/magnetic-hotplate-stirrer', product.path]"
+          class="text-decoration-none text-dark"
+        >
+          <div class="card shadow-sm h-100 text-center p-3">
+            <img
+              [src]="product.image"
+              [alt]="product.name"
+              class="img-fluid mb-2"
+            />
+            <h6>{{ product.name }}</h6>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
