@@ -2,50 +2,68 @@
   margin-top: 155px;
   .news-section {
     // padding: 40px;
-.product-details{
-  padding: 20px 40px;
-    .breadcrumb {
-      background: none;
-      padding: 0;
-      margin-bottom: 1.5rem;
+    .product-details {
+      padding: 20px 40px;
+      .breadcrumb {
+        background: none;
+        padding: 0;
+        margin-bottom: 1.5rem;
 
-      a {
-        text-decoration: none;
-        color: #fff;
+        .breadcrumb-item {
+          position: relative; // Required for absolute positioning of the arrow
 
-        &:hover {
-          text-decoration: underline;
+          + .breadcrumb-item::before {
+            position: absolute;
+            content: " \003E";
+            font-family: "Font Awesome 5 Free";
+            top: 6px;
+            left: -7px;
+            color: #fff;
+            font-size: 10px; // Optional: Set arrow color
+          }
+        }
+
+        a {
+          text-decoration: none;
+          color: #fff;
+          margin-right: 15px;
+          &:hover {
+            text-decoration: underline;
+            color: #e60000;
+          }
+        }
+
+        .breadcrumb-item.active {
           color: #e60000;
+          font-weight: bold;
+
+          &::before {
+            content: none; // Remove arrow for the active item
+          }
         }
       }
 
-      .breadcrumb-item.active {
-        color: #e60000;
+      h2 {
+        font-size: 2.5rem;
         font-weight: bold;
       }
-    }
 
-    h2 {
-      font-size: 2.5rem;
-      font-weight: bold;
-    }
+      p {
+        font-size: 1rem;
+        line-height: 1.6;
+      }
 
-    p {
-      font-size: 1rem;
-      line-height: 1.6;
-    }
-
-    .btn-danger {
-      background-color: #e60000;
-      border: none;
-      padding: 0.6rem 1.2rem;
-      font-weight: 500;
-
-      &:hover {
+      .btn-danger {
         background-color: #e60000;
+        border: none;
+        padding: 0.6rem 1.2rem;
+        font-weight: 500;
+
+        &:hover {
+          background-color: #e60000;
+        }
       }
     }
-  }
     .product_image {
       background-color: #fff;
       border-bottom-right-radius: 16px;

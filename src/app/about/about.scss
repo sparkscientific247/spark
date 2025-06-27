@@ -1,5 +1,6 @@
 .about-us {
   margin-top: 135px;
+
   .about-us-banner {
     position: relative;
     text-align: center;
@@ -7,37 +8,59 @@
     .banner-text {
       position: absolute;
       top: 50%;
-  left: 0; // Align to the left edge
-  transform: translateY(-50%);
-      color: #333; // Change as per your design
-      font-size: 32px; // Adjust size as needed
+      left: 0; /* Align to the left edge */
+      transform: translateY(-50%);
+      color: #333; /* Change as per your design */
+      font-size: 32px; /* Adjust size as needed */
       font-weight: bold;
       padding: 10px 20px;
       text-align: center;
-      max-width: 90%; // Responsive text wrapping
+      max-width: 90%; /* Responsive text wrapping */
     }
   }
+
   .who-we-are {
     padding-top: 30px;
+
+    .left-content,
+    .image img {
+      height: 460px;
+    }
   }
-  .our-team .heading {
-    justify-content: center;
-    margin: auto;
-    padding-top: 30px;
-  }
-  .bg_layer {
-    padding: 20px;
-  }
+
   .our-team {
+    .heading {
+      justify-content: center;
+      margin: auto;
+      padding-top: 30px;
+    }
+
     img {
       height: 250px;
       width: 100%;
     }
   }
+
+  .bg_layer {
+    padding: 20px;
+  }
+
+  @media screen and (max-width: 765px) {
+    .about-us-banner img {
+      height: 200px;
+    }
+     .about-us-banner .banner-text {
+    font-size: 20px; /* Example: smaller text on mobile */
+  }
   .who-we-are {
     .left-content,
     .image img {
-      height: 460px;
+      height: auto; /* Mobile view: auto height */
+      margin-top: 20px;
     }
+  }
+   .bg_layer {
+    margin-bottom: 28px; // Add bottom space for mobile
+  }
   }
 }

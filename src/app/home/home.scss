@@ -1,5 +1,5 @@
 .home-page {
-  margin-top: 135px;
+  margin-top: 100px;
 
   .future {
     .left-first {
@@ -123,7 +123,7 @@
         }
       }
     }
-    .product-name{
+    .product-name {
       padding: 0px 190px;
     }
 
@@ -178,6 +178,7 @@
   }
 
   .verticals-section {
+    width: 100%;
     .vertical-card {
       border-radius: 15px;
       overflow: hidden;
@@ -229,11 +230,15 @@
       display: block;
     }
   }
+  .number-counter{
+    background-color: #fff;
+    padding: 30px;
+  }
   .brand_logos {
     overflow: hidden;
     background-color: #fff;
     padding: 1rem;
-    border-radius: 1rem;
+    // border-radius: 1rem;
 
     .slider {
       animation: slidein 30s linear infinite;
@@ -382,6 +387,11 @@
 
     .about-section .shadow {
       padding: 20px !important;
+    }
+  }
+  .products-pick {
+    .product-name {
+      padding: 0px 0px !important;
     }
   }
 }

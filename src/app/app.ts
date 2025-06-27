@@ -14,7 +14,18 @@ export class App{
       if (event instanceof NavigationEnd) {
         if (event.url === '/careers') {
           this.renderer.setStyle(document.body, 'background-color', '#fff');
-        } else {
+        }
+        else if (event.url === '/verticals/general-laboratory-instruments') {
+        // For General Laboratory Instruments page - show background image
+        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/B-01.jpg")');
+        this.renderer.setStyle(document.body, 'background-size', 'cover');
+        this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
+        this.renderer.setStyle(document.body, 'background-position', 'center');
+        this.renderer.setStyle(document.body, 'background-attachment', 'fixed'); // Optional: keeps image fixed while scrolling
+          this.renderer.setStyle(document.body, 'background-color', 'transparent'); // Corrected
+
+      }
+        else {
           this.renderer.setStyle(document.body, 'background-color', 'black');
         }
       }
