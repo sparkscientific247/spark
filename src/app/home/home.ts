@@ -67,9 +67,9 @@ export class Home implements OnInit, AfterViewInit {
   }
 
   counters = [
+    { value: 35, currentValue: 0, suffix: '+', label: 'Years', delay: 300 },
     { value: 10, currentValue: 0, suffix: '+', label: 'Principals', delay: 300 },
     { value: 20000, currentValue: 0, suffix: '+', label: 'Customers', delay: 300 },
-    { value: 3, currentValue: 0, suffix: '', label: 'Branches', delay: 300 },
     { value: 5, currentValue: 0, suffix: '', label: 'Awards', delay: 300 }
   ];
 
