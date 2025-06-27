@@ -1,33 +1,30 @@
 <div class="vertical-page">
   <div class="container-fluid">
-    <div class="verticals-banner  position-relative">
+    <div class="verticals-banner position-relative">
       <img
         src="/images/vertical/vertical-laboratory-banner.webp"
         width="100%"
         class="rounded-4"
         alt=""
-        data-aos="fade-up"
-        data-aos-delay="300"
+        data-aos="zoom-in"
+      data-aos-delay="300"
       />
-       <div class="banner-text" #ourShopSection  data-aos="fade-up"
-        data-aos-delay="400">
-  Simplify Lab Work with Trusted Equipment
-  </div>
+      <div class="banner-text" data-aos="zoom-in"  data-aos-delay="500">
+        Simplify Lab Work with Trusted Equipment
+      </div>
     </div>
 
-    <div class="all-categories mt_20"  >
-      <div class="container" >
+    <div class="all-categories mt_20">
+      <div class="container">
         <div class="row clearfix">
           <div class="col-lg-3 col-md-12 cols-sm-12 sidebar-side">
             <!-- Sidebar -->
-            <div class="sidebar" data-aos="flip-right">
+            <div class="sidebar">
               <div class="widget-title">
-                <h4 class="h4_20 lh_30">
-                  Product Categories
-                </h4>
+                <h4 class="h4_20 lh_30">Product Categories</h4>
               </div>
               <div
-                data-aos="fade-up"
+                data-aos="zoom-in"
                 data-aos-delay="500"
                 class="menu-item"
                 [class.active]="isActive('all-categories')"
@@ -36,7 +33,7 @@
                 <div class="left">
                   <img
                     class="icon"
-                    src="/images/vertical/vertical-categ-icons/all-categories1.svg"
+                    src="/images/vertical/icons/All-Categories.svg"
                     alt="All Categories"
                   />
                   <span>All Categories</span>
@@ -56,7 +53,7 @@
                 <div class="left">
                   <img
                     class="icon"
-                    [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
+                    [src]="'/images/vertical/icons/' + vertical.icon"
                     [alt]="vertical.display"
                   />
                   <span>{{ vertical.display }}</span>
@@ -68,39 +65,42 @@
               </div>
             </div>
           </div>
+
           <!-- Content Area -->
           <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
-            <div class="our-shop"   data-aos="fade-up" data-aos-delay="300">
+            <div class="our-shop" data-aos="zoom-in"  data-aos-delay="300">
               <h3 class="h4_20">{{ getActiveCategoryDisplay() }}</h3>
-
               <p>
                 Explore our range of high-quality General Laboratory Instruments
               </p>
             </div>
+
             <div class="content">
-              <div class="row g-4" data-aos="fade-up" data-aos-delay="500">
-                <!-- Bootstrap gap class -->
-                <ng-container *ngFor="let vertical of verticals">
+              <div class="row g-4" data-aos="zoom-in"  data-aos-delay="500">
+                <ng-container *ngFor="let vertical of verticals; let i = index">
                   <div
-                    *ngIf="activeCategory === 'all-categories' || isActive(vertical.name)"
                     class="col-lg-4 col-md-6 col-sm-12"
-                    data-aos="fade-up"
+                    data-aos="zoom-in"
                     data-aos-delay="500"
                   >
-                    <div class="category-card shadow-sm bg-white h-100">
+                    <div
+                      class="category-card bg-white h-100"
+                      [ngClass]="{'highlight-card': isActive(vertical.name)}"
+                      #categoryCard
+                    >
                       <div class="d-flex align-items-center mb-3">
                         <div
                           class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
                         >
                           <img
-                            data-aos="fade-up"
+                            data-aos="zoom-in"
                             data-aos-delay="600"
-                            [src]="'/images/vertical/vertical-categ-icons/' + vertical.icon"
+                            [src]="'/images/vertical/icons/' + vertical.icon"
                             [alt]="vertical.display"
                           />
                         </div>
                         <h5
-                          data-aos="fade-up"
+                          data-aos="zoom-in"
                           data-aos-delay="600"
                           class="h5_20 mb-0"
                         >
@@ -110,90 +110,17 @@
 
                       <ul class="ps-3 mb-0">
                         <li
-                          data-aos="fade-up"
+                          data-aos="zoom-in"
                           data-aos-delay="600"
                           *ngFor="let sub of vertical.subcategories"
                           class="mb-1"
                         >
-                          <a
-                            *ngIf="sub === 'Magnetic Hotplate Stirrer'; else normalSubcategory"
-                            [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
-                            class="subcategory-link"
-                          >
-                            {{ sub }}
-                          </a>
-                          <ng-template #normalSubcategory>
-                            {{ sub }}
-                          </ng-template>
+                          {{ sub }}
                         </li>
                       </ul>
                     </div>
                   </div>
                 </ng-container>
-              </div>
-              <div *ngIf="getActiveCategoryInfo()" class="row mt-5">
-                <div class="info">
-                  <div
-                    class="col-md-4"
-                    data-aos="fade-up"
-                    data-aos-delay="600"
-                    *ngIf="getActiveCategoryInfo()?.instruments"
-                  >
-                    <div class="text-center">
-                      <div class="icon-box mb-2">
-                        <img
-                          src="/images/vertical/vertical-categ-icons/laboratory-instruments-01.png"
-                          alt="Lab Instruments"
-                        />
-                      </div>
-                      <h5 class="fw-bold h5_20">
-                        {{ getActiveCategoryInfo()?.instruments }}
-                      </h5>
-                      <p>Laboratory Instruments</p>
-                    </div>
-                  </div>
-
-                  <div
-                    class="col-md-4"
-                    data-aos="fade-up"
-                    data-aos-delay="600"
-                    *ngIf="getActiveCategoryInfo()?.categories"
-                  >
-                    <div class="text-center">
-                      <div class="icon-box mb-2">
-                        <img
-                          class="info-categories"
-                          src="/images/vertical/vertical-categ-icons/product-categories-01.png"
-                          alt="Categories"
-                        />
-                      </div>
-                      <h5 class="fw-bold h5_20">
-                        {{ getActiveCategoryInfo()?.categories }}
-                      </h5>
-                      <p>Product Categories</p>
-                    </div>
-                  </div>
-
-                  <div
-                    class="col-md-4"
-                    data-aos="fade-up"
-                    data-aos-delay="600"
-                    *ngIf="getActiveCategoryInfo()?.support"
-                  >
-                    <div class="text-center">
-                      <div class="icon-box mb-2">
-                        <img
-                          src="/images/vertical/vertical-categ-icons/techinal-support-01.png"
-                          alt="Support"
-                        />
-                      </div>
-                      <h5 class="fw-bold h5_20">
-                        {{ getActiveCategoryInfo()?.support }}
-                      </h5>
-                      <p>Support</p>
-                    </div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

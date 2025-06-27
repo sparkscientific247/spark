@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild } from '@angular/core';
+import { Component, ElementRef, ViewChild, ViewChildren, QueryList } from '@angular/core';
 import Aos from 'aos';
 
 @Component({
@@ -8,80 +8,55 @@ import Aos from 'aos';
   styleUrl: './general-laboratory-instruments.scss'
 })
 export class GeneralLaboratoryInstruments {
+  @ViewChild('ourShopSection') ourShopSection!: ElementRef;
+  @ViewChildren('categoryCard') categoryCards!: QueryList<ElementRef>;
 
-    @ViewChild('ourShopSection') ourShopSection!: ElementRef;
+  activeCategory = 'all-categories';
 
-
- activeCategory = 'all-categories';
   verticals = [
     {
       name: 'hotplate-magnetic-stirrers',
       display: 'Hotplate & Magnetic Stirrers',
-      icon: 'hotplate-magnetic-stirrers.svg',
+      icon: 'Hotplate-Magnetic-Stirrers.svg',
       subcategories: [
         'Magnetic Hotplate Stirrer',
         'Hotplates',
         'Multi-Channel Stirrers',
         'Magnetic Stirrers (Non-Heating)',
       ],
-      info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'overhead-stirrers',
       display: 'Overhead Stirrers',
-      icon: 'overhead-stirrers.svg',
+      icon: 'Overhead-Stirrers.svg',
       subcategories: ['Overhead Stirrers (20L, 40L, 70L)', 'Homogenizers'],
-      info: {
-        instruments: '700+',
-        categories: '50+',
-        support: '24',
-      },
     },
     {
       name: 'rotary-evaporators',
       display: 'Rotary Evaporators',
-      icon: 'rotary-evaporators.svg',
+      icon: 'Rotary-Evaporators.svg',
       subcategories: [
         'Industrial Rotary Evaporator',
         'Standard Lab Models',
         'Chillers',
       ],
-      info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'centrifuges',
       display: 'Centrifuges',
-      icon: 'centrifuges.svg',
+      icon: 'Centrifuges.svg',
       subcategories: ['High-Speed Centrifuges', 'Clinical Centrifuges'],
-      info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'thermal-control',
       display: 'Thermal Control',
-      icon: 'thermal-control.svg',
+      icon: 'Thermal-Control.svg',
       subcategories: ['Digital Dry Baths'],
-      info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'shakers',
       display: 'Shakers',
-      icon: 'shakers.svg',
+      icon: 'Shakers.svg',
       subcategories: [
         '3D-Shakers',
         'Linear Shakers',
@@ -89,54 +64,34 @@ export class GeneralLaboratoryInstruments {
         'Rocking Shakers',
         'Deck Rocking Shakers',
       ],
-        info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'mixers-rotators',
       display: 'Mixers & Rotators',
-      icon: 'mixers-rotators.svg',
+      icon: 'Mixers-Rotators.svg',
       subcategories: [
         'Microplate Mixer',
         'Vortex Mixers',
         'Tube Rotators',
         'Tube Rollers',
       ],
-        info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'thermal-cyclers-rt-pcr',
       display: 'Thermal Cyclers & RT-PCR',
-      icon: 'thermal-cyclers-rt-pcr.svg',
+      icon: 'Thermal-Cyclers-RT-PCR.svg',
       subcategories: ['Thermal Cyclers'],
-        info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'spectrophotometer-gelsmart',
       display: 'Spectrophotometer & GelSmart',
-      icon: 'spectrophotometer-gelsmart.svg',
+      icon: 'Spectrophotometer-GelSmart.svg',
       subcategories: ['Spectrophotometer', 'GelSmart'],
-        info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
     {
       name: 'liquid-handling',
       display: 'Liquid Handling',
-      icon: 'liquid-handling.svg',
+      icon: 'Liquid-Handling.svg',
       subcategories: [
         'Mechanical Pipettes',
         'Electronic Pipettes',
@@ -146,25 +101,29 @@ export class GeneralLaboratoryInstruments {
         'Bottle Top Dispensers',
         'Vacuum Aspiration System',
       ],
-        info: {
-        instruments: '500+',
-        categories: '50+',
-        support: '24/7',
-      },
     },
   ];
 
   setActiveCategory(name: string) {
     this.activeCategory = name;
-    // Scroll to the our-shop section
+
     setTimeout(() => {
-      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (name === 'all-categories') {
+        this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        const index = this.verticals.findIndex(v => v.name === name);
+        if (index !== -1 && this.categoryCards) {
+          const cardElement = this.categoryCards.get(index);
+          cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
     }, 100);
   }
+
   isActive(name: string): boolean {
     return this.activeCategory === name;
   }
-  // heading
+
   getActiveCategoryDisplay(): string {
     if (this.activeCategory === 'all-categories') {
       return 'General Laboratory Instruments';
@@ -172,10 +131,6 @@ export class GeneralLaboratoryInstruments {
 
     const selected = this.verticals.find((v) => v.name === this.activeCategory);
     return selected ? selected.display : 'General Laboratory Instruments';
-  }
-
-  getActiveCategoryInfo() {
-    return this.verticals.find((v) => v.name === this.activeCategory)?.info;
   }
 
   ngOnInit(): void {
@@ -189,7 +144,7 @@ export class GeneralLaboratoryInstruments {
 
   ngAfterViewInit(): void {
     setTimeout(() => {
-      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+      Aos.refresh();
     }, 100);
   }
 }

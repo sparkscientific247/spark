@@ -1,6 +1,6 @@
 .vertical-page {
-  margin-top: 135px;
-   .verticals-banner {
+  margin-top: 90px;
+  .verticals-banner {
     position: relative;
     text-align: center;
 
@@ -8,18 +8,22 @@
       position: absolute;
       top: 50%;
       left: 0%;
-     transform: translateY(-50%);
-      color: #333; // Change as per your design
-      font-size: 32px; // Adjust size as needed
+      transform: translateY(-50%);
+      color: #333;
+      font-size: 32px;
       font-weight: bold;
       padding: 10px 20px;
       text-align: center;
-      max-width: 90%; // Responsive text wrapping
+      max-width: 90%;
     }
   }
   .all-categories {
     .sidebar-side {
       margin-bottom: 20px;
+      position: sticky;
+      top: 120px;
+      align-self: flex-start;
+      z-index: 10;
 
       .sidebar {
         background: #fff;
@@ -61,35 +65,35 @@
           }
 
           &:hover {
-            background-color: #fdecec;
-            color: #ff0000;
+            background-color: #F5F5F5;
+            color: #333;
 
             .arrow-icon {
-              filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
-                saturate(7465%) hue-rotate(358deg) brightness(101%)
-                contrast(119%);
+              // filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+              //   saturate(7465%) hue-rotate(358deg) brightness(101%)
+              //   contrast(119%);
               // OR use different src:
-              content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
+              // content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
             }
 
             .left span {
-              color: #ff0000;
+              color: #333;
               font-weight: 600;
             }
           }
 
           &.active {
-            background-color: #fdecec;
+            background-color: #F5F5F5;
 
             .left span {
-              color: #ff0000;
+              color: #333;
               font-weight: 600;
             }
 
             .arrow-icon {
-              filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
-                saturate(7465%) hue-rotate(358deg) brightness(101%)
-                contrast(119%);
+              // filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+              //   saturate(7465%) hue-rotate(358deg) brightness(101%)
+              //   contrast(119%);
             }
           }
         }
@@ -97,14 +101,18 @@
     }
 
     .content-side {
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-      min-height: 100vh; /* or your required height */
+      .content {
+        display: flex;
+        flex-direction: column;
+        height: auto; // No scroll here
+        min-height: auto;
+        overflow-y: visible; // Scroll removed here
+        padding-right: 0;
+      }
       .our-shop {
         margin-top: 20px;
         h3 {
-          color: #fff;
+          color: #333;
         }
         h5 {
           // font-size: 19px;
@@ -113,7 +121,7 @@
           margin-bottom: 10px;
         }
         p {
-          color: #fff;
+          color: #333;
           // font-size: 14px;
           font-family: "Open Sans", sans-serif;
         }
@@ -123,7 +131,7 @@
         border-radius: 12px;
         padding: 20px;
         flex-grow: 1;
-        box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+        // box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
 
         .category-card {
           background: #ffffff;
@@ -133,10 +141,11 @@
           margin-bottom: 24px;
           box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
           transition: all 0.3s ease-in-out;
+          scroll-margin-top: 140px;
           .icon-box {
             width: 48px;
             height: 48px;
-            background-color: #fdecec;
+            background-color: #F5F5F5;
             padding: 6px;
 
             img {
@@ -160,7 +169,12 @@
             transform: translateY(-4px);
           }
         }
-
+        .highlight-card {
+          box-shadow: 0 0 20px #333;
+          // border: 2px solid #333;
+          transform: scale(1.02);
+          transition: all 0.3s ease;
+        }
         ul {
           padding-left: 20px;
           margin-bottom: 0;
@@ -197,19 +211,18 @@
               }
             }
           }
-           a {
-              text-decoration: none;
-                   color: #333;
+          a {
+            text-decoration: none;
+            color: #333;
             font-size: 16px;
-              &:hover {
+            &:hover {
               color: #ff0000;
               background-color: #fdecec;
               border-radius: 10px;
               padding-top: 5px;
               padding-bottom: 5px;
-              }
             }
-
+          }
         }
       }
     }
@@ -262,6 +275,21 @@
             text-align: center;
           }
         }
+      }
+    }
+  }
+}
+@media (max-width: 765px) {
+  .vertical-page {
+    .verticals-banner {
+      img {
+        height: 200px !important;
+        object-fit: cover; /* Optional: keeps the image from stretching */
+      }
+
+      .banner-text {
+        font-size: 20px !important;
+        padding: 5px 10px; /* Optional: reduce padding for smaller screens */
       }
     }
   }

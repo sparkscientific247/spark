@@ -1,5 +1,5 @@
 .about-us {
-  margin-top: 100px;
+  margin-top: 90px;
   .about-us-banner {
     position: relative;
     text-align: center;
@@ -19,6 +19,9 @@
   }
   .who-we-are {
     padding-top: 10px;
+    p{
+      text-align: justify;
+    }
   }
   .our-team .heading {
     justify-content: center;
@@ -65,9 +68,8 @@
           margin: auto;
           display: block;
         }
-        p{
-                min-height: 65px; /* adjust as needed */
-
+        p {
+          min-height: 65px;
         }
 
         &:hover {
