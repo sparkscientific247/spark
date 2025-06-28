@@ -44,13 +44,13 @@ export class GeneralLaboratoryInstruments {
     {
       name: 'centrifuges',
       display: 'Centrifuges',
-      icon: 'Centrifuges.svg',
+      icon: 'Centrifuge.svg',
       subcategories: ['High-Speed Centrifuges', 'Clinical Centrifuges'],
     },
     {
       name: 'thermal-control',
       display: 'Thermal Control',
-      icon: 'Thermal-Control.svg',
+      icon: 'Thermal Control.svg',
       subcategories: ['Digital Dry Baths'],
     },
     {

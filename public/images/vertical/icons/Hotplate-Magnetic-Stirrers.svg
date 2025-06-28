@@ -1,8 +1,16 @@
-<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <!-- Base -->
-  <rect x="25" y="60" width="50" height="10" rx="2" fill="#eee" stroke="#333" stroke-width="2"></rect>
-  <!-- Top Plate -->
-  <rect x="30" y="45" width="40" height="12" rx="2" fill="#fff" stroke="#333" stroke-width="2"></rect>
-  <!-- Zig-Zag Heat Line -->
-  <polyline points="30,30 40,45 50,25 60,45 70,30" stroke="#333" stroke-width="3" fill="none"></polyline>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="black" stroke-width="2">
+  <!-- Base hotplate -->
+  <rect x="12" y="40" width="40" height="10" rx="2" fill="none"></rect>
+  
+  <!-- Container on top -->
+  <rect x="22" y="24" width="20" height="12" rx="2" fill="none"></rect>
+  
+  <!-- Swirling motion -->
+  <path d="M26 30c2-2 10-2 12 0" stroke-linecap="round"></path>
+  <path d="M26 28c2-1 10-1 12 0" stroke-linecap="round"></path>
+
+  <!-- Heat lines rising -->
+  <path d="M24 20c0-2 0-4 2-4" stroke-linecap="round"></path>
+  <path d="M32 20c0-2 0-4 2-4" stroke-linecap="round"></path>
+  <path d="M40 20c0-2 0-4 2-4" stroke-linecap="round"></path>
 </svg>

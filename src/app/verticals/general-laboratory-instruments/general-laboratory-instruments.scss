@@ -44,8 +44,9 @@
           cursor: pointer;
           transition: background 0.2s ease;
           color: #333;
-          font-weight: 600;
-          font-size: 15px;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 25px;
 
           .left {
             display: flex;
@@ -55,6 +56,15 @@
             .icon {
               width: 30px;
               height: 30px;
+              cursor: pointer;
+              transition: filter 0.3s ease;
+
+              &:hover,
+              &:active {
+                /* This filter gives red color effect */
+               filter: brightness(0) saturate(100%) invert(18%) sepia(98%) saturate(7498%) hue-rotate(-1deg) brightness(102%) contrast(101%);
+
+              }
             }
           }
 
@@ -65,35 +75,35 @@
           }
 
           &:hover {
-            background-color: #F5F5F5;
-            color: #333;
+            background-color: #fdecec;
+            color: #ff0000;
 
             .arrow-icon {
-              // filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
-              //   saturate(7465%) hue-rotate(358deg) brightness(101%)
-              //   contrast(119%);
+              filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+                saturate(7465%) hue-rotate(358deg) brightness(101%)
+                contrast(119%);
               // OR use different src:
-              // content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
+              content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
             }
 
             .left span {
-              color: #333;
-              font-weight: 600;
+              color: #ff0000;
+              // font-weight: 600;
             }
           }
 
           &.active {
-            background-color: #F5F5F5;
+            background-color: #fdecec;
 
             .left span {
-              color: #333;
-              font-weight: 600;
+              color: #ff0000;
+              // font-weight: 600;
             }
 
             .arrow-icon {
-              // filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
-              //   saturate(7465%) hue-rotate(358deg) brightness(101%)
-              //   contrast(119%);
+              filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+                saturate(7465%) hue-rotate(358deg) brightness(101%)
+                contrast(119%);
             }
           }
         }
@@ -145,7 +155,7 @@
           .icon-box {
             width: 48px;
             height: 48px;
-            background-color: #F5F5F5;
+            background-color: #fdecec;
             padding: 6px;
 
             img {
@@ -167,6 +177,7 @@
           &:hover {
             box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
             transform: translateY(-4px);
+            color: #ff0000;
           }
         }
         .highlight-card {
