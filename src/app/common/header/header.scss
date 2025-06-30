@@ -3,7 +3,13 @@
 
   .navbar {
     padding: 10px 10px;
-    background-color: rgba(255, 255, 255, .8);;
+    background-color: #fff;
+    transition: background-color 0.3s ease;
+
+    &.scrolled {
+      background-color: rgba(255, 255, 255, 0.8);
+    }
+
 
     .navbar-brand img {
       width: 120px;
