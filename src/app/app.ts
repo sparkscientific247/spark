@@ -12,7 +12,7 @@ export class App{
     constructor(private router: Router, private renderer: Renderer2) {
     this.router.events.subscribe(event => {
       if (event instanceof NavigationEnd) {
-        if (event.url === '/careers') {
+        if (event.url === '/about-us') {
           this.renderer.setStyle(document.body, 'background-color', '#fff');
         }
         else if (event.url === '/verticals/general-laboratory-instruments') {
@@ -27,6 +27,7 @@ export class App{
       }
         else {
           this.renderer.setStyle(document.body, 'background-color', 'black');
+          this.renderer.setStyle(document.body, 'background-image', 'none');
         }
       }
     });

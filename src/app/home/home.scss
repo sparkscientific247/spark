@@ -124,13 +124,40 @@
       }
     }
     .product-name {
-      padding: 0px 190px;
+      padding: 0px 160px;
       img {
         height: 280px;
         // width: 100%;
         background: #ffffff;
         border: 1px solid #eee;
         box-shadow: 0 6px 6px rgba(0, 0, 0, 0.05);
+      }
+      .custom-table {
+        border-collapse: collapse;
+        width: 300px;
+      }
+      tr{
+        border: 1px solid #ff0020;
+      }
+
+      .custom-table td {
+        color: #333;
+
+        padding: 10px 15px;
+      }
+
+      .custom-table td:first-child {
+        font-weight: bold;
+      }
+
+      .custom-table td:not(:first-child) {
+        border-left: none; /* No vertical lines */
+        border-right: none; /* No vertical lines */
+      }
+
+      /* Remove top border from the first row */
+      .custom-table tr:first-child td {
+        border-top: none;
       }
     }
 
@@ -203,15 +230,15 @@
     }
 
     .card-text-section {
-      padding: 20px;
+      padding: 30px;
       background-color: #000;
       color: #fff;
       flex: 1;
-      min-height: 120px;
+      min-height: 140px;
     }
 
     .card-title {
-      font-size: 19px;
+      font-size: 22px;
       font-weight: 600;
       color: #fff;
       margin-bottom: 10px;
@@ -257,8 +284,8 @@
         margin: 0px 0px;
 
         img {
-          width: calc(100% / 7);
-          padding: 15px;
+          width: calc(100% / 6);
+          padding: 20px;
           animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
             forwards;
         }

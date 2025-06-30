@@ -1,6 +1,5 @@
 .about-us {
   margin-top: 90px;
-
   .about-us-banner {
     position: relative;
     text-align: center;
@@ -8,59 +7,85 @@
     .banner-text {
       position: absolute;
       top: 50%;
-      left: 0; /* Align to the left edge */
+      left: 0%;
       transform: translateY(-50%);
-      color: #333; /* Change as per your design */
-      font-size: 32px; /* Adjust size as needed */
+      color: #333; // Change as per your design
+      font-size: 32px; // Adjust size as needed
       font-weight: bold;
       padding: 10px 20px;
       text-align: center;
-      max-width: 90%; /* Responsive text wrapping */
+      max-width: 90%; // Responsive text wrapping
     }
   }
-
   .who-we-are {
-    padding-top: 30px;
-
-    .left-content,
-    .image img {
-      height: 460px;
+    padding-top: 10px;
+    p{
+      text-align: justify;
+      font-size: 17px;
     }
   }
-
-  .our-team {
-    .heading {
-      justify-content: center;
-      margin: auto;
-      padding-top: 30px;
-    }
-
-    img {
-      height: 250px;
-      width: 100%;
-    }
+  .our-team .heading {
+    justify-content: center;
+    margin: auto;
+    padding-top: 10px;
   }
-
   .bg_layer {
-    padding: 20px;
+    padding: 36px;
+  }
+  .our-team {
+    h4 {
+      color: #000;
+    }
   }
 
-  @media screen and (max-width: 765px) {
-    .about-us-banner img {
-      height: 200px;
+  .team-members {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    padding-top: 20px;
+  }
+.trusted {
+  .partners-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+    .partner-card {
+      height: 260px;
+      background: #ffffff;
+      border: none; // No border by default
+      padding: 20px;
+      width: 200px;
+      box-shadow: none; // No shadow by default
+      transition: all 0.3s ease-in-out;
+      cursor: pointer;
+
+      img {
+        width: 150px;
+        height: 120px;
+        object-fit: contain;
+        margin: auto;
+        display: block;
+      }
+
+      p {
+        min-height: 65px;
+        text-align: center;
+      }
+
+      // Active card style
+      &.active {
+        box-shadow: 0 0 20px #333;
+        border: 1px solid #eee; // Or keep border: none
+        transform: scale(1.02);
+      }
     }
-     .about-us-banner .banner-text {
-    font-size: 20px; /* Example: smaller text on mobile */
   }
-  .who-we-are {
-    .left-content,
-    .image img {
-      height: auto; /* Mobile view: auto height */
-      margin-top: 20px;
-    }
-  }
-   .bg_layer {
-    margin-bottom: 28px; // Add bottom space for mobile
-  }
-  }
+}
+
+
 }
