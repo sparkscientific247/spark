@@ -20,7 +20,7 @@ export class App {
           this.renderer.setStyle(
             document.body,
             'background-image',
-            'url("/images/vertical/image.jpg")'
+            'url("/images/vertical/vertical-bg-1.jpeg")'
           );
           this.renderer.setStyle(document.body, 'background-size', 'cover');
           this.renderer.setStyle(

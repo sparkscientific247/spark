@@ -69,12 +69,12 @@
 
   .products-pick {
     .product {
-      background-image: url("/images/vertical/B-01.jpg");
+      background-image: url("/images/vertical/vertical-bg-1.jpeg");
       background-size: cover; // Adjusts the image to cover the container
       width: 100%;
       p,
       li {
-        color: #333;
+        color: #000;
       }
 
       .product-menu {
@@ -138,11 +138,11 @@
         width: 300px;
       }
       tr {
-        border: 1px solid #ff0020;
+        border: 2px solid #ff0020;
       }
 
       .custom-table td {
-        color: #333;
+        color: #000;
 
         padding: 10px 15px;
       }
