@@ -20,7 +20,7 @@ export class App {
           this.renderer.setStyle(
             document.body,
             'background-image',
-            'url("/images/vertical/B-01.jpg")'
+            'url("/images/vertical/image.jpg")'
           );
           this.renderer.setStyle(document.body, 'background-size', 'cover');
           this.renderer.setStyle(
@@ -43,6 +43,7 @@ export class App {
             'background-color',
             'transparent'
           ); // Corrected
+
         } else {
           this.renderer.setStyle(document.body, 'background-color', 'black');
           this.renderer.setStyle(document.body, 'background-image', 'none');
