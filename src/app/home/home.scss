@@ -196,11 +196,10 @@
   }
 
   .Contact-us {
-    .btn {
-      display: flex;
-      justify-content: end;
-    }
-
+.contact-us-text{
+  display: flex;
+  justify-content: space-around;
+}
     .content {
       // margin-top: 40px;
       background-color: #333;
