@@ -30,7 +30,10 @@
     padding-top: 10px;
   }
   .bg_layer {
-    padding: 36px;
+    padding: 20px;
+    p{
+      margin: 0px;
+    }
   }
   .our-team {
     h4 {
@@ -86,6 +89,13 @@
     }
   }
 }
-
+@media screen and (max-width: 765px) {
+  .about-us-banner img{
+    height: 100px;
+  }
+  .bg_layer {
+    margin-bottom: 30px;
+  }
+}
 
 }

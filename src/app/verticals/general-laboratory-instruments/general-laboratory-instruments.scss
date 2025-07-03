@@ -298,8 +298,8 @@
   .vertical-page {
     .verticals-banner {
       img {
-        height: 200px !important;
-        object-fit: cover; /* Optional: keeps the image from stretching */
+        height: 100px !important;
+
       }
 
       .banner-text {
@@ -307,5 +307,13 @@
         padding: 5px 10px; /* Optional: reduce padding for smaller screens */
       }
     }
+    .all-categories{
+      .sidebar-side{
+        position: relative;
+        top:0px;
+            }
+                }
+
+
   }
 }
