@@ -22,10 +22,10 @@ export class MagneticHotplateStirrer {
     { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', name: 'MS-H280-Pro', path: 'ms-h280-pro' },
     { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', name: 'MS-H-Pro+', path: 'ms-h-proplus' },
     { image: '/images/magnetic-hotplate-stirrer/MS-H-Prot.png', name: 'MS-H-ProT', path: 'ms-h-prot' },
-    { image: '/images/magnetic-hotplate-stirrer/ms-h-s.png', name: 'MS-H-S', path: 'ms-h-s' },
-    { image: '/images/magnetic-hotplate-stirrer/ms-H380-Pro.png', name: 'MS-H380 Pro', path: 'ms-h380-pro' },
-    { image: '/images/magnetic-hotplate-stirrer/ms-H550-Pro.png', name: 'MS7-H550 Pro', path: 'ms7-h550-pro' },
-    { image: '/images/magnetic-hotplate-stirrer/ms7-H550-S.png', name: 'MS7-H550-S', path: 'ms7-h550-s' }
+    { image: '/images/magnetic-hotplate-stirrer/ms-h-ss.png', name: 'MS-H-S', path: 'ms-h-s' },
+    { image: '/images/magnetic-hotplate-stirrer/ms-h380.png', name: 'MS-H380 Pro', path: 'ms-h380-pro' },
+    { image: '/images/magnetic-hotplate-stirrer/ms-h550.png', name: 'MS7-H550 Pro', path: 'ms7-h550-pro' },
+    { image: '/images/magnetic-hotplate-stirrer/ms7-s550.png', name: 'MS7-H550-S', path: 'ms7-h550-s' }
   ];
 
   get filteredProducts() {
