@@ -15,7 +15,6 @@ export class MagneticHotplateStirrer {
   searchedText = '';
   activeProductPath: string = '';
 
-
   @ViewChildren('productCard') productCards!: QueryList<ElementRef>;
 
   products = [
