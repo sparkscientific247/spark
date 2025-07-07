@@ -1,3 +1,219 @@
-.magnetic-hotplate-sirrer{
-  margin-top: 135px;
+.magnetic-hotplate-stirrer {
+  margin-top: 100px;
+  .verticals-banner {
+    position: relative;
+
+    img {
+      width: 100%;
+      display: block;
+      border-radius: 16px;
+    }
+
+    .banner-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 20px 30px;
+      border-radius: 12px;
+      text-align: center;
+      color: white;
+      width: 900px;
+
+      h2 {
+        font-size: 50px;
+        line-height: 70px;
+        font-weight: 500;
+        margin-bottom: 15px;
+        &::after {
+          content: "";
+          display: block;
+          width: 90%;
+          height: 2px;
+          background-color: white;
+          margin: 10px auto 0 auto;
+          border-radius: 2px;
+        }
+      }
+
+      .breadcrumb {
+        background-color: transparent;
+        justify-content: center;
+        margin-bottom: 15px;
+        .breadcrumb-item + .breadcrumb-item::before {
+          content: none !important; // Remove Bootstrap default slash
+        }
+
+        .breadcrumb-item a {
+          position: relative;
+          color: #ffffff;
+          text-decoration: none;
+          padding-right: 16px;
+          font-size: 16px;
+          line-height: 25px;
+
+          &::before {
+            position: absolute;
+            content: "\f105"; // Font Awesome right arrow
+            font-family: "Font Awesome 5 Free"; // For Free version
+            font-weight: 900; // For Free version, required
+            top: -1px;
+            right: 0;
+          }
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+
+        .breadcrumb-item.active a::before {
+          content: none !important;
+        }
+
+        .breadcrumb-item.active {
+          color: #ffffff;
+          // font-weight: 600;
+          font-size: 18px;
+          line-height: 25px;
+        }
+      }
+    }
+  }
+  .magnetic-hotplate-stirrer-page {
+    // background-color: #f8f9fa;
+    // margin-top: 40px;
+
+    .sidebar {
+      background: #fff;
+      border-radius: 12px;
+      position: sticky;
+      top: 100px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+
+      h4 {
+        font-weight: bold;
+        background-color: #ff0000;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 6px;
+        font-size: 16px;
+        display: inline-block;
+      }
+
+      .input-group {
+        input.form-control:focus {
+          color: inherit; /* Or set to your desired color */
+          background-color: inherit;
+          border-color: inherit; /* Remove the blue border */
+          outline: none !important;
+          box-shadow: none !important;
+          border: 1px solid #333;
+        }
+
+        input {
+          border-radius: 4px 0 0 4px;
+        }
+
+        button {
+          border-radius: 0 4px 4px 0;
+          background-color: #ff0000;
+          color: #fff;
+        }
+      }
+
+      ul {
+        padding-left: 0;
+
+        li {
+          margin-bottom: 8px;
+
+          a {
+
+            align-items: center;
+            justify-content: space-between;
+            gap: 2px;
+            padding: 4px 6px;
+            margin-bottom: 9px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+            color: #333;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 25px;
+            display: flex;
+            &:hover {
+              text-decoration: underline;
+              color: #ff0000 !important;
+              background-color: #fdecec;
+            }
+          }
+        }
+      }
+    }
+
+    .product-card {
+      background: #ffffff;
+      border-radius: 12px;
+      border: 1px solid #eee;
+      padding: 20px;
+      margin-bottom: 0px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease-in-out;
+      scroll-margin-top: 140px;
+
+      &:hover {
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+        transform: translateY(-4px);
+        // color: #ff0000;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+
+      h5 {
+        font-size: 1.1rem;
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 0.9rem;
+        color: #333;
+        margin-top: 8px;
+      }
+      .underline{
+        border: 1px solid #eee;
+        margin: 0px;
+      }
+
+      a {
+        font-weight: 300;
+        text-align: right;
+        color: #ff0000;
+        font-size: 15px;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+  .active-sidebar a {
+    color: #ff0000 !important;
+    background-color: #fdecec;
+    display: block;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+
+  .active-card {
+    box-shadow: 0 0 20px #333 !important;
+    transform: scale(1.02) !important;
+    transition: all 0.3s ease !important;
+  }
 }

@@ -13,7 +13,8 @@ const routes: Routes = [
     path: 'magnetic-hotplate-stirrer',
     component: MagneticHotplateStirrer,
   },
-  { path: 'magnetic-hotplate-stirrer/ms-h-proa', component: MsHProa },
+  { path: 'magnetic-hotplate-stirrer/ms-h-proa',
+    component: MsHProa },
 ];
 
 @NgModule({

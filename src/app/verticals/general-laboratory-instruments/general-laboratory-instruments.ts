@@ -1,5 +1,6 @@
 import { Component, ElementRef, ViewChild, ViewChildren, QueryList } from '@angular/core';
 import Aos from 'aos';
+import { Router } from '@angular/router'; // already imported if you have navigation
 
 @Component({
   selector: 'app-general-laboratory-instruments',
@@ -8,6 +9,9 @@ import Aos from 'aos';
   styleUrl: './general-laboratory-instruments.scss'
 })
 export class GeneralLaboratoryInstruments {
+
+    constructor(private router: Router) {}
+
   @ViewChild('ourShopSection') ourShopSection!: ElementRef;
   @ViewChildren('categoryCard') categoryCards!: QueryList<ElementRef>;
 
@@ -131,6 +135,12 @@ export class GeneralLaboratoryInstruments {
 
     const selected = this.verticals.find((v) => v.name === this.activeCategory);
     return selected ? selected.display : 'General Laboratory Instruments';
+  }
+
+ goToSubcategory(subcategory: string) {
+    // Convert the subcategory name to a URL-friendly path
+    const path = subcategory.toLowerCase().replace(/\s+/g, '-').replace(/[()]/g, '').replace('+', 'plus');
+    this.router.navigate(['/verticals/' + path]);
   }
 
   ngOnInit(): void {
