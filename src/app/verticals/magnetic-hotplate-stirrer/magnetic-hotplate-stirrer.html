@@ -12,10 +12,7 @@
       />
 
       <!-- Text Overlay -->
-      <div
-        class="banner-text position-absolute top-50 start-50 translate-middle text-center text-white p-3"
-        style="background-color: rgba(0, 0, 0, 0.5); border-radius: 12px"
-      >
+      <div class="banner-text">
         <h2 class="mb-3">Magnetic Hotplate Stirrer</h2>
         <nav aria-label="breadcrumb">
           <ol
@@ -86,7 +83,7 @@
                 >
                   <a
                     class="text-dark text-decoration-none"
-                    (click)="goToProduct(product.path)"
+                    (click)="goToProductHighlight(product.path)"
                     style="cursor: pointer"
                   >
                     {{ product.name }}
@@ -102,9 +99,11 @@
 
             <p>Discover our comprehensive range of analytical instruments</p>
 
-            <div class="row g-4 mt-4"  data-aos="zoom-in" data-aos-delay="500">
+            <div class="row g-4 mt-4" data-aos="zoom-in" data-aos-delay="500">
               <div
-                class="col-lg-4 col-md-6 col-sm-12"  data-aos="zoom-in" data-aos-delay="500"
+                class="col-lg-4 col-md-6 col-sm-12"
+                data-aos="zoom-in"
+                data-aos-delay="500"
                 *ngFor="let product of filteredProducts"
               >
                 <div
@@ -133,22 +132,20 @@
                   </p>
                   <p class="underline"></p>
                   <!-- <hr /> -->
-                  <!-- <a
-    class="text-decoration-none mt-2"
-    (click)="goToProduct(product.path); $event.stopPropagation();"
-    style="cursor: pointer;"
-  >Learn More</a> -->
-                  <a class="text-decoration-none mt-2" style="cursor: pointer"
+                  <a
+                    class="text-decoration-none mt-2"
+                    (click)="goToProduct(product.path); $event.stopPropagation();"
+                    style="cursor: pointer"
                     >Learn More</a
                   >
+                  <!-- <a class="text-decoration-none mt-2" style="cursor: pointer"
+                    >Learn More</a
+                  > -->
                 </div>
               </div>
 
               <!-- No Results Message -->
-              <div
-                *ngIf="filteredProducts.length === 0"
-                class="text-center "
-              >
+              <div *ngIf="filteredProducts.length === 0" class="text-center">
                 <div class="text-center mt-1">
                   <h5>No products found.</h5>
                 </div>

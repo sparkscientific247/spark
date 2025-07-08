@@ -49,10 +49,12 @@ export class MagneticHotplateStirrer {
   return product ? product.name : 'All Products';
 }
 
-  goToProduct(path: string) {
+  goToProductHighlight(path: string) {
     this.activeProductPath = path;
-
-
+  }
+  goToProduct(path: string) {
+    // this.activeProductPath = path;
+  this.router.navigate(['/verticals/magnetic-hotplate-stirrer', path]);
 
     // Scroll to product card
      setTimeout(() => {

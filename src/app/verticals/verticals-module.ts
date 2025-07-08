@@ -1,6 +1,9 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms'; // Import FormsModule here
+import { RouterModule } from '@angular/router'; // ✅ Import this
+import { SlickCarouselModule } from 'ngx-slick-carousel';
+
 import { VerticalsRoutingModule } from './verticals-routing-module';
 import { Verticals } from '../verticals/verticals';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments';
@@ -13,12 +16,10 @@ import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
     GeneralLaboratoryInstruments,
     MagneticHotplateStirrer,
     MsHProa,
-  ],
-  imports: [
-    CommonModule,
-    FormsModule,
 
-    VerticalsRoutingModule,
+  ],
+  imports: [CommonModule, FormsModule, RouterModule, VerticalsRoutingModule,
+    SlickCarouselModule
   ],
 })
 export class VerticalsModule {}

@@ -16,10 +16,10 @@ body {
 .color {
   color: #ff0020 !important;
 }
-.p_t{
+.p_t {
   padding-top: 10px;
 }
-.p_b{
+.p_b {
   padding-bottom: 10px;
 }
 h1,
@@ -32,8 +32,8 @@ h1,
   font-size: 40px;
   font-family: "Open Sans", sans-serif;
 }
-.h3_20{
- font-size: 28px;
+.h3_20 {
+  font-size: 28px;
   font-weight: bold;
   color: #fff;
   font-family: "Open Sans", sans-serif;
@@ -51,22 +51,21 @@ p {
   font-family: "Open Sans", sans-serif;
   font-size: 15px;
 }
-.para_c{
-    font-family: "Open Sans", sans-serif;
+.para_c {
+  font-family: "Open Sans", sans-serif;
   font-size: 15px;
   color: #fff;
 }
-.h6_20
-{
-font-size: 20px;
+.h6_20 {
+  font-size: 20px;
 }
 .mt_20 {
   margin-top: 28px;
 }
-.mt_15{
+.mt_15 {
   margin-top: 15px;
 }
-.mt_40{
+.mt_40 {
   margin-top: 35px;
 }
 .bg_color {
@@ -84,22 +83,59 @@ font-size: 20px;
   height: auto;
   border-radius: 1rem;
 }
-.gray-bg{
+.gray-bg {
   background-color: #333;
   border-radius: 1rem;
 }
-.h5_22{
+.h5_22 {
   font-size: 22px;
   font-weight: 600;
   color: #333;
 }
 .sec-title {
-    position: relative;
-    font-size: 42px;
-    font-family: 'Hind', sans-serif;
-    line-height: 50px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    text-transform: capitalize;
-    margin-bottom: 19px;
+  position: relative;
+  font-size: 42px;
+  font-family: "Hind", sans-serif;
+  line-height: 50px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  margin-bottom: 19px;
+}
+.product-detail-page {
+  .tabs {
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    ul {
+      li {
+        a {
+          color: #ffff;
+          font-size: 15px;
+          font-weight: 500;
+          font-family: "Open Sans", sans-serif;
+          text-transform: uppercase;
+        }
+      }
+    }
+    .get {
+      color: #fff;
+      background-color: #ff0020;
+      border: #ff0020;
+      font-weight: 600;
+      border-radius: 0px;
+    }
+    .btn {
+      border-radius: 0px;
+    }
+    .request {
+      background-color: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+
+      &:hover {
+        color: #333;
+        background-color: #fff;
+      }
+    }
+  }
 }

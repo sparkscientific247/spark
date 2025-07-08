@@ -1,5 +1,5 @@
 .magnetic-hotplate-stirrer {
-  margin-top: 100px;
+  margin-top: 90px;
   .verticals-banner {
     position: relative;
 
@@ -82,7 +82,7 @@
   }
   .magnetic-hotplate-stirrer-page {
     // background-color: #f8f9fa;
-    // margin-top: 40px;
+    margin-top: 10px;
 
     .sidebar {
       background: #fff;
@@ -130,7 +130,6 @@
           margin-bottom: 8px;
 
           a {
-
             align-items: center;
             justify-content: space-between;
             gap: 2px;
@@ -186,7 +185,7 @@
         color: #333;
         margin-top: 8px;
       }
-      .underline{
+      .underline {
         border: 1px solid #eee;
         margin: 0px;
       }
@@ -216,4 +215,21 @@
     transform: scale(1.02) !important;
     transition: all 0.3s ease !important;
   }
+
+  @media (max-width: 765px) {
+    .verticals-banner {
+      position: relative;
+      img{
+        height: 300px;
+      }
+      .banner-text {
+        width: 90%;
+        padding: 10px;
+        h2 {
+          font-size: 20px;
+        }
+      }
+    }
+  }
 }
+
