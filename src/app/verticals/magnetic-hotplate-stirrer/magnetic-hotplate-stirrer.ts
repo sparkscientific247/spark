@@ -51,6 +51,14 @@ export class MagneticHotplateStirrer {
 
   goToProductHighlight(path: string) {
     this.activeProductPath = path;
+
+    // Scroll to product card
+  setTimeout(() => {
+    const productCard = this.productCards.find((card, index) => this.filteredProducts[index].path === path);
+    if (productCard) {
+      productCard.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, 100);
   }
   goToProduct(path: string) {
     // this.activeProductPath = path;
