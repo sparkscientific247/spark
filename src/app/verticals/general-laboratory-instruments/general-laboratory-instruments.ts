@@ -202,6 +202,17 @@ searchCategory() {
 
 
 
+onSearchInputChange() {
+  const term = this.searchTerm.toLowerCase().trim();
+  if (!term) {
+    this.activeCategory = 'all-categories';
+    this.highlightedSubcategory = '';
+
+    setTimeout(() => {
+      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+  }
+}
 
   ngOnInit(): void {
     Aos.init({
