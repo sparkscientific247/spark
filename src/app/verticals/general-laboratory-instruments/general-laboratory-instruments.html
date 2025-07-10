@@ -9,33 +9,40 @@
         data-aos="zoom-in"
         data-aos-delay="300"
       />
-      <!-- <div class="banner-text" data-aos="zoom-in"  data-aos-delay="500">
-        Simplify Lab Work with Trusted Equipment
-      </div> -->
     </div>
 
     <div class="all-categories mt_20">
       <div class="container">
         <div class="row clearfix">
+          <!-- Sidebar -->
           <div class="col-lg-3 col-md-12 cols-sm-12 sidebar-side">
-            <!-- Sidebar -->
             <div class="sidebar">
+              <!-- 🔍 Search Bar -->
+              <div class="search-wrapper d-flex">
+                <input
+                  type="text"
+                  [(ngModel)]="searchTerm"
+                  (keyup.enter)="searchCategory()"
+                  placeholder="Search Product..."
+                  class="form-control search-input"
+                />
+                <button class="btn search-btn" (click)="searchCategory()">
+                  Search
+                </button>
+              </div>
+
+              <!-- Sidebar Title -->
               <div class="widget-title">
                 <h4 class="h4_20 lh_30">Product Categories</h4>
               </div>
+
+              <!-- All Categories Option -->
               <div
-                data-aos="zoom-in"
-                data-aos-delay="500"
                 class="menu-item"
                 [class.active]="isActive('all-categories')"
                 (click)="setActiveCategory('all-categories')"
               >
                 <div class="left">
-                  <!-- <img
-                   class="icon"
-                    src="/images/vertical/icons/All-Categories.svg"
-                    alt="All Categories"
-                  />  -->
                   <span>All Categories</span>
                 </div>
                 <img
@@ -44,6 +51,7 @@
                 />
               </div>
 
+              <!-- Dynamically Generated Categories -->
               <div
                 class="menu-item"
                 *ngFor="let vertical of verticals"
@@ -51,11 +59,6 @@
                 (click)="setActiveCategory(vertical.name)"
               >
                 <div class="left">
-                  <!-- <img
-                    class="icon"
-                    [src]="'/images/vertical/icons/' + vertical.icon"
-                    [alt]="vertical.display"
-                  /> -->
                   <span>{{ vertical.display }}</span>
                 </div>
                 <img
@@ -68,7 +71,7 @@
 
           <!-- Content Area -->
           <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
-            <div class="our-shop" data-aos="zoom-in" data-aos-delay="300">
+            <div class="our-shop" #ourShopSection>
               <h3 class="h4_20">{{ getActiveCategoryDisplay() }}</h3>
               <p>
                 Explore our range of high-quality General Laboratory Instruments
@@ -76,16 +79,12 @@
             </div>
 
             <div class="content">
-              <div class="row g-4" data-aos="zoom-in" data-aos-delay="500">
+              <div class="row g-4">
                 <ng-container *ngFor="let vertical of verticals; let i = index">
-                  <div
-                    class="col-lg-4 col-md-6 col-sm-12"
-                    data-aos="zoom-in"
-                    data-aos-delay="500"
-                  >
+                  <div class="col-lg-4 col-md-6 col-sm-12">
                     <div
                       class="category-card bg-white h-100"
-                      [ngClass]="{'highlight-card': isActive(vertical.name)}"
+                      [ngClass]="{ 'highlight-card': isActive(vertical.name) }"
                       #categoryCard
                     >
                       <div class="d-flex align-items-center mb-3">
@@ -93,28 +92,18 @@
                           class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
                         >
                           <img
-                            data-aos="zoom-in"
-                            data-aos-delay="600"
                             [src]="'/images/vertical/icons/' + vertical.icon"
                             [alt]="vertical.display"
                           />
                         </div>
-                        <h5
-                          data-aos="zoom-in"
-                          data-aos-delay="600"
-                          class="h5_20 mb-0"
-                        >
-                          {{ vertical.display }}
-                        </h5>
+                        <h5 class="h5_20 mb-0">{{ vertical.display }}</h5>
                       </div>
 
                       <ul class="ps-3 mb-0">
                         <li
-                          data-aos="zoom-in"
-                          data-aos-delay="600"
                           *ngFor="let sub of vertical.subcategories"
-                          class="mb-1"
                           (click)="goToSubcategory(sub)"
+                          [ngClass]="{ 'highlight-sub': sub === highlightedSubcategory }"
                           style="cursor: pointer"
                         >
                           {{ sub }}

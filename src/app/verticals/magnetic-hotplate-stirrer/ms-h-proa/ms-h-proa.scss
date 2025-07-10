@@ -2,10 +2,10 @@
   margin-top: 70px;
   .product-detail-page {
     .hero-section {
-      background-image: url("/images/products/product-bg-1.webp");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
+      // background-image: url("/images/products/product-bg-1.webp");
+      // background-size: cover;
+      // background-position: center;
+      // background-repeat: no-repeat;
       margin-top: 10px;
       //  height: 400px;
 
@@ -14,21 +14,21 @@
         display: flex;
         margin: auto;
         text-align: center;
-        height: 400px;
+        // height: 400px;
       }
       h1 {
         font-weight: 700;
-        color: #333;
+        color: #fff;
       }
       p {
-        color: #333;
+        color: #fff;
       }
     }
     .description-section {
-      background-image: url("/images/products/product-bg-2.webp");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
+      // background-image: url("/images/products/product-bg-2.webp");
+      // background-size: cover;
+      // background-position: center;
+      // background-repeat: no-repeat;
       margin-top: 20px;
 
       img {
@@ -39,11 +39,11 @@
       }
       .description-text {
         h2 {
-          color: #333;
+          color: #fff;
           font-weight: bolder;
         }
         p {
-          color: #333;
+          color: #fff;
         }
         .den-brchr {
           color: #fff;
@@ -84,45 +84,45 @@
       }
 
       // Add this block to force visibility and styling of arrows
-   ::ng-deep button.slick-prev {
-  top: 50% !important;
-  position: absolute !important;
-  transform: none !important;
-  z-index: 99;
-  width: 30px;
-  height: 30px;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  border: 2px solid #333;
+      ::ng-deep button.slick-prev {
+        top: 50% !important;
+        position: absolute !important;
+        transform: none !important;
+        z-index: 99;
+        width: 30px;
+        height: 30px;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border: 2px solid #333;
 
-  &::before {
-    color: #333;
-    font-size: 20px;
-    content: '<';
-    font-weight: 700;
-  }
-}
+        &::before {
+          color: #333;
+          font-size: 20px;
+          content: "<";
+          font-weight: 700;
+        }
+      }
 
-::ng-deep button.slick-next {
-  top: 50% !important;
-  position: absolute !important;
-  transform: none !important;
-  z-index: 99;
-  width: 30px;
-  height: 30px;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  border: 2px solid #333;
+      ::ng-deep button.slick-next {
+        top: 50% !important;
+        position: absolute !important;
+        transform: none !important;
+        z-index: 99;
+        width: 30px;
+        height: 30px;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border: 2px solid #333;
 
-  &::before {
-    color: #333;
-    font-size: 20px;
-    content: '>';
-    font-weight: 700;
-  }
-}
+        &::before {
+          color: #333;
+          font-size: 20px;
+          content: ">";
+          font-weight: 700;
+        }
+      }
 
       ::ng-deep .slick-prev {
         left: -30px !important;
@@ -145,10 +145,10 @@
     }
   }
   .cta-section {
-    background-image: url("/images/products/product-bg-3.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    // background-image: url("/images/products/product-bg-3.webp");
+    // background-size: cover;
+    // background-position: center;
+    // background-repeat: no-repeat;
     margin-top: 20px;
     img {
       width: 400px;
@@ -169,5 +169,8 @@
   }
   .row {
     margin: 0px 50px;
+  }
+  P{
+    color: #fff;
   }
 }

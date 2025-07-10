@@ -60,7 +60,7 @@
           <div class="col-lg-3 col-md-12 mb-4">
             <div class="sidebar p-3 rounded-4">
               <!-- Search Box with Button -->
-              <div class="input-group mb-3">
+              <!-- <div class="input-group mb-3">
                 <input
                   type="text"
                   class="form-control"
@@ -70,7 +70,7 @@
                 <button class="btn" type="button" (click)="searchProduct()">
                   Search
                 </button>
-              </div>
+              </div> -->
 
               <h4 class="h4_20 lh_30">Magnetic Hotplate Stirrer</h4>
 
@@ -78,7 +78,7 @@
               <ul class="list-unstyled">
                 <li
                   *ngFor="let product of filteredProducts"
-                  class="mb-2"
+                  class="mb-2 li-dot"
                   [ngClass]="{'active-sidebar': activeProductPath === product.path}"
                 >
                   <a
@@ -99,11 +99,9 @@
 
             <p>Discover our comprehensive range of analytical instruments</p>
 
-            <div class="row g-4 mt-4" data-aos="zoom-in" data-aos-delay="500">
+            <div class="row g-4 mt-4">
               <div
                 class="col-lg-4 col-md-6 col-sm-12"
-                data-aos="zoom-in"
-                data-aos-delay="500"
                 *ngFor="let product of filteredProducts"
               >
                 <div
@@ -119,13 +117,12 @@
                     class="card-img-top mb-3 rounded-3"
                   />
                   <h5
-                    data-aos="zoom-in"
-                    data-aos-delay="700"
+
                     class="h5_20 mb-0"
                   >
                     {{ product.name }}
                   </h5>
-                  <p data-aos="zoom-in" data-aos-delay="700">
+                  <p>
                     High-performance laboratory device designed for precise
                     stirring and heating applications. {{ product.name }} goes
                     here...

@@ -9,6 +9,9 @@ import { Verticals } from '../verticals/verticals';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments';
 import { MagneticHotplateStirrer } from './magnetic-hotplate-stirrer/magnetic-hotplate-stirrer';
 import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
+import { Features } from './magnetic-hotplate-stirrer/ms-h-proa/features/features';
+import { Overview } from './magnetic-hotplate-stirrer/ms-h-proa/overview/overview';
+import { Specifications } from './magnetic-hotplate-stirrer/ms-h-proa/specifications/specifications';
 
 @NgModule({
   declarations: [
@@ -16,6 +19,9 @@ import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
     GeneralLaboratoryInstruments,
     MagneticHotplateStirrer,
     MsHProa,
+    Features,
+    Overview,
+    Specifications,
 
   ],
   imports: [CommonModule, FormsModule, RouterModule, VerticalsRoutingModule,

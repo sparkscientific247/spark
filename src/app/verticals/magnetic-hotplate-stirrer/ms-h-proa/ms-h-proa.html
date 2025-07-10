@@ -2,18 +2,22 @@
   <div class="container-fluid">
     <div class="product-detail-page">
       <!-- Top Navigation Tabs -->
-      <div
-        class="tabs d-flex justify-content-start align-items-center px-4 py-3"
-      >
-        <ul class="nav">
+      <div class="tabs d-flex justify-content-start align-items-center px-4 py-3">
+            <ul class="nav">
           <li class="nav-item">
-            <a class="nav-link active" href="!#">Overview</a>
+            <a class="nav-link" [routerLink]="['./']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+              Overview
+            </a>
           </li>
-          <li class="nav-item"><a class="nav-link" href="!#">Features</a></li>
           <li class="nav-item">
-            <a class="nav-link" href="!#">Specifications</a>
+            <a class="nav-link" [routerLink]="['features']" routerLinkActive="active">Features</a>
           </li>
-          <li class="nav-item"><a class="nav-link" href="!#">Download</a></li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['specifications']" routerLinkActive="active">Specifications</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/assets/brochures/ms-h-proplus.pdf" target="_blank">Download</a>
+          </li>
         </ul>
 
         <!-- Right Buttons -->
@@ -25,6 +29,8 @@
         </div>
       </div>
 
+      <!-- Only show this block for Overview -->
+      <ng-container *ngIf="isOverviewRoute">
       <!-- Hero Section -->
       <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
         <div class="row d-flex justify-content-between align-items-center">
@@ -33,10 +39,15 @@
               class="text-center text-white"
 
             >
-              <h1 class="display-4"  data-aos="zoom-in"
+              <h1 class="display-4 mb-2"  data-aos="zoom-in"
               data-aos-delay="500">MS–H–ProA</h1>
               <p  data-aos="zoom-in"
-              data-aos-delay="700">Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
+              data-aos-delay="700" style="text-align: justify;">
+              The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability.
+              </p >
+              <p style="text-align: justify;">Ideal for chemical, biological, and analytical applications, the MS–H–ProA ensures reliable stirring and precise thermal control for demanding lab tasks.
+
+            </p>
             </div>
           </div>
           <div class="col-12 col-md-6">
@@ -141,7 +152,14 @@
             <div class="cta-text text-lg-start text-center">
               <h3 class="cta-heading h3_20 mb-3"   data-aos="zoom-in"
               data-aos-delay="700">TAKE THE NEXT STEP</h3>
-              <p class="mb-4"   data-aos="zoom-in"
+              <p  data-aos="zoom-in"
+              data-aos-delay="900">
+                Request a demo to see the powerful performance of Atlas for
+                yourself. <br />
+                Our team is here to answer your questions, assist with pricing,
+                and more.
+              </p>
+               <p  data-aos="zoom-in"
               data-aos-delay="900">
                 Request a demo to see the powerful performance of Atlas for
                 yourself. <br />
@@ -152,14 +170,15 @@
               data-aos-delay="1100"
                 class="cta-buttons d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap"
               >
-                <a href="#" class="btn">Request a Demo</a>
-                <a href="#" class="btn btn-outline-danger">Get Pricing</a>
+                <a href="#" class="btn mt-3">Request a Demo</a>
+                <a href="#" class="btn mt-3 btn-outline-danger">Get Pricing</a>
               </div>
             </div>
           </div>
         </div>
       </div>
+        </ng-container>
+        <router-outlet></router-outlet>
     </div>
   </div>
 </div>
-<router-outlet></router-outlet>

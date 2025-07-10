@@ -14,16 +14,11 @@ export class App {
   constructor(private router: Router, private renderer: Renderer2) {
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationEnd) {
-
-        // About Us Page - white background
-        if (event.url === '/about-us') {
-          this.renderer.setStyle(document.body, 'background-color', '#fff');
-          this.renderer.setStyle(document.body, 'background-image', 'none');
-
-        // General Laboratory Instruments OR Magnetic Hotplate Stirrer - background image
-        } else if (
+        // Set background image for specific pages
+        if (
           event.url === '/verticals/general-laboratory-instruments' ||
-          event.url === '/verticals/magnetic-hotplate-stirrer'
+          event.url === '/verticals/magnetic-hotplate-stirrer' ||
+          event.url === '/about-us'
         ) {
           this.renderer.setStyle(
             document.body,
@@ -35,9 +30,8 @@ export class App {
           this.renderer.setStyle(document.body, 'background-position', 'center');
           this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
           this.renderer.setStyle(document.body, 'background-color', 'transparent');
-
-        // All Other Pages - black background
         } else {
+          // All other pages - black background
           this.renderer.setStyle(document.body, 'background-color', 'black');
           this.renderer.setStyle(document.body, 'background-image', 'none');
         }

@@ -20,6 +20,19 @@
     }
   }
   .all-categories {
+    input {
+      border-radius: 4px 0 0 4px;
+    }
+    .form-control:focus{
+      border-color:#333;
+      box-shadow: none;
+    }
+    button {
+      border-radius: 0 4px 4px 0;
+      background-color: #ff0000;
+      color: #fff;
+    }
+
     .sidebar-side {
       margin-bottom: 20px;
       position: sticky;
@@ -270,8 +283,19 @@
       }
     }
   }
-}
 
+  li.highlight-sub {
+    color: #ff0000 !important;
+    background-color: #fdecec;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+    &::before {
+      top: 2px !important;
+    }
+  }
+}
 // Responsive tweaks (optional)
 @media (max-width: 991.98px) {
   .vertical-page {
@@ -299,7 +323,6 @@
     .verticals-banner {
       img {
         height: 100px !important;
-
       }
 
       .banner-text {
@@ -307,13 +330,11 @@
         padding: 5px 10px; /* Optional: reduce padding for smaller screens */
       }
     }
-    .all-categories{
-      .sidebar-side{
+    .all-categories {
+      .sidebar-side {
         position: relative;
-        top:0px;
-            }
-                }
-
-
+        top: 0px;
+      }
+    }
   }
 }

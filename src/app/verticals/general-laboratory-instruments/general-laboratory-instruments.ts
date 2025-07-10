@@ -1,6 +1,6 @@
 import { Component, ElementRef, ViewChild, ViewChildren, QueryList } from '@angular/core';
 import Aos from 'aos';
-import { Router } from '@angular/router'; // already imported if you have navigation
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-general-laboratory-instruments',
@@ -9,13 +9,14 @@ import { Router } from '@angular/router'; // already imported if you have naviga
   styleUrl: './general-laboratory-instruments.scss'
 })
 export class GeneralLaboratoryInstruments {
-
-    constructor(private router: Router) {}
+  constructor(private router: Router) {}
 
   @ViewChild('ourShopSection') ourShopSection!: ElementRef;
   @ViewChildren('categoryCard') categoryCards!: QueryList<ElementRef>;
 
   activeCategory = 'all-categories';
+  searchTerm: string = '';
+  highlightedSubcategory: string = '';
 
   verticals = [
     {
@@ -110,6 +111,7 @@ export class GeneralLaboratoryInstruments {
 
   setActiveCategory(name: string) {
     this.activeCategory = name;
+    this.highlightedSubcategory = ''; // Clear any previously highlighted subcategory
 
     setTimeout(() => {
       if (name === 'all-categories') {
@@ -137,11 +139,69 @@ export class GeneralLaboratoryInstruments {
     return selected ? selected.display : 'General Laboratory Instruments';
   }
 
- goToSubcategory(subcategory: string) {
-    // Convert the subcategory name to a URL-friendly path
+  goToSubcategory(subcategory: string) {
     const path = subcategory.toLowerCase().replace(/\s+/g, '-').replace(/[()]/g, '').replace('+', 'plus');
     this.router.navigate(['/verticals/' + path]);
   }
+
+searchCategory() {
+  const term = this.searchTerm.toLowerCase().trim();
+
+  if (!term) {
+    // Reset to default when search bar is cleared
+    this.activeCategory = 'all-categories';
+    this.highlightedSubcategory = '';
+
+    setTimeout(() => {
+      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+
+    return;
+  }
+
+  // First: search subcategories
+  for (let i = 0; i < this.verticals.length; i++) {
+    const vertical = this.verticals[i];
+    const matchedSub = vertical.subcategories.find((sub) =>
+    sub.toLowerCase().startsWith(term) || sub.toLowerCase().includes(term)
+  );
+
+    if (matchedSub) {
+      this.activeCategory = vertical.name;
+      this.highlightedSubcategory = matchedSub;
+
+      setTimeout(() => {
+        const cardElement = this.categoryCards.get(i);
+        cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+      return;
+    }
+  }
+
+  // Second: search categories
+  const categoryIndex = this.verticals.findIndex(
+    (v) =>
+      v.name.toLowerCase().includes(term) ||
+      v.display.toLowerCase().includes(term)
+  );
+
+  if (categoryIndex !== -1) {
+    const matched = this.verticals[categoryIndex];
+    this.activeCategory = matched.name;
+    this.highlightedSubcategory = '';
+
+    setTimeout(() => {
+      const cardElement = this.categoryCards.get(categoryIndex);
+      cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+    return;
+  }
+
+  alert('No matching category or subcategory found.');
+}
+
+
+
 
   ngOnInit(): void {
     Aos.init({
@@ -158,4 +218,3 @@ export class GeneralLaboratoryInstruments {
     }, 100);
   }
 }
-
