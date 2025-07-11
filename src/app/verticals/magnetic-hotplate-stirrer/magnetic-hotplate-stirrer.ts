@@ -20,7 +20,7 @@ export class MagneticHotplateStirrer {
   products = [
     { image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png', name: 'MS-H-ProA', path: 'ms-h-proa' },
     { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', name: 'MS-H280-Pro', path: 'ms-h280-pro' },
-    { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', name: 'MS-H-Pro+', path: 'ms-h-proplus' },
+    { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', name: 'MS-H-Pro+', path: 'ms-h-pro-plus' },
     { image: '/images/magnetic-hotplate-stirrer/MS-H-Prot.png', name: 'MS-H-ProT', path: 'ms-h-prot' },
     { image: '/images/magnetic-hotplate-stirrer/ms-h-ss.png', name: 'MS-H-S', path: 'ms-h-s' },
     { image: '/images/magnetic-hotplate-stirrer/ms-h380.png', name: 'MS-H380 Pro', path: 'ms-h380-pro' },

@@ -12,6 +12,7 @@ import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
 import { Features } from './magnetic-hotplate-stirrer/ms-h-proa/features/features';
 import { Overview } from './magnetic-hotplate-stirrer/ms-h-proa/overview/overview';
 import { Specifications } from './magnetic-hotplate-stirrer/ms-h-proa/specifications/specifications';
+import { MsHProPlus } from './magnetic-hotplate-stirrer/ms-h-pro-plus/ms-h-pro-plus';
 
 @NgModule({
   declarations: [
@@ -22,6 +23,7 @@ import { Specifications } from './magnetic-hotplate-stirrer/ms-h-proa/specificat
     Features,
     Overview,
     Specifications,
+    MsHProPlus,
 
   ],
   imports: [CommonModule, FormsModule, RouterModule, VerticalsRoutingModule,

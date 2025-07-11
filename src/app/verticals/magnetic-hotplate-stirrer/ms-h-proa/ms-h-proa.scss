@@ -29,7 +29,7 @@
       // background-size: cover;
       // background-position: center;
       // background-repeat: no-repeat;
-      margin-top: 20px;
+      // margin-top: 20px;
 
       img {
         width: 400px;
@@ -170,7 +170,41 @@
   .row {
     margin: 0px 50px;
   }
-  P{
+  P {
     color: #fff;
+  }
+  @media screen and (max-width: 765px) {
+    .hero-section {
+      .row {
+        margin: auto;
+      }
+    }
+    .prodct-image {
+      .carousel {
+        ::ng-deep .slick-prev {
+          left: -3px !important;
+        }
+
+        ::ng-deep .slick-next {
+          right: -3px !important;
+        }
+      }
+    }
+  }
+  .row {
+    margin: auto;
+  }
+  .cta-section {
+    img {
+      width: 100%;
+    }
+    p{
+      text-align: left;
+    }
+  }
+  .description-section {
+    img.product-img {
+      width: 100% !important;
+    }
   }
 }

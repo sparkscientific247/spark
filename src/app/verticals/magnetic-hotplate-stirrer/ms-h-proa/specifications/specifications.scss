@@ -2,10 +2,12 @@
   color: #000;
 
 .banner {
-    background-color: #ff0020;
-    padding: 120px 90px;
-    text-align: center;
-    color: white;
+  background-image: url(/images/products/product-fea-sep.jpg);
+  padding: 120px 90px;
+  text-align: center;
+  color: white;
+  background-size: cover;
+  background-position: center;
 
     .title {
       font-size: 30px;
@@ -21,7 +23,8 @@
     }
   }
 .optical{
-  background-color: rgb(245, 245, 247);
+  // background-color: rgb(245, 245, 247);
+  color: #fff;
   margin-top: 15px;
   h4 {
     font-weight: 600;
@@ -30,11 +33,13 @@
   }
 
   p {
-    margin-bottom: 1rem;
+    margin-bottom: 6px;
     line-height: 1.5;
 
     strong {
       font-weight: 600;
+      font-size: 18px;
+      margin-bottom: 10px;
     }
   }
 }

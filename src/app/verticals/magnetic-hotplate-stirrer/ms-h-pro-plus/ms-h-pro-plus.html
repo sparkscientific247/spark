@@ -1,0 +1,193 @@
+<div class="product-page">
+  <div class="container-fluid">
+    <div class="product-detail-page">
+      <!-- Top Navigation Tabs -->
+      <div class="tabs d-flex justify-content-start align-items-center px-4 py-3">
+            <ul class="nav">
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['./']" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+              Overview
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['features']" routerLinkActive="active">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['specifications']" routerLinkActive="active">Specifications</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/assets/brochures/ms-h-proplus.pdf" target="_blank">Download</a>
+          </li>
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="ms-auto d-flex gap-2">
+          <button class="btn get px-4">Get Pricing</button>
+          <button class="btn request btn-outline-light px-4">
+            Request a Demo
+          </button>
+        </div>
+      </div>
+
+      <!-- Only show this block for Overview -->
+      <ng-container *ngIf="isOverviewRoutes">
+      <!-- Hero Section -->
+      <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+        <div class="container">
+        <div class="row d-flex justify-content-between align-items-center">
+          <div class="col-12 col-md-6">
+            <div
+              class="text-center text-white"
+
+            >
+              <h1 class="display-4 text-start  mb-3"  data-aos="zoom-in"
+              data-aos-delay="500">MS–H–Pro+</h1>
+              <p  data-aos="zoom-in"
+              data-aos-delay="700" style="text-align: justify;">
+              The MS–H–Pro+ is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability.
+           Ideal for chemical, biological, and analytical applications, the MS–H–Pro+ ensures reliable stirring and precise thermal control for demanding lab tasks.
+              </p>
+                <p style="text-align: justify;"> The MS–H–Pro+ is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability.
+            </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="product-image">
+              <img
+                src="/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png"
+                alt="MS-H-Pro+"
+                width="100%"
+                class="img-fluid"
+                class="hero-img"
+                data-aos="zoom-in"
+                data-aos-delay="900"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+</div>
+      <!-- Description Section -->
+      <div
+        class="description-section d-flex flex-column flex-lg-row align-items-center justify-content-center py-5 px-4"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+       <div class="container">
+        <div class="row d-flex justify-content-between align-items-center">
+          <div class="col-12 col-md-6">
+            <img
+              src="/images/magnetic-hotplate-stirrer/ms-h380.png"
+              alt="MS-H-Pro+"
+              width="100%"
+              class="product-img"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            />
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="description-text text-white">
+              <h2 class="h3_20 mb-3"   data-aos="zoom-in"
+              data-aos-delay="700">MS–H–Pro+</h2>
+              <p   data-aos="zoom-in"
+              data-aos-delay="900">
+                The future of cell imaging isn't just sharper—it's smarter.
+                Scalable. And faster and easier than ever. Atlas by LICORbio is
+                the first imaging solution designed specifically for both 2D and
+                3D assays, delivering higher-content, higher-throughput images
+                with unmatched speed, scale, clarity, and ease.
+
+                The future of cell imaging isn't just sharper—it's smarter.
+                Scalable. And faster and easier than ever. Atlas by LICORbio is
+                the first imaging solution designed specifically for both 2D and
+                3D assays, delivering higher-content, higher-throughput images
+                with unmatched speed, scale, clarity, and ease.
+              </p>
+              <a   data-aos="zoom-in"
+              data-aos-delay="1100"
+                href="/assets/brochures/ms-h-proplus.pdf"
+                class="btn den-brchr mt-3"
+                target="_blank"
+                >Download Brochure</a
+              >
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      <!--  PRODUCT IMAGEs -->
+      <div class="prodct-image">
+        <div class="container">
+          <div
+            class="d-flex justify-content-between align-items-center pt-4 pb-3"
+          >
+            <h5 class="h3_20 section-title" data-aos="zoom-in"
+                data-aos-delay="300" >PRODUCT IMAGES</h5>
+            <a class="btn btn-danger" href="#specifications"
+            data-aos="zoom-in"
+                data-aos-delay="500"  >View All Specifications</a
+            >
+          </div>
+          <ngx-slick-carousel
+            class="carousel"
+            [config]="slideConfig"
+            *ngIf="items.length"
+          >
+            <div ngxSlickItem *ngFor="let item of items" class="slide">
+              <img
+                [src]="item.image"
+                alt="{{ item.name }}"
+                data-aos="zoom-in"
+                data-aos-delay="700"
+              />
+            </div>
+          </ngx-slick-carousel>
+        </div>
+      </div>
+
+      <div class="cta-section" data-aos="zoom-in" data-aos-delay="300">
+        <div class="row d-flex justify-content-between align-items-center">
+          <div class="col-12 col-md-6">
+            <img
+              src="/images/magnetic-hotplate-stirrer/ms-h380.png"
+              alt="MS-H-Pro+"
+              width="100%"
+              class="product-img"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            />
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="cta-text text-lg-start text-center">
+              <h3 class="cta-heading h3_20 mb-3"   data-aos="zoom-in"
+              data-aos-delay="700">TAKE THE NEXT STEP</h3>
+              <p  data-aos="zoom-in"
+              data-aos-delay="900">
+                Request a demo to see the powerful performance of Atlas for
+                yourself. <br />
+                Our team is here to answer your questions, assist with pricing,
+                and more.
+              </p>
+               <p  data-aos="zoom-in"
+              data-aos-delay="900">
+                Request a demo to see the powerful performance of Atlas for
+                yourself. <br />
+                Our team is here to answer your questions, assist with pricing,
+                and more.
+              </p>
+              <div  data-aos="zoom-in"
+              data-aos-delay="1100"
+                class="cta-buttons d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap"
+              >
+                <a href="#" class="btn mt-3">Request a Demo</a>
+                <a href="#" class="btn mt-3 btn-outline-danger">Get Pricing</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        </ng-container>
+        <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>

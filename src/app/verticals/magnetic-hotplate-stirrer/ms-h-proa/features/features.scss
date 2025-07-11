@@ -2,10 +2,12 @@
   color: #000;
   font-family: "Open Sans", sans-serif;
   .banner {
-    background-color: #ff0020;
-    padding: 120px 90px;
-    text-align: center;
-    color: white;
+  background-image: url(/images/products/product-fea-sep.jpg);
+  padding: 120px 90px;
+  text-align: center;
+  color: white;
+  background-size: cover;
+  background-position: center;
 
     .title {
       font-size: 30px;
