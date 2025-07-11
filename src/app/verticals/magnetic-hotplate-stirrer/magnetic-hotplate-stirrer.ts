@@ -1,4 +1,4 @@
-import { Component, ElementRef, QueryList, ViewChildren } from '@angular/core';
+import { Component, ElementRef, QueryList, ViewChildren, AfterViewInit, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import Aos from 'aos';
 
@@ -8,7 +8,7 @@ import Aos from 'aos';
   templateUrl: './magnetic-hotplate-stirrer.html',
   styleUrl: './magnetic-hotplate-stirrer.scss',
 })
-export class MagneticHotplateStirrer {
+export class MagneticHotplateStirrer implements OnInit, AfterViewInit {
   constructor(private router: Router) {}
 
   searchText = '';
@@ -42,35 +42,48 @@ export class MagneticHotplateStirrer {
   }
 
   get activeProductName(): string {
-  if (!this.activeProductPath) {
-    return 'All Products';
+    if (!this.activeProductPath) {
+      return 'All Products';
+    }
+    const product = this.products.find(p => p.path === this.activeProductPath);
+    return product ? product.name : 'All Products';
   }
-  const product = this.products.find(p => p.path === this.activeProductPath);
-  return product ? product.name : 'All Products';
-}
 
   goToProductHighlight(path: string) {
     this.activeProductPath = path;
 
     // Scroll to product card
-  setTimeout(() => {
-    const productCard = this.productCards.find((card, index) => this.filteredProducts[index].path === path);
-    if (productCard) {
-      productCard.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  }, 100);
+    setTimeout(() => {
+      const productCard = this.productCards.find((card, index) => this.filteredProducts[index].path === path);
+      if (productCard) {
+        productCard.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 100);
   }
-  goToProduct(path: string) {
-    // this.activeProductPath = path;
-  this.router.navigate(['/verticals/magnetic-hotplate-stirrer', path]);
 
-    // Scroll to product card
-     setTimeout(() => {
-    const productCard = this.productCards.find((card, index) => this.filteredProducts[index].path === path);
-    if (productCard) {
-      productCard.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  goToProduct(path: string, event?: MouseEvent) {
+    const url = `/verticals/magnetic-hotplate-stirrer/${path}`;
+
+    if (event?.ctrlKey || event?.metaKey) {
+      // Ctrl (Windows/Linux) or Cmd (Mac) pressed – open in new tab
+      window.open(url, '_blank');
+    } else {
+      // Navigate and scroll to top
+      if (this.router.url === url) {
+        this.router.navigateByUrl('/', { skipLocationChange: true }).then(() => {
+          this.router.navigateByUrl(url);
+        });
+      } else {
+        this.router.navigateByUrl(url);
+      }
+
+      setTimeout(() => {
+        const productCard = this.productCards.find((card, index) => this.filteredProducts[index].path === path);
+        if (productCard) {
+          productCard.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 100);
     }
-  }, 100);
   }
 
   ngOnInit(): void {
@@ -84,6 +97,9 @@ export class MagneticHotplateStirrer {
 
   ngAfterViewInit(): void {
     setTimeout(() => {
+      // Scroll to top of page
+      window.scrollTo({ top: 0, behavior: 'auto' });
+
       Aos.refresh();
     }, 100);
   }

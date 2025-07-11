@@ -58,10 +58,12 @@ export class MsHProa {
   }
 
   ngAfterViewInit(): void {
-    setTimeout(() => {
-      Aos.refresh();
-    }, 100);
+  setTimeout(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    Aos.refresh();
+  }, 100);
   }
+
 
   checkRoute(): void {
     this.isOverviewRoute = this.router.url === '/verticals/magnetic-hotplate-stirrer/ms-h-proa';

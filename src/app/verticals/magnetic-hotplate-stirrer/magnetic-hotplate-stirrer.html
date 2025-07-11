@@ -108,7 +108,7 @@
                   class="card h-100 product-card p-3"
                   #productCard
                   [ngClass]="{'active-card': activeProductPath === product.path}"
-                  (click)="goToProduct(product.path)"
+                  (click)="goToProduct(product.path, $event)"
                   style="cursor: pointer"
                 >
                   <img
@@ -131,8 +131,8 @@
                   <!-- <hr /> -->
                   <a
                     class="text-decoration-none mt-2"
-                    (click)="goToProduct(product.path); $event.stopPropagation();"
-                    style="cursor: pointer"
+ (click)="goToProduct(product.path, $event); $event.stopPropagation();"
+                     style="cursor: pointer"
                     >Learn More</a
                   >
                   <!-- <a class="text-decoration-none mt-2" style="cursor: pointer"

@@ -190,21 +190,22 @@
         }
       }
     }
-  }
-  .row {
-    margin: auto;
-  }
-  .cta-section {
-    img {
-      width: 100%;
+
+    .row {
+      margin: auto;
     }
-    p{
-      text-align: left;
+    .cta-section {
+      img {
+        width: 100% !important;
+      }
+      p {
+        text-align: left;
+      }
     }
-  }
-  .description-section {
-    img.product-img {
-      width: 100% !important;
+    .description-section {
+      img.product-img {
+        width: 100% !important;
+      }
     }
   }
 }
