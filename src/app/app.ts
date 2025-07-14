@@ -14,11 +14,12 @@ export class App {
   constructor(private router: Router, private renderer: Renderer2) {
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationEnd) {
-        // Set background image for specific pages
+        const url = event.url;
+
         if (
-          event.url === '/verticals/general-laboratory-instruments' ||
-          event.url === '/verticals/magnetic-hotplate-stirrer' ||
-          event.url === '/about-us'
+          url === '/verticals/general-laboratory-instruments' ||
+          url === '/verticals/magnetic-hotplate-stirrer' ||
+          url === '/about-us'
         ) {
           this.renderer.setStyle(
             document.body,
@@ -30,8 +31,8 @@ export class App {
           this.renderer.setStyle(document.body, 'background-position', 'center');
           this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
           this.renderer.setStyle(document.body, 'background-color', 'transparent');
-        } else {
-          // All other pages - black background
+        }  else {
+          // All other pages
           this.renderer.setStyle(document.body, 'background-color', 'black');
           this.renderer.setStyle(document.body, 'background-image', 'none');
         }

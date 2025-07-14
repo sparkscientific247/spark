@@ -2,18 +2,35 @@
   margin-top: 70px;
   .product-detail-page {
     .hero-section {
-      // background-image: url("/images/products/product-bg-1.webp");
-      // background-size: cover;
-      // background-position: center;
-      // background-repeat: no-repeat;
+      background-image: url("/images/products/product-bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
       margin-top: 10px;
       //  height: 400px;
+      //      .gradient-blur-shape {
+      //     position: absolute;
+      //     width: 500px;
+      //     height: 500px;
+      //     top: 50%;
+      //     left: 50%;
+      //     transform: translate(-50%, -50%);
+      //     background: linear-gradient(
+      //       220deg,
+      //      rgba(2, 39, 250, 0.5),
+      // rgba(208, 184, 119, 0.4),
+      // rgba(230, 19, 142, 0.5)
+      //     );
+      //     filter: blur(60px);
+      //     z-index: -1;
+      //     border-radius: 50%;
+      //   }
 
       img {
-        width: 100%;
-        display: flex;
-        margin: auto;
-        text-align: center;
+        width: 400px;
+        // max-height: 450px;
+        margin: 0 auto;
+        display: block;
         // height: 400px;
       }
       h1 {
@@ -25,11 +42,11 @@
       }
     }
     .description-section {
-      // background-image: url("/images/products/product-bg-2.webp");
-      // background-size: cover;
-      // background-position: center;
-      // background-repeat: no-repeat;
-      // margin-top: 20px;
+      background-image: url("/images/products/filp-image.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin-top: 20px;
 
       img {
         width: 400px;
@@ -145,10 +162,10 @@
     }
   }
   .cta-section {
-    // background-image: url("/images/products/product-bg-3.webp");
-    // background-size: cover;
-    // background-position: center;
-    // background-repeat: no-repeat;
+    background-image: url("/images/products/filp-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-top: 20px;
     img {
       width: 400px;
