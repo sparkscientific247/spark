@@ -48,7 +48,7 @@
   </div>
   <!-- brand logos -->
   <div class="container-fluid">
-    <div class="brand_logos mt_20">
+    <div class="brand_logos shadow mt_20">
       <div class="row align-items-center h-100">
         <div class="slider">
           <div class="logos">
@@ -141,98 +141,77 @@
       </div>
     </div>
   </div>
-  <!-- products -->
-  <div class="products-pick mt_20 text-white">
-    <div class="container-fluid rounded-4">
-      <div class="product py-5">
-        <div class="text-center mb-4">
-          <h2 class="h2_28 color">Pick a product to start</h2>
-          <p class="lead">Our Professional team will assist you.</p>
-        </div>
-
-        <div class="container mb-4">
-          <div
-            class="product-menu d-flex align-items-center justify-content-between rounded-pill shadow-sm"
-          >
-            <span class="product-nav-arrow text-danger fs-4">&lt;</span>
-            <div class="product-nav d-flex overflow-auto mx-2">
-              <a href="#" class="product-nav-item active"
-                >Magnetic Hotplate Stirrer</a
+  <!-- number counter -->
+  <div class="container-fluid mt_20" #counterSection>
+    <div class="number-counter shadow">
+      <div class="container">
+        <div class="row text-center justify-content-center">
+          <div class="col-12 col-md-3" *ngFor="let item of counters">
+            <div class="counter">
+              <h2
+                class="color"
+                data-aos="zoom-in"
+                [attr.data-aos-delay]="item.delay"
               >
-              <a href="#" class="product-nav-item">Overhead Stirrers</a>
-              <a href="#" class="product-nav-item">Rotary Evaporators</a>
-              <a href="#" class="product-nav-item">Centrifuges</a>
-              <a href="#" class="product-nav-item">Shakers</a>
+                {{ item.currentValue }}{{ item.suffix }}
+              </h2>
+              <p
+                class="card-text lead m-0"
+                data-aos="zoom-in"
+                [attr.data-aos-delay]="item.delay + 100"
+              >
+                {{ item.label }}
+              </p>
+              <p
+                class="description lead m-0"
+                data-aos="zoom-in"
+                [attr.data-aos-delay]="item.delay + 200"
+              >
+                {{ item.description }}
+              </p>
             </div>
-            <span class="product-nav-arrow text-danger fs-4">&gt;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- products -->
+
+  <div class="product-slider-wrapper mt_20">
+    <div class="container-fluid rounded-4">
+      <div class="row align-items-center">
+        <!-- Left Section -->
+        <div class="col-12 col-md-4 mb-4 mb-md-0">
+          <div class="pick">
+            <h2 class="h2_28 color fw-bold">Top Quality. </h2>
+            <h2 class="h4_20 color fw-bold">Best Prices. No Compromise.</h2>
+            <p>
+              Exclusive discounts on trusted scientific equipment.
+            </p>
+            <div class="slider-nav d-flex gap-4 mt-3">
+              <button class="prev btn px-3">&lt;</button>
+              <button class="next btn px-3">&gt;</button>
+            </div>
           </div>
         </div>
 
-        <div class="container">
-          <div class="product-name">
-            <div class="row align-items-center">
-              <div class="col-md-6 col-12 text-center mb-4 mb-md-0">
-                <img
-                  src="/images/home-page/MS-H-S(2).png"
-                  alt="Magnetic Hotplate Stirrer"
-                  class="img-fluid rounded-4"
-                  data-aos="zoom-in"
-                  data-aos-delay="300"
-                />
-              </div>
-              <div class="col-md-6 col-12">
-                <h2 class="color" data-aos="zoom-in" data-aos-delay="300">
-                  Magnetic Hotplate Stirrer
-                </h2>
+        <!-- Right Slider Section -->
+        <div class="col-12 col-md-8 p-0">
+          <div class="product-slider">
+            <div
+              class="product-card p-3 rounded"
+              *ngFor="let product of products"
+            >
+              <img
+                [src]="product.image"
+                alt="Product"
+                class="product-image img-fluid mb-3"
+              />
 
-                <p>
-                  High-performance rotary evaporator for demanding lab
-                  applications.
-                </p>
-                <table
-                  class="custom-table"
-                  data-aos="zoom-in"
-                  data-aos-delay="400"
-                >
-                  <tr>
-                    <td>
-                      <strong style="font-weight: 500"
-                        >Temperature display</strong
-                      >
-                    </td>
-                    <td>LED</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <strong style="font-weight: 500">Heating power</strong>
-                    </td>
-                    <td>600W</td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <strong style="font-weight: 500"
-                        >Work plate material</strong
-                      >
-                    </td>
-                    <td>Aluminium</td>
-                  </tr>
-                </table>
-                <div class="mt-4">
-                  <a
-                    href="#"
-                    data-aos="zoom-in"
-                    data-aos-delay="600"
-                    class="btn btn-outline-light me-2"
-                    >Know More</a
-                  >
-                  <a
-                    href="#"
-                    data-aos="zoom-in"
-                    data-aos-delay="600"
-                    class="btn btn-outline-light"
-                    >Download Brochure</a
-                  >
-                </div>
+              <h4 class="title">{{ product.title }}</h4>
+              <div class="buttons d-flex gap-2 mt-3">
+                <button class="btn-k">Know More</button>
+                <button class="btn-e">Enquire Now</button>
               </div>
             </div>
           </div>
@@ -240,8 +219,10 @@
       </div>
     </div>
   </div>
+
+  <!-- Verticals -->
   <div class="container-fluid">
-    <div class="verticals-section mt_20 pb-4 bg-white text-center">
+    <div class="verticals-section shadow mt_20 pb-4 bg-white text-center">
       <h2 class="color h2_28 pt-5 pb-3" data-aos="zoom-in">Verticals</h2>
       <div class="cards mt_20 pb-5">
         <div class="container">
@@ -322,25 +303,60 @@
       </div>
     </div>
   </div>
-
-  <div class="container mt-4" #counterSection>
-    <div class="number-counter">
-      <div class="row text-center justify-content-center">
-        <div class="col-6 col-md-3" *ngFor="let item of counters">
-          <h2
-            class="color"
-            data-aos="zoom-in"
-            [attr.data-aos-delay]="item.delay"
-          >
-            {{ item.currentValue }}{{ item.suffix }}
-          </h2>
-          <p
-            class="card-text lead m-0"
-            data-aos="zoom-in"
-            [attr.data-aos-delay]="item.delay + 100"
-          >
-            {{ item.label }}
+  <!-- news & EVENTS -->
+  <div class="new-and-event">
+    <div class="container ">
+      <div class="row">
+        <div class="col-md-4">
+          <h2 class="mb-3">News & Events</h2>
+          <p class="text mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
+          <button class="btn btn-primary px-4 py-2">
+            View All News
+          </button>
+        </div>
+        <div class="col-md-8">
+          <div class="card mb-3 p-4 shadow-sm border-0">
+            <div class="card-body">
+              <p class="card-text mb-2">
+
+                <small class="month">● June 2025</small>
+              </p>
+              <div class="inline-content">
+                <h5 class="card-title fw-bold"  (click)="goToNewsEvents()">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna.
+                </h5>
+                <span class="float-end text-secondary fs-4 arrow-icon" (click)="goToNewsEvents()"
+                  >&nearrow;</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-3 p-4 shadow-sm border-0">
+            <div class="card-body">
+              <p class="card-text mb-2">
+
+                <small class="month">● June 2025</small>
+              </p>
+              <div class="inline-content">
+                <h5 class="card-title fw-bold"  (click)="goToNewsEvents()">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna.
+                </h5>
+                <span class="float-end text-orange fs-4 arrow-icon-highlight" (click)="goToNewsEvents()"
+                  >&nearrow;</span
+                >
+              </div>
+            </div>
+          </div>
+
+
         </div>
       </div>
     </div>
@@ -348,7 +364,7 @@
 
   <!-- linkedin ppost feed -->
 
-  <div class="linkedin-post">
+  <div class="linkedin-post mt_20">
     <h4 class="mb-4 h2_28 color" data-aos="zoom-in" data-aos-delay="300">
       Social Spark
     </h4>
@@ -364,6 +380,19 @@
           <!-- <div class="elfsight-app-5ae3233f-825f-4d34-95b3-805e169aa41d" data-elfsight-app-lazy></div> -->
         </div>
       </div>
+      <div class="linkedin-widget-wrapper">
+        <!-- <iframe
+          id="wallsio-iframe"
+          src="https://my.walls.io/a5wgg?nobackground=1&layout=carousel&show_header=0&show_post_info=1&accessibility=0&initial_posts=8&lang=en_US"
+          style="border: 0; height: 800px; width: 100%"
+          loading="lazy"
+          allowfullscreen
+          allow="camera"
+          title="a5wgg"
+        >
+        </iframe> -->
+      </div>
+      <!-- this div should match -->
 
       <iframe
         src="https://widget.socialwalls.com/167378"
@@ -376,22 +405,16 @@
   <div class="Contact-us mt_20">
     <div class="container">
       <div class="content rounded-4">
-            <div class="contact-us-text">
-              <p class="pt-2 m-0" data-aos="zoom-in" data-aos-delay="500">
-                We’re here to help. Reach out for product inquiries, support, or
-                collaborations. Spark Scientific is just a message away.
-              </p>
-              <div
-                class=" contact-us"
-                data-aos="zoom-in"
-                data-aos-delay="500"
-              >
-                <a href="#" class="btn px-4">Contact Us</a>
-              </div>
-            </div>
+        <div class="contact-us-text">
+          <p class="pt-2 m-0" data-aos="zoom-in" data-aos-delay="500">
+            We’re here to help. Reach out for product inquiries, support, or
+            collaborations. Spark Scientific is just a message away.
+          </p>
+          <div class="contact-us" data-aos="zoom-in" data-aos-delay="500">
+            <a href="#" class="btn px-4">Contact Us</a>
           </div>
         </div>
       </div>
-
-
+    </div>
+  </div>
 </section>

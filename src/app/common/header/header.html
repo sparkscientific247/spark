@@ -94,6 +94,24 @@
             >
           </li>
         </ul>
+        <!-- <form class="d-flex search-form" role="search">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search products..."
+            aria-label="Search"
+          />
+        </form> -->
+  <form class="d-flex search-form" role="search" (ngSubmit)="onSearch()">
+  <input
+    class="form-control me-2"
+    type="search"
+    name="search"
+    [(ngModel)]="searchValue"
+    placeholder="Search products..."
+    aria-label="Search"
+  />
+</form>
       </div>
     </div>
   </nav>

@@ -19,7 +19,8 @@ export class App {
         if (
           url === '/verticals/general-laboratory-instruments' ||
           url === '/verticals/magnetic-hotplate-stirrer' ||
-          url === '/about-us'
+          url === '/about-us' ||
+            url === '/home'
         ) {
           this.renderer.setStyle(
             document.body,

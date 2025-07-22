@@ -1,4 +1,4 @@
-import { CUSTOM_ELEMENTS_SCHEMA, NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { CUSTOM_ELEMENTS_SCHEMA, NgModule,  provideBrowserGlobalErrorListeners } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
@@ -8,6 +8,7 @@ import { Home } from './home/home';
 import { About } from './about/about';
 import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
+import { NewsAndEvents } from './news-and-events/news-and-events';
 
 @NgModule({
   declarations: [
@@ -15,7 +16,8 @@ import { ContactUs } from './contact-us/contact-us';
     Home,
     About,
     Careers,
-    ContactUs
+    ContactUs,
+    NewsAndEvents
   ],
   imports: [
     BrowserModule,

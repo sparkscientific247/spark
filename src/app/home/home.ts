@@ -1,6 +1,7 @@
 import { AfterViewInit, Component, ElementRef, OnInit, ViewChild } from '@angular/core';
+import { Router } from '@angular/router';
 import Aos from 'aos';
-declare var Elfsight: any; // Declare Elfsight globally
+declare var $: any; // jQuery
 
 @Component({
   selector: 'app-home',
@@ -9,74 +10,26 @@ declare var Elfsight: any; // Declare Elfsight globally
   styleUrl: './home.scss',
 })
 export class Home implements OnInit, AfterViewInit {
-
-    @ViewChild('counterSection') counterSection!: ElementRef;
+ constructor(private router: Router) {}
+  @ViewChild('counterSection') counterSection!: ElementRef;
 
   products = [
-    {
-      name: 'Magnetic Hotplate Stirrer',
-      image: '/images/home-page/microscope.jpg',
-      features: [
-        'LED digital hotplate stirrers',
-        'Analog stirrers',
-        'Rotation speed of up to 1500 rpm',
-      ],
-    },
-    {
-      name: 'Overhead Stirrers',
-      image: '/images/home-page/microscope.jpg',
-      features: [
-        'Powerful stirring for high-viscosity samples',
-        'Digital and analog models',
-        'Speed up to 2000 rpm',
-      ],
-    },
-    {
-      name: 'Rotary Evaporators',
-      image: '/images/home-page/microscope.jpg',
-      features: [
-        'Efficient solvent removal',
-        'Digital vacuum and rotation control',
-        'Temperature range up to 180°C',
-      ],
-    },
-    {
-      name: 'Centrifuges',
-      image: '/images/home-page/microscope.jpg',
-      features: [
-        'Efficient solvent removal',
-        'Digital vacuum and rotation control',
-        'Temperature range up to 180°C',
-      ],
-    },
-    {
-      name: 'Shakers',
-      image: '/images/home-page/microscope.jpg',
-      features: [
-        'Efficient solvent removal',
-        'Digital vacuum and rotation control',
-        'Temperature range up to 180°C',
-      ],
-    },
+    { image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png', title: 'Magnetic Hotplate Stirrer' },
+    { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', title: 'Magnetic Hotplate Stirrer' },
+    { image: '/images/magnetic-hotplate-stirrer/ms7-h550-p.png', title: 'Magnetic Hotplate Stirrer' },
+    { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', title: 'Magnetic Hotplate Stirrer' },
   ];
 
-   selectedProduct = this.products[0];
-
-  selectProduct(product: any) {
-    this.selectedProduct = product;
-  }
-
   counters = [
-    { value: 35, currentValue: 0, suffix: '+', label: 'Years', delay: 300 },
-    { value: 10, currentValue: 0, suffix: '+', label: 'Principals', delay: 300 },
-    { value: 20000, currentValue: 0, suffix: '+', label: 'Customers', delay: 300 },
-    { value: 5, currentValue: 0, suffix: '', label: 'Awards', delay: 300 }
+    { value: 35, currentValue: 0, suffix: '+', label: 'Years of Excellence', description: 'Trusted experience', delay: 500 },
+    { value: 10, currentValue: 0, suffix: '+', label: 'Product Categories', description: 'Diverse portfolio', delay: 500 },
+    { value: 20000, currentValue: 0, suffix: '+', label: 'Happy Customers', description: 'Worldwide reach', delay: 500 },
+    { value: 5, currentValue: 0, suffix: '', label: 'Industry Awards', description: 'Recognition earned', delay: 500 }
   ];
 
   private hasStartedCounting = false;
 
   ngOnInit(): void {
-    // Initialize AOS animations
     Aos.init({
       duration: 1000,
       once: true,
@@ -84,20 +37,37 @@ export class Home implements OnInit, AfterViewInit {
       easing: 'ease-out-cubic'
     });
 
-    // Load Elfsight widget
-    setTimeout(() => {
-      if (typeof Elfsight !== 'undefined') {
-        Elfsight.load();
-      }
-    }, 1000);
+    // setTimeout(() => {
+    //   if (typeof Elfsight !== 'undefined') {
+    //     Elfsight.load();
+    //   }
+    // }, 1000);
   }
 
   ngAfterViewInit(): void {
-    setTimeout(() => {
-      Aos.refresh(); // Ensure AOS recalculates positions after view loads
-    }, 100);
+    // Refresh AOS after DOM is ready
+    setTimeout(() => Aos.refresh(), 900);
 
-    // Set up Intersection Observer to trigger counter
+    // Initialize Slick Slider
+    $('.product-slider').slick({
+      slidesToShow: 2,
+      slidesToScroll: 1,
+      infinite: true,
+      "centerMode": true,
+      "centerPadding": "30px",
+      prevArrow: $('.prev'),
+      nextArrow: $('.next'),
+      responsive: [
+        {
+          breakpoint: 768,
+          settings: {
+            slidesToShow: 1,
+          },
+        },
+      ],
+    });
+
+    // Counter section intersection observer
     if (this.counterSection) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -106,16 +76,16 @@ export class Home implements OnInit, AfterViewInit {
             this.hasStartedCounting = true;
           }
         });
-      }, { threshold: 0.3 }); // 30% visibility to trigger
+      }, { threshold: 0.3 });
 
       observer.observe(this.counterSection.nativeElement);
     }
   }
 
   startCount() {
-    this.counters.forEach((counter) => {
-      const duration = 2000; // 2 seconds animation
-      const steps = 100; // number of steps
+    this.counters.forEach(counter => {
+      const duration = 2000;
+      const steps = 100;
       const increment = counter.value / steps;
 
       let currentStep = 0;
@@ -124,11 +94,13 @@ export class Home implements OnInit, AfterViewInit {
         counter.currentValue = Math.ceil(increment * currentStep);
 
         if (currentStep >= steps) {
-          counter.currentValue = counter.value; // ensure final value
+          counter.currentValue = counter.value;
           clearInterval(interval);
         }
       }, duration / steps);
     });
   }
-
+  goToNewsEvents(){
+    this.router.navigate(['/news-and-events']);
+  }
 }

@@ -4,6 +4,7 @@ import { Home } from './home/home';
 import { About } from './about/about';
 import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
+import { NewsAndEvents } from './news-and-events/news-and-events';
 
 const routes: Routes = [
   {
@@ -13,6 +14,10 @@ const routes: Routes = [
   {
     path: 'about-us',
     component: About,
+  },
+  {
+    path: 'news-and-events',
+    component: NewsAndEvents
   },
   {
     path: 'verticals',
