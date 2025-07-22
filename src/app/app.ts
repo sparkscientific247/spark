@@ -10,18 +10,19 @@ import { Router, NavigationEnd } from '@angular/router';
 export class App {
   protected title = 'spark';
   isCollapsed = true;
-
   constructor(private router: Router, private renderer: Renderer2) {
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationEnd) {
         const url = event.url;
 
-        if (
-          url === '/verticals/general-laboratory-instruments' ||
-          url === '/verticals/magnetic-hotplate-stirrer' ||
-          url === '/about-us' ||
-            url === '/home'
-        ) {
+        const showImageRoutes = [
+          '/verticals/general-laboratory-instruments',
+          '/verticals/magnetic-hotplate-stirrer',
+          '/about-us',
+          '/home',
+        ];
+
+        if (showImageRoutes.includes(url)) {
           this.renderer.setStyle(
             document.body,
             'background-image',
@@ -32,11 +33,9 @@ export class App {
           this.renderer.setStyle(document.body, 'background-position', 'center');
           this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
           this.renderer.setStyle(document.body, 'background-color', 'transparent');
-           this.renderer.setStyle(document.body, 'background-color', 'none');
-        }  else {
-          // All other pages
-          this.renderer.setStyle(document.body, 'background-color', 'black');
+        } else {
           this.renderer.setStyle(document.body, 'background-image', 'none');
+          // this.renderer.setStyle(document.body, 'background-color', 'black');
         }
       }
     });
