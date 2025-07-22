@@ -32,6 +32,7 @@ export class App {
           this.renderer.setStyle(document.body, 'background-position', 'center');
           this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
           this.renderer.setStyle(document.body, 'background-color', 'transparent');
+           this.renderer.setStyle(document.body, 'background-color', 'none');
         }  else {
           // All other pages
           this.renderer.setStyle(document.body, 'background-color', 'black');
