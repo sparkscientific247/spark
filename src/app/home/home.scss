@@ -167,7 +167,7 @@
             font-size: 17px;
             background-color: #000;
             color: #fff;
-
+            border: none !important;
             min-width: 140px;
           }
 
@@ -438,23 +438,22 @@
         margin-top: 20px;
       }
     }
-.about-us{
-    .about-section {
-      .container-fluid {
-        .shadow p {
-          padding-right: 0px;
+    .about-us {
+      .about-section {
+        .container-fluid {
+          .shadow p {
+            padding-right: 0px;
+          }
         }
       }
-    }
-        .counters {
-          .counter{
+      .counters {
+        .counter {
           h2 {
             font-size: 30px;
           }
         }
       }
-
-}
+    }
     .verticals-section {
       .single-img {
         height: 100%;
@@ -507,43 +506,42 @@
         padding-right: 0px !important;
       }
     }
-      .product-slider-wrapper {
-        .pick{
-          padding-left: 0px;
-        }
-    .slider-nav {
-      justify-content: start;
-    }
+    .product-slider-wrapper {
+      .pick {
+        padding-left: 0px;
+      }
+      .slider-nav {
+        justify-content: start;
+      }
 
-    .product-slider {
-      .product-card {
-        padding: 1rem;
-        .buttons{
-        .btn-k{
-          font-size: 16px;
-          min-width: auto;
-          padding: 10px 15px;
-        }
-         .btn-e{
-          font-size: 16px;
-          min-width: auto;
-           padding: 10px 15px;
+      .product-slider {
+        .product-card {
+          padding: 1rem;
+          .buttons {
+            .btn-k {
+              font-size: 16px;
+              border: none;
+              min-width: auto;
+              padding: 10px 15px;
+            }
+            .btn-e {
+              font-size: 16px;
+              min-width: auto;
+              padding: 10px 15px;
+            }
+          }
         }
       }
     }
-  }
-}
-  .new-and-event{
-    .btn{
-
-margin-bottom: 20px;
-    }
-    .card{
-      margin-left: 0px;
-
+    .new-and-event {
+      .btn {
+        margin-bottom: 20px;
+      }
+      .card {
+        margin-left: 0px;
+      }
     }
   }
-}
 }
 @keyframes fadeUpMixed {
   0% {

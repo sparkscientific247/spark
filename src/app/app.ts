@@ -10,7 +10,7 @@ import { Router, NavigationEnd } from '@angular/router';
 export class App {
   protected title = 'spark';
   isCollapsed = true;
-  constructor(private router: Router, private renderer: Renderer2) {
+   constructor(private router: Router, private renderer: Renderer2) {
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationEnd) {
         const url = event.url;
@@ -35,7 +35,7 @@ export class App {
           this.renderer.setStyle(document.body, 'background-color', 'transparent');
         } else {
           this.renderer.setStyle(document.body, 'background-image', 'none');
-          // this.renderer.setStyle(document.body, 'background-color', 'black');
+          this.renderer.setStyle(document.body, 'background-color', 'black');
         }
       }
     });
