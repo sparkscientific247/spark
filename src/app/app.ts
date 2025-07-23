@@ -16,10 +16,10 @@ export class App {
         const url = event.url;
 
         const showImageRoutes = [
+          '/home',
           '/verticals/general-laboratory-instruments',
           '/verticals/magnetic-hotplate-stirrer',
           '/about-us',
-          '/home',
         ];
 
         if (showImageRoutes.includes(url)) {
