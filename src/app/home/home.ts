@@ -1,4 +1,10 @@
-import { AfterViewInit, Component, ElementRef, OnInit, ViewChild } from '@angular/core';
+import {
+  AfterViewInit,
+  Component,
+  ElementRef,
+  OnInit,
+  ViewChild,
+} from '@angular/core';
 import { Router } from '@angular/router';
 import Aos from 'aos';
 declare var $: any; // jQuery
@@ -10,21 +16,61 @@ declare var $: any; // jQuery
   styleUrl: './home.scss',
 })
 export class Home implements OnInit, AfterViewInit {
- constructor(private router: Router) {}
+  constructor(private router: Router) {}
   @ViewChild('counterSection') counterSection!: ElementRef;
 
   products = [
-    { image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png', title: 'Magnetic Hotplate Stirrer' },
-    { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', title: 'Magnetic Hotplate Stirrer' },
-    { image: '/images/magnetic-hotplate-stirrer/ms7-h550-p.png', title: 'Magnetic Hotplate Stirrer' },
-    { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', title: 'Magnetic Hotplate Stirrer' },
+    {
+      image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png',
+      title: 'Magnetic Hotplate Stirrer',
+    },
+    {
+      image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
+      title: 'Magnetic Hotplate Stirrer',
+    },
+    {
+      image: '/images/magnetic-hotplate-stirrer/ms7-h550-p.png',
+      title: 'Magnetic Hotplate Stirrer',
+    },
+    {
+      image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
+      title: 'Magnetic Hotplate Stirrer',
+    },
   ];
 
   counters = [
-    { value: 35, currentValue: 0, suffix: '+', label: 'Years of Excellence', description: 'Trusted experience', delay: 500 },
-    { value: 10, currentValue: 0, suffix: '+', label: 'Product Categories', description: 'Diverse portfolio', delay: 500 },
-    { value: 20000, currentValue: 0, suffix: '+', label: 'Happy Customers', description: 'Worldwide reach', delay: 500 },
-    { value: 5, currentValue: 0, suffix: '', label: 'Industry Awards', description: 'Recognition earned', delay: 500 }
+    {
+      value: 35,
+      currentValue: 0,
+      suffix: '+',
+      label: 'Years of Excellence',
+      description: 'Trusted experience',
+      delay: 500,
+    },
+    {
+      value: 10,
+      currentValue: 0,
+      suffix: '+',
+      label: 'Product Categories',
+      description: 'Diverse portfolio',
+      delay: 500,
+    },
+    {
+      value: 20000,
+      currentValue: 0,
+      suffix: '+',
+      label: 'Happy Customers',
+      description: 'Worldwide reach',
+      delay: 500,
+    },
+    {
+      value: 5,
+      currentValue: 0,
+      suffix: '',
+      label: 'Industry Awards',
+      description: 'Recognition earned',
+      delay: 500,
+    },
   ];
 
   private hasStartedCounting = false;
@@ -34,14 +80,8 @@ export class Home implements OnInit, AfterViewInit {
       duration: 1000,
       once: true,
       mirror: true,
-      easing: 'ease-out-cubic'
+      easing: 'ease-out-cubic',
     });
-
-    // setTimeout(() => {
-    //   if (typeof Elfsight !== 'undefined') {
-    //     Elfsight.load();
-    //   }
-    // }, 1000);
   }
 
   ngAfterViewInit(): void {
@@ -53,8 +93,8 @@ export class Home implements OnInit, AfterViewInit {
       slidesToShow: 2,
       slidesToScroll: 1,
       infinite: true,
-      "centerMode": true,
-      "centerPadding": "30px",
+      centerMode: true,
+      centerPadding: '30px',
       prevArrow: $('.prev'),
       nextArrow: $('.next'),
       responsive: [
@@ -67,23 +107,52 @@ export class Home implements OnInit, AfterViewInit {
       ],
     });
 
+    $('.logos').slick({
+      slidesToShow: 5,
+      slidesToScroll: 1,
+      autoplay: true,
+      autoplaySpeed: 2000,
+      speed: 600,
+      cssEase: 'ease-in-out', // smooth easing
+      arrows: false,
+      dots: false,
+      infinite: true,
+      responsive: [
+        {
+          breakpoint: 992, // Tablet
+          settings: {
+            slidesToShow: 4,
+          },
+        },
+        {
+          breakpoint: 768, // Mobile
+          settings: {
+            slidesToShow: 1,
+          },
+        },
+      ],
+    });
+
     // Counter section intersection observer
     if (this.counterSection) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting && !this.hasStartedCounting) {
-            this.startCount();
-            this.hasStartedCounting = true;
-          }
-        });
-      }, { threshold: 0.3 });
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !this.hasStartedCounting) {
+              this.startCount();
+              this.hasStartedCounting = true;
+            }
+          });
+        },
+        { threshold: 0.3 }
+      );
 
       observer.observe(this.counterSection.nativeElement);
     }
   }
 
   startCount() {
-    this.counters.forEach(counter => {
+    this.counters.forEach((counter) => {
       const duration = 2000;
       const steps = 100;
       const increment = counter.value / steps;
@@ -100,7 +169,7 @@ export class Home implements OnInit, AfterViewInit {
       }, duration / steps);
     });
   }
-  goToNewsEvents(){
+  goToNewsEvents() {
     this.router.navigate(['/news-and-events']);
   }
 }

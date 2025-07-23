@@ -23,6 +23,7 @@ export class App {
           '/about-us',
           '/verticals/general-laboratory-instruments',
           '/verticals/magnetic-hotplate-stirrer',
+
         ];
 
         const showImage = showImageRoutes.includes(url);
@@ -38,7 +39,7 @@ export class App {
           });
         } else {
           this.renderer.setStyle(document.body, 'background-image', 'none');
-          this.renderer.setStyle(document.body, 'background-color', 'black');
+          this.renderer.setStyle(document.body, 'background-color', '#fff');
         }
       }
     });

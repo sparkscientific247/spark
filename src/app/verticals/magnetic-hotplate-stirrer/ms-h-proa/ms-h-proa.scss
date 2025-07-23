@@ -1,19 +1,22 @@
 .product-page {
-  margin-top: 70px;
+  margin-top: 60px;
   .product-detail-page {
+    .bg-color {
+      background-color: #fff;
+    }
     .breadcrumb-section {
-      padding: 12px 0;
-
+      padding: 20px 0;
+      // background-color: #333;
       .breadcrumb {
         margin-bottom: 0;
         background-color: transparent;
 
         .breadcrumb-item {
           font-size: 16px;
-          color: #fff;
+          color: #333;
 
           a {
-            color: #fff;
+            color: #333;
             text-decoration: none;
             font-size: 16px;
             line-height: 25px;
@@ -25,25 +28,26 @@
 
           &.active {
             font-weight: 600;
-              font-size: 17px;
+            font-size: 17px;
             line-height: 25px;
-            color: #fff;
+            color: #333;
           }
 
           + .breadcrumb-item::before {
             content: "›"; // Custom separator
-            color: #fff;
+            color: #333;
             padding: 0 8px;
             font-weight: 900;
-           font-size: 16px;
+            font-size: 16px;
             line-height: 25px;
           }
         }
       }
     }
+
     .hero-section {
       position: relative;
-      background-image: url(/images/products/product-bg.jpg);
+      background-image: url(/images/products/spark-white-red.jpg);
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -59,19 +63,20 @@
         position: relative;
         h1 {
           font-weight: 700;
-          color: #fff;
+          color: #333;
         }
         p {
-          color: #fff;
+          color: #333;
         }
       }
     }
     .description-section {
-      background-image: url(/images/products/filp-image.jpg);
+      background-image: url(/images/products/filp-w-r-image.png);
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
       position: relative;
+      margin-top: 30px;
       img {
         width: 400px;
         display: flex;
@@ -82,11 +87,11 @@
       .description-text {
         position: relative;
         h2 {
-          color: #fff;
+          color: #333;
           font-weight: bolder;
         }
         p {
-          color: #fff;
+          color: #333;
         }
         .den-brchr {
           color: #fff;
@@ -97,7 +102,7 @@
     .prodct-image {
       background-color: rgb(245, 245, 247);
       height: 400px;
-      margin-top: 20px;
+      margin-top: 30px;
 
       .carousel {
         width: 100%;
@@ -167,11 +172,11 @@
         }
 
         ::ng-deep .slick-prev {
-          left: -30px !important;
+          left: -30px;
         }
 
         ::ng-deep .slick-next {
-          right: -30px !important;
+          right: -30px;
         }
       }
 
@@ -187,7 +192,7 @@
       }
     }
     .cta-section {
-      background-image: url("/images/products/filp-image.jpg");
+      background-image: url("/images/products/filp-w-r-image.png");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -201,7 +206,7 @@
       }
       .cta-text {
         position: relative;
-        color: #fff;
+        color: #333;
         h3 {
           color: #ff0020;
           letter-spacing: 1.5px;
@@ -281,8 +286,8 @@
         }
       }
       .optical {
-        // background-color: rgb(245, 245, 247);
-        color: #fff;
+        background-color: rgb(245, 245, 247);
+        color: #333;
         margin-top: 15px;
         h4 {
           font-weight: 600;
@@ -340,6 +345,21 @@
     .description-section {
       img.product-img {
         width: 100% !important;
+      }
+    }
+    .tabs {
+      .get-but {
+        flex-direction: column;
+      }
+    }
+    .prodct-image {
+      .carousel {
+        ::ng-deep .slick-next {
+          right: 0px !important;
+        }
+        ::ng-deep .slick-prev {
+          right: 0px !important;
+        }
       }
     }
   }

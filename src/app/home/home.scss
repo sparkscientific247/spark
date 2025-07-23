@@ -332,44 +332,18 @@
     padding: 1rem;
     // border-radius: 1rem;
 
-    .slider {
-      animation: slidein 30s linear infinite;
-      white-space: nowrap;
-
       .logos {
         width: 100%;
         display: inline-block;
         margin: 0px 0px;
 
         img {
-          width: calc(100% / 6);
-          padding: 20px;
-          animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955)
-            forwards;
+          width: 190px !important;
+          padding: 20px !important;
         }
       }
     }
 
-    @keyframes slidein {
-      from {
-        transform: translate3d(0, 0, 0);
-      }
-
-      to {
-        transform: translate3d(-100%, 0, 0);
-      }
-    }
-
-    @keyframes fade-in {
-      0% {
-        opacity: 0;
-      }
-
-      100% {
-        opacity: 1;
-      }
-    }
-  }
 
   .macbook-card {
     position: relative;
@@ -465,6 +439,7 @@
     }
 
     .brand_logos {
+      margin-top: 49px;
       .slider {
         .logos {
           img {
