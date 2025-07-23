@@ -2,26 +2,25 @@
   <div class="container-fluid">
     <!-- Banner -->
     <div class="verticals-banner position-relative">
-       <!-- Desktop & Tablet image -->
-  <img
-    src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner.webp"
-    width="100%"
-    class="rounded-4 d-none d-sm-block"
-    alt=""
-    data-aos="zoom-in"
-    data-aos-delay="300"
-  />
+      <!-- Desktop & Tablet image -->
+      <img
+        src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner.webp"
+        width="100%"
+        class="rounded-4 d-none d-sm-block"
+        alt=""
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
 
-  <!-- Mobile image -->
-  <img
-    src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner-mobile.webp"
-    width="100%"
-    class="rounded-4 d-block d-sm-none"
-    alt=""
-    data-aos="zoom-in"
-    data-aos-delay="300"
-  />
-
+      <!-- Mobile image -->
+      <img
+        src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner-mobile.webp"
+        width="100%"
+        class="rounded-4 d-block d-sm-none"
+        alt=""
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
 
       <!-- Text Overlay -->
       <div class="banner-text">
@@ -111,9 +110,9 @@
 
             <p>Discover our comprehensive range of analytical instruments</p>
 
-            <div class="row g-4 mt-4">
+            <div class="row g-3 mt-4">
               <div
-                class="col-lg-4 col-md-6 col-sm-12"
+                class="col-lg-3 col-md-4 col-sm-12"
                 *ngFor="let product of filteredProducts"
               >
                 <div
@@ -128,23 +127,17 @@
                     [alt]="product.name"
                     class="card-img-top mb-3 rounded-3"
                   />
-                  <h5
-
-                    class="h5_20 mb-0"
-                  >
-                    {{ product.name }}
-                  </h5>
+                  <h5 class="h5_20 mb-0">{{ product.name }}</h5>
                   <p>
-                    High-performance laboratory device designed for precise
-                    stirring and heating applications. {{ product.name }} goes
+                    High-performance laboratory device . {{ product.name }} goes
                     here...
                   </p>
                   <p class="underline"></p>
                   <!-- <hr /> -->
                   <a
                     class="text-decoration-none mt-2"
- (click)="goToProduct(product.path, $event); $event.stopPropagation();"
-                     style="cursor: pointer"
+                    (click)="goToProduct(product.path, $event); $event.stopPropagation();"
+                    style="cursor: pointer"
                     >Learn More</a
                   >
                   <!-- <a class="text-decoration-none mt-2" style="cursor: pointer"
@@ -158,6 +151,24 @@
                 <div class="text-center mt-1">
                   <h5>No products found.</h5>
                 </div>
+              </div>
+              <div class="sec-content p-3 rounded-4">
+                <p>
+                  We offer a wide range of high-quality hotplate stirrers,
+                  including LCD digital hotplate stirrers LED digital hotplate
+                  stirrers, analog stirrers, and multi-position hotplate
+                  stirrers, for every conceivable laboratory need. Circular and
+                  square models are available. Our magnetic hotplate stirrers
+                  generally offer a rotation speed of up to 1500 rpm (depending
+                  on the model chosen) which is more than sufficient for most
+                  laboratory applications. The maximum temperature of 550 °C
+                  offered by our 7x7 hotplate stirrers is also well within the
+                  range of most laboratory requirements. Our LCD digital
+                  hotplate stirrers have an easy-to-read, back-lit display which
+                  displays speed and temperature readings in real-time. LCD
+                  models also allow data to be controlled and logged by
+                  connection with a PC.
+                </p>
               </div>
             </div>
           </div>

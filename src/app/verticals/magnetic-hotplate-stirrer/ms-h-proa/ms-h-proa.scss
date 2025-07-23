@@ -1,16 +1,53 @@
 .product-page {
   margin-top: 70px;
   .product-detail-page {
+    .breadcrumb-section {
+      padding: 12px 0;
+
+      .breadcrumb {
+        margin-bottom: 0;
+        background-color: transparent;
+
+        .breadcrumb-item {
+          font-size: 16px;
+          color: #fff;
+
+          a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            line-height: 25px;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+
+          &.active {
+            font-weight: 600;
+              font-size: 17px;
+            line-height: 25px;
+            color: #fff;
+          }
+
+          + .breadcrumb-item::before {
+            content: "›"; // Custom separator
+            color: #fff;
+            padding: 0 8px;
+            font-weight: 900;
+           font-size: 16px;
+            line-height: 25px;
+          }
+        }
+      }
+    }
     .hero-section {
       position: relative;
+      background-image: url(/images/products/product-bg.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
 
-      img.gradinet {
-        position: absolute;
-        width: 350px;
-        height: 350px;
-        top: 4%;
-        right: 15%;
-      }
       img {
         width: 100%;
         display: flex;
@@ -27,26 +64,14 @@
         p {
           color: #fff;
         }
-        .gradinet-text {
-          position: absolute;
-          width: 150px;
-          height: 150px;
-          left: -20%;
-          top: 69%;
-          opacity: 0.8;
-        }
       }
     }
     .description-section {
-      margin-top: 20px;
+      background-image: url(/images/products/filp-image.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
       position: relative;
-      img.gradinet {
-        position: absolute;
-        width: 350px;
-        height: 350px;
-        top: -6%;
-        left: 8%;
-      }
       img {
         width: 400px;
         display: flex;
@@ -67,134 +92,87 @@
           color: #fff;
           background-color: #ff0020;
         }
-        .gradinet-text {
-          position: absolute;
-          width: 150px;
-          height: 150px;
-          right: -6%;
-          top: 59%;
-          opacity: 0.9;
-        }
       }
     }
-  }
-  .prodct-image {
-    background-color: rgb(245, 245, 247);
-    height: 400px;
-    margin-top: 20px;
+    .prodct-image {
+      background-color: rgb(245, 245, 247);
+      height: 400px;
+      margin-top: 20px;
 
-    .carousel {
-      width: 100%;
-      margin: 0 auto;
-      position: relative;
+      .carousel {
+        width: 100%;
+        margin: 0 auto;
+        position: relative;
 
-      .slide {
-        padding: 10px;
-        display: flex;
-        justify-content: center;
-        align-items: flex-start;
+        .slide {
+          padding: 10px;
+          display: flex;
+          justify-content: center;
+          align-items: flex-start;
 
-        img {
-          max-width: 100%;
-          max-height: 300px;
-          object-fit: contain;
-          background-color: #fff;
-          border-radius: 8px;
-          box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-          transition: transform 0.3s ease;
+          img {
+            max-width: 100%;
+            max-height: 300px;
+            object-fit: contain;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
 
-          &:hover {
-            transform: scale(1.05);
+            &:hover {
+              transform: scale(1.05);
+            }
           }
         }
-      }
 
-      // Add this block to force visibility and styling of arrows
-      ::ng-deep button.slick-prev {
-        top: 50% !important;
-        position: absolute !important;
-        transform: none !important;
-        z-index: 99;
-        width: 30px;
-        height: 30px;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        border: 2px solid #333;
+        // Add this block to force visibility and styling of arrows
+        ::ng-deep button.slick-prev {
+          top: 50% !important;
+          position: absolute !important;
+          transform: none !important;
+          z-index: 99;
+          width: 30px;
+          height: 30px;
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          border: 2px solid #333;
 
-        &::before {
-          color: #333;
-          font-size: 20px;
-          content: "<";
-          font-weight: 700;
+          &::before {
+            color: #333;
+            font-size: 20px;
+            content: "<";
+            font-weight: 700;
+          }
         }
-      }
 
-      ::ng-deep button.slick-next {
-        top: 50% !important;
-        position: absolute !important;
-        transform: none !important;
-        z-index: 99;
-        width: 30px;
-        height: 30px;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        border: 2px solid #333;
+        ::ng-deep button.slick-next {
+          top: 50% !important;
+          position: absolute !important;
+          transform: none !important;
+          z-index: 99;
+          width: 30px;
+          height: 30px;
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          border: 2px solid #333;
 
-        &::before {
-          color: #333;
-          font-size: 20px;
-          content: ">";
-          font-weight: 700;
+          &::before {
+            color: #333;
+            font-size: 20px;
+            content: ">";
+            font-weight: 700;
+          }
         }
-      }
 
-      ::ng-deep .slick-prev {
-        left: -30px !important;
-      }
+        ::ng-deep .slick-prev {
+          left: -30px !important;
+        }
 
-      ::ng-deep .slick-next {
-        right: -30px !important;
-      }
-    }
-
-    .btn {
-      color: #fff;
-      background-color: #ff0020;
-      border: #ff0020;
-    }
-    h5 {
-      color: #333;
-      font-size: 20px;
-      font-weight: bolder;
-    }
-  }
-  .cta-section {
-    //   background-image: url("/images/products/filp-image.jpg");
-    // background-size: cover;
-    // background-position: center;
-    // background-repeat: no-repeat;
-    position: relative;
-    margin-top: 30px;
-    img.gradinet {
-      position: absolute;
-      width: 350px;
-      height: 350px;
-      top: -6%;
-      left: 8%;
-    }
-    img {
-      width: 400px;
-      display: flex;
-      margin: auto;
-      text-align: center;
-    }
-    .cta-text {
-      position: relative;
-      h3 {
-        color: #ff0020;
-        letter-spacing: 1.5px;
+        ::ng-deep .slick-next {
+          right: -30px !important;
+        }
       }
 
       .btn {
@@ -202,22 +180,134 @@
         background-color: #ff0020;
         border: #ff0020;
       }
-      .gradinet-text {
-        position: absolute;
-        width: 150px;
-        height: 150px;
-        right: -6%;
-        top: 59%;
-        opacity: 0.9;
+      h5 {
+        color: #333;
+        font-size: 20px;
+        font-weight: bolder;
+      }
+    }
+    .cta-section {
+      background-image: url("/images/products/filp-image.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      margin-top: 30px;
+      img {
+        width: 400px;
+        display: flex;
+        margin: auto;
+        text-align: center;
+      }
+      .cta-text {
+        position: relative;
+        color: #fff;
+        h3 {
+          color: #ff0020;
+          letter-spacing: 1.5px;
+        }
+
+        .btn {
+          color: #fff;
+          background-color: #ff0020;
+          border: #ff0020;
+        }
+      }
+    }
+    .features-page {
+      color: #000;
+      font-family: "Open Sans", sans-serif;
+      .banner {
+        background-image: url(/images/products/product-fea-sep.jpg);
+        padding: 75px 90px;
+        text-align: center;
+        color: white;
+        background-size: cover;
+        background-position: center;
+
+        .title {
+          font-size: 30px;
+          font-weight: bold;
+          line-height: 1.6;
+          text-align: left;
+
+          span {
+            font-size: 40px;
+            letter-spacing: 4px;
+          }
+        }
+      }
+      .optical {
+        background-color: rgb(245, 245, 247);
+        margin-top: 15px;
+        color: #000 !important;
+        h4 {
+          font-weight: 600;
+          margin-top: 20px;
+          margin-bottom: 1rem;
+        }
+
+        p {
+          margin-bottom: 1rem;
+          line-height: 1.5;
+
+          strong {
+            font-weight: 600;
+          }
+        }
+      }
+    }
+    .specifications-page {
+      color: #000;
+
+      .banner {
+        background-image: url(/images/products/product-fea-sep.jpg);
+        padding: 75px 90px;
+        text-align: center;
+        color: white;
+        background-size: cover;
+        background-position: center;
+
+        .title {
+          font-size: 30px;
+          font-weight: bold;
+          line-height: 1.6;
+          text-align: left;
+
+          span {
+            font-size: 40px;
+            letter-spacing: 4px;
+          }
+        }
+      }
+      .optical {
+        // background-color: rgb(245, 245, 247);
+        color: #fff;
+        margin-top: 15px;
+        h4 {
+          font-weight: 600;
+          margin-top: 20px;
+          margin-bottom: 1rem;
+        }
+
+        p {
+          margin-bottom: 6px;
+          line-height: 1.5;
+
+          strong {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 10px;
+          }
+        }
       }
     }
   }
+
   .row {
     margin: 0px 50px;
   }
-  P {
-    color: #fff;
-  }
+
   @media screen and (max-width: 765px) {
     .hero-section {
       .row {

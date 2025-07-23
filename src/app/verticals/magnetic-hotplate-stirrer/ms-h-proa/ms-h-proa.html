@@ -2,6 +2,38 @@
   <div class="container-fluid">
     <div class="product-detail-page">
       <!-- Top Navigation Tabs -->
+       <!-- ✅ BREADCRUMB SECTION -->
+<div class="breadcrumb-section px-4 py-2">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item">
+          <a
+            [routerLink]="['/home']"
+            class="breadcrumb-link"
+            >Home</a
+          >
+        </li>
+        <li class="breadcrumb-item">
+          <a
+            [routerLink]="['/verticals/general-laboratory-instruments']"
+            class="breadcrumb-link"
+            >General Lab Instruments</a
+          >
+        </li>
+        <li class="breadcrumb-item">
+          <a
+            [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
+            class="breadcrumb-link"
+            >Hotplate & Magnetic Stirrers</a
+          >
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">
+          MS-H-ProA
+        </li>
+      </ol>
+    </nav>
+  </div>
+
       <div
         class="tabs d-flex justify-content-start align-items-center px-4 py-3"
       >
@@ -9,9 +41,8 @@
           <li class="nav-item">
             <a
               class="nav-link"
-              [routerLink]="['./']"
-              routerLinkActive="active"
-              [routerLinkActiveOptions]="{ exact: true }"
+              [ngClass]="{active: activeTab === 'overview'}"
+              (click)="activeTab = 'overview'"
             >
               Overview
             </a>
@@ -19,25 +50,18 @@
           <li class="nav-item">
             <a
               class="nav-link"
-              [routerLink]="['features']"
-              routerLinkActive="active"
+              [ngClass]="{active: activeTab === 'features'}"
+              (click)="activeTab = 'features'"
               >Features</a
             >
           </li>
           <li class="nav-item">
             <a
               class="nav-link"
-              [routerLink]="['specifications']"
-              routerLinkActive="active"
-              >Specifications</a
+              [ngClass]="{active: activeTab === 'specs'}"
+              (click)="activeTab = 'specs'"
             >
-          </li>
-          <li class="nav-item">
-            <a
-              class="nav-link"
-              href="/assets/brochures/ms-h-proplus.pdf"
-              target="_blank"
-              >Download</a
+              Specifications</a
             >
           </li>
         </ul>
@@ -52,7 +76,7 @@
       </div>
 
       <!-- Only show this block for Overview -->
-      <ng-container *ngIf="isOverviewRoute">
+      <ng-container *ngIf="activeTab === 'overview'">
         <!-- Hero Section -->
         <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
           <div class="gradient-blur-shape position-absolute"></div>
@@ -82,7 +106,8 @@
                     MS–H–ProA ensures reliable stirring and precise thermal
                     control for demanding lab tasks.
                   </p>
-                  <p style="text-align: justify">
+                  <p data-aos="zoom-in"
+                    data-aos-delay="700" style="text-align: justify">
                     The MS–H–ProA is a high-performance digital magnetic
                     hotplate stirrer, designed for precision mixing and
                     efficient heating in laboratory environments. Featuring a
@@ -90,20 +115,10 @@
                     plate, and intuitive digital controls, this unit ensures
                     consistent performance, safety, and durability.
                   </p>
-                         <img
-                src="/images/products/spark-red-gradinet.png"
-                class="gradinet-text"
-                alt=""
-              />
                 </div>
               </div>
               <div class="col-12 col-md-6">
                 <div class="product-image">
-                  <img
-                    src="/images/products/spark-red-gradinet.png"
-                    class="gradinet"
-                    alt=""
-                  />
                   <img
                     src="/images/products/MS-H-ProA-4.png"
                     alt="MS-H-Pro+"
@@ -127,12 +142,6 @@
           <!-- <div class="container"> -->
           <div class="row d-flex justify-content-between align-items-center">
             <div class="col-12 col-md-6">
-              <img
-                src="/images/products/spark-red-gradinet.png"
-                class="gradinet"
-                alt=""
-              />
-
               <img
                 src="/images/magnetic-hotplate-stirrer/ms-h380.png"
                 alt="MS-H-Pro+"
@@ -167,11 +176,6 @@
                   target="_blank"
                   >Download Brochure</a
                 >
-                       <img
-                src="/images/products/spark-red-gradinet.png"
-                class="gradinet-text"
-                alt=""
-              />
               </div>
             </div>
           </div>
@@ -218,12 +222,6 @@
         <div class="cta-section" data-aos="zoom-in" data-aos-delay="300">
           <div class="row d-flex justify-content-between align-items-center">
             <div class="col-12 col-md-6">
-                 <img
-                src="/images/products/spark-red-gradinet.png"
-                class="gradinet"
-                alt=""
-              />
-
               <img
                 src="/images/magnetic-hotplate-stirrer/ms-h380.png"
                 alt="MS-H-Pro+"
@@ -264,17 +262,159 @@
                     >Get Pricing</a
                   >
                 </div>
-                    <img
-                src="/images/products/spark-red-gradinet.png"
-                class="gradinet-text"
-                alt=""
-              />
               </div>
             </div>
           </div>
         </div>
       </ng-container>
-      <router-outlet></router-outlet>
+
+      <ng-container *ngIf="activeTab === 'features'">
+        <div class="features-page">
+          <div class="container-fluid">
+            <!-- Hero Banner -->
+            <div class="banner" data-aos="zoom-in" data-aos-delay="300">
+              <h1 class="title" data-aos="zoom-in" data-aos-delay="500">
+                MS–H–ProA <br />
+                <span>FEATURES</span>
+              </h1>
+            </div>
+
+            <!-- Features Content -->
+            <div class="optical">
+              <div class="container py-5">
+                <div class="row">
+                  <!-- Right Column (Optical System) -->
+                  <div class="col-12 col-md-6">
+                    <h4>Optical System</h4>
+                    <p>
+                      <strong>Image Field Size</strong><br />25 cm W × 18 cm D
+                      (9.8” W × 7.1” D)
+                    </p>
+                    <p>
+                      <strong>SCAN AREA OF LUMINESCENCE REGION</strong><br />15
+                      cm W × 11 cm D (5.9” W × 4.3” D)
+                    </p>
+                    <p>
+                      <strong>Resolution</strong><br />5, 10, 20, 50, or 100 µm
+                    </p>
+                    <p><strong>Dynamic Range*</strong><br />>6 logs</p>
+                    <p>
+                      <strong>Detectors</strong><br />sCMOS image sensor<br />CCD
+                      sensor for luminescence
+                    </p>
+                  </div>
+
+                  <!-- Left Column (Size and Weight) -->
+                  <div class="col-12 col-md-6">
+                    <h4>Size and Weight</h4>
+                    <p>
+                      <strong>Dimensions (Instrument Only)</strong><br />61 cm W
+                      × 76 cm D × 38 cm H
+                    </p>
+                    <p><strong>LID OPEN HEIGHT</strong><br />71 cm (28”)</p>
+                    <p>
+                      <strong>Light Sources</strong><br />
+                      RGB LED (trans-illumination)<br />
+                      RGB LED (reflective illumination)<br />
+                      Solid-state diode laser at 375 nm<br />
+                      Solid-state diode laser at 488 nm<br />
+                      Solid-state diode laser at 520 nm<br />
+                      Solid-state diode laser at 640 nm<br />
+                      Solid-state diode laser at 685 nm<br />
+                      Solid-state diode laser at 785 nm
+                    </p>
+                  </div>
+                </div>
+                <div class="focusing">
+                  <h4>Focusing</h4>
+                  <p>
+                    Microscope is adjustable from -1.00 mm to 5.00 mm above the
+                    scan bed in 0.01 mm increments to obtain the best
+                    signal-to-noise ratio for z-stacking.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </ng-container>
+      <ng-container *ngIf="activeTab === 'specs'">
+        <div class="specifications-page">
+          <!-- Banner -->
+          <div class="container-fluid">
+            <div class="banner" data-aos="zoom-in" data-aos-delay="300">
+              <h1 class="title" data-aos="zoom-in" data-aos-delay="500">
+                MS–H–ProA <br /><span>SPECIFICATIONS</span>
+              </h1>
+            </div>
+
+            <!-- Specs Content -->
+            <div class="optical">
+              <div class="container">
+                <div class="row">
+                  <!-- Left: Optical System -->
+                  <div class="col-12 col-md-6">
+                    <h4>Optical System</h4>
+
+                    <p><strong>Image Field Size</strong><br /></p>
+
+                    <p>25 cm W × 18 cm D (9.8” W × 7.1” D)</p>
+
+                    <p>
+                      <strong>SCAN AREA OF LUMINESCENCE REGION</strong><br />
+                    </p>
+
+                    <p>15 cm W × 11 cm D (5.9” W × 4.3” D)</p>
+
+                    <p><strong>Resolution</strong><br /></p>
+                    <p>5, 10, 20, 50, or 100 µm</p>
+
+                    <p><strong>Dynamic Range*</strong><br /></p>
+                    <p>>6 logs</p>
+
+                    <p><strong>Detectors</strong><br /></p>
+
+                    <p>
+                      sCMOS image sensor<br />
+                      CCD sensor for luminescence
+                    </p>
+
+                  </div>
+
+                  <!-- Right: Size and Weight -->
+                  <div class="col-12 col-md-6">
+                    <h4>Size and Weight</h4>
+
+                    <p><strong>Dimensions (Instrument Only)</strong><br /></p>
+                    <p>61 cm W × 76 cm D × 38 cm H</p>
+
+                    <p><strong>LID OPEN HEIGHT</strong><br /></p>
+                    <p>71 cm (28”)</p>
+
+                    <p><strong>Light Sources</strong><br /></p>
+                    <p>RGB LED (trans-illumination)<br /></p>
+                    <p>RGB LED (reflective illumination)<br /></p>
+                    <p>Solid-state diode laser at 375 nm<br /></p>
+                    <p>Solid-state diode laser at 488 nm<br /></p>
+                    <p>Solid-state diode laser at 520 nm<br /></p>
+                    <p>Solid-state diode laser at 640 nm<br /></p>
+                    <p>Solid-state diode laser at 685 nm<br /></p>
+                    <p>Solid-state diode laser at 785 nm</p>
+                  </div>
+                </div>
+                <div class="focusing">
+                  <h4>Focusing</h4>
+                  <p>
+                    Microscope is adjustable from -1.00 mm to 5.00 mm above the
+                    scan bed in 0.01 mm increments to obtain the best
+                    signal-to-noise ratio for z-stacking.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </ng-container>
     </div>
   </div>
 </div>

@@ -507,8 +507,10 @@
         padding-right: 0px !important;
       }
     }
-  }
-  .product-slider-wrapper {
+      .product-slider-wrapper {
+        .pick{
+          padding-left: 0px;
+        }
     .slider-nav {
       justify-content: start;
     }
@@ -516,11 +518,33 @@
     .product-slider {
       .product-card {
         padding: 1rem;
+        .buttons{
+        .btn-k{
+          font-size: 16px;
+          min-width: auto;
+          padding: 10px 15px;
+        }
+         .btn-e{
+          font-size: 16px;
+          min-width: auto;
+           padding: 10px 15px;
+        }
       }
     }
   }
 }
+  .new-and-event{
+    .btn{
 
+margin-bottom: 20px;
+    }
+    .card{
+      margin-left: 0px;
+
+    }
+  }
+}
+}
 @keyframes fadeUpMixed {
   0% {
     opacity: 0;

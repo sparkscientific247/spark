@@ -217,6 +217,15 @@
         }
       }
     }
+    .sec-content {
+      background-color: #fff;
+      padding: 10px 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      p {
+        text-align: justify;
+        margin: auto;
+      }
+    }
   }
   .active-sidebar a {
     color: #ff0000 !important;
@@ -230,6 +239,14 @@
     box-shadow: 0 0 20px #333 !important;
     transform: scale(1.02) !important;
     transition: all 0.3s ease !important;
+  }
+  @media (max-width: 900px) {
+    .verticals-banner {
+      .banner-text {
+        width: 650px;
+        padding: 0px 10px;
+      }
+    }
   }
 
   @media (max-width: 765px) {

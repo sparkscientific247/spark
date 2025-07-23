@@ -9,6 +9,7 @@ import Aos from 'aos';
   styleUrl: './ms-h-proa.scss'
 })
 export class MsHProa {
+  activeTab: string = 'overview';
   items = [
     { image: '/images/products/ms-h-pro-a.png', name: 'MS-H-ProA', path: 'ms-h-proa' },
     { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', name: 'MS-H280-Pro', path: 'ms-h280-pro' },
