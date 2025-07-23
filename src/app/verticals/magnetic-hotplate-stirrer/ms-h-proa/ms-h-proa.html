@@ -1,80 +1,77 @@
 <div class="product-page">
   <div class="container-fluid">
     <div class="product-detail-page">
-      <!-- Top Navigation Tabs -->
-       <!-- ✅ BREADCRUMB SECTION -->
-<div class="breadcrumb-section px-4 py-2">
-    <nav aria-label="breadcrumb">
-      <ol class="breadcrumb mb-0">
-        <li class="breadcrumb-item">
-          <a
-            [routerLink]="['/home']"
-            class="breadcrumb-link"
-            >Home</a
-          >
-        </li>
-        <li class="breadcrumb-item">
-          <a
-            [routerLink]="['/verticals/general-laboratory-instruments']"
-            class="breadcrumb-link"
-            >General Lab Instruments</a
-          >
-        </li>
-        <li class="breadcrumb-item">
-          <a
-            [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
-            class="breadcrumb-link"
-            >Hotplate & Magnetic Stirrers</a
-          >
-        </li>
-        <li class="breadcrumb-item active" aria-current="page">
-          MS-H-ProA
-        </li>
-      </ol>
-    </nav>
-  </div>
+      <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
+        <!-- Top Navigation Tabs -->
+        <!-- ✅ BREADCRUMB SECTION -->
+        <div class="breadcrumb-section px-4"  >
+          <nav aria-label="breadcrumb"  data-aos="zoom-in" data-aos-delay="400">
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item">
+                <a [routerLink]="['/home']" class="breadcrumb-link">Home</a>
+              </li>
+              <li class="breadcrumb-item">
+                <a
+                  [routerLink]="['/verticals/general-laboratory-instruments']"
+                  class="breadcrumb-link"
+                  >General Lab Instruments</a
+                >
+              </li>
+              <li class="breadcrumb-item">
+                <a
+                  [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
+                  class="breadcrumb-link"
+                  >Hotplate & Magnetic Stirrers</a
+                >
+              </li>
+              <li class="breadcrumb-item active" aria-current="page">
+                MS-H-ProA
+              </li>
+            </ol>
+          </nav>
+        </div>
 
-      <div
-        class="tabs d-flex justify-content-start align-items-center px-4 py-3"
-      >
-        <ul class="nav">
-          <li class="nav-item">
-            <a
-              class="nav-link"
-              [ngClass]="{active: activeTab === 'overview'}"
-              (click)="activeTab = 'overview'"
-            >
-              Overview
-            </a>
-          </li>
-          <li class="nav-item">
-            <a
-              class="nav-link"
-              [ngClass]="{active: activeTab === 'features'}"
-              (click)="activeTab = 'features'"
-              >Features</a
-            >
-          </li>
-          <li class="nav-item">
-            <a
-              class="nav-link"
-              [ngClass]="{active: activeTab === 'specs'}"
-              (click)="activeTab = 'specs'"
-            >
-              Specifications</a
-            >
-          </li>
-        </ul>
+        <div
+          class="tabs d-flex justify-content-start align-items-center px-4 py-3" data-aos="zoom-in" data-aos-delay="500"
+        >
+          <ul class="nav">
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                [ngClass]="{active: activeTab === 'overview'}"
+                (click)="activeTab = 'overview'"
+              >
+                Overview
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                [ngClass]="{active: activeTab === 'features'}"
+                (click)="activeTab = 'features'"
+                >Features</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                [ngClass]="{active: activeTab === 'specs'}"
+                (click)="activeTab = 'specs'"
+              >
+                Specifications</a
+              >
+            </li>
+          </ul>
 
-        <!-- Right Buttons -->
-        <div class="ms-auto d-flex gap-2">
-          <button class="btn get px-4">Get Pricing</button>
-          <button class="btn request btn-outline-light px-4">
-            Request a Demo
-          </button>
+          <!-- Right Buttons -->
+          <div class="get-but ms-auto d-flex gap-2">
+            <button class="btn get px-4">Get Pricing</button>
+            <button class="btn request btn-outline-light px-4">
+              Request a Demo
+            </button>
+          </div>
         </div>
       </div>
-
       <!-- Only show this block for Overview -->
       <ng-container *ngIf="activeTab === 'overview'">
         <!-- Hero Section -->
@@ -106,8 +103,11 @@
                     MS–H–ProA ensures reliable stirring and precise thermal
                     control for demanding lab tasks.
                   </p>
-                  <p data-aos="zoom-in"
-                    data-aos-delay="700" style="text-align: justify">
+                  <p
+                    data-aos="zoom-in"
+                    data-aos-delay="700"
+                    style="text-align: justify"
+                  >
                     The MS–H–ProA is a high-performance digital magnetic
                     hotplate stirrer, designed for precision mixing and
                     efficient heating in laboratory environments. Featuring a
@@ -270,10 +270,10 @@
 
       <ng-container *ngIf="activeTab === 'features'">
         <div class="features-page">
-          <div class="container-fluid">
+          <div class="container-fluid p-0">
             <!-- Hero Banner -->
-            <div class="banner" data-aos="zoom-in" data-aos-delay="300">
-              <h1 class="title" data-aos="zoom-in" data-aos-delay="500">
+            <div class="banner">
+              <h1 class="title" >
                 MS–H–ProA <br />
                 <span>FEATURES</span>
               </h1>
@@ -341,16 +341,16 @@
       <ng-container *ngIf="activeTab === 'specs'">
         <div class="specifications-page">
           <!-- Banner -->
-          <div class="container-fluid">
-            <div class="banner" data-aos="zoom-in" data-aos-delay="300">
-              <h1 class="title" data-aos="zoom-in" data-aos-delay="500">
+          <div class="container-fluid p-0">
+            <div class="banner">
+              <h1 class="title">
                 MS–H–ProA <br /><span>SPECIFICATIONS</span>
               </h1>
             </div>
 
             <!-- Specs Content -->
             <div class="optical">
-              <div class="container">
+              <div class="container  py-5">
                 <div class="row">
                   <!-- Left: Optical System -->
                   <div class="col-12 col-md-6">
@@ -378,7 +378,6 @@
                       sCMOS image sensor<br />
                       CCD sensor for luminescence
                     </p>
-
                   </div>
 
                   <!-- Right: Size and Weight -->
