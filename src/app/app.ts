@@ -23,6 +23,7 @@ export class App {
           '/about-us',
           '/verticals/general-laboratory-instruments',
           '/verticals/magnetic-hotplate-stirrer',
+          '/verticals/hotplates'
 
         ];
 
