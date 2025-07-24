@@ -50,13 +50,13 @@ export class GeneralLaboratoryInstruments {
       name: 'centrifuges',
       display: 'Centrifuges',
       icon: 'Centrifuge.svg',
-      subcategories: ['High-Speed Centrifuges', 'Clinical Centrifuges'],
+      subcategories: ['High-Speed Centrifuges', 'Clinical Centrifuges', 'Palm Micro Centrifuge'],
     },
     {
       name: 'thermal-control',
       display: 'Thermal Control',
       icon: 'Thermal Control.svg',
-      subcategories: ['Digital Dry Baths'],
+      subcategories: ['Digital Dry Baths', 'Mini-Dry Bath', 'Thermo Mix IR', 'Sterilizer'],
     },
     {
       name: 'shakers',

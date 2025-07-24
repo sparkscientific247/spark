@@ -4,8 +4,8 @@
       <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
         <!-- Top Navigation Tabs -->
         <!-- ✅ BREADCRUMB SECTION -->
-        <div class="breadcrumb-section px-4"  >
-          <nav aria-label="breadcrumb"  data-aos="zoom-in" data-aos-delay="400">
+        <div class="breadcrumb-section px-4">
+          <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
             <ol class="breadcrumb mb-0">
               <li class="breadcrumb-item">
                 <a [routerLink]="['/home']" class="breadcrumb-link">Home</a>
@@ -32,7 +32,9 @@
         </div>
 
         <div
-          class="tabs d-flex justify-content-start align-items-center px-4 py-3" data-aos="zoom-in" data-aos-delay="500"
+          class="tabs d-flex justify-content-start align-items-center px-4 py-3"
+          data-aos="zoom-in"
+          data-aos-delay="500"
         >
           <ul class="nav">
             <li class="nav-item">
@@ -266,6 +268,35 @@
             </div>
           </div>
         </div>
+        <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
+          <div class="container">
+            <h2 class="h3_20 mb-4">Our Products</h2>
+          </div>
+          <div class="product-slider row">
+            <!-- Slick slider starts -->
+            <div class="col-md-3 slider-item" *ngFor="let item of productList">
+              <div
+                class="card-box p-3 d-flex flex-column"
+                [routerLink]="item.link"
+              >
+                <div class="d-flex align-items-center">
+                  <div
+                    class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                  >
+                    <img
+                      [src]="'/images/vertical/icons/' + item.icon"
+                      alt="{{ item.title }}"
+                    />
+                  </div>
+                  <h5 class="h5_20 mb-0" [innerHTML]="item.title"></h5>
+
+                  <!-- <p class="desc">{{ item.desc }}</p> -->
+                </div>
+                <!-- <div class="learn-more  mt-auto">Learn More →</div> -->
+              </div>
+            </div>
+          </div>
+        </div>
       </ng-container>
 
       <ng-container *ngIf="activeTab === 'features'">
@@ -273,7 +304,7 @@
           <div class="container-fluid p-0">
             <!-- Hero Banner -->
             <div class="banner">
-              <h1 class="title" >
+              <h1 class="title">
                 MS–H–ProA <br />
                 <span>FEATURES</span>
               </h1>
@@ -343,14 +374,12 @@
           <!-- Banner -->
           <div class="container-fluid p-0">
             <div class="banner">
-              <h1 class="title">
-                MS–H–ProA <br /><span>SPECIFICATIONS</span>
-              </h1>
+              <h1 class="title">MS–H–ProA <br /><span>SPECIFICATIONS</span></h1>
             </div>
 
             <!-- Specs Content -->
             <div class="optical">
-              <div class="container  py-5">
+              <div class="container py-5">
                 <div class="row">
                   <!-- Left: Optical System -->
                   <div class="col-12 col-md-6">
