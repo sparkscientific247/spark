@@ -69,7 +69,7 @@ goToProduct(path: string, event?: MouseEvent) {
   }
 
   this.activeProductPath = path;
-  const url = `/verticals/magnetic-hotplate-stirrer/${path}`;
+  const url = `/verticals/hotplates/${path}`;
 
   if (event?.ctrlKey || event?.metaKey) {
     window.open(url, '_blank');
