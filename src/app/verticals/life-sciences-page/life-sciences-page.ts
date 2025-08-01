@@ -1,4 +1,4 @@
-import { Component, OnInit  } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import Aos from 'aos';
 
@@ -6,46 +6,50 @@ import Aos from 'aos';
   selector: 'app-life-sciences-page',
   standalone: false,
   templateUrl: './life-sciences-page.html',
-  styleUrl: './life-sciences-page.scss'
+  styleUrl: './life-sciences-page.scss',
 })
 export class LifeSciencesPage {
+  constructor(public router: Router) {}
 
- brands = [
+  brands = [
     {
-      title: 'Licor',
+      title: 'LI-COR',
       image: '/images/Life-Sciences-PRECISION/multirad-225.png',
-      description: 'Lorem ipsum Lorem ipsum Lorem ipsum'
+      description: 'Lorem ipsum Lorem ipsum Lorem ipsum',
     },
     {
-      title: 'Precision',
+      title: 'PRECISION',
       image: '/images/Life-Sciences-PRECISION/Precision-Logo-Dark.svg',
-      description: 'Lorem ipsum Lorem ipsum Lorem ipsum'
+      description: 'Lorem ipsum Lorem ipsum Lorem ipsum',
     },
     {
-      title: 'Licor',
+      title: 'LI-COR',
       image: '/images/Life-Sciences-PRECISION/multirad-225.png',
-      description: 'Lorem ipsum Lorem ipsum Lorem ipsum'
+      description: 'Lorem ipsum Lorem ipsum Lorem ipsum',
     },
     {
-      title: 'Precision',
+      title: 'PRECISION',
       image: '/images/Life-Sciences-PRECISION/Precision-Logo-Dark.svg',
-      description: 'Lorem ipsum Lorem ipsum Lorem ipsum'
-    }
+      description: 'Lorem ipsum Lorem ipsum Lorem ipsum',
+    },
   ];
+  ngOnInit(): void {
+      Aos.init({
+        duration: 1000,
+        once: true,
+        mirror: true,
+        easing: 'ease-out-cubic',
+      });
+    }
 
- ngOnInit(): void {
-     Aos.init({
-       duration: 1000,
-       once: true,
-       mirror: true,
-       easing: 'ease-out-cubic',
-     });
-   }
+    ngAfterViewInit(): void {
+      setTimeout(() => {
+              window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
 
-  ngAfterViewInit(): void {
-    //  Scroll to top after view is fully loaded
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'auto' });
-    }, 100);
+        Aos.refresh(); // Ensure AOS recalculates positions after view loads
+      }, 100);
+    }
+  navigateWithReload() {
+    window.location.href = '/#/verticals/life-sciences-page/life-sciences';
   }
 }

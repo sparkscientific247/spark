@@ -6,27 +6,29 @@ import Aos from 'aos';
   selector: 'app-contact-us',
   standalone: false,
   templateUrl: './contact-us.html',
-  styleUrl: './contact-us.scss'
+  styleUrl: './contact-us.scss',
 })
 export class ContactUs {
- contactForm: FormGroup;
+  contactForm: FormGroup;
 
-   departments = [
+  departments = [
     {
       icon: 'fa-user-group',
       title: 'Sales Team',
-      description: 'Ready to discuss your needs and find the right solutions for your business.',
+      description:
+        'Ready to discuss your needs and find the right solutions for your business.',
       email: 'sales@bwilson.com',
       phone: '+1 (555) 456-7891',
-      button: 'Contact Sales'
+      button: 'Contact Sales',
     },
     {
       icon: 'fa-headphones',
       title: 'Technical Support',
-      description: 'Available 24/7 to solve your technical issues and answer questions.',
+      description:
+        'Available 24/7 to solve your technical issues and answer questions.',
       email: 'support@bwilson.com',
       phone: '+1 (800) 123-4567',
-      button: 'Get Support'
+      button: 'Get Support',
     },
     {
       icon: 'fa-clipboard',
@@ -34,8 +36,8 @@ export class ContactUs {
       description: 'For career opportunities and employment-related inquiries.',
       email: 'careers@bwilson.com',
       phone: '+1 (555) 456-7892',
-      button: 'View Open Positions'
-    }
+      button: 'View Open Positions',
+    },
   ];
 
   constructor(private fb: FormBuilder) {
@@ -43,7 +45,7 @@ export class ContactUs {
       firstName: ['', Validators.required],
       lastName: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
-      message: ['']
+      message: [''],
     });
   }
 
@@ -53,18 +55,20 @@ export class ContactUs {
       this.contactForm.reset();
     }
   }
-    ngOnInit(): void {
-      Aos.init({
-        duration: 1000,
-        once: true,
-        mirror: true,
-        easing: 'ease-out-cubic',
-      });
-    }
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+  }
 
-    ngAfterViewInit(): void {
-      setTimeout(() => {
-        Aos.refresh(); // Ensure AOS recalculates positions after view loads
-      }, 100);
-    }
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
+
+      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+    }, 100);
+  }
 }
