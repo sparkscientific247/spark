@@ -3,13 +3,14 @@ import { RouterModule, Routes } from '@angular/router';
 
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments';
 import { MagneticHotplateStirrer } from './magnetic-hotplate-stirrer/magnetic-hotplate-stirrer';
-
 import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
 import { MsHProPlus } from './magnetic-hotplate-stirrer/ms-h-pro-plus/ms-h-pro-plus';
 import { Overview as MsHProPlusOverview } from './magnetic-hotplate-stirrer/ms-h-pro-plus/overview/overview';
 import { Features as MsHProPlusFeatures } from './magnetic-hotplate-stirrer/ms-h-pro-plus/features/features';
 import { Specifications as MsHProPlusSpecifications } from './magnetic-hotplate-stirrer/ms-h-pro-plus/specifications/specifications';
 import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
+import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
+import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 
 const routes: Routes = [
   {
@@ -36,6 +37,15 @@ const routes: Routes = [
       { path: 'features', component: MsHProPlusFeatures },
       { path: 'specifications', component: MsHProPlusSpecifications },
     ],
+  },
+  {
+    path: 'life-sciences-page',
+    component: LifeSciencesPage,
+  },
+
+  {
+    path: 'life-sciences-page/life-sciences',
+    component: LifeSciences,
   },
 ];
 

@@ -23,8 +23,10 @@ export class App {
           '/about-us',
           '/verticals/general-laboratory-instruments',
           '/verticals/magnetic-hotplate-stirrer',
-          '/verticals/hotplates'
-
+          '/verticals/hotplates',
+          '/contact-us',
+          '/verticals/life-sciences',
+          '/verticals/life-sciences-page'
         ];
 
         const showImage = showImageRoutes.includes(url);

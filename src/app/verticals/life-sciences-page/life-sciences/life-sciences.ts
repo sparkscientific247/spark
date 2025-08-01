@@ -1,0 +1,87 @@
+import { Component, HostListener, OnInit, AfterViewInit } from '@angular/core';
+import Aos from 'aos';
+
+@Component({
+  selector: 'app-life-sciences',
+  standalone: false,
+  templateUrl: './life-sciences.html',
+  styleUrl: './life-sciences.scss'
+})
+export class LifeSciences implements OnInit, AfterViewInit {
+products = [
+    {
+      brand: 'LI-COR',
+      items: [
+        { id: 'OdysseyXF', name: 'Odyssey XF', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-xf-2.png', description: 'Advanced imaging system for western blots.' },
+        { id: 'OdysseyDLx', name: 'Odyssey DLx', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-dlx-imaging-system.png', description: 'Enhanced performance in protein analysis.' },
+        { id: 'CDiGit', name: 'C-DiGit', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/c-digit.png', description: 'Compact digital imaging system.' },
+        { id: 'DDiGit', name: 'D-DiGit', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/d-digit.png', description: 'High-resolution digital blot imaging.' },
+        { id: 'OdysseyM', name: 'Odyssey M Imaging System', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/odyssey-m.png', description: 'Versatile and fast imaging system.' },
+        { id: 'PearlTrilogy', name: 'Pearl Trilogy', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/pearl-trilogy.png', description: 'Near-infrared optical imaging platform.' },
+        { id: 'Reagents', name: 'Reagents', image: 'images/Life-Sciences-PRECISION/Life Sciences Licor/Reagents.png', description: 'High-quality reagents for consistent results.' },
+        { id: 'Accessories', name: 'Accessories', image: '/images/Life-Sciences-PRECISION/multirad-225.png', description: 'Essential accessories for lab use.' }
+      ]
+    },
+    {
+      brand: 'PRECISION',
+      items: [
+        { id: 'XRad', name: 'X-Rad', image: 'images/Life-Sciences-PRECISION/x-rad-225xl.png', description: 'High-dose X-ray irradiation system.' },
+        { id: 'MultiRad', name: 'MultiRad', image: 'images/Life-Sciences-PRECISION/picture-13.png', description: 'Compact radiation delivery platform.' },
+        { id: 'SmartPlus', name: 'SmART+', image: 'images/Life-Sciences-PRECISION/smart.png', description: 'Precision small animal radiation research.' },
+        { id: 'Applications', name: 'Applications', image: 'images/Life-Sciences-PRECISION/applications.JPG', description: 'Explore key applications of our products.' },
+        { id: 'CellRad', name: 'CellRad', image: 'images/Life-Sciences-PRECISION/cellrad.png', description: 'Cell irradiation system with built-in safety.' }
+      ]
+    }
+  ];
+
+  activeProduct: string | null = null;
+  // expandedBrand: string | null = null;
+  expandedBrand: string | null = 'LI-COR';
+
+
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic'
+    });
+  }
+ngAfterViewInit(): void {
+  setTimeout(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
+    Aos.refresh();
+  }, 100); // slight delay to allow DOM to render
+}
+
+
+  scrollToProduct(id: string): void {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      this.activeProduct = id;
+    }
+  }
+
+  toggleBrand(brand: string): void {
+    this.expandedBrand = this.expandedBrand === brand ? null : brand;
+  }
+
+  @HostListener('window:scroll', [])
+  onWindowScroll(): void {
+
+  }
+    get activeProductName(): string {
+    if (!this.activeProduct) return 'Life Sciences';
+
+    for (const brand of this.products) {
+      const product = brand.items.find(item => item.id === this.activeProduct);
+      if (product) {
+        return product.name;
+      }
+    }
+
+    return 'Life Sciences';
+  }
+
+}

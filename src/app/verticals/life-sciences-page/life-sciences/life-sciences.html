@@ -1,0 +1,86 @@
+<div class="life-sciences" >
+  <div class="container-fluid">
+    <div class="life-sciences-banner position-relative mb-4">
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Laboratory Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="life-sciences-wrapper">
+      <div class="row">
+        <!-- Sidebar -->
+        <div class="col-lg-3 col-md-12 col-sm-12 sidebar-side">
+          <div class="sidebar rounded-4 p-3">
+            <div *ngFor="let brand of products">
+              <h6
+                (click)="toggleBrand(brand.brand)"
+                class=" d-flex lh_30 justify-content-between align-items-center cursor-pointer"
+                [class.active-brand]="expandedBrand === brand.brand"
+              >
+                {{ brand.brand }}
+
+                <span class="arrow" [class.rotate]="expandedBrand === brand.brand">
+                  <img src="images/vertical/vertical-categ-icons/arrow-icon-black.svg" alt="">
+                </span>
+              </h6>
+
+              <ul
+                class="list-unstyled ms-2"
+                *ngIf="expandedBrand === brand.brand"
+              >
+                <li
+                  class="mb-2 li-dot"
+                  *ngFor="let product of brand.items"
+                  [class.active]="activeProduct === product.id"
+                >
+                  <a
+                    href="javascript:void(0)"
+                    (click)="scrollToProduct(product.id)"
+                    class="text-dark text-decoration-none"
+                  >
+                    <span class="dot me-2"></span> {{ product.name }}
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-lg-9 col-md-12 col-sm-12 content-side">
+                      <h3 class="h4_20">{{ activeProductName  }}</h3>
+          <!-- <h3 class="h4_20">Life Sciences</h3> -->
+          <p>Explore our wide range of high-performance scientific products.</p>
+
+          <div *ngFor="let brand of products">
+            <div class="row">
+              <div
+                class="col-lg-3 col-md-6 col-sm-12 mb-4"
+                *ngFor="let product of brand.items"
+                [id]="product.id"
+              >
+                <div
+                  class="product-box h-100 p-3 rounded-4"
+                  [class.active-product]="activeProduct === product.id"
+                >
+                  <img
+                    [src]="product.image"
+                    alt="{{ product.name }}"
+                    class="img-fluid card-img-top mb-3 rounded-3"
+                  />
+                  <h5 class="mb-1">{{ product.name }}</h5>
+                  <p class="mb-0">{{ product.description }}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

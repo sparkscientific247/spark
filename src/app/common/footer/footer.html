@@ -10,12 +10,20 @@
           alt="Spark Logo"
         />
       </div>
-<div class="col-md-6">
-  <div class="subscribe-container mb-3">
-  <input type="email" class="email-input form-control" placeholder="Enter email address" aria-label="Enter email address" aria-describedby="button-addon2">
-  <button class="btn subscribe-button" type="button" id="button-addon2">Subscribe</button>
-</div>
-</div>
+      <div class="col-md-6">
+        <div class="subscribe-container mb-3">
+          <input
+            type="email"
+            class="email-input form-control"
+            placeholder="Enter email address"
+            aria-label="Enter email address"
+            aria-describedby="button-addon2"
+          />
+          <button class="btn subscribe-button" type="button" id="button-addon2">
+            Subscribe
+          </button>
+        </div>
+      </div>
       <!-- Social Icons -->
       <div class="col-md-3 d-flex justify-content-md-end align-items-center">
         <div class="social-icons d-flex gap-3">
@@ -54,11 +62,21 @@
         <h6>Services</h6>
         <ul class="list-unstyled">
           <li>
-            <a href="#" class="footer-link my-class">General Lab Instruments</a>
+            <a
+              routerLink="/verticals/general-laboratory-instruments"
+              routerLinkActive="active"
+              class="footer-link my-class"
+              >General Lab Instruments</a
+            >
           </li>
           <!-- <li><a href="#" class="footer-link my-class">Health Care</a></li> -->
           <li>
-            <a href="#" class="footer-link my-class">Columns & Consumables</a>
+            <a
+              routerLink="/verticals/life-sciences"
+              routerLinkActive="active"
+              class="footer-link my-class"
+              >Columns & Consumables</a
+            >
           </li>
           <li><a href="#" class="footer-link my-class">Life Sciences</a></li>
         </ul>
@@ -67,14 +85,13 @@
       <!-- Contact Info -->
       <div class="col-md-4 text-md-end">
         <ul class="list-unstyled">
-
           <li>
             <p class="mb-1 my-class">
               Plot No - 5A/10-11, Nacharam, Road-1, Uppal Mandal, Hyderabad -
               500076
             </p>
           </li>
-               <li>
+          <li>
             <a
               href="tel:+914027172293"
               class="text-decoration-none my-class text-dark"

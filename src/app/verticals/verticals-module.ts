@@ -11,6 +11,8 @@ import { MagneticHotplateStirrer } from './magnetic-hotplate-stirrer/magnetic-ho
 import { MsHProa } from './magnetic-hotplate-stirrer/ms-h-proa/ms-h-proa';
 import { MsHProPlus } from './magnetic-hotplate-stirrer/ms-h-pro-plus/ms-h-pro-plus';
 import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
+import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
+import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 
 @NgModule({
   declarations: [
@@ -20,10 +22,16 @@ import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
     MsHProa,
     MsHProPlus,
     Hotplates,
+    LifeSciencesPage,
+    LifeSciences
 
   ],
-  imports: [CommonModule, FormsModule, RouterModule, VerticalsRoutingModule,
-    SlickCarouselModule
+  imports: [
+    CommonModule,
+    FormsModule,
+    RouterModule,
+    VerticalsRoutingModule,
+    SlickCarouselModule,
   ],
 })
 export class VerticalsModule {}

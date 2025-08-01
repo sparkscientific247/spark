@@ -1,4 +1,10 @@
-import { Component, ElementRef, ViewChild, ViewChildren, QueryList } from '@angular/core';
+import {
+  Component,
+  ElementRef,
+  ViewChild,
+  ViewChildren,
+  QueryList,
+} from '@angular/core';
 import Aos from 'aos';
 import { Router } from '@angular/router';
 
@@ -6,7 +12,7 @@ import { Router } from '@angular/router';
   selector: 'app-general-laboratory-instruments',
   standalone: false,
   templateUrl: './general-laboratory-instruments.html',
-  styleUrl: './general-laboratory-instruments.scss'
+  styleUrl: './general-laboratory-instruments.scss',
 })
 export class GeneralLaboratoryInstruments {
   constructor(private router: Router) {}
@@ -50,13 +56,22 @@ export class GeneralLaboratoryInstruments {
       name: 'centrifuges',
       display: 'Centrifuges',
       icon: 'Centrifuge.svg',
-      subcategories: ['High-Speed Centrifuges', 'Clinical Centrifuges', 'Palm Micro Centrifuge'],
+      subcategories: [
+        'High-Speed Centrifuges',
+        'Clinical Centrifuges',
+        'Palm Micro Centrifuge',
+      ],
     },
     {
       name: 'thermal-control',
       display: 'Thermal Control',
       icon: 'Thermal Control.svg',
-      subcategories: ['Digital Dry Baths', 'Mini-Dry Bath', 'Thermo Mix IR', 'Sterilizer'],
+      subcategories: [
+        'Digital Dry Baths',
+        'Mini-Dry Bath',
+        'Thermo Mix IR',
+        'Sterilizer',
+      ],
     },
     {
       name: 'shakers',
@@ -115,12 +130,18 @@ export class GeneralLaboratoryInstruments {
 
     setTimeout(() => {
       if (name === 'all-categories') {
-        this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        this.ourShopSection?.nativeElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        });
       } else {
-        const index = this.verticals.findIndex(v => v.name === name);
+        const index = this.verticals.findIndex((v) => v.name === name);
         if (index !== -1 && this.categoryCards) {
           const cardElement = this.categoryCards.get(index);
-          cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          cardElement?.nativeElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start',
+          });
         }
       }
     }, 100);
@@ -140,79 +161,94 @@ export class GeneralLaboratoryInstruments {
   }
 
   goToSubcategory(subcategory: string) {
-    const path = subcategory.toLowerCase().replace(/\s+/g, '-').replace(/[()]/g, '').replace('+', 'plus');
+    const path = subcategory
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[()]/g, '')
+      .replace('+', 'plus');
     this.router.navigate(['/verticals/' + path]);
   }
 
-searchCategory() {
-  const term = this.searchTerm.toLowerCase().trim();
+  searchCategory() {
+    const term = this.searchTerm.toLowerCase().trim();
 
-  if (!term) {
-    // Reset to default when search bar is cleared
-    this.activeCategory = 'all-categories';
-    this.highlightedSubcategory = '';
-
-    setTimeout(() => {
-      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 100);
-
-    return;
-  }
-
-  // First: search subcategories
-  for (let i = 0; i < this.verticals.length; i++) {
-    const vertical = this.verticals[i];
-    const matchedSub = vertical.subcategories.find((sub) =>
-    sub.toLowerCase().startsWith(term) || sub.toLowerCase().includes(term)
-  );
-
-    if (matchedSub) {
-      this.activeCategory = vertical.name;
-      this.highlightedSubcategory = matchedSub;
+    if (!term) {
+      // Reset to default when search bar is cleared
+      this.activeCategory = 'all-categories';
+      this.highlightedSubcategory = '';
 
       setTimeout(() => {
-        const cardElement = this.categoryCards.get(i);
-        cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        this.ourShopSection?.nativeElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        });
+      }, 100);
+
+      return;
+    }
+
+    // First: search subcategories
+    for (let i = 0; i < this.verticals.length; i++) {
+      const vertical = this.verticals[i];
+      const matchedSub = vertical.subcategories.find(
+        (sub) =>
+          sub.toLowerCase().startsWith(term) || sub.toLowerCase().includes(term)
+      );
+
+      if (matchedSub) {
+        this.activeCategory = vertical.name;
+        this.highlightedSubcategory = matchedSub;
+
+        setTimeout(() => {
+          const cardElement = this.categoryCards.get(i);
+          cardElement?.nativeElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start',
+          });
+        }, 100);
+        return;
+      }
+    }
+
+    // Second: search categories
+    const categoryIndex = this.verticals.findIndex(
+      (v) =>
+        v.name.toLowerCase().includes(term) ||
+        v.display.toLowerCase().includes(term)
+    );
+
+    if (categoryIndex !== -1) {
+      const matched = this.verticals[categoryIndex];
+      this.activeCategory = matched.name;
+      this.highlightedSubcategory = '';
+
+      setTimeout(() => {
+        const cardElement = this.categoryCards.get(categoryIndex);
+        cardElement?.nativeElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        });
       }, 100);
       return;
     }
+
+    alert('No matching category or subcategory found.');
   }
 
-  // Second: search categories
-  const categoryIndex = this.verticals.findIndex(
-    (v) =>
-      v.name.toLowerCase().includes(term) ||
-      v.display.toLowerCase().includes(term)
-  );
+  onSearchInputChange() {
+    const term = this.searchTerm.toLowerCase().trim();
+    if (!term) {
+      this.activeCategory = 'all-categories';
+      this.highlightedSubcategory = '';
 
-  if (categoryIndex !== -1) {
-    const matched = this.verticals[categoryIndex];
-    this.activeCategory = matched.name;
-    this.highlightedSubcategory = '';
-
-    setTimeout(() => {
-      const cardElement = this.categoryCards.get(categoryIndex);
-      cardElement?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 100);
-    return;
+      setTimeout(() => {
+        this.ourShopSection?.nativeElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        });
+      }, 100);
+    }
   }
-
-  alert('No matching category or subcategory found.');
-}
-
-
-
-onSearchInputChange() {
-  const term = this.searchTerm.toLowerCase().trim();
-  if (!term) {
-    this.activeCategory = 'all-categories';
-    this.highlightedSubcategory = '';
-
-    setTimeout(() => {
-      this.ourShopSection?.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 100);
-  }
-}
 
   ngOnInit(): void {
     Aos.init({
@@ -222,10 +258,10 @@ onSearchInputChange() {
       easing: 'ease-out-cubic',
     });
   }
-
   ngAfterViewInit(): void {
     setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
       Aos.refresh();
-    }, 100);
+    }, 100); // slight delay to allow DOM to render
   }
 }

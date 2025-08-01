@@ -1,1 +1,151 @@
-<p>contact-us works!</p>
+<!-- <p>contact-us works!</p> -->
+<section class="contact-us-page">
+  <div class="container-fluid">
+    <div class="conatct-banner position-relative mb-4">
+      <img
+        src="/images/contact-us.webp"
+        width="100%"
+        class="rounded-4"
+        alt="Laboratory Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+    <div class="contact-container">
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <div class="office-info">
+            <h1 class="h2_28 mb-4" data-aos="zoom-in" data-aos-delay="300">
+              Visit Our Office
+            </h1>
+
+            <div class="info-block" data-aos="zoom-in" data-aos-delay="400">
+              <i class="fa-solid fa-location-dot icon"></i>
+              <div>
+                <h4>Address</h4>
+                <p>
+                  Plot No - 5A/10-11, Nacharam, Road-1, Uppal Mandal, Hyderabad
+                  - 500076
+                </p>
+              </div>
+            </div>
+
+            <div class="info-block" data-aos="zoom-in" data-aos-delay="500">
+              <i class="fa-solid fa-clock icon"></i>
+              <div>
+                <h4>Business Hours</h4>
+                <p>
+                  Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM -
+                  4:00 PM<br />Sunday: Closed
+                </p>
+              </div>
+            </div>
+
+            <div class="info-block" data-aos="zoom-in" data-aos-delay="600">
+              <i class="fa-solid fa-phone icon"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>
+                  <a
+                    href="tel:+914027172293"
+                    class="text-decoration-none my-class text-dark"
+                  >
+                    +91 40 2717 2293</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="contact-form rounded-4">
+            <form
+              [formGroup]="contactForm"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+              (ngSubmit)="onSubmit()"
+            >
+              <input
+                type="text"
+                formControlName="firstName"
+                placeholder="First name *"
+              />
+              <div
+                *ngIf="contactForm.get('firstName')?.invalid && contactForm.get('firstName')?.touched"
+              >
+                <small class="error">First name is required</small>
+              </div>
+
+              <input
+                type="text"
+                formControlName="lastName"
+                placeholder="Last name *"
+              />
+              <div
+                *ngIf="contactForm.get('lastName')?.invalid && contactForm.get('lastName')?.touched"
+              >
+                <small class="error">Last name is required</small>
+              </div>
+
+              <input
+                type="email"
+                formControlName="email"
+                placeholder="Email *"
+              />
+              <div
+                *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched"
+              >
+                <small class="error">Valid email is required</small>
+              </div>
+
+              <textarea
+                formControlName="message"
+                placeholder="Message"
+              ></textarea>
+
+              <button type="submit" [disabled]="contactForm.invalid">
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container py-5 department-contacts">
+      <h4 class="text-center h2_20 mb-5">Department Contacts</h4>
+
+      <div
+        class="row g-4 justify-content-center"
+        data-aos="zoom-in"
+        data-aos-delay="600"
+      >
+        <div class="col-md-4" *ngFor="let dept of departments">
+          <div class="contact-card p-4 text-center h-100">
+            <div class="icon-circle mx-auto mb-3">
+              <i class="fas" [ngClass]="dept.icon"></i>
+            </div>
+            <h5 class="h5_22">{{ dept.title }}</h5>
+            <p>{{ dept.description }}</p>
+            <p class="email fw-semibold">{{ dept.email }}</p>
+            <p>{{ dept.phone }}</p>
+            <button class="btn w-100">{{ dept.button }}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="gmb-location">
+      <div class="container-fluid px-0" data-aos="zoom-in" data-aos-delay="700">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7613.120543122387!2d78.557716!3d17.432878!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x7e39c156321f7dc5!2sSpark%20Scientific%20Private%20Ltd%20(Formerly%2C%20DLAB%20Scientific%20Pvt%20Ltd)!5e0!3m2!1sen!2sin!4v1625808820529!5m2!1sen!2sin"
+          width="100%"
+          height="400"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
