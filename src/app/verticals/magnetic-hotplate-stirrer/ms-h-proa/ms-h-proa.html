@@ -3,7 +3,7 @@
     <div class="product-detail-page">
       <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
         <!-- Top Navigation Tabs -->
-        <!-- ✅ BREADCRUMB SECTION -->
+        <!--  BREADCRUMB SECTION -->
         <div class="breadcrumb-section px-4">
           <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
             <ol class="breadcrumb mb-0">
@@ -30,66 +30,50 @@
             </ol>
           </nav>
         </div>
-
-        <div
-          class="tabs d-flex justify-content-start align-items-center px-4 py-3"
-          data-aos="zoom-in"
-          data-aos-delay="500"
-        >
-          <ul class="nav">
-            <li class="nav-item">
-              <a
-                class="nav-link"
-                [ngClass]="{active: activeTab === 'overview'}"
-                (click)="activeTab = 'overview'"
-              >
-                Overview
-              </a>
-            </li>
-            <li class="nav-item">
-              <a
-                class="nav-link"
-                [ngClass]="{active: activeTab === 'features'}"
-                (click)="activeTab = 'features'"
-                >Features</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                class="nav-link"
-                [ngClass]="{active: activeTab === 'specs'}"
-                (click)="activeTab = 'specs'"
-              >
-                Specifications</a
-              >
-            </li>
-          </ul>
-
-          <!-- Right Buttons -->
-          <div class="get-but ms-auto d-flex gap-2">
-            <button class="btn get px-4">Get Pricing</button>
-            <button class="btn request btn-outline-light px-4">
-              Request a Demo
-            </button>
-          </div>
-        </div>
       </div>
       <!-- Only show this block for Overview -->
-      <ng-container *ngIf="activeTab === 'overview'">
-        <!-- Hero Section -->
-        <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
-          <div class="gradient-blur-shape position-absolute"></div>
-          <div class="container">
-            <div class="row d-flex justify-content-between align-items-center">
-              <div class="col-12 col-md-6">
-                <div class="product-cont text-center text-white">
-                  <h1
-                    class="display-4 text-start mb-3"
-                    data-aos="zoom-in"
-                    data-aos-delay="500"
+      <!-- Hero Section -->
+      <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+        <div class="container-fluid">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="product-cont text-center text-white">
+                <h1
+                  class="display-4 text-start mt-4 mb-5"
+                  data-aos="zoom-in"
+                  data-aos-delay="500"
+                >
+                  MS-G-ProA <br />
+                  <span>Digital Magnetic Hotplate Stirrer</span>
+                </h1>
+                <!-- Tabs -->
+                <div class="nav mt-5 mb-5">
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'overview'"
+                    (click)="scrollTo('overview')"
                   >
-                    MS–H–ProA
-                  </h1>
+                    Overview
+                  </button>
+
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'features'"
+                    (click)="scrollTo('features')"
+                  >
+                    Features
+                  </button>
+
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'specifications'"
+                    (click)="scrollTo('specifications')"
+                  >
+                    Specifications
+                  </button>
+                </div>
+                <div id="overview" class="overview section mb-2">
+                  <h4 class="h5_22 mb-3">Product Overview</h4>
                   <p
                     data-aos="zoom-in"
                     data-aos-delay="700"
@@ -119,46 +103,28 @@
                   </p>
                 </div>
               </div>
-              <div class="col-12 col-md-6">
-                <div class="product-image">
+            </div>
+            <div class="col-12 col-md-6">
+              <!-- product-gallery.component.html -->
+              <div class="main-slider">
+                <div *ngFor="let image of productImages">
                   <img
-                    src="/images/products/MS-H-ProA-4.png"
-                    alt="MS-H-Pro+"
-                    width="100%"
-                    class="img-fluid"
-                    class="hero-img"
-                    data-aos="zoom-in"
-                    data-aos-delay="900"
+                    [src]="image"
+                    class="main-img w-100"
+                    alt="Product Image"
                   />
                 </div>
               </div>
+
+              <div class="thumb-slider mt-3">
+                <div *ngFor="let image of productImages">
+                  <img [src]="image" class="thumb-img" alt="Thumbnail" />
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-        <!-- Description Section -->
-        <div
-          class="description-section d-flex flex-column flex-lg-row align-items-center justify-content-center"
-          data-aos="zoom-in"
-          data-aos-delay="300"
-        >
-          <!-- <div class="container"> -->
-          <div class="row d-flex justify-content-between align-items-center">
-            <div class="col-12 col-md-6">
-              <img
-                src="/images/magnetic-hotplate-stirrer/ms-h380.png"
-                alt="MS-H-Pro+"
-                width="100%"
-                class="product-img"
-                data-aos="zoom-in"
-                data-aos-delay="500"
-              />
-            </div>
-            <div class="col-12 col-md-6">
-              <div class="description-text text-white">
-                <h2 class="h3_20 mb-3" data-aos="zoom-in" data-aos-delay="700">
-                  MS–H–ProA
-                </h2>
-                <p data-aos="zoom-in" data-aos-delay="900">
+            <div class="col-12">
+              <div class="content">
+                <p data-aos="zoom-in" data-aos-delay="300">
                   The future of cell imaging isn't just sharper—it's smarter.
                   Scalable. And faster and easier than ever. Atlas by LICORbio
                   is the first imaging solution designed specifically for both
@@ -170,279 +136,168 @@
                   2D and 3D assays, delivering higher-content, higher-throughput
                   images with unmatched speed, scale, clarity, and ease.
                 </p>
-                <a
-                  data-aos="zoom-in"
-                  data-aos-delay="1100"
-                  href="/assets/brochures/ms-h-proplus.pdf"
-                  class="btn den-brchr mt-3"
-                  target="_blank"
-                  >Download Brochure</a
-                >
+                <p data-aos="zoom-in" data-aos-delay="500">
+                  Request a demo to see the powerful performance of Atlas for
+                  yourself. Our team is here to answer your questions, assist
+                  with pricing, and more.
+                </p>
               </div>
+            </div>
+            <div class="button-group mt-2 d-flex flex-wrap gap-3">
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                (click)="setActiveBtn('demo')"
+              >
+                Request Demo
+              </button>
+
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                (click)="setActiveBtn('pricing')"
+              >
+                Get Pricing
+              </button>
+
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                (click)="setActiveBtn('download')"
+              >
+                Download Brochure
+              </button>
             </div>
           </div>
         </div>
-        <!-- </div> -->
-        <!--  PRODUCT IMAGEs -->
-        <div class="prodct-image">
-          <div class="container">
+      </div>
+
+      <!-- . key features -->
+      <div
+        id="features"
+        class="key-features-section rounded-4 py-5"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+        <h2 class="text-center h2_20 mb-5">Key Features</h2>
+        <!-- <div class="container"> -->
+        <div class="row text-start">
+          <!-- Performance -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Performance</h5>
+            <ul class="feature-list">
+              <li>High-precision temperature control</li>
+              <li>Powerful brushless DC motor</li>
+              <li>Consistent stirring performance</li>
+              <li>±1°C temperature accuracy</li>
+            </ul>
+          </div>
+
+          <!-- Design -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Design</h5>
+            <ul class="feature-list">
+              <li>Ceramic-coated heating surface</li>
+              <li>Digital LED display</li>
+              <li>Compact laboratory design</li>
+              <li>Chemical resistant materials</li>
+            </ul>
+          </div>
+
+          <!-- Safety -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Safety</h5>
+            <ul class="feature-list">
+              <li>Over-temperature protection</li>
+              <li>Dry heating protection</li>
+              <li>Timer with auto shut-off</li>
+              <li>Fume hood compatible</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+      <!--  technical specs -->
+      <div
+        id="specifications"
+        class="technical-specs py-5"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+        <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
+
+        <div class="row text-start">
+          <!-- Left Column -->
+          <div class="col-lg-6 mb-4">
+            <!-- Temperature Control -->
+            <h5 class="h4_20 mb-3"><span>•</span> Temperature Control</h5>
+            <ul class="spec-list">
+              <li><strong>Range:</strong> Ambient to 380°C</li>
+              <li><strong>Accuracy:</strong> ±1°C</li>
+              <li><strong>Display:</strong> Digital LED</li>
+              <li><strong>Heating Power:</strong> 750W</li>
+            </ul>
+
+            <!-- Stirring Performance -->
+            <h5 class="h4_20 mt-4 mb-3"><span>•</span> Stirring Performance</h5>
+            <ul class="spec-list">
+              <li><strong>Speed Range:</strong> 50-1500 rpm</li>
+              <li><strong>Motor Type:</strong> Brushless DC</li>
+              <li><strong>Max Stirring Volume:</strong> 5L</li>
+              <li><strong>Speed Accuracy:</strong> ±1%</li>
+            </ul>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-lg-6 mb-4">
+            <!-- Physical Specifications -->
+            <h5 class="h4_20 mb-3"><span>•</span> Physical Specifications</h5>
+            <ul class="spec-list">
+              <li><strong>Dimensions:</strong> 280 × 280 × 85mm</li>
+              <li><strong>Weight:</strong> 3.2kg</li>
+              <li><strong>Plate Material:</strong> Ceramic-coated aluminum</li>
+              <li><strong>Plate Size:</strong> 135 × 135mm</li>
+            </ul>
+
+            <!-- Power & Safety -->
+            <h5 class="h4_20 mt-4 mb-3"><span>•</span> Power & Safety</h5>
+            <ul class="spec-list">
+              <li><strong>Power Supply:</strong> 220-240V, 50/60Hz</li>
+              <li><strong>Safety:</strong> Over-temp protection</li>
+              <li><strong>Certification:</strong> CE, RoHS</li>
+              <li><strong>Timer:</strong> 1min - 999min</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- our product-->
+      <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
+        <div class="container">
+          <h2 class="h3_20 mb-4">Our Products</h2>
+        </div>
+        <div class="product-slider row">
+          <!-- Slick slider starts -->
+          <div class="col-md-3 col-12 slider-item" *ngFor="let item of productList">
             <div
-              class="d-flex justify-content-between align-items-center pt-4 pb-3"
+              class="card-box p-3 d-flex flex-column"
+              [routerLink]="item.link"
             >
-              <h5
-                class="h3_20 section-title"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                PRODUCT IMAGES
-              </h5>
-              <a
-                class="btn btn-danger"
-                href="#specifications"
-                data-aos="zoom-in"
-                data-aos-delay="500"
-                >View All Specifications</a
-              >
-            </div>
-            <ngx-slick-carousel
-              class="carousel"
-              [config]="slideConfig"
-              *ngIf="items.length"
-            >
-              <div ngxSlickItem *ngFor="let item of items" class="slide">
-                <img
-                  [src]="item.image"
-                  alt="{{ item.name }}"
-                  data-aos="zoom-in"
-                  data-aos-delay="700"
-                />
-              </div>
-            </ngx-slick-carousel>
-          </div>
-        </div>
-
-        <div class="cta-section" data-aos="zoom-in" data-aos-delay="300">
-          <div class="row d-flex justify-content-between align-items-center">
-            <div class="col-12 col-md-6">
-              <img
-                src="/images/magnetic-hotplate-stirrer/ms-h380.png"
-                alt="MS-H-Pro+"
-                width="100%"
-                class="product-img"
-                data-aos="zoom-in"
-                data-aos-delay="500"
-              />
-            </div>
-            <div class="col-12 col-md-6">
-              <div class="cta-text text-lg-start text-center">
-                <h3
-                  class="cta-heading h3_20 mb-3"
-                  data-aos="zoom-in"
-                  data-aos-delay="700"
-                >
-                  TAKE THE NEXT STEP
-                </h3>
-                <p data-aos="zoom-in" data-aos-delay="900">
-                  Request a demo to see the powerful performance of Atlas for
-                  yourself. <br />
-                  Our team is here to answer your questions, assist with
-                  pricing, and more.
-                </p>
-                <p data-aos="zoom-in" data-aos-delay="900">
-                  Request a demo to see the powerful performance of Atlas for
-                  yourself. <br />
-                  Our team is here to answer your questions, assist with
-                  pricing, and more.
-                </p>
+              <div class="d-flex align-items-center">
                 <div
-                  data-aos="zoom-in"
-                  data-aos-delay="1100"
-                  class="cta-buttons d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap"
+                  class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
                 >
-                  <a href="#" class="btn mt-3">Request a Demo</a>
-                  <a href="#" class="btn mt-3 btn-outline-danger"
-                    >Get Pricing</a
-                  >
+                  <img
+                    [src]="'/images/vertical/icons/' + item.icon"
+                    alt="{{ item.title }}"
+                  />
                 </div>
+                <h5 class="h5_20 mb-0" [innerHTML]="item.title"></h5>
               </div>
             </div>
           </div>
         </div>
-        <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
-          <div class="container">
-            <h2 class="h3_20 mb-4">Our Products</h2>
-          </div>
-          <div class="product-slider row">
-            <!-- Slick slider starts -->
-            <div class="col-md-3 slider-item" *ngFor="let item of productList">
-              <div
-                class="card-box p-3 d-flex flex-column"
-                [routerLink]="item.link"
-              >
-                <div class="d-flex align-items-center">
-                  <div
-                    class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
-                  >
-                    <img
-                      [src]="'/images/vertical/icons/' + item.icon"
-                      alt="{{ item.title }}"
-                    />
-                  </div>
-                  <h5 class="h5_20 mb-0" [innerHTML]="item.title"></h5>
-
-                  <!-- <p class="desc">{{ item.desc }}</p> -->
-                </div>
-                <!-- <div class="learn-more  mt-auto">Learn More →</div> -->
-              </div>
-            </div>
-          </div>
-        </div>
-      </ng-container>
-
-      <ng-container *ngIf="activeTab === 'features'">
-        <div class="features-page">
-          <div class="container-fluid p-0">
-            <!-- Hero Banner -->
-            <div class="banner">
-              <h1 class="title">
-                MS–H–ProA <br />
-                <span>FEATURES</span>
-              </h1>
-            </div>
-
-            <!-- Features Content -->
-            <div class="optical">
-              <div class="container py-5">
-                <div class="row">
-                  <!-- Right Column (Optical System) -->
-                  <div class="col-12 col-md-6">
-                    <h4>Optical System</h4>
-                    <p>
-                      <strong>Image Field Size</strong><br />25 cm W × 18 cm D
-                      (9.8” W × 7.1” D)
-                    </p>
-                    <p>
-                      <strong>SCAN AREA OF LUMINESCENCE REGION</strong><br />15
-                      cm W × 11 cm D (5.9” W × 4.3” D)
-                    </p>
-                    <p>
-                      <strong>Resolution</strong><br />5, 10, 20, 50, or 100 µm
-                    </p>
-                    <p><strong>Dynamic Range*</strong><br />>6 logs</p>
-                    <p>
-                      <strong>Detectors</strong><br />sCMOS image sensor<br />CCD
-                      sensor for luminescence
-                    </p>
-                  </div>
-
-                  <!-- Left Column (Size and Weight) -->
-                  <div class="col-12 col-md-6">
-                    <h4>Size and Weight</h4>
-                    <p>
-                      <strong>Dimensions (Instrument Only)</strong><br />61 cm W
-                      × 76 cm D × 38 cm H
-                    </p>
-                    <p><strong>LID OPEN HEIGHT</strong><br />71 cm (28”)</p>
-                    <p>
-                      <strong>Light Sources</strong><br />
-                      RGB LED (trans-illumination)<br />
-                      RGB LED (reflective illumination)<br />
-                      Solid-state diode laser at 375 nm<br />
-                      Solid-state diode laser at 488 nm<br />
-                      Solid-state diode laser at 520 nm<br />
-                      Solid-state diode laser at 640 nm<br />
-                      Solid-state diode laser at 685 nm<br />
-                      Solid-state diode laser at 785 nm
-                    </p>
-                  </div>
-                </div>
-                <div class="focusing">
-                  <h4>Focusing</h4>
-                  <p>
-                    Microscope is adjustable from -1.00 mm to 5.00 mm above the
-                    scan bed in 0.01 mm increments to obtain the best
-                    signal-to-noise ratio for z-stacking.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </ng-container>
-      <ng-container *ngIf="activeTab === 'specs'">
-        <div class="specifications-page">
-          <!-- Banner -->
-          <div class="container-fluid p-0">
-            <div class="banner">
-              <h1 class="title">MS–H–ProA <br /><span>SPECIFICATIONS</span></h1>
-            </div>
-
-            <!-- Specs Content -->
-            <div class="optical">
-              <div class="container py-5">
-                <div class="row">
-                  <!-- Left: Optical System -->
-                  <div class="col-12 col-md-6">
-                    <h4>Optical System</h4>
-
-                    <p><strong>Image Field Size</strong><br /></p>
-
-                    <p>25 cm W × 18 cm D (9.8” W × 7.1” D)</p>
-
-                    <p>
-                      <strong>SCAN AREA OF LUMINESCENCE REGION</strong><br />
-                    </p>
-
-                    <p>15 cm W × 11 cm D (5.9” W × 4.3” D)</p>
-
-                    <p><strong>Resolution</strong><br /></p>
-                    <p>5, 10, 20, 50, or 100 µm</p>
-
-                    <p><strong>Dynamic Range*</strong><br /></p>
-                    <p>>6 logs</p>
-
-                    <p><strong>Detectors</strong><br /></p>
-
-                    <p>
-                      sCMOS image sensor<br />
-                      CCD sensor for luminescence
-                    </p>
-                  </div>
-
-                  <!-- Right: Size and Weight -->
-                  <div class="col-12 col-md-6">
-                    <h4>Size and Weight</h4>
-
-                    <p><strong>Dimensions (Instrument Only)</strong><br /></p>
-                    <p>61 cm W × 76 cm D × 38 cm H</p>
-
-                    <p><strong>LID OPEN HEIGHT</strong><br /></p>
-                    <p>71 cm (28”)</p>
-
-                    <p><strong>Light Sources</strong><br /></p>
-                    <p>RGB LED (trans-illumination)<br /></p>
-                    <p>RGB LED (reflective illumination)<br /></p>
-                    <p>Solid-state diode laser at 375 nm<br /></p>
-                    <p>Solid-state diode laser at 488 nm<br /></p>
-                    <p>Solid-state diode laser at 520 nm<br /></p>
-                    <p>Solid-state diode laser at 640 nm<br /></p>
-                    <p>Solid-state diode laser at 685 nm<br /></p>
-                    <p>Solid-state diode laser at 785 nm</p>
-                  </div>
-                </div>
-                <div class="focusing">
-                  <h4>Focusing</h4>
-                  <p>
-                    Microscope is adjustable from -1.00 mm to 5.00 mm above the
-                    scan bed in 0.01 mm increments to obtain the best
-                    signal-to-noise ratio for z-stacking.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </ng-container>
+      </div>
     </div>
   </div>
 </div>

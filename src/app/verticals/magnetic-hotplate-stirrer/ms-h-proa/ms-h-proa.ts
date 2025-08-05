@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, AfterViewInit } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
 import Aos from 'aos';
 declare var $: any;
@@ -8,49 +8,24 @@ declare var $: any;
   templateUrl: './ms-h-proa.html',
   styleUrl: './ms-h-proa.scss',
 })
-export class MsHProa {
-  activeTab: string = 'overview';
-  items = [
-    {
-      image: '/images/products/ms-h-pro-a.png',
-      name: 'MS-H-ProA',
-      path: 'ms-h-proa',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
-      name: 'MS-H280-Pro',
-      path: 'ms-h280-pro',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
-      name: 'MS-H-Pro+',
-      path: 'ms-h-proplus',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/MS-H-Prot.png',
-      name: 'MS-H-ProT',
-      path: 'ms-h-prot',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
-      name: 'MS-H-S',
-      path: 'ms-h-s',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h380.png',
-      name: 'MS-H380 Pro',
-      path: 'ms-h380-pro',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h550.png',
-      name: 'MS7-H550 Pro',
-      path: 'ms7-h550-pro',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms7-h550-p.png',
-      name: 'MS7-H550-S',
-      path: 'ms7-h550-s',
-    },
+export class MsHProa implements AfterViewInit {
+ activeTab: string = 'overview'; // default
+
+scrollTo(section: string) {
+  this.activeTab = section;
+
+  const element = document.getElementById(section);
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+
+  productImages = [
+    '/images/products/ms-h-pro-a.png',
+    '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
+    '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
+    '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
+    '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
   ];
 
   productList = [
@@ -106,25 +81,6 @@ export class MsHProa {
     },
   ];
 
-  slideConfig = {
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    dots: false,
-    infinite: true,
-    arrows: true,
-    autoplay: true,
-    autoplaySpeed: 2000,
-    speed: 600,
-    responsive: [
-      { breakpoint: 1024, settings: { slidesToShow: 3 } },
-      { breakpoint: 768, settings: { slidesToShow: 1 } },
-    ],
-  };
-
-  isOverviewRoute: boolean = true;
-
-  constructor(public router: Router) {}
-
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
@@ -132,41 +88,36 @@ export class MsHProa {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-
-    this.checkRoute();
-
-    this.router.events.subscribe((event) => {
-      if (event instanceof NavigationEnd) {
-        this.checkRoute();
-      }
-    });
   }
 
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      // Scroll to top
-      window.scrollTo({ top: 0, behavior: 'auto' });
+ngAfterViewInit() {
+  $('.main-slider').slick({
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: false,
+    fade: true,
+    asNavFor: '.thumb-slider',
+  });
 
-      // Refresh AOS animations
-      Aos.refresh();
+$('.thumb-slider').slick({
+  slidesToShow: 4,
+  slidesToScroll: 1,
+  asNavFor: '.main-slider',
+  dots: false,
+  centerMode: false,
+  focusOnSelect: true,
+  arrows: true,
+  prevArrow: $('.slick-prev'),
+  nextArrow: $('.slick-next'),
+});
 
-      // Initialize Slick slider
-      // ($('.product-slider') as any).slick({
-      //   slidesToShow: 4,
-      //   slidesToScroll: 1,
-      //   autoplay: true,
-      //   arrows: false,
-      //   dots: false,
-      //   responsive: [
-      //     { breakpoint: 992, settings: { slidesToShow: 2 } },
-      //     { breakpoint: 576, settings: { slidesToShow: 1 } },
-      //   ],
-      // });
-    }, 100);
-  }
+}
 
-  checkRoute(): void {
-    this.isOverviewRoute =
-      this.router.url === '/verticals/magnetic-hotplate-stirrer/ms-h-proa';
+  activeBtn: string = 'demo'; // default red for Request Demo
+
+  setActiveBtn(button: string) {
+    this.activeBtn = button;
   }
 }
+
+
