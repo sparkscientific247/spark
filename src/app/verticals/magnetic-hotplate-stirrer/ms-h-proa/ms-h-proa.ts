@@ -9,18 +9,10 @@ declare var $: any;
   styleUrl: './ms-h-proa.scss',
 })
 export class MsHProa implements AfterViewInit {
- activeTab: string = 'overview'; // default
+   activeTab: string = 'overview';
+  activeBtn: string = 'demo';
 
-scrollTo(section: string) {
-  this.activeTab = section;
-
-  const element = document.getElementById(section);
-  if (element) {
-    element.scrollIntoView({ behavior: 'smooth' });
-  }
-}
-
-  productImages = [
+  productImages: string[] = [
     '/images/products/ms-h-pro-a.png',
     '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
     '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
@@ -90,34 +82,43 @@ scrollTo(section: string) {
     });
   }
 
-ngAfterViewInit() {
-  $('.main-slider').slick({
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    arrows: false,
-    fade: true,
-    asNavFor: '.thumb-slider',
-  });
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Recalculate AOS after view init
+    }, 100);
 
-$('.thumb-slider').slick({
-  slidesToShow: 4,
-  slidesToScroll: 1,
-  asNavFor: '.main-slider',
-  dots: false,
-  centerMode: false,
-  focusOnSelect: true,
-  arrows: true,
-  prevArrow: $('.slick-prev'),
-  nextArrow: $('.slick-next'),
-});
+    // Initialize Slick sliders
+    $('.main-slider').slick({
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      arrows: false,
+      fade: true,
+      asNavFor: '.thumb-slider',
+    });
 
-}
+    $('.thumb-slider').slick({
+      slidesToShow: 4,
+      slidesToScroll: 1,
+      asNavFor: '.main-slider',
+      dots: false,
+      centerMode: false,
+      focusOnSelect: true,
+      arrows: true,
+      prevArrow: $('.slick-prev'),
+      nextArrow: $('.slick-next'),
+    });
+  }
 
-  activeBtn: string = 'demo'; // default red for Request Demo
+  scrollTo(section: string): void {
+    this.activeTab = section;
+    const element = document.getElementById(section);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
 
-  setActiveBtn(button: string) {
+  setActiveBtn(button: string): void {
     this.activeBtn = button;
   }
 }
-
-
