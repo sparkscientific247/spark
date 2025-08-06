@@ -27,7 +27,8 @@ export class App {
           '/contact-us',
           '/verticals/life-sciences',
           '/verticals/life-sciences-page',
-          '/verticals/magnetic-hotplate-stirrer/ms-h-proa'
+          '/verticals/magnetic-hotplate-stirrer/ms-h-proa',
+          '/blog'
         ];
 
         const showImage = showImageRoutes.includes(url);

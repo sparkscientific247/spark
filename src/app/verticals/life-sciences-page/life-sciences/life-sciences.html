@@ -1,4 +1,4 @@
-<div class="life-sciences" >
+<div class="life-sciences">
   <div class="container-fluid">
     <div class="life-sciences-banner position-relative mb-4">
       <img
@@ -19,13 +19,19 @@
             <div *ngFor="let brand of products">
               <h6
                 (click)="toggleBrand(brand.brand)"
-                class=" d-flex lh_30 justify-content-between align-items-center cursor-pointer"
+                class="d-flex lh_30 justify-content-between align-items-center cursor-pointer"
                 [class.active-brand]="expandedBrand === brand.brand"
               >
                 {{ brand.brand }}
 
-                <span class="arrow" [class.rotate]="expandedBrand === brand.brand">
-                  <img src="images/vertical/vertical-categ-icons/arrow-icon-black.svg" alt="">
+                <span
+                  class="arrow"
+                  [class.rotate]="expandedBrand === brand.brand"
+                >
+                  <img
+                    src="images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+                    alt=""
+                  />
                 </span>
               </h6>
 
@@ -53,9 +59,21 @@
 
         <!-- Main Content -->
         <div class="col-lg-9 col-md-12 col-sm-12 content-side">
-                      <h3 class="h4_20">{{ activeProductName  }}</h3>
-          <!-- <h3 class="h4_20">Life Sciences</h3> -->
-          <p>Explore our wide range of high-performance scientific products.</p>
+          <div *ngIf="expandedBrand === 'LI-COR'" class="mt-2">
+            <h3 class="h4_20">LI-COR</h3>
+            <p>
+              LI-COR delivers cutting-edge solutions for environmental and
+              biological research with unmatched accuracy.
+            </p>
+          </div>
+
+          <div *ngIf="expandedBrand === 'PRECISION'" class="mt-2">
+            <h3 class="h4_20">PRECISION</h3>
+            <p>
+              Precision offers high-performance scientific instruments designed
+              for reliable and consistent results.
+            </p>
+          </div>
 
           <div *ngFor="let brand of products">
             <div class="row">

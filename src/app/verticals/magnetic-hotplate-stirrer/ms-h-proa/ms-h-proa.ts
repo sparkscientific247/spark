@@ -13,7 +13,7 @@ export class MsHProa implements AfterViewInit {
   activeBtn: string = 'demo';
 
   productImages: string[] = [
-    '/images/products/ms-h-pro-a.png',
+    '/images/products/ms-h-pro-a-1.png',
     '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
     '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
     '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
@@ -113,8 +113,10 @@ export class MsHProa implements AfterViewInit {
   scrollTo(section: string): void {
     this.activeTab = section;
     const element = document.getElementById(section);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      if (element) {
+    const yOffset = -80; // <-- 90px margin from top
+    const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+    window.scrollTo({ top: y, behavior: 'smooth' });
     }
   }
 

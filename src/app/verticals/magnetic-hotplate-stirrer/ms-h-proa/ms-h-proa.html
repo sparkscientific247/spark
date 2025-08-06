@@ -4,19 +4,9 @@
       <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
         <!-- Top Navigation Tabs -->
         <!--  BREADCRUMB SECTION -->
-        <div class="breadcrumb-section px-4">
+        <div class="breadcrumb-section">
           <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
             <ol class="breadcrumb mb-0">
-              <li class="breadcrumb-item">
-                <a [routerLink]="['/home']" class="breadcrumb-link">Home</a>
-              </li>
-              <li class="breadcrumb-item">
-                <a
-                  [routerLink]="['/verticals/general-laboratory-instruments']"
-                  class="breadcrumb-link"
-                  >General Lab Instruments</a
-                >
-              </li>
               <li class="breadcrumb-item">
                 <a
                   [routerLink]="['/verticals/magnetic-hotplate-stirrer']"
@@ -224,53 +214,60 @@
         data-aos="zoom-in"
         data-aos-delay="300"
       >
-        <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
+        <div class="container">
+          <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
+          <div class="row justify-content-center text-start">
+            <!-- Left Column -->
+            <div class="d-sm-none col-sm-none col-lg-2"></div>
+            <div class="col-12 col-sm-10 col-lg-5 mb-4">
+              <!-- Temperature Control -->
+              <h5 class="h4_20 mb-3"><span>•</span> Temperature Control</h5>
+              <ul class="spec-list">
+                <li><strong>Range:</strong> Ambient to 380°C</li>
+                <li><strong>Accuracy:</strong> ±1°C</li>
+                <li><strong>Display:</strong> Digital LED</li>
+                <li><strong>Heating Power:</strong> 750W</li>
+              </ul>
 
-        <div class="row text-start">
-          <!-- Left Column -->
-          <div class="col-lg-6 mb-4">
-            <!-- Temperature Control -->
-            <h5 class="h4_20 mb-3"><span>•</span> Temperature Control</h5>
-            <ul class="spec-list">
-              <li><strong>Range:</strong> Ambient to 380°C</li>
-              <li><strong>Accuracy:</strong> ±1°C</li>
-              <li><strong>Display:</strong> Digital LED</li>
-              <li><strong>Heating Power:</strong> 750W</li>
-            </ul>
+              <!-- Stirring Performance -->
+              <h5 class="h4_20 mt-4 mb-3">
+                <span>•</span> Stirring Performance
+              </h5>
+              <ul class="spec-list">
+                <li><strong>Speed Range:</strong> 50-1500 rpm</li>
+                <li><strong>Motor Type:</strong> Brushless DC</li>
+                <li><strong>Max Stirring Volume:</strong> 5L</li>
+                <li><strong>Speed Accuracy:</strong> ±1%</li>
+              </ul>
+            </div>
 
-            <!-- Stirring Performance -->
-            <h5 class="h4_20 mt-4 mb-3"><span>•</span> Stirring Performance</h5>
-            <ul class="spec-list">
-              <li><strong>Speed Range:</strong> 50-1500 rpm</li>
-              <li><strong>Motor Type:</strong> Brushless DC</li>
-              <li><strong>Max Stirring Volume:</strong> 5L</li>
-              <li><strong>Speed Accuracy:</strong> ±1%</li>
-            </ul>
-          </div>
+            <!-- Right Column -->
 
-          <!-- Right Column -->
-          <div class="col-lg-6 mb-4">
-            <!-- Physical Specifications -->
-            <h5 class="h4_20 mb-3"><span>•</span> Physical Specifications</h5>
-            <ul class="spec-list">
-              <li><strong>Dimensions:</strong> 280 × 280 × 85mm</li>
-              <li><strong>Weight:</strong> 3.2kg</li>
-              <li><strong>Plate Material:</strong> Ceramic-coated aluminum</li>
-              <li><strong>Plate Size:</strong> 135 × 135mm</li>
-            </ul>
+            <div class="col-12 col-sm-10 col-lg-4 mb-4">
+              <!-- Physical Specifications -->
+              <h5 class="h4_20 mb-3"><span>•</span> Physical Specifications</h5>
+              <ul class="spec-list">
+                <li><strong>Dimensions:</strong> 280 × 280 × 85mm</li>
+                <li><strong>Weight:</strong> 3.2kg</li>
+                <li>
+                  <strong>Plate Material:</strong> Ceramic-coated aluminum
+                </li>
+                <li><strong>Plate Size:</strong> 135 × 135mm</li>
+              </ul>
 
-            <!-- Power & Safety -->
-            <h5 class="h4_20 mt-4 mb-3"><span>•</span> Power & Safety</h5>
-            <ul class="spec-list">
-              <li><strong>Power Supply:</strong> 220-240V, 50/60Hz</li>
-              <li><strong>Safety:</strong> Over-temp protection</li>
-              <li><strong>Certification:</strong> CE, RoHS</li>
-              <li><strong>Timer:</strong> 1min - 999min</li>
-            </ul>
+              <!-- Power & Safety -->
+              <h5 class="h4_20 mt-4 mb-3"><span>•</span> Power & Safety</h5>
+              <ul class="spec-list">
+                <li><strong>Power Supply:</strong> 220-240V, 50/60Hz</li>
+                <li><strong>Safety:</strong> Over-temp protection</li>
+                <li><strong>Certification:</strong> CE, RoHS</li>
+                <li><strong>Timer:</strong> 1min - 999min</li>
+              </ul>
+            </div>
+            <div class="d-sm-none col-sm-none col-lg-2"></div>
           </div>
         </div>
       </div>
-
       <!-- our product-->
       <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
         <div class="container">
@@ -278,7 +275,10 @@
         </div>
         <div class="product-slider row">
           <!-- Slick slider starts -->
-          <div class="col-md-3 col-12 slider-item" *ngFor="let item of productList">
+          <div
+            class="col-md-3 col-12 slider-item"
+            *ngFor="let item of productList"
+          >
             <div
               class="card-box p-3 d-flex flex-column"
               [routerLink]="item.link"

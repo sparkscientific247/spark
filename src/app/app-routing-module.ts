@@ -5,6 +5,7 @@ import { About } from './about/about';
 import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
+import { Blog } from './blog/blog';
 
 const routes: Routes = [
   {
@@ -17,16 +18,20 @@ const routes: Routes = [
   },
   {
     path: 'news-and-events',
-    component: NewsAndEvents
+    component: NewsAndEvents,
   },
   {
     path: 'verticals',
-   loadChildren: () => import('./verticals/verticals-module').then(m => m.VerticalsModule)
-
+    loadChildren: () =>
+      import('./verticals/verticals-module').then((m) => m.VerticalsModule),
   },
   {
     path: 'careers',
     component: Careers,
+  },
+  {
+    path: 'blog',
+    component: Blog,
   },
   {
     path: 'contact-us',
