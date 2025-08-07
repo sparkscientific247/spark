@@ -13,11 +13,12 @@ export class MsHProa implements AfterViewInit {
   activeBtn: string = 'demo';
 
   productImages: string[] = [
-    '/images/products/ms-h-pro-a-1.png',
-    '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
-    '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
-    '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
-    '/images/magnetic-hotplate-stirrer/ms-h-ss.png',
+    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
+    '/images/products/ms-h-proa/MS-H-ProA-1.png',
+    '/images/products/ms-h-proa/MS-H-ProA-2.png',
+    '/images/products/ms-h-proa/MS-H-ProA-3.png',
+    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
+    '/images/products/ms-h-proa/MS-H-ProA-7.png',
   ];
 
   productList = [

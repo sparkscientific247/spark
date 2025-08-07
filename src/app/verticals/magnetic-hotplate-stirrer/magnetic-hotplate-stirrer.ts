@@ -18,7 +18,7 @@ export class MagneticHotplateStirrer implements OnInit, AfterViewInit {
   @ViewChildren('productCard') productCards!: QueryList<ElementRef>;
 
   products = [
-    { image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png', name: 'MS-H-ProA', path: 'ms-h-proa' },
+    { image: '/images/products/ms-h-proa/MS-H-ProA-4 (1).png', name: 'MS-H-ProA', path: 'ms-h-proa' },
     { image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png', name: 'MS-H280-Pro', path: 'ms-h280-pro' },
     { image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png', name: 'MS-H-Pro+', path: 'ms-h-pro-plus' },
     { image: '/images/magnetic-hotplate-stirrer/MS-H-Prot.png', name: 'MS-H-ProT', path: 'ms-h-prot' },

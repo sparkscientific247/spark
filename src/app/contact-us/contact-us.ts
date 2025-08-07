@@ -40,21 +40,30 @@ export class ContactUs {
     },
   ];
 
-  constructor(private fb: FormBuilder) {
+ constructor(private fb: FormBuilder) {
     this.contactForm = this.fb.group({
       firstName: ['', Validators.required],
-      lastName: ['', Validators.required],
+      phone: [
+        '',
+        [
+          Validators.required,
+          Validators.pattern('^[6-9]\\d{9}$') // Indian 10-digit phone numbers
+        ]
+      ],
       email: ['', [Validators.required, Validators.email]],
       message: [''],
     });
   }
 
-  onSubmit(): void {
+  onSubmit() {
     if (this.contactForm.valid) {
       console.log('Form Submitted:', this.contactForm.value);
-      this.contactForm.reset();
+      // Perform any further actions (e.g., send to API)
+    } else {
+      this.contactForm.markAllAsTouched();
     }
   }
+
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
