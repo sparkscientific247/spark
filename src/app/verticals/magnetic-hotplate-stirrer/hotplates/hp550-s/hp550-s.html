@@ -1,0 +1,260 @@
+<!-- <p>hp550-s works!</p> -->
+<div class="hp550">
+  <div class="container-fluid">
+    <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
+      <!-- Top Navigation Tabs -->
+      <!--  BREADCRUMB SECTION -->
+      <div class="breadcrumb-section">
+        <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item">
+           <a [routerLink]="['/verticals/hotplates']" class="breadcrumb-link">Hotplates</a>
+
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">HP550-S</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+      <div class="container-fluid">
+        <div class="row d-flex justify-content-between align-items-center">
+          <div class="col-12 col-md-6">
+            <div class="product-cont text-center text-white">
+              <h1
+                class="display-4 text-start mt-4 mb-5"
+                data-aos="zoom-in"
+                data-aos-delay="500"
+              >
+                HP550-S <br />
+                <span>Digital Magnetic Hotplate Stirrer</span>
+              </h1>
+              <!-- Tabs -->
+              <div class="nav mt-5 mb-5">
+                <button
+                  class="btn me-2"
+                  [class.active]="activeTab === 'overview'"
+                  (click)="scrollTo('overview')"
+                >
+                  Overview
+                </button>
+
+                <button
+                  class="btn me-2"
+                  [class.active]="activeTab === 'features'"
+                  (click)="scrollTo('features')"
+                >
+                  Features
+                </button>
+
+                <button
+                  class="btn me-2"
+                  [class.active]="activeTab === 'specifications'"
+                  (click)="scrollTo('specifications')"
+                >
+                  Specifications
+                </button>
+              </div>
+              <div id="overview" class="overview section mb-2">
+                <h4 class="h5_22 mb-3">Product Overview</h4>
+                <p
+                  data-aos="zoom-in"
+                  data-aos-delay="300"
+                  style="text-align: justify"
+                >
+                  The HP550-S is a high-performance digital magnetic hotplate
+                  stirrer, designed for precision mixing and efficient heating
+                  in laboratory environments. Featuring a powerful brushless DC
+                  motor, ceramic-coated stainless steel plate, and intuitive
+                  digital controls, this unit ensures consistent performance,
+                  safety, and durability. Ideal for chemical, biological, and
+                  analytical applications, the HP550-S ensures reliable stirring
+                  and precise thermal control for demanding lab tasks.
+                </p>
+                <p
+                  data-aos="zoom-in"
+                  data-aos-delay="400"
+                  style="text-align: justify"
+                >
+                  The HP550-S is a high-performance digital magnetic hotplate
+                  stirrer, designed for precision mixing and efficient heating
+                  in laboratory environments. Featuring a powerful brushless DC
+                  motor, ceramic-coated stainless steel plate, and intuitive
+                  digital controls, this unit ensures consistent performance,
+                  safety, and durability.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <!-- product-gallery.component.html -->
+            <div class="main-slider">
+              <div *ngFor="let image of productImages">
+                <img [src]="image" class="main-img w-100" alt="Product Image" />
+              </div>
+            </div>
+
+            <div class="thumb-slider mt-3">
+              <div *ngFor="let image of productImages">
+                <img [src]="image" class="thumb-img" alt="Thumbnail" />
+              </div>
+            </div>
+          </div>
+
+          <div class="button-group mt-2 d-flex flex-wrap gap-3">
+            <button
+              class="btn px-4 py-2"
+              [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+              (click)="setActiveBtn('demo')"
+            >
+              Request Demo
+            </button>
+
+            <button
+              class="btn px-4 py-2"
+              [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+              (click)="setActiveBtn('pricing')"
+            >
+              Get Pricing
+            </button>
+
+            <button
+              class="btn px-4 py-2"
+              [ngClass]="{ 'active-red': activeBtn === 'download' }"
+              (click)="setActiveBtn('download')"
+            >
+              Download Brochure
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- . key features -->
+    <div
+      id="features"
+      class="key-features-section rounded-4 py-5"
+      data-aos="zoom-in"
+      data-aos-delay="300"
+    >
+      <h2 class="text-center h2_20 mb-5">Key Features</h2>
+      <div class="container">
+        <div class="row text-start">
+          <!-- Performance -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Performance</h5>
+            <ul class="feature-list">
+              <li>High-precision temperature control</li>
+              <li>Powerful brushless DC motor</li>
+              <li>Consistent stirring performance</li>
+              <li>±1°C temperature accuracy</li>
+            </ul>
+          </div>
+
+          <!-- Design -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Design</h5>
+            <ul class="feature-list">
+              <li>Ceramic-coated heating surface</li>
+              <li>Digital LED display</li>
+              <li>Compact laboratory design</li>
+              <li>Chemical resistant materials</li>
+            </ul>
+          </div>
+
+          <!-- Safety -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Safety</h5>
+            <ul class="feature-list">
+              <li>Over-temperature protection</li>
+              <li>Dry heating protection</li>
+              <li>Timer with auto shut-off</li>
+              <li>Fume hood compatible</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  technical specs -->
+    <div
+      id="specifications"
+      class="technical-specs py-5"
+      data-aos="zoom-in"
+      data-aos-delay="300"
+    >
+      <div class="container">
+        <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
+        <div class="row justify-content-center text-start">
+          <!-- Left Column -->
+          <div class="col-12 col-lg-3 mb-4">
+            <!-- Temperature Control -->
+            <h5 class="h4_20 mb-3"><span>•</span> Temperature Control</h5>
+            <ul class="spec-list">
+              <li><strong>Range:</strong> Ambient to 380°C</li>
+              <li><strong>Accuracy:</strong> ±1°C</li>
+              <li><strong>Display:</strong> Digital LED</li>
+              <li><strong>Heating Power:</strong> 750W</li>
+            </ul>
+          </div>
+
+          <!-- Stirring Performance -->
+          <div class="col-12 col-lg-3 mb-4">
+            <h5 class="h4_20 mb-3"><span>•</span> Stirring Performance</h5>
+            <ul class="spec-list">
+              <li><strong>Speed Range:</strong> 50-1500 rpm</li>
+              <li><strong>Motor Type:</strong> Brushless DC</li>
+              <li><strong>Max Stirring Volume:</strong> 5L</li>
+              <li><strong>Speed Accuracy:</strong> ±1%</li>
+            </ul>
+          </div>
+
+          <!-- Right Column -->
+
+          <div class="col-12 col-lg-3 mb-4">
+            <!-- Physical Specifications -->
+            <h5 class="h4_20 mb-3"><span>•</span> Physical Specifications</h5>
+            <ul class="spec-list">
+              <li><strong>Dimensions:</strong> 280 × 280 × 85mm</li>
+              <li><strong>Weight:</strong> 3.2kg</li>
+              <li><strong>Plate Material:</strong> Ceramic-coated aluminum</li>
+              <li><strong>Plate Size:</strong> 135 × 135mm</li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-3 mb-4">
+            <!-- Power & Safety -->
+            <h5 class="h4_20 mb-3"><span>•</span> Power & Safety</h5>
+            <ul class="spec-list">
+              <li><strong>Power Supply:</strong> 220-240V, 50/60Hz</li>
+              <li><strong>Safety:</strong> Over-temp protection</li>
+              <li><strong>Certification:</strong> CE, RoHS</li>
+              <li><strong>Timer:</strong> 1min - 999min</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- our product-->
+    <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
+      <div class="container">
+        <h2 class="h3_20 mb-4 text-center">Our Products</h2>
+      </div>
+
+      <div class="container product-slider">
+        <div class="slider-item" *ngFor="let item of productList">
+          <div class="card-box p-3 d-flex flex-column" [routerLink]="item.link">
+            <div class="d-flex align-items-center">
+              <div
+                class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+              >
+                <img
+                  [src]="'/images/vertical/icons/' + item.icon"
+                  alt="{{ item.title }}"
+                />
+              </div>
+              <h5 class="h5_20 mb-0" [innerHTML]="item.title"></h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

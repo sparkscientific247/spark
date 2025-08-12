@@ -28,7 +28,7 @@
           style="cursor: pointer"
         >
           <div class="card h-100" data-aos="zoom-in"
-        data-aos-delay="600" [routerLink]="['life-sciences']"
+        data-aos-delay="600" [routerLink]="['life-sciences',  brand.title.toLowerCase()]"
           [state]="{ expandedBrand: brand.title.toUpperCase() }"
 >
             <img
@@ -74,15 +74,6 @@
           gap between scientific innovation and laboratory application, enabling
           scientists to push the boundaries of discovery.
         </p>
-
-        <!-- <button data-aos="zoom-in"
-        data-aos-delay="300"
-          [routerLink]="['life-sciences']"
-          [state]="{ scrollToTop: true }"
-          class="btn mt-3 px-4 py-2"
-        >
-          Learn More
-        </button> -->
       </div>
     </div>
   </div>

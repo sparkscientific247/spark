@@ -127,12 +127,26 @@ export class LifeSciences implements OnInit, AfterViewInit {
       this.expandedBrand = nav.expandedBrand;
     }
   }
-  ngAfterViewInit(): void {
+    ngAfterViewInit(): void {
     setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
+      if (this.expandedBrand) {
+        const rowId = this.expandedBrand + '-row';
+        const rowEl = document.getElementById(rowId);
+        if (rowEl) {
+          const yOffset = -80; // offset for header
+          const y = rowEl.getBoundingClientRect().top + window.pageYOffset + yOffset;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+      }
       Aos.refresh();
-    }, 100); // slight delay to allow DOM to render
+    }, 200); // delay to allow DOM render
   }
+  // ngAfterViewInit(): void {
+  //   setTimeout(() => {
+  //     window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
+  //     Aos.refresh();
+  //   }, 100); // slight delay to allow DOM to render
+  // }
 
   scrollToProduct(id: string): void {
     const el = document.getElementById(id);

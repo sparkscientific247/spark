@@ -9,16 +9,16 @@ declare var $: any;
   styleUrl: './ms-h-proa.scss',
 })
 export class MsHProa implements AfterViewInit {
-   activeTab: string = 'overview';
+  activeTab: string = 'overview';
   activeBtn: string = 'demo';
 
   productImages: string[] = [
-    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
     '/images/products/ms-h-proa/MS-H-ProA-1.png',
     '/images/products/ms-h-proa/MS-H-ProA-2.png',
     '/images/products/ms-h-proa/MS-H-ProA-3.png',
-    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
+    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
     '/images/products/ms-h-proa/MS-H-ProA-7.png',
+    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
   ];
 
   productList = [
@@ -106,18 +106,36 @@ export class MsHProa implements AfterViewInit {
       centerMode: false,
       focusOnSelect: true,
       arrows: true,
-      prevArrow: $('.slick-prev'),
-      nextArrow: $('.slick-next'),
+      prevArrow: '<button class="slick-prev slick-arrow"><</button>',
+      nextArrow: '<button class="slick-next slick-arrow">></button>',
+    });
+    // Our Products section slider
+    $('.product-slider').slick({
+      slidesToShow: 4,
+      slidesToScroll: 3,
+      autoplay: true,
+      autoplaySpeed: 3000, // wait 3 seconds before sliding
+      speed: 1000, // animation takes 1 second
+      arrows: true,
+      dots: true,
+      prevArrow: '<button class="slick-prev slick-arrow"><</button>',
+      nextArrow: '<button class="slick-next slick-arrow">></button>',
+      responsive: [
+        { breakpoint: 992, settings: { slidesToShow: 3 } },
+        { breakpoint: 768, settings: { slidesToShow: 2 } },
+        { breakpoint: 576, settings: { slidesToShow: 1 } },
+      ],
     });
   }
 
   scrollTo(section: string): void {
     this.activeTab = section;
     const element = document.getElementById(section);
-      if (element) {
-    const yOffset = -80; // <-- 90px margin from top
-    const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
-    window.scrollTo({ top: y, behavior: 'smooth' });
+    if (element) {
+      const yOffset = -80; // <-- 90px margin from top
+      const y =
+        element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: 'smooth' });
     }
   }
 

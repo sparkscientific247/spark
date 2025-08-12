@@ -11,6 +11,7 @@ import { Specifications as MsHProPlusSpecifications } from './magnetic-hotplate-
 import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
 import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
 import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
+import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
 
 const routes: Routes = [
   {
@@ -24,6 +25,10 @@ const routes: Routes = [
   {
     path: 'hotplates',
     component: Hotplates,
+  },
+  {
+    path: 'hotplates/hp550-s',
+    component: Hp550S,
   },
   {
     path: 'magnetic-hotplate-stirrer/ms-h-proa',
@@ -44,7 +49,7 @@ const routes: Routes = [
   },
 
   {
-    path: 'life-sciences-page/life-sciences',
+    path: 'life-sciences-page/life-sciences/:brand',
     component: LifeSciences,
   },
 ];

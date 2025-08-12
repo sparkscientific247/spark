@@ -5,6 +5,7 @@
     text-align: center;
   }
   .latest-news {
+
     .blog-container {
       display: flex;
       flex-direction: column;
@@ -21,7 +22,37 @@
         order: 2;
       }
     }
+    .custom-pagination {
+      .page-item {
+        .page-link {
+          border: none;
+          border-radius: 8px; /* Slightly more rounded corners */
+          margin: 0 4px; /* Space between items */
+          padding: 8px 16px;
+          color: #6c757d; /* Default text color */
+          background-color: #fff;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+          transition: all 0.2s ease-in-out;
+          cursor: pointer;
+        }
 
+        span.page-link {
+          /* Style for the ellipsis (...) */
+          background-color: transparent;
+          border: none;
+          box-shadow: none;
+          cursor: pointer;
+        }
+      }
+      .page-item.active {
+        .page-link {
+          background-color: #ff0000 !important;
+          color: white !important;
+          border-color: #ff0000 !important;
+          cursor: pointer;
+        }
+      }
+    }
     .blog-list-item {
       background-color: #333;
       padding: 20px;
@@ -52,6 +83,11 @@
           ); /* Added a gradient to match the image */
           border-radius: 1px;
         }
+      }
+      .post-date {
+        font-size: 14px;
+        color: #ff0000;
+        float: right;
       }
       .post-title {
         font-size: 1.2rem;
@@ -96,7 +132,7 @@
         top: 0;
         left: 0;
         width: 100%;
-        height: 100%;
+        // height: 900px;
         background-size: cover;
         background-position: center;
         filter: brightness(0.6);
@@ -147,4 +183,27 @@
       }
     }
   }
+  // Equal height for blog-list and featured-blog-post only on desktop
+@media (min-width: 992px) {
+  .blog-content .row {
+    display: flex;
+    align-items: stretch; // makes both columns same height
+  }
+
+  .blog-list,
+  .featured-blog-post {
+    height: 800px;
+  }
+
+  .featured-image-container,
+  .featured-image {
+    height: 100%;
+  }
+
+  .featured-image {
+    width: 100%;
+    object-fit: cover; // keeps aspect ratio while filling height
+  }
+}
+
 }

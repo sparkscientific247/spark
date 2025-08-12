@@ -1,36 +1,83 @@
 <section class="blog">
   <div class="container-fluid">
     <div class="banner position-relative mb-4">
-      <img src="/images/vertical/vertical-laboratory-banner.jpeg" width="100%" class="rounded-4" alt=" Banner" />
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt=" Banner"
+      />
     </div>
     <div class="latest-news container">
       <div class="text-center mt_20 mt_15">
         <p>EXCITING UPDATES</p>
-        <h1 class="h2_20">Stay Informed with Latest News</h1>
+        <h1 class="h2_20 mb-5">Stay Informed with Latest News</h1>
       </div>
+      <div class="blog-content">
       <div class="row">
         <div class="col-lg-5 col-md-12">
           <div class="blog-list">
-            <div *ngFor="let post of otherPosts" class="blog-list-item rounded-4">
-              <div class="post-header ">
+            <div
+              *ngFor="let post of paginatedPosts"
+              class="blog-list-item rounded-4"
+            >
+              <div class="post-header">
                 <span class="post-number">0{{ post.id }}</span>
                 <div class="post-line"></div>
               </div>
+              <span class="post-date">{{ post.date }}</span>
               <h3 class="post-title">{{ post.title }}</h3>
               <p class="post-subtitle">{{ post.subtitle }}</p>
               <a href="#" class="read-more">Read more &rarr;</a>
             </div>
           </div>
+
+          <!-- Pagination -->
+          <nav aria-label="Blog post pagination" class="mt-4">
+            <ul class="pagination justify-content-center custom-pagination">
+              <li class="page-item" [class.disabled]="currentPage === 1">
+                <a class="page-link" (click)="setPage(currentPage - 1)"
+                  >&lt; Prev</a
+                >
+              </li>
+
+              <li
+                *ngFor="let page of [].constructor(totalPages); let i = index"
+                class="page-item"
+                [class.active]="currentPage === i + 1"
+              >
+                <a class="page-link" (click)="setPage(i + 1)">{{ i + 1 }}</a>
+              </li>
+
+              <li
+                class="page-item"
+                [class.disabled]="currentPage === totalPages"
+              >
+                <a class="page-link" (click)="setPage(currentPage + 1)"
+                  >Next &gt;</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- End Pagination -->
         </div>
 
         <div class="col-lg-7 col-md-12">
           <div *ngIf="featuredPost" class="featured-blog-post">
             <div class="featured-image-container">
-              <img src="/images/blog-lab.webp" alt="" class="featured-image rounded-4">
+              <img
+                src="/images/blog-lap-1.jpeg"
+                alt=""
+                class="featured-image rounded-4"
+              />
               <div class="featured-content">
                 <span class="featured-tag">Featured</span>
                 <h2 class="featured-title">Exploring Genomic Frontiers</h2>
-                <p class="featured-subtitle"> The latest advances in genetic research and what they mean for the future of medicine.</p>
+                <p class="featured-subtitle">
+                  The latest advances in genetic research and what they mean for
+                  the future of medicine.
+                </p>
                 <a href="#" class="read-full-story-btn">Read the full story</a>
               </div>
             </div>
@@ -38,5 +85,6 @@
         </div>
       </div>
     </div>
+  </div>
   </div>
 </section>

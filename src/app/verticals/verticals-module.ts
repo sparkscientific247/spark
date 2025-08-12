@@ -13,6 +13,7 @@ import { MsHProPlus } from './magnetic-hotplate-stirrer/ms-h-pro-plus/ms-h-pro-p
 import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
 import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
 import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
+import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
 
 @NgModule({
   declarations: [
@@ -22,6 +23,7 @@ import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
     MsHProa,
     MsHProPlus,
     Hotplates,
+    Hp550S,
     LifeSciencesPage,
     LifeSciences
 

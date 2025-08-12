@@ -75,28 +75,29 @@
             </p>
           </div>
 
-          <div *ngFor="let brand of products">
-            <div class="row">
-              <div
-                class="col-lg-3 col-md-6 col-sm-12 mb-4"
-                *ngFor="let product of brand.items"
-                [id]="product.id"
-              >
-                <div
-                  class="product-box h-100 p-3 rounded-4"
-                  [class.active-product]="activeProduct === product.id"
-                >
-                  <img
-                    [src]="product.image"
-                    alt="{{ product.name }}"
-                    class="img-fluid card-img-top mb-3 rounded-3"
-                  />
-                  <h5 class="mb-1">{{ product.name }}</h5>
-                  <p class="mb-0">{{ product.description }}</p>
-                </div>
-              </div>
-            </div>
-          </div>
+     <div *ngFor="let brand of products">
+<div class="row" [id]="brand.brand + '-row'">
+    <div
+      class="col-lg-3 col-md-6 col-sm-12 mb-4"
+      *ngFor="let product of brand.items"
+      [id]="product.id"
+    >
+      <div
+        class="product-box h-100 p-3 rounded-4"
+        [class.active-product]="activeProduct === product.id"
+      >
+        <img
+          [src]="product.image"
+          alt="{{ product.name }}"
+          class="img-fluid card-img-top mb-3 rounded-3"
+        />
+        <h5 class="mb-1">{{ product.name }}</h5>
+        <p class="mb-0">{{ product.description }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
         </div>
       </div>
     </div>

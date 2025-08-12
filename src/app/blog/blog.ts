@@ -4,47 +4,83 @@ import { Component, OnInit } from '@angular/core';
   selector: 'app-blog',
   standalone: false,
   templateUrl: './blog.html',
-  styleUrl: './blog.scss'
+  styleUrl: './blog.scss',
 })
-export class Blog implements OnInit{
+export class Blog implements OnInit {
   blogPosts = [
     {
       id: 1,
       title: 'Breakthrough Discoveries',
       subtitle: 'Unveiling Revolutionary Biotechnologies',
+      date: 'July 10, 2025',
     },
     {
       id: 2,
       title: 'Scientific Breakthroughs',
       subtitle: 'Pioneering Research Advancements',
+      date: 'Aug 1, 2025',
     },
     {
       id: 3,
       title: 'Cutting-Edge Innovations',
       subtitle: 'Shaping the Future of Healthcare',
+      date: 'Aug 5, 2025',
     },
     {
       id: 4,
       title: 'Medical Milestones',
       subtitle: 'Transforming Healthcare Landscape',
+      date: 'Aug 10, 2025',
+    },
+    {
+      id: 5,
+      title: 'Medical Milestones',
+      subtitle: 'Transforming Healthcare Landscape',
+      date: 'Aug 10, 2025',
+    },
+    {
+      id: 6,
+      title: 'Medical Milestones',
+      subtitle: 'Transforming Healthcare Landscape',
+      date: 'Aug 10, 2025',
+    },
+    {
+      id: 7,
+      title: 'Medical Milestones',
+      subtitle: 'Transforming Healthcare Landscape',
+      date: 'Aug 10, 2025',
     },
     {
       id: 5,
       title: 'Exploring Genomic Frontiers',
-      subtitle: 'The latest advances in genetic research and what they mean for the future of medicine.',
+      subtitle:
+        'The latest advances in genetic research and what they mean for the future of medicine.',
       featured: true,
-      imageUrl: 'https://images.unsplash.com/photo-1620288820409-9b4b4b8b8b0e' // Replace with your image URL
+      imageUrl: 'https://images.unsplash.com/photo-1620288820409-9b4b4b8b8b0e', // Replace with your image URL
     },
   ];
-
   featuredPost: any | undefined;
   otherPosts: any[] = [];
 
-  constructor() { }
+  // Pagination variables
+  currentPage = 1;
+  itemsPerPage = 4;
+  totalPages = 0;
+  paginatedPosts: any[] = [];
 
   ngOnInit(): void {
-    this.featuredPost = this.blogPosts.find(post => post.featured);
-    this.otherPosts = this.blogPosts.filter(post => !post.featured);
+    this.featuredPost = this.blogPosts.find((post) => post.featured);
+    this.otherPosts = this.blogPosts.filter((post) => !post.featured);
+
+    this.totalPages = Math.ceil(this.otherPosts.length / this.itemsPerPage);
+    this.setPage(1); // Default page
+  }
+
+  setPage(page: number) {
+    if (page < 1 || page > this.totalPages) return;
+    this.currentPage = page;
+    const start = (page - 1) * this.itemsPerPage;
+    const end = start + this.itemsPerPage;
+    this.paginatedPosts = this.otherPosts.slice(start, end);
   }
 }
-
