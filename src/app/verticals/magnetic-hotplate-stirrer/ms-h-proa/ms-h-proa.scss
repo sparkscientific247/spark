@@ -261,14 +261,6 @@
           opacity: 1;
           /* opacity removed */
         }
-        // ::ng-deep .slick-prev {
-        //   left: 42%;
-        //   top: 114%;
-        // }
-        // ::ng-deep .slick-next {
-        //   right: 40%;
-        //   top: 114%;
-        // }
 
         ::ng-deep .slick-dots li button:before {
           font-size: 10px;
@@ -282,7 +274,12 @@
       }
     }
   }
-
+  ::ng-deep .slick-prev {
+    left: 0px !important;
+  }
+  ::ng-deep .slick-next {
+    right: 0px !important;
+  }
   .row {
     margin: 0 50px;
   }
