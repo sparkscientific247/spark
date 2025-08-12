@@ -83,8 +83,8 @@
           color: #333;
         }
       }
-      .button-group{
-        .btn{
+      .button-group {
+        .btn {
           background-color: #ff0020;
           color: #fff;
         }
@@ -106,7 +106,7 @@
 
       .thumb-slider {
         display: flex;
-        gap: 10px;
+        gap: 5px;
         justify-content: center;
         align-items: center;
         background-color: #fbfbfb;
@@ -119,10 +119,16 @@
           border: 2px solid transparent;
           cursor: pointer;
           border-radius: 6px;
+          height: 90px;
+          width: 90px;
         }
 
         .thumb-img.active {
           border: 2px solid #ff0020;
+        }
+        ::ng-deep .slick-prev:before,
+        ::ng-deep .slick-next:before {
+          color: #ff0020;
         }
       }
       .active-red {
@@ -177,6 +183,7 @@
 
       h5 {
         color: #ff0020;
+        font-weight: 800;
       }
 
       .spec-list {
@@ -206,42 +213,71 @@
         color: #fff;
         margin-bottom: 30px;
       }
+      .product-slider {
+        .slider-item {
+          display: flex;
+          padding: 0 10px;
 
-      .slider-item {
-        display: flex;
+          .card-box {
+            background: #fff;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            transition: 0.3s ease;
+            box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+            cursor: pointer;
+            width: 280px;
+            margin-bottom: 20px;
+            position: relative;
 
-        .card-box {
-          background: #fff;
-          border: 1px solid transparent;
-          border-radius: 12px;
-          transition: 0.3s ease;
-          box-shadow: 0 0 0 rgba(0, 0, 0, 0);
-          cursor: pointer;
-          width: 280px;
-          margin-bottom: 20px;
-          position: relative;
+            .icon-box {
+              width: 48px;
+              height: 48px;
+              background-color: #fdecec;
+              padding: 6px;
 
-          .icon-box {
-            width: 48px;
-            height: 48px;
-            background-color: #fdecec;
-            padding: 6px;
+              img {
+                max-width: 24px;
+                height: 24px;
+              }
+            }
 
-            img {
-              max-width: 24px;
-              height: 24px;
+            h5 {
+              color: #333;
+              font-weight: 600;
+            }
+
+            &:hover {
+              border: 1px solid #ff0020;
+              box-shadow: 0 0 20px rgba(255, 0, 32, 0.3);
             }
           }
+        }
 
-          h5 {
-            color: #333;
-            font-weight: 600;
-          }
+        ::ng-deep .slick-prev:before,
+        ::ng-deep .slick-next:before {
+          font-family: "slick";
+          font-size: 20px;
+          line-height: 1;
+          opacity: 1;
+          /* opacity removed */
+        }
+        // ::ng-deep .slick-prev {
+        //   left: 42%;
+        //   top: 114%;
+        // }
+        // ::ng-deep .slick-next {
+        //   right: 40%;
+        //   top: 114%;
+        // }
 
-          &:hover {
-            border: 1px solid #ff0020;
-            box-shadow: 0 0 20px rgba(255, 0, 32, 0.3);
-          }
+        ::ng-deep .slick-dots li button:before {
+          font-size: 10px;
+          color: #fff !important;
+          opacity: 1;
+        }
+
+        ::ng-deep .slick-dots li.slick-active button:before {
+          color: #ff0020 !important;
         }
       }
     }
