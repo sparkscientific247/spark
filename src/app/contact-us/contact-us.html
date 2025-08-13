@@ -12,117 +12,203 @@
       />
     </div>
     <div class="contact-container">
-      <div class="row">
-        <div class="col-12 col-md-6">
-          <div class="office-info">
-            <h1 class="h2_28 mb-4" data-aos="zoom-in" data-aos-delay="300">
-              Visit Our Office
-            </h1>
-
-            <div class="info-block" data-aos="zoom-in" data-aos-delay="400">
-              <i class="fa-solid fa-location-dot icon"></i>
-              <div>
-                <h4>Address</h4>
-                <p>
-                  Plot No - 5A/10-11, Nacharam, Road-1, <br>Uppal Mandal, Hyderabad
-                  - 500076
-                </p>
-              </div>
-            </div>
-
-            <div class="info-block" data-aos="zoom-in" data-aos-delay="500">
-              <i class="fa-solid fa-clock icon"></i>
-              <div>
-                <h4>Business Hours</h4>
-                <p>
-                  Monday - Friday: 9:00 AM - 6:00 PM<br />Saturday: 10:00 AM -
-                  4:00 PM<br />Sunday: Closed
-                </p>
-              </div>
-            </div>
-
-            <div class="info-block" data-aos="zoom-in" data-aos-delay="600">
-              <i class="fa-solid fa-phone icon"></i>
-              <div>
-                <h4>Phone</h4>
-                <p>
-                  <a
-                    href="tel:+914027172293"
-                    class="text-decoration-none my-class text-dark"
-                  >
-                    +91 40 2717 2293</a
-                  >
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-12 col-md-6">
-          <div class="contact-form rounded-4">
-            <form
-              [formGroup]="contactForm"
-              data-aos="zoom-in"
-              data-aos-delay="300"
-              (ngSubmit)="onSubmit()"
-            >
+      <div class="container">
+        <h1 class="h2_20 text-center pt-5 m-auto">Get in Touch</h1>
+        <form
+          [formGroup]="contactForm"
+          (ngSubmit)="onSubmit()"
+          data-aos="zoom-in"
+        >
+          <div class="row g-3">
+            <!-- Full Name -->
+            <div class="col-md-6">
+              <label>Full Name *</label>
               <input
                 type="text"
-                formControlName="firstName"
-                placeholder="Name *"
+                class="form-control"
+                formControlName="fullName"
+                placeholder="Enter your full name"
               />
-              <div
-                *ngIf="contactForm.get('firstName')?.invalid && contactForm.get('firstName')?.touched"
+              <small
+                *ngIf="contactForm.get('fullName')?.touched && contactForm.get('fullName')?.invalid"
+                class="error"
               >
-                <small class="error">First name is required</small>
-              </div>
+                Full name is required
+              </small>
+            </div>
 
-<input
-  type="tel"
-  formControlName="phone"
-  placeholder="Phone Number *"
-/>
-<div
-  *ngIf="contactForm.get('phone')?.touched && contactForm.get('phone')?.invalid"
->
-  <small class="error" *ngIf="contactForm.get('phone')?.errors?.['required']">
-    Phone number is required
-  </small>
-  <small class="error" *ngIf="contactForm.get('phone')?.errors?.['pattern']">
-    Enter a valid 10-digit phone number
-  </small>
-</div>
+            <!-- Organization -->
+            <div class="col-md-6">
+              <label>Company/Institution/Hospital *</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="organization"
+                placeholder="Enter your organization"
+              />
+              <small
+                *ngIf="contactForm.get('organization')?.touched && contactForm.get('organization')?.invalid"
+                class="error"
+              >
+                Organization is required
+              </small>
+            </div>
 
+            <!-- Email -->
+            <div class="col-md-6">
+              <label>Email *</label>
               <input
                 type="email"
+                class="form-control"
                 formControlName="email"
-                placeholder="Email *"
+                placeholder="Enter your email address"
               />
-              <div
-                *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched"
+              <small
+                *ngIf="contactForm.get('email')?.touched && contactForm.get('email')?.errors?.['required']"
+                class="error"
               >
-                <small class="error">Valid email is required</small>
-              </div>
+                Email is required
+              </small>
+              <small
+                *ngIf="contactForm.get('email')?.touched && contactForm.get('email')?.errors?.['email']"
+                class="error"
+              >
+                Enter a valid email address
+              </small>
+            </div>
 
+            <!-- Country -->
+            <div class="col-md-6">
+              <label>Country *</label>
+              <select class="form-select" formControlName="country">
+                <option value="">Select your country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+              </select>
+              <small
+                *ngIf="contactForm.get('country')?.touched && contactForm.get('country')?.invalid"
+                class="error"
+              >
+                Country is required
+              </small>
+            </div>
+
+            <!-- State -->
+            <div class="col-md-6">
+              <label>State/Province/City</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="state"
+                placeholder="Enter your location"
+              />
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-6">
+              <label>Phone *</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="phone"
+                placeholder="Enter your phone number"
+              />
+              <small
+                *ngIf="contactForm.get('phone')?.touched && contactForm.get('phone')?.errors?.['required']"
+                class="error"
+              >
+                Phone number is required
+              </small>
+              <small
+                *ngIf="contactForm.get('phone')?.touched && contactForm.get('phone')?.errors?.['pattern']"
+                class="error"
+              >
+                Enter a valid phone number (10–15 digits)
+              </small>
+            </div>
+
+            <!-- Message -->
+            <div class="col-12">
+              <label>Message </label>
               <textarea
+                class="form-control"
                 formControlName="message"
-                placeholder="Message"
+                rows="4"
+                placeholder="Tell us how we can help you..."
               ></textarea>
+            </div>
 
-              <button type="submit" [disabled]="contactForm.invalid">
-                Submit
+            <!-- Submit -->
+            <div class="col-12 text-center mt-3">
+              <button
+                type="submit"
+                class="btn btn-primary px-4"
+                [disabled]="contactForm.invalid"
+              >
+                <i class="fa-solid fa-paper-plane me-2"></i> Send Message
               </button>
-            </form>
+            </div>
           </div>
-        </div>
+        </form>
       </div>
     </div>
-    <div class="container py-5 department-contacts">
+<!--
+    <div class="visit-office-section">
+      <div class="container">
+        <h2 class="section-title">Visit Our Office</h2>
+        <p class="section-subtitle">
+          Experience excellence in person. Our doors are always open for you.
+        </p>
+
+      <div class="row g-4 justify-content-center align-items-stretch">
+
+  <div class="col-md-5">
+    <div class="info-card h-100">
+      <div class="location">
+      <div class="icon">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <h5>Our Location</h5>
+      </div>
+      <p>
+        Plot No.: 5A/10-11, Nacharam, Road-1<br />
+        Uppal Mandal, Hyderabad - 500076<br />
+        Telangana, India
+      </p>
+      <div class="contact-buttons">
+        <a href="tel:+914027172293" class="btn-contact">
+          <i class="fa-solid fa-phone"></i> +91 40 2717 2293
+        </a>
+        <a href="mailto:info@sparkco.in" class="btn-contact">
+          <i class="fa-solid fa-envelope"></i> info&#64;sparkco.in
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="col-md-5">
+    <div class="info-card h-100">
+      <div class="icon">
+        <i class="fa-regular fa-clock"></i>
+      </div>
+      <h5>Business Hours</h5>
+      <p>
+        Monday - Friday <strong>9:00 AM - 6:00 PM</strong><br />
+        Saturday <strong>10:00 AM - 4:00 PM</strong><br />
+        Sunday <span>Closed</span>
+      </p>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div> -->
+    <div class="container department-contacts">
       <h4 class="text-center h2_20 mb-5">Department Contacts</h4>
 
-      <div
-        class="row g-4 justify-content-center"
-
-      >
+      <div class="row g-4 justify-content-center">
         <div class="col-md-4" *ngFor="let dept of departments">
           <div class="contact-card p-4 text-center h-100">
             <div class="icon-circle mx-auto mb-3">

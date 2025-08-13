@@ -36,7 +36,7 @@ constructor(private router: Router, private renderer: Renderer2) {
   url.includes('/verticals/hotplates/hp550-s')
 ) {
         setTimeout(() => {
-          this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-pg-bg-im.jpeg")');
+          this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-page-bg.jpeg")');
           this.renderer.setStyle(document.body, 'background-size', 'cover');
           this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
           this.renderer.setStyle(document.body, 'background-position', 'center');

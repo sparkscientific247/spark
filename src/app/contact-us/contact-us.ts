@@ -40,25 +40,29 @@ export class ContactUs {
     },
   ];
 
- constructor(private fb: FormBuilder) {
+  constructor(private fb: FormBuilder) {
     this.contactForm = this.fb.group({
-      firstName: ['', Validators.required],
+      fullName: ['', Validators.required],
+      organization: ['', Validators.required],
+      email: ['', [Validators.required, Validators.email]],
+      country: ['', Validators.required],
+      state: [''],
       phone: [
         '',
         [
           Validators.required,
-          Validators.pattern('^[6-9]\\d{9}$') // Indian 10-digit phone numbers
-        ]
+          Validators.pattern(/^[0-9]{10,15}$/), // 10–15 digits
+        ],
       ],
-      email: ['', [Validators.required, Validators.email]],
       message: [''],
     });
   }
 
+  //  This is the missing method
   onSubmit() {
     if (this.contactForm.valid) {
       console.log('Form Submitted:', this.contactForm.value);
-      // Perform any further actions (e.g., send to API)
+      // You can send this.contactForm.value to your backend here
     } else {
       this.contactForm.markAllAsTouched();
     }
