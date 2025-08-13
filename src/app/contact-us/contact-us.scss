@@ -1,11 +1,4 @@
-// Variables
-$bg-light: #f8f9fa;
-$bg-dark: #333;
-$primary-color: #ff0000;
-$text-light: #ffffff;
-$text-dark: #333;
-$error-color: #ff7070;
-$icon-color: #ff0000;
+
 .contact-us-page {
   margin-top: 90px;
   .conatct-banner {
@@ -14,98 +7,117 @@ $icon-color: #ff0000;
     }
   }
   .contact-container {
-    // background: $bg-light;
-
-    .office-info {
-      padding: 20px 0px;
-      position: relative;
-      margin-left: 140px;
-
-      h2 {
-        margin-bottom: 20px;
-      }
-      .info-block {
-        margin-bottom: 20px;
-        display: flex;
-
-        .icon {
-          // font-size: 20px;
-          color: $icon-color;
-          margin-right: 12px;
-          margin-top: 5px;
-          min-width: 24px;
-          text-align: center;
-        }
-
-        div {
-          h4 {
-            font-size: 20px;
-            margin: 0 0 5px;
-          }
-
-          p {
-            margin: 0;
-          }
-        }
-      }
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    h1 {
+      color: #ff0000;
     }
+    form {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 0px;
 
-    .contact-form {
-      background: $bg-dark;
-      padding: 75px 75px;
-      // border-radius: 20px;
-      color: $text-light;
+      label {
+        font-weight: 600;
+        margin-bottom: 5px;
+        display: block;
+      }
 
-      form {
-        display: flex;
-        flex-direction: column;
+      .form-control,
+      .form-select {
+        padding: 10px;
+        border-radius: 8px;
+      }
 
-        input,
-        textarea {
-          width: 100%;
-          margin-bottom: 15px;
-          padding: 10px;
-          border: none;
-          border-bottom: 2px solid #fff;
-          background: transparent;
-          color: $text-light;
-          color: #fff;
+      .error {
+        font-size: 12px;
+        color: #ff0000;
+      }
 
-          &:focus {
-            border-bottom: 2px solid $primary-color;
-            outline: none;
-          }
-        }
-        input::placeholder,
-        textarea::placeholder {
-          color: #fff;
-        }
-        button {
-          background: $primary-color;
-          color: $text-dark;
-          padding: 10px 30px;
-          border: none;
-          border-radius: 25px;
-          font-weight: bold;
-          cursor: pointer;
-
-          &:disabled {
-            background: #ff0000;
-            cursor: not-allowed;
-            color: #fff;
-          }
-        }
-
-        .error {
-          color: $error-color;
-          font-size: 0.85rem;
-          margin-top: -10px;
-          margin-bottom: 10px;
-        }
+      button {
+        background: #ff0000;
+        border: 1px solid #ff0000;
+        border-radius: 8px;
+        padding: 10px 20px;
       }
     }
   }
+  // .visit-office-section {
+  //   // background: #333;
+  //   color: #333;
+  //   text-align: center;
+  //   padding: 20px 20px;
+  //   margin-top: 30px;
+  //   border-radius: 20px;
+
+  //   .section-title {
+  //     font-weight: 700;
+  //     margin-bottom: 10px;
+  //   }
+
+  //   .section-subtitle {
+  //     opacity: 0.9;
+  //     margin-bottom: 40px;
+  //   }
+
+  //   .info-card {
+  //     background: #fff;
+  //     border-radius: 16px;
+  //     box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  //     padding: 25px;
+  //     text-align: left;
+  //     color: #333;
+
+  //     .icon {
+  //       font-size: 24px;
+  //       background: #ff0000;
+  //       display: inline-flex;
+  //       padding: 12px;
+  //       color: #f8f9fa;
+  //       border-radius: 12px;
+  //       margin-bottom: 15px;
+  //     }
+
+  //     h5 {
+  //       font-weight: 600;
+  //       margin-bottom: 10px;
+  //     }
+
+  //     p {
+  //       font-size: 16px;
+  //       line-height: 1.6;
+  //     }
+
+  //     .contact-buttons {
+  //       display: flex;
+  //       gap: 10px;
+  //       flex-wrap: wrap;
+  //       margin-top: 15px;
+
+  //       .btn-contact {
+  //         background: transparent;
+  //         border: 1px solid #ff0000;
+  //         color: #ff0000;
+  //         padding: 8px 12px;
+  //         border-radius: 8px;
+  //         font-size: 14px;
+  //         text-decoration: none;
+
+  //         i {
+  //           margin-right: 6px;
+  //         }
+  //       }
+  //     }
+  //   }
+
+
+  // }
+
   .department-contacts {
+    margin-top: 30px;
+    padding: 20px 20p;
     .contact-card {
       background: #fff;
       border-radius: 12px;
@@ -143,23 +155,26 @@ $icon-color: #ff0000;
       }
     }
   }
+  .gmb-location{
+    margin-top: 30px;
+  }
   @media (max-width: 766px) {
     .conatct-banner {
       img {
         height: auto;
       }
     }
-    .contact-container{
-    .office-info {
-      margin-left: 0px;
-      padding: 10px 0px;
-      h1 {
-        text-align: center;
+    .contact-container {
+      .office-info {
+        margin-left: 0px;
+        padding: 10px 0px;
+        h1 {
+          text-align: center;
+        }
+      }
+      .contact-form {
+        padding: 30px 20px;
       }
     }
-    .contact-form{
-      padding: 30px 20px;
-    }
   }
-}
 }
