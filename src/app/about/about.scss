@@ -19,7 +19,7 @@
   }
   .who-we-are {
     padding-top: 10px;
-    p{
+    p {
       text-align: justify;
       font-size: 17px;
     }
@@ -31,7 +31,7 @@
   }
   .bg_layer {
     padding: 20px;
-    p{
+    p {
       margin: 0px;
     }
   }
@@ -50,52 +50,59 @@
     margin: auto;
     padding-top: 20px;
   }
-.trusted {
-  .partners-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+  .trusted {
+    .partners-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
 
-    .partner-card {
-      height: 260px;
-      background: #ffffff;
-      border: none; // No border by default
-      padding: 20px;
-      width: 200px;
-      box-shadow: none; // No shadow by default
-      transition: all 0.3s ease-in-out;
-      cursor: pointer;
+      .partner-card {
+        height: 260px;
+        background: #ffffff;
+        border: none; // No border by default
+        padding: 20px;
+        width: 200px;
+        box-shadow: none; // No shadow by default
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
 
-      img {
-        width: 150px;
-        height: 120px;
-        object-fit: contain;
-        margin: auto;
-        display: block;
-      }
+        img {
+          width: 150px;
+          height: 120px;
+          object-fit: contain;
+          margin: auto;
+          display: block;
+        }
 
-      p {
-        min-height: 65px;
-        text-align: center;
-      }
+        p {
+          min-height: 65px;
+          text-align: center;
+        }
 
-      // Active card style
-      &.active {
-        box-shadow: 0 0 20px #333;
-        border: 1px solid #eee; // Or keep border: none
-        transform: scale(1.02);
+        // Active card style
+        &.active {
+          box-shadow: 0 0 20px #333;
+          border: 1px solid #eee; // Or keep border: none
+          transform: scale(1.02);
+        }
       }
     }
   }
-}
-@media screen and (max-width: 765px) {
-  .about-us-banner img{
-    height: 100px;
+  @media screen and (max-width: 765px) {
+    .about-us-banner img {
+      height: 100px;
+    }
+    .bg_layer {
+      margin-bottom: 30px;
+    }
+    .trusted {
+      .partners-container {
+        .partner-card {
+          height: 100%;
+          width: auto;
+        }
+      }
+    }
   }
-  .bg_layer {
-    margin-bottom: 30px;
-  }
-}
-
 }

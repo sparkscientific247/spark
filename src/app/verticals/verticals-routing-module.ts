@@ -12,6 +12,7 @@ import { Hotplates } from './magnetic-hotplate-stirrer/hotplates/hotplates';
 import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
 import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
+import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
 
 const routes: Routes = [
   {
@@ -51,6 +52,10 @@ const routes: Routes = [
   {
     path: 'life-sciences-page/life-sciences/:brand',
     component: LifeSciences,
+  },
+  {
+   path: 'life-sciences-page/life-sciences/:brand/:product',
+    component: OdysseyXf,
   },
 ];
 

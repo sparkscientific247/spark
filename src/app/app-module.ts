@@ -11,13 +11,13 @@ import { CommonModule } from '@angular/common';
 import { CustomCommonModule } from './common/common-module';
 import { Home } from './home/home';
 import { About } from './about/about';
-import { Careers } from './careers/careers';
+// import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
 
 @NgModule({
-  declarations: [App, Home, About, Careers, ContactUs, NewsAndEvents, Blog],
+  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog],
   imports: [
     BrowserModule,
     AppRoutingModule,

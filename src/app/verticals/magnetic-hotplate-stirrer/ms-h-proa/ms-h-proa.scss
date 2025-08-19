@@ -274,10 +274,10 @@
       }
     }
   }
-  ::ng-deep .thumb-slider  .slick-prev {
+  ::ng-deep .thumb-slider .slick-prev {
     left: 0px !important;
   }
-  ::ng-deep .thumb-slider  .slick-next {
+  ::ng-deep .thumb-slider .slick-next {
     right: 0px !important;
   }
   .row {
@@ -289,5 +289,17 @@
     .row {
       margin: auto;
     }
+  }
+  .product-detail-page {
+    .breadcrumb-section {
+      padding: 10px 20px;
+    }
+    .hero-section .product-cont  h1 span{
+      font-size: 20px;
+    }
+  }
+  .slick-next{
+    left: 0;
+    right: 0;
   }
 }

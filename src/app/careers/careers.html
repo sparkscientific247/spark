@@ -1,1 +1,88 @@
-<p>career</p>
+<div class="careers-page">
+  <div class="container-fluid">
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+        alt=" Banner"
+      />
+    </div>
+    <section class="join-team my-5 text-center">
+      <h1 class="h2_28 mb-3" data-aos="zoom-in" data-aos-delay="300">
+        <strong> Join </strong> <span>Our Team</span>
+      </h1>
+      <p class="mb-3" data-aos="zoom-in" data-aos-delay="400">
+        Build your future with a company that values talent, innovation, and
+        passion.
+      </p>
+      <a href="#" class="btn mb-3" data-aos="zoom-in" data-aos-delay="500"
+        >View Openings</a
+      >
+    </section>
+
+    <div class="jobs">
+      <!-- Filters -->
+      <div class="row g-3 mb-4">
+        <div class="col" data-aos="zoom-in" data-aos-delay="600">
+          <!-- Department Filter -->
+          <select class="form-select" [(ngModel)]="selectedDepartment">
+            <div class="div option">
+              <option *ngFor="let dep of departments" [value]="dep">
+                {{ dep }}
+              </option>
+            </div>
+          </select>
+        </div>
+
+        <div class="col" data-aos="zoom-in" data-aos-delay="600">
+          <!-- Location Filter -->
+          <select class="form-select" [(ngModel)]="selectedLocation">
+            <option *ngFor="let loc of locations" [value]="loc">
+              {{ loc }}
+            </option>
+          </select>
+        </div>
+
+        <div class="col" data-aos="zoom-in" data-aos-delay="600">
+          <!-- Job Type Filter -->
+          <select class="form-select" [(ngModel)]="selectedType">
+            <option *ngFor="let type of jobTypes" [value]="type">
+              {{ type }}
+            </option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Job Cards -->
+      <div class="row g-4">
+        <div
+          class="col-12 col-md-4"
+          data-aos="zoom-in"
+          data-aos-delay="800"
+          *ngFor="let job of filteredJobs"
+        >
+          <div class="job-card h-100">
+            <!-- Badges -->
+            <div class="d-flex justify-content-between mb-3">
+              <span class="badge dept-badge">{{ job.department }}</span>
+              <span class="badge type-badge">{{ job.type }}</span>
+            </div>
+
+            <!-- Job Info -->
+            <h5 class="h4_20 job-title">{{ job.title }}</h5>
+            <p class="job-location">{{ job.location }}</p>
+            <p class="job-desc">{{ job.description }}</p>
+
+            <!-- Button -->
+            <button class="view-btn" (click)="viewDetails(job.link)">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

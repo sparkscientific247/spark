@@ -78,18 +78,53 @@
             </ul>
           </li>
 
-          <li class="nav-item">
+          <!-- <li class="nav-item">
             <a class="nav-link" routerLink="/blog" routerLinkActive="active"
               >Blog</a
             >
-          </li>
+          </li> -->
+         <li class="nav-item dropdown">
+  <a
+    class="nav-link dropdown-toggle"
+    href="#"
+    id="insightsDropdown"
+    role="button"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+  >
+    Insights & Updates
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="insightsDropdown">
+    <li>
+      <a
+        class="dropdown-item"
+        routerLink="/blog"
+        routerLinkActive="active"
+        >Blog</a
+      >
+    </li>
+    <li>
+      <a
+        class="dropdown-item"
+        routerLink="/news-and-events"
+        routerLinkActive="active"
+        >News & Events</a
+      >
+    </li>
+  </ul>
+</li>
+
+
           <li class="nav-item">
             <a class="nav-link" routerLink="/careers" routerLinkActive="active"
               >Careers</a
             >
           </li>
           <li class="nav-item">
-            <a class="nav-link" routerLink="/contact-us" routerLinkActive="active"
+            <a
+              class="nav-link"
+              routerLink="/contact-us"
+              routerLinkActive="active"
               >Contact Us</a
             >
           </li>
@@ -102,16 +137,16 @@
             aria-label="Search"
           />
         </form> -->
-  <form class="d-flex search-form" role="search" (ngSubmit)="onSearch()">
-  <input
-    class="form-control"
-    type="search"
-    name="search"
-    [(ngModel)]="searchValue"
-    placeholder="Search..."
-    aria-label="Search"
-  />
-</form>
+        <form class="d-flex search-form" role="search" (ngSubmit)="onSearch()">
+          <input
+            class="form-control"
+            type="search"
+            name="search"
+            [(ngModel)]="searchValue"
+            placeholder="Search..."
+            aria-label="Search"
+          />
+        </form>
       </div>
     </div>
   </nav>

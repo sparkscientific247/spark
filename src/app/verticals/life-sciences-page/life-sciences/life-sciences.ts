@@ -20,6 +20,7 @@ export class LifeSciences implements OnInit, AfterViewInit {
           image:
             'images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-xf-2.png',
           description: 'Advanced imaging system for western blots.',
+           link:'odyssey-xf',
         },
         {
           id: 'OdysseyDLx',

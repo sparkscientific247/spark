@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import Aos from 'aos';
 
 @Component({
   selector: 'app-blog',
@@ -74,6 +75,13 @@ export class Blog implements OnInit {
 
     this.totalPages = Math.ceil(this.otherPosts.length / this.itemsPerPage);
     this.setPage(1); // Default page
+
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
   }
 
   setPage(page: number) {
@@ -83,4 +91,10 @@ export class Blog implements OnInit {
     const end = start + this.itemsPerPage;
     this.paginatedPosts = this.otherPosts.slice(start, end);
   }
+     ngAfterViewInit(): void {
+        setTimeout(() => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          Aos.refresh(); // Ensure AOS recalculates positions after view loads
+        }, 100);
+      }
 }

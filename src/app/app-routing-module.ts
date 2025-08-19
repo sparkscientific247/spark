@@ -2,7 +2,6 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { Home } from './home/home';
 import { About } from './about/about';
-import { Careers } from './careers/careers';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
@@ -27,7 +26,8 @@ const routes: Routes = [
   },
   {
     path: 'careers',
-    component: Careers,
+    loadChildren: () =>
+      import('./careers/careers-module').then((m) => m.CareersModule),
   },
   {
     path: 'blog',
