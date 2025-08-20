@@ -48,13 +48,7 @@
                     Overview
                   </button>
 
-                  <button
-                    class="btn me-2"
-                    [class.active]="activeTab === 'specifications'"
-                    (click)="scrollTo('specifications')"
-                  >
-                    Specifications
-                  </button>
+
 
                   <button
                     class="btn me-2"
@@ -62,6 +56,13 @@
                     (click)="scrollTo('applications')"
                   >
                     Applications
+                  </button>
+                   <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'specifications'"
+                    (click)="scrollTo('specifications')"
+                  >
+                    Specifications
                   </button>
                 </div>
                 <div id="overview" class="overview section mb-2">
@@ -139,6 +140,29 @@
         </div>
       </div>
     </div>
+    </div>
+    <div
+      id="applications"
+      class="applications-specs py-5"
+      data-aos="zoom-in"
+      data-aos-delay="300"
+    >
+      <div class="container">
+        <h2 class="text-center h2_20 mb-5">Applications</h2>
+        <div class="row justify-content-center text-start">
+          <!-- Left Column -->
+          <div class="col-12 mb-4">
+            <!-- Temperature Control -->
+            <div class="protein-slider">
+              <div *ngFor="let item of proteinImages" class="slide">
+                <img [src]="item.img" [alt]="item.title" class="img-fluid" />
+                <h5>{{ item.title }}</h5>
+                <p>{{ item.description }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- . key features -->
@@ -219,29 +243,6 @@
       </div>
     </div>
     <!--  technical specs -->
-    <div
-      id="applications"
-      class="applications-specs py-5"
-      data-aos="zoom-in"
-      data-aos-delay="300"
-    >
-      <div class="container">
-        <h2 class="text-center h2_20 mb-5">Applications</h2>
-        <div class="row justify-content-center text-start">
-          <!-- Left Column -->
-          <div class="col-12 mb-4">
-            <!-- Temperature Control -->
-            <div class="protein-slider">
-              <div *ngFor="let item of proteinImages" class="slide">
-                <img [src]="item.img" [alt]="item.title" class="img-fluid" />
-                <h5>{{ item.title }}</h5>
-                <p>{{ item.description }}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     <!-- our product-->
     <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
       <div class="container">
