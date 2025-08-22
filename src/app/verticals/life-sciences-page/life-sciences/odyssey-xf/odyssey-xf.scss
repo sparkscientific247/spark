@@ -133,8 +133,8 @@
         color: #333;
         font-family: "Open Sans", sans-serif;
         font-size: 16px;
-        ::marker{
-            content: none;
+        ::marker {
+          content: none;
         }
       }
     }
@@ -145,43 +145,23 @@
     border-radius: 12px;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
 
-    h5 {
-      color: #ff0020;
-      font-weight: 800;
-    }
+    .applications-list {
+      list-style: none; /* or circle / none if you want custom */
+      padding-left: 20px;
+      margin-top: 20px;
 
-    .protein-slider {
-      .slide {
-        padding: 10px;
-        text-align: center;
-
-        img {
-          max-width: 100%;
-          height: auto;
-          border: 1px solid #d8d7d7;
-          margin-bottom: 10px;
-        }
-
-        h5 {
-          font-weight: 600;
-          margin-bottom: 8px;
-          margin-top: 10px;
-          color: #ff0020;
-        }
+      li {
+        color: #333;
+          font-family: "Open Sans", sans-serif;
+        font-weight: 800;
+        margin-bottom: 10px;
+        font-size: 16px; /* adjust if needed */
       }
     }
-    ::ng-deep .slick-prev:before,
-    ::ng-deep .slick-next:before {
-      font-family: "slick";
-      font-size: 20px;
-      line-height: 1;
-      opacity: 1;
+    .applications-list li::before {
+      content: "➤";
       color: #333;
-      /* opacity removed */
-    }
-     ::ng-deep .slick-prev,
-    ::ng-deep .slick-next {
-      top: 35%;
+      margin-right: 10px;
     }
   }
   .our-products {
@@ -258,3 +238,4 @@
     margin: 0 50px;
   }
 }
+

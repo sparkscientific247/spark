@@ -13,7 +13,7 @@ import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
 import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
 import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
-
+import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 const routes: Routes = [
   {
     path: 'general-laboratory-instruments',
@@ -22,6 +22,10 @@ const routes: Routes = [
   {
     path: 'magnetic-hotplate-stirrer',
     component: MagneticHotplateStirrer,
+  },
+  {
+    path: 'columns-consumables',
+    component: ColumnsConsumables,
   },
   {
     path: 'hotplates',
@@ -54,7 +58,7 @@ const routes: Routes = [
     component: LifeSciences,
   },
   {
-   path: 'life-sciences-page/life-sciences/:brand/:product',
+    path: 'life-sciences-page/life-sciences/:brand/:product',
     component: OdysseyXf,
   },
 ];

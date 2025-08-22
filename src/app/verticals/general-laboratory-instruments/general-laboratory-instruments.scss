@@ -3,21 +3,6 @@
   .verticals-banner {
     position: relative;
     text-align: center;
-
-    .banner-text {
-      position: absolute;
-      top: 50%;
-      left: 0%;
-      transform: translateY(-50%);
-      color: #333;
-      font-size: 32px;
-      font-weight: bold;
-      padding: 10px 20px;
-      text-align: center;
-      font-family: "Poppins", sans-serif;
-
-      max-width: 90%;
-    }
   }
   .all-categories {
     input {

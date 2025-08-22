@@ -15,6 +15,7 @@ import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
 import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
 import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
+import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 
 @NgModule({
   declarations: [
@@ -27,7 +28,8 @@ import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey
     Hp550S,
     LifeSciencesPage,
     LifeSciences,
-    OdysseyXf
+    OdysseyXf,
+    ColumnsConsumables
 
   ],
   imports: [

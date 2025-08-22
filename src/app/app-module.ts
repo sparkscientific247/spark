@@ -15,9 +15,10 @@ import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
+import { NotFound } from './not-found/not-found';
 
 @NgModule({
-  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog],
+  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog, NotFound],
   imports: [
     BrowserModule,
     AppRoutingModule,

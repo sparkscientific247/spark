@@ -34,7 +34,7 @@ constructor(private router: Router, private renderer: Renderer2) {
 
       // Special case: product page background
   if (
-  url.includes('/verticals/magnetic-hotplate-stirrer/ms-h-proa') ||
+  url.includes('/verticals/magnetic-hotplate-stirrer/ms-h-proa') || url.includes ('/verticals/columns-consumables') ||
   url.includes('/verticals/hotplates/hp550-s') || url.includes('/verticals/life-sciences-page/life-sciences/li-cor/odyssey-xf')
 ) {
         setTimeout(() => {

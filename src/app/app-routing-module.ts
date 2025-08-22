@@ -5,6 +5,7 @@ import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
+import { NotFound } from './not-found/not-found';
 
 const routes: Routes = [
   {
@@ -42,6 +43,7 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full',
   },
+    { path: '**', component: NotFound }
 ];
 
 @NgModule({
