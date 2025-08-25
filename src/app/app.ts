@@ -36,7 +36,7 @@ constructor(private router: Router, private renderer: Renderer2) {
   if (
   url.includes('/verticals/magnetic-hotplate-stirrer/ms-h-proa') || url.includes ('/verticals/columns-consumables') ||
   url.includes('/verticals/hotplates/hp550-s') || url.includes('/verticals/life-sciences-page/life-sciences/li-cor/odyssey-xf')
-) {
+|| url.includes('/not-found') || url.includes('/search')  || url.includes('/verticals/life-sciences-page/life-sciences/precision/x-rad320') ){
         setTimeout(() => {
           this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-page-bg.jpeg")');
           this.renderer.setStyle(document.body, 'background-size', 'cover');

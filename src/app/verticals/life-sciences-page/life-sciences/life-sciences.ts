@@ -76,10 +76,11 @@ export class LifeSciences implements OnInit, AfterViewInit {
       brand: 'PRECISION',
       items: [
         {
-          id: 'XRad',
-          name: 'X-Rad',
+          id: 'XRad320',
+          name: 'X-Rad320',
           image: 'images/Life-Sciences-PRECISION/x-rad-225xl.png',
           description: 'High-dose X-ray irradiation system.',
+          link: 'x-rad320',
         },
         {
           id: 'MultiRad',

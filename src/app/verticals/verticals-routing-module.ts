@@ -14,6 +14,8 @@ import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
 import { Hp550S } from './magnetic-hotplate-stirrer/hotplates/hp550-s/hp550-s';
 import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
+import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
+
 const routes: Routes = [
   {
     path: 'general-laboratory-instruments',
@@ -57,9 +59,14 @@ const routes: Routes = [
     path: 'life-sciences-page/life-sciences/:brand',
     component: LifeSciences,
   },
+
   {
-    path: 'life-sciences-page/life-sciences/:brand/:product',
+    path: 'life-sciences-page/life-sciences/li-cor/odyssey-xf',
     component: OdysseyXf,
+  },
+  {
+    path: 'life-sciences-page/life-sciences/precision/x-rad320',
+    component: XRad320,
   },
 ];
 
