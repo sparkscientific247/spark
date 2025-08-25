@@ -1,0 +1,54 @@
+:host {
+    ul {
+        padding-left: 20px;
+        margin-bottom: 0;
+
+        li {
+            position: relative;
+            padding-left: 25px;
+            padding-bottom: 8px;
+            color: #333;
+            font-size: 16px;
+            text-decoration: none;
+            font-family: "Open Sans", sans-serif;
+            list-style: none; // remove default bullet
+
+            &::before {
+                content: "•";
+                position: absolute;
+                left: 5px;
+                top: -2px;
+                font-size: 20px;
+                color: #ff0000;
+            }
+
+            &:hover {
+                color: #ff0000;
+                background-color: #fdecec;
+                border-radius: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+
+                &::before {
+                    color: #ff0000;
+                    top: 2px; // darker bullet on hover
+                    // padding: 0px 5px;
+                }
+            }
+        }
+
+        a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+
+            &:hover {
+                color: #ff0000;
+                background-color: #fdecec;
+                border-radius: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+            }
+        }
+    }
+}

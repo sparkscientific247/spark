@@ -1,0 +1,95 @@
+<div class="vertical-page">
+    <div class="container-fluid">
+        <div class="verticals-banner position-relative">
+            <img src="/images/vertical/vertical-laboratory-banner.jpeg" width="100%" class="rounded-4" alt=""
+                data-aos="zoom-in" data-aos-delay="300" />
+        </div>
+
+        <div class="all-categories mt_20">
+            <div class="container">
+                <div class="row clearfix">
+                    <!-- Sidebar -->
+                    <div class="col-lg-3 col-md-12 cols-sm-12 sidebar-side">
+                        <div class="sidebar">
+                            <!--  Search Bar -->
+                            <!-- <div class="search-wrapper d-flex">
+                <input
+                  type="text"
+                  [(ngModel)]="searchTerm"
+                  (input)="onSearchInputChange()"
+                  (keyup.enter)="searchCategory()"
+                  placeholder="Search Product..."
+                  class="form-control search-input "
+                />
+
+                <button class="btn search-btn" (click)="searchCategory()">
+                  Search
+                </button>
+              </div> -->
+
+                            <!-- Sidebar Title -->
+                            <!-- <div class="widget-title">
+                <h4 class="h4_20 lh_30">Product Categories</h4>
+              </div> -->
+
+                            <!-- All Categories Option -->
+                            <div class="menu-item" [class.active]="activeCategory === 'all-categories'"
+                                (click)="setActiveCategory('all-categories')">
+                                <div class="left">
+                                    <span>All Categories</span>
+                                </div>
+                                <img class="arrow-icon"
+                                    src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
+                            </div>
+
+                            <!-- Dynamically Generated Categories -->
+                            @for (category of categories; track category.id) {
+                            <div class="menu-item" [class.active]="activeCategory === category.id"
+                                (click)="setActiveCategory(category.id)">
+                                <div class="left">
+                                    <span>{{ category.name }}</span>
+                                </div>
+                                <img class="arrow-icon"
+                                    src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
+                            </div>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="col-lg-9 col-md-12 cols-sm-12 content-side">
+                        <div class="our-shop" #ourShopSection>
+                            <h3 class="h4_20">{{ activeCategoryName }}</h3>
+                            <p>
+                                Explore our range of high-quality General Laboratory Instruments
+                            </p>
+                        </div>
+
+                        <div class="content">
+                            <div class="row g-4">
+                                @for (category of categories; track category.id) {
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="category-card bg-white h-100"
+                                        [ngClass]="{ 'highlight-card': activeCategory == category.id }" #categoryCard>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <div
+                                                class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3">
+                                                <img [src]="'/images/vertical/icons/' + category.img_path"
+                                                    [alt]="category.name" />
+                                            </div>
+                                            <h5 class="h5_20 mb-0">{{ category.name }}</h5>
+                                        </div>
+
+                                        <app-sub-category-list [category_id]="category.id"></app-sub-category-list>
+
+                                    </div>
+                                </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
