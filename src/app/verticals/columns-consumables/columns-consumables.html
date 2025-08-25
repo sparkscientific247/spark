@@ -24,6 +24,7 @@
       </p>
     </div>
 
+    <div class="container">
     <div class="row">
       <div class="col-12 col-md-3 mb-4" *ngFor="let company of companies">
         <div class="partner-card">
@@ -32,11 +33,12 @@
             [alt]="company.name"
             class="img-fluid mb-2"
           />
-          <h5 class="h5_20">{{ company.name }}</h5>
-          <p class="small text-muted">{{ company.desc }}</p>
+          <!-- <h5 class="h5_20">{{ company.name }}</h5> -->
+          <p>{{ company.desc }}</p>
         </div>
       </div>
     </div>
+</div>
 
     <div class="container">
       <div class="hero">
