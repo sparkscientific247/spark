@@ -1,0 +1,157 @@
+[
+    {
+        "id": "magnetic-hotplate-stirrer",
+        "name": "Magnetic Hotplate Stirrer",
+        "category_id": "hotplate-magnetic-stirrers"
+    },
+    {
+        "id": "hotplates",
+        "name": "Hotplates",
+        "category_id": "hotplate-magnetic-stirrers"
+    },
+    {
+        "id": "multi-channel-stirrers",
+        "name": "Multi-Channel Stirrers",
+        "category_id": "hotplate-magnetic-stirrers"
+    },
+    {
+        "id": "magnetic-stirrers",
+        "name": "Magnetic Stirrers (Non-Heating)",
+        "category_id": "hotplate-magnetic-stirrers"
+    },
+    {
+        "id": "overhead-stirrers-20-40-70l",
+        "name": "Overhead Stirrers - 20,40,70L",
+        "category_id": "overhead-stirrers"
+    },
+    {
+        "id": "homogenizers",
+        "name": "Homogenizers",
+        "category_id": "overhead-stirrers"
+    },
+    {
+        "id": "industrial-rotary-evaporator",
+        "name": "Industrial Rotary Evaporator",
+        "category_id": "rotary-evaporators"
+    },
+    {
+        "id": "standard-lab-models",
+        "name": "Standard Lab Models",
+        "category_id": "rotary-evaporators"
+    },
+    {
+        "id": "chillers",
+        "name": "Chillers",
+        "category_id": "rotary-evaporators"
+    },
+    {
+        "id": "high-speed-centrifuges",
+        "name": "High-Speed Centrifuges",
+        "category_id": "centrifuges"
+    },
+    {
+        "id": "clinical-centrifuges",
+        "name": "Clinical Centrifuges",
+        "category_id": "centrifuges"
+    },
+    {
+        "id": "digital-dry-baths",
+        "name": "Digital Dry Baths",
+        "category_id": "thermal-control"
+    },
+    {
+        "id": "3d-shakers",
+        "name": "3D-Shakers",
+        "category_id": "shakers"
+    },
+    {
+        "id": "linear-shakers",
+        "name": "Linear Shakers",
+        "category_id": "shakers"
+    },
+    {
+        "id": "orbital-shakers",
+        "name": "Orbital Shakers",
+        "category_id": "shakers"
+    },
+    {
+        "id": "rocking-shakers",
+        "name": "Rocking Shakers",
+        "category_id": "shakers"
+    },
+    {
+        "id": "deck-rocking-shakers",
+        "name": "Deck Rocking Shakers",
+        "category_id": "shakers"
+    },
+    {
+        "id": "microplate-mixer",
+        "name": "Microplate Mixer",
+        "category_id": "mixers-rotators"
+    },
+    {
+        "id": "vortex-mixers",
+        "name": "Vortex Mixers",
+        "category_id": "mixers-rotators"
+    },
+    {
+        "id": "tube-rotators",
+        "name": "Tube Rotators",
+        "category_id": "mixers-rotators"
+    },
+    {
+        "id": "tube-rollers",
+        "name": "Tube Rollers",
+        "category_id": "mixers-rotators"
+    },
+    {
+        "id": "thermal-cyclers",
+        "name": "Thermal Cyclers",
+        "category_id": "thermal-cyclers-rt-pcr"
+    },
+    {
+        "id": "spectrophotometer",
+        "name": "Spectrophotometer",
+        "category_id": "spectrophotometer-gelsmart"
+    },
+    {
+        "id": "gelsmart",
+        "name": "GelSmart",
+        "category_id": "spectrophotometer-gelsmart"
+    },
+    {
+        "id": "mechanical-pipettes",
+        "name": "Mechanical Pipettes",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "electronic-pipettes",
+        "name": "Electronic Pipettes",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "pipette-fillers",
+        "name": "Pipette Fillers",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "pipette-controller",
+        "name": "Pipette Controller",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "stepper",
+        "name": "Stepper",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "bottle-top-dispensers",
+        "name": "Bottle Top Dispensers",
+        "category_id": "liquid-handling"
+    },
+    {
+        "id": "vacuum-aspiration-system",
+        "name": "Vacuum Aspiration System",
+        "category_id": "liquid-handling"
+    }
+]

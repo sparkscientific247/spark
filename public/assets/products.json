@@ -1,0 +1,18 @@
+[
+    {
+        "id": "ms-h-proa",
+        "name": "MS-H-ProA",
+        "url": "ms-h-proa",
+        "category": "Hotplate & Magnetic Stirrers",
+        "image": "Devices and gadgets",
+        "description": "A device that combines a magnetic stirrer and a hotplate for heating and stirring liquids."
+    },
+    {
+        "id": "ms-h280-pro",
+        "name": "MS-H280-Pro",
+        "url": "ms-h280-pro",
+        "category": "Hotplate & Magnetic Stirrers",
+        "image": "Devices and gadgets",
+        "description": "Literature and educational materials"
+    }
+]

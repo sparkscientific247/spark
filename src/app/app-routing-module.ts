@@ -7,6 +7,8 @@ import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
 import { NotFound } from './not-found/not-found';
 import { Search } from './search/search';
+import { SlugResolver } from './slug-resolver/slug-resolver';
+import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 
 const routes: Routes = [
   {
@@ -40,16 +42,34 @@ const routes: Routes = [
     component: ContactUs,
   },
   {
+    path: 'general-laboratory-instruments',
+    component: GeneralLaboratoryInstruments,
+  },
+  { path: 'search', component: Search },
+  // Dynamic routes for subcategories and products
+  // This will match any subcategory or product slug
+  // Note: this should be the last route in the array
+  {
+    path: ':subcategory',
+    component: SlugResolver
+  },
+  {
+    path: ':subcategory/:product',
+    component: SlugResolver
+  },
+  {
     path: '',
     redirectTo: 'home',
     pathMatch: 'full',
   },
-  { path: 'search', component: Search },
-  { path: '**', component: NotFound },
+  {
+    path: '**',
+    component: NotFound
+  }
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes, { useHash: true })],
   exports: [RouterModule],
 })
-export class AppRoutingModule {}
+export class AppRoutingModule { }

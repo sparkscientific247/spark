@@ -1,0 +1,8 @@
+<ul class="ps-3 mb-0">
+    @for(subCategory of subCategories; track subCategory.id) {
+    <li (click)="goToSubcategory(subCategory.id)" [ngClass]="{ 'highlight-sub': subCategory.name === highlightedSubcategory }"
+        style="cursor: pointer">
+        {{ subCategory.name }}
+    </li>
+    }
+</ul>

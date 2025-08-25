@@ -14,21 +14,29 @@ import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { SubCategory } from './general-laboratory-instruments/sub-category/sub-category';
+import { SlugResolver } from './slug-resolver/slug-resolver';
+import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { NotFound } from './not-found/not-found';
+import { SubCategoryList } from './general-laboratory-instruments/sub-category-list/sub-category-list';
 import { Search } from './search/search';
 
 @NgModule({
-  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog, NotFound, Search],
+  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog, NotFound, Search, SubCategory, SlugResolver, GeneralLaboratoryInstruments, SubCategoryList],
   imports: [
     BrowserModule,
     AppRoutingModule,
     CommonModule,
     CustomCommonModule,
       FormsModule,
-    ReactiveFormsModule,
+    ReactiveFormsModule
   ],
-  providers: [provideBrowserGlobalErrorListeners()],
+  providers: [
+    provideBrowserGlobalErrorListeners(),
+    provideHttpClient(withInterceptorsFromDi())
+  ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   bootstrap: [App],
 })
-export class AppModule {}
+export class AppModule { }

@@ -21,8 +21,10 @@ constructor(private router: Router, private renderer: Renderer2) {
       const showImageRoutes = [
         '/home',
         '/about-us',
+        '/general-laboratory-instruments',
         '/verticals/general-laboratory-instruments',
         '/verticals/magnetic-hotplate-stirrer',
+        '/magnetic-hotplate-stirrer',
         '/verticals/hotplates',
         '/contact-us',
         '/verticals/life-sciences',
