@@ -20,16 +20,36 @@ import { SlugResolver } from './slug-resolver/slug-resolver';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { NotFound } from './not-found/not-found';
 import { SubCategoryList } from './general-laboratory-instruments/sub-category-list/sub-category-list';
+import { SubCategoryContent } from './general-laboratory-instruments/sub-category-content/sub-category-content';
+import { ProductCard } from './general-laboratory-instruments/product-card/product-card';
+import { Breadcumb } from './general-laboratory-instruments/breadcumb/breadcumb';
 import { Search } from './search/search';
-
+import { HighlightSearchPipe } from './pipes/highlight-search-pipe';
 @NgModule({
-  declarations: [App, Home, About, ContactUs, NewsAndEvents, Blog, NotFound, Search, SubCategory, SlugResolver, GeneralLaboratoryInstruments, SubCategoryList],
+  declarations: [
+    App,
+    Home,
+    About,
+    ContactUs,
+    NewsAndEvents,
+    Blog,
+    NotFound,
+    SubCategory,
+    SlugResolver,
+    GeneralLaboratoryInstruments,
+    SubCategoryList,
+    SubCategoryContent,
+    ProductCard,
+    Breadcumb,
+    Search,
+    HighlightSearchPipe
+  ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     CommonModule,
     CustomCommonModule,
-      FormsModule,
+    FormsModule,
     ReactiveFormsModule
   ],
   providers: [

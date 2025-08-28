@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, Renderer2 } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { DataService } from '../services/data-service';
 import { HttpClient } from '@angular/common/http';
@@ -19,7 +19,8 @@ export class SlugResolver implements OnInit {
   constructor(
     private activatedRoute: ActivatedRoute,
     private dataService: DataService,
-    private http: HttpClient
+    private http: HttpClient,
+    private renderer: Renderer2
   ) {
     // Initialization logic can go here
   }
@@ -53,6 +54,14 @@ export class SlugResolver implements OnInit {
           error: (error) => { },
           complete: () => { }
         });
+
+        // set styles for bg for non product page
+        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
+        this.renderer.setStyle(document.body, 'background-size', 'cover');
+        this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
+        this.renderer.setStyle(document.body, 'background-position', 'center');
+        this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
+        this.renderer.setStyle(document.body, 'background-color', 'transparent');
       }
 
       if (subcategory && product) {
@@ -60,7 +69,7 @@ export class SlugResolver implements OnInit {
           next: (data) => {
             if (data) {
               this.componentToRender = SubCategory;
-              this.customInjector = this.dataService.createInjector(subcategory);
+              this.customInjector = this.dataService.createInjector(subcategory, product);
             } else {
               this.componentToRender = NotFound;
             }
@@ -68,6 +77,13 @@ export class SlugResolver implements OnInit {
           error: (error) => { },
           complete: () => { }
         });
+        // set styles for bg for product page
+        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-page-bg.jpeg")');
+        this.renderer.setStyle(document.body, 'background-size', 'cover');
+        this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
+        this.renderer.setStyle(document.body, 'background-position', 'center');
+        this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
+        this.renderer.setStyle(document.body, 'background-color', 'transparent');
       }
     });
   }

@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, Injector } from '@angular/core';
-import { forkJoin, map } from 'rxjs';
+import { forkJoin, map, switchMap } from 'rxjs';
 
 @Injectable({
   providedIn: 'root'
@@ -21,6 +21,35 @@ export class DataService {
     return this.http.get<any>('assets/products.json');
   }
 
+  getSubCategoryProducts(sub_category_id: string) {
+    return this.http.get<any>('assets/products.json').pipe(
+      map((products: any[]) => {
+        return products.filter(product => product.sub_category_id == sub_category_id);
+      }));
+  }
+
+  getBreadCumbs(id: string) {
+    return this.http.get<any>('assets/subCategories.json').pipe(
+      switchMap((subcategories: any[]) => {
+        const subCategory = subcategories.find(subcategory => subcategory.id == id);
+        return this.getCategories().pipe(
+          map(categories => {
+            const category = categories.find((category: any) => category.id == subCategory.category_id);
+            return [
+              { id: '/home', name: 'Home' },
+              { id: `/${category.type_id}`, name: category.type },
+              { id: `/${category.type_id}`, name: category.name },
+              { id: null, name: subCategory.name },
+            ];
+          })
+        )
+      })
+    );
+  }
+
+  getCategoryDetails(subCategoryFilePath: string) {
+    return this.http.get<any>(`${'assets/subcategories/' + subCategoryFilePath + '.json'}`);
+  }
 
   // isSubCategory(slug: string) {
   //   return forkJoin({
@@ -52,16 +81,17 @@ export class DataService {
   isProduct(slug: string) {
     return this.getProducts().pipe(
       map((products: any[]) => {
-        const product = products.find((p: any) => p.url === slug);
+        const product = products.find((p: any) => p.id === slug);
         return product ? { type: 'product', data: product } : null;
       })
     );
   }
 
-  createInjector(slug: string): Injector {
+  createInjector(subCategory: string, productId?: string): Injector {
     return Injector.create({
       providers: [
-        { provide: 'slug', useValue: slug }
+        { provide: 'subCategory', useValue: subCategory },
+        { provide: 'productId', useValue: productId }
       ]
     });
   }

@@ -42,7 +42,7 @@ const routes: Routes = [
     component: ContactUs,
   },
   {
-    path: 'general-laboratory-instruments',
+    path: 'general-lab-instruments',
     component: GeneralLaboratoryInstruments,
   },
   { path: 'search', component: Search },

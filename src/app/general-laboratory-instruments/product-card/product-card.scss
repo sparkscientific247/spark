@@ -1,0 +1,57 @@
+:host {
+    .product-card {
+        background: #ffffff;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        padding: 20px;
+        margin-bottom: 0px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease-in-out;
+        scroll-margin-top: 140px;
+
+        &:hover {
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+            transform: translateY(-4px);
+            // color: #ff0000;
+        }
+
+        &.active-card {
+            box-shadow: 0 0 20px #333 !important;
+            transform: scale(1.02) !important;
+            transition: all 0.3s ease !important;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        h5 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 0.9rem;
+            color: #333;
+            margin-top: 8px;
+        }
+
+        .underline {
+            border: 1px solid #eee;
+            margin: 0px;
+        }
+
+        a {
+            font-weight: 300;
+            text-align: right;
+            color: #ff0000;
+            font-size: 15px;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}

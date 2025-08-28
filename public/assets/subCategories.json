@@ -2,156 +2,188 @@
     {
         "id": "magnetic-hotplate-stirrer",
         "name": "Magnetic Hotplate Stirrer",
-        "category_id": "hotplate-magnetic-stirrers"
+        "category_id": "hotplate-magnetic-stirrers",
+        "category_name": "Hotplate & Magnetic Stirrers"
     },
     {
         "id": "hotplates",
         "name": "Hotplates",
-        "category_id": "hotplate-magnetic-stirrers"
+        "category_id": "hotplate-magnetic-stirrers",
+        "category_name": "Hotplate & Magnetic Stirrers"
     },
     {
         "id": "multi-channel-stirrers",
         "name": "Multi-Channel Stirrers",
-        "category_id": "hotplate-magnetic-stirrers"
+        "category_id": "hotplate-magnetic-stirrers",
+        "category_name": "Hotplate & Magnetic Stirrers"
     },
     {
         "id": "magnetic-stirrers",
         "name": "Magnetic Stirrers (Non-Heating)",
-        "category_id": "hotplate-magnetic-stirrers"
+        "category_id": "hotplate-magnetic-stirrers",
+        "category_name": "Hotplate & Magnetic Stirrers"
     },
     {
         "id": "overhead-stirrers-20-40-70l",
         "name": "Overhead Stirrers - 20,40,70L",
-        "category_id": "overhead-stirrers"
+        "category_id": "overhead-stirrers",
+        "category_name": "Overhead Stirrers"
     },
     {
         "id": "homogenizers",
         "name": "Homogenizers",
-        "category_id": "overhead-stirrers"
+        "category_id": "overhead-stirrers",
+        "category_name": "Overhead Stirrers"
     },
     {
         "id": "industrial-rotary-evaporator",
         "name": "Industrial Rotary Evaporator",
-        "category_id": "rotary-evaporators"
+        "category_id": "rotary-evaporators",
+        "category_name": "Rotary Evaporators"
     },
     {
         "id": "standard-lab-models",
         "name": "Standard Lab Models",
-        "category_id": "rotary-evaporators"
+        "category_id": "rotary-evaporators",
+        "category_name": "Rotary Evaporators"
     },
     {
         "id": "chillers",
         "name": "Chillers",
-        "category_id": "rotary-evaporators"
+        "category_id": "rotary-evaporators",
+        "category_name": "Rotary Evaporators"
     },
     {
         "id": "high-speed-centrifuges",
         "name": "High-Speed Centrifuges",
-        "category_id": "centrifuges"
+        "category_id": "centrifuges",
+        "category_name": "Centrifuges"
     },
     {
         "id": "clinical-centrifuges",
         "name": "Clinical Centrifuges",
-        "category_id": "centrifuges"
+        "category_id": "centrifuges",
+        "category_name": "Centrifuges"
     },
     {
         "id": "digital-dry-baths",
         "name": "Digital Dry Baths",
-        "category_id": "thermal-control"
+        "category_id": "thermal-control",
+        "category_name": "Thermal Control"
+
     },
     {
         "id": "3d-shakers",
         "name": "3D-Shakers",
-        "category_id": "shakers"
+        "category_id": "shakers",
+        "category_name": "Shakers"
     },
     {
         "id": "linear-shakers",
         "name": "Linear Shakers",
-        "category_id": "shakers"
+        "category_id": "shakers",
+        "category_name": "Shakers"
     },
     {
         "id": "orbital-shakers",
         "name": "Orbital Shakers",
-        "category_id": "shakers"
+        "category_id": "shakers",
+        "category_name": "Shakers"
     },
     {
         "id": "rocking-shakers",
         "name": "Rocking Shakers",
-        "category_id": "shakers"
+        "category_id": "shakers",
+        "category_name": "Shakers"
     },
     {
         "id": "deck-rocking-shakers",
         "name": "Deck Rocking Shakers",
-        "category_id": "shakers"
+        "category_id": "shakers",
+        "category_name": "Shakers"
     },
     {
         "id": "microplate-mixer",
         "name": "Microplate Mixer",
-        "category_id": "mixers-rotators"
+        "category_id": "mixers-rotators",
+        "category_name": "Mixers & Rotators"
     },
     {
         "id": "vortex-mixers",
         "name": "Vortex Mixers",
-        "category_id": "mixers-rotators"
+        "category_id": "mixers-rotators",
+        "category_name": "Mixers & Rotators"
     },
     {
         "id": "tube-rotators",
         "name": "Tube Rotators",
-        "category_id": "mixers-rotators"
+        "category_id": "mixers-rotators",
+        "category_name": "Mixers & Rotators"
     },
     {
         "id": "tube-rollers",
         "name": "Tube Rollers",
-        "category_id": "mixers-rotators"
+        "category_id": "mixers-rotators",
+        "category_name": "Mixers & Rotators"
     },
     {
         "id": "thermal-cyclers",
         "name": "Thermal Cyclers",
-        "category_id": "thermal-cyclers-rt-pcr"
+        "category_id": "thermal-cyclers-rt-pcr",
+        "category_name": "Thermal Cyclers & RT-PCR"
     },
     {
         "id": "spectrophotometer",
         "name": "Spectrophotometer",
-        "category_id": "spectrophotometer-gelsmart"
+        "category_id": "spectrophotometer-gelsmart",
+        "category_name": "Spectrophotometer & GelSmart"
     },
     {
         "id": "gelsmart",
         "name": "GelSmart",
-        "category_id": "spectrophotometer-gelsmart"
+        "category_id": "spectrophotometer-gelsmart",
+        "category_name": "Spectrophotometer & GelSmart"
     },
     {
         "id": "mechanical-pipettes",
         "name": "Mechanical Pipettes",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "electronic-pipettes",
         "name": "Electronic Pipettes",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "pipette-fillers",
         "name": "Pipette Fillers",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "pipette-controller",
         "name": "Pipette Controller",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "stepper",
         "name": "Stepper",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "bottle-top-dispensers",
         "name": "Bottle Top Dispensers",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     },
     {
         "id": "vacuum-aspiration-system",
         "name": "Vacuum Aspiration System",
-        "category_id": "liquid-handling"
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
     }
 ]

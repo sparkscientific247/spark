@@ -1,0 +1,14 @@
+<h2 class="mb-3">{{subCategoryName}}</h2>
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb justify-content-center" style="background: transparent">
+        @for(breadCumb of breadCumbs; track breadCumb;) {
+        <li class="breadcrumb-item" ngClass="{'active': $last || breadCumb.id === null}">
+            @if(breadCumb.id) {
+            <a [routerLink]="[breadCumb.id]" style="color: white; text-decoration: none">{{breadCumb.name}}</a>
+            } @else {
+            {{breadCumb.name}}
+            }
+        </li>
+        }
+    </ol>
+</nav>
