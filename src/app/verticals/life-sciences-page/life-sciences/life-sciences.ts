@@ -158,9 +158,20 @@ export class LifeSciences implements OnInit, AfterViewInit {
     }
   }
 
-  toggleBrand(brand: string): void {
-    this.expandedBrand = this.expandedBrand === brand ? null : brand;
+toggleBrand(brand: string): void {
+  if (this.expandedBrand === brand) {
+    // collapse → reset URL
+    this.expandedBrand = null;
+    this.router.navigate(['/verticals/life-sciences-page/life-sciences']);
+  } else {
+    // expand → update URL with brand
+    this.expandedBrand = brand;
+    this.router.navigate(
+      ['/verticals/life-sciences-page/life-sciences', brand.toLowerCase()],
+      { state: { expandedBrand: brand } }
+    );
   }
+}
 
   @HostListener('window:scroll', [])
   onWindowScroll(): void {}
