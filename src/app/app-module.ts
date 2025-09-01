@@ -53,7 +53,7 @@ import { BlogDetail } from './blog-detail/blog-detail';
     ProductSlider,
     ProductFeatures,
     ProductSpecs,
-    ProductRelatedCategories
+    ProductRelatedCategories,
     BlogDetail
   ],
   imports: [
