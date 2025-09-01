@@ -83,37 +83,36 @@
               >Blog</a
             >
           </li> -->
-         <li class="nav-item dropdown">
-  <a
-    class="nav-link dropdown-toggle"
-    href="#"
-    id="insightsDropdown"
-    role="button"
-    data-bs-toggle="dropdown"
-    aria-expanded="false"
-  >
-    Insights & Updates
-  </a>
-  <ul class="dropdown-menu" aria-labelledby="insightsDropdown">
-    <li>
-      <a
-        class="dropdown-item"
-        routerLink="/blog"
-        routerLinkActive="active"
-        >Blog</a
-      >
-    </li>
-    <li>
-      <a
-        class="dropdown-item"
-        routerLink="/news-and-events"
-        routerLinkActive="active"
-        >News & Events</a
-      >
-    </li>
-  </ul>
-</li>
-
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="insightsDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Insights & Updates
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="insightsDropdown">
+              <li>
+                <a
+                  class="dropdown-item"
+                  routerLink="/blog"
+                  routerLinkActive="active"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  class="dropdown-item"
+                  routerLink="/news-and-events"
+                  routerLinkActive="active"
+                  >News & Events</a
+                >
+              </li>
+            </ul>
+          </li>
 
           <li class="nav-item">
             <a class="nav-link" routerLink="/careers" routerLinkActive="active"
@@ -128,6 +127,11 @@
               >Contact Us</a
             >
           </li>
+          <li class="nav-item">
+            <a  class="nav-link" routerLink="/search" routerLinkActive="active"
+              ><i class="fa fa-search" aria-hidden="true"></i>
+            </a>
+          </li>
         </ul>
         <!-- <form class="d-flex search-form" role="search">
           <input
@@ -137,16 +141,6 @@
             aria-label="Search"
           />
         </form> -->
-        <form class="d-flex search-form" role="search" (ngSubmit)="onSearch()">
-          <input
-            class="form-control"
-            type="search"
-            name="search"
-            [(ngModel)]="searchValue"
-            placeholder="Search..."
-            aria-label="Search"
-          />
-        </form>
       </div>
     </div>
   </nav>

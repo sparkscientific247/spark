@@ -1,0 +1,40 @@
+<div class="blog-details">
+  <div *ngIf="blog" class="container">
+    <div class="row">
+      <div class="col-12">
+        <img
+          *ngIf="blog.heroImageSuggested"
+          [src]="blog.heroImageSuggested"
+          alt="{{ blog.title }}"
+          class="img-fluid d-block mx-auto mb-3"
+        />
+
+        <h1 class="fs_32 mt-4">{{ blog.title }}</h1>
+        <!-- <p>{{ blog.datePublished }}</p> -->
+
+        <div *ngFor="let section of blog.sections" class="blog-section mt-3">
+          <h3 class="fs_25">{{ section.heading }}</h3>
+
+          <p *ngFor="let content of section.content" [innerHTML]="content"></p>
+          <ul *ngIf="section.bullets">
+            <li
+              *ngFor="let bullet of section.bullets"
+              [innerHTML]="bullet"
+            ></li>
+          </ul>
+          <p
+            *ngFor="let text of section.conclusion_text"
+            [innerHTML]="text"
+          ></p>
+
+          <img
+            *ngIf="section.suggestedImage"
+            [src]="section.suggestedImage"
+            alt="{{ section.heading }}"
+            class="img-fluid product d-block mx-auto mb-3"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -30,6 +30,7 @@ import { ProductSlider } from './general-laboratory-instruments/product-slider/p
 import { ProductFeatures } from './general-laboratory-instruments/product-features/product-features';
 import { ProductSpecs } from './general-laboratory-instruments/product-specs/product-specs';
 import { ProductRelatedCategories } from './general-laboratory-instruments/product-related-categories/product-related-categories';
+import { BlogDetail } from './blog-detail/blog-detail';
 @NgModule({
   declarations: [
     App,
@@ -53,6 +54,7 @@ import { ProductRelatedCategories } from './general-laboratory-instruments/produ
     ProductFeatures,
     ProductSpecs,
     ProductRelatedCategories
+    BlogDetail
   ],
   imports: [
     BrowserModule,
