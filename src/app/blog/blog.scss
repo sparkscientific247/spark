@@ -106,6 +106,9 @@
         text-decoration: none;
         font-weight: bold;
         transition: color 0.3s ease;
+        &:hover{
+          color: #fff !important;
+        }
       }
 
       .read-more:hover {
