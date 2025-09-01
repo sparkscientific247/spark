@@ -29,7 +29,7 @@ export class DataService {
   }
 
   getBreadCumbs(id: string) {
-    return this.http.get<any>('assets/subCategories.json').pipe(
+    return this.getSubCategories().pipe(
       switchMap((subcategories: any[]) => {
         const subCategory = subcategories.find(subcategory => subcategory.id == id);
         return this.getCategories().pipe(
@@ -47,8 +47,44 @@ export class DataService {
     );
   }
 
+  getProductBreadCumbs(id: string) {
+    return this.getProducts().pipe(
+      switchMap((products: any[]) => {
+        const product = products.find(product => product.id == id);
+        return this.getSubCategories().pipe(
+          map(sub_categories => {
+            const subCategory = sub_categories.find((category: any) => category.id == product.sub_category_id);
+            return [
+              { id: `/${subCategory.id}`, name: subCategory.name },
+              { id: null, name: product.name },
+            ];
+          })
+        )
+      })
+    );
+  }
+
+
+  getProductRelatedCategories(sub_category_id: string) {
+    return this.getSubCategories().pipe(
+      switchMap((subcategories: any[]) => {
+        const subCategory = subcategories.find(subcategory => subcategory.id == sub_category_id);
+        return this.getCategories().pipe(
+          map(categories => {
+            return categories.filter((category: any) => category.id !== subCategory.category_id);
+          })
+        );
+      })
+    );
+  }
+
   getCategoryDetails(subCategoryFilePath: string) {
     return this.http.get<any>(`${'assets/subcategories/' + subCategoryFilePath + '.json'}`);
+  }
+
+
+  getProductDetails(productFileName: string) {
+    return this.http.get<any>(`${'assets/products/' + productFileName + '.json'}`);
   }
 
   // isSubCategory(slug: string) {

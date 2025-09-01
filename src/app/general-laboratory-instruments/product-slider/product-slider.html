@@ -1,0 +1,15 @@
+<div class="main-slider">
+    @for(image of productData?.product_images; track image;) {
+    <div>
+        <img [src]="'images/products/'+ product_slug + '/' + image" class="main-img w-100" alt="Product Image" />
+    </div>
+    }
+</div>
+
+<div class="thumb-slider mt-3">
+    @for(image of productData?.product_images; track image;) {
+    <div>
+        <img [src]="'images/products/'+ product_slug + '/' + image" class="thumb-img" alt="Thumbnail" />
+    </div>
+    }
+</div>

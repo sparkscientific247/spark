@@ -1,0 +1,29 @@
+:host {
+    .technical-specs {
+        background-color: #fff;
+        margin-top: 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+
+        h5 {
+            color: #ff0020;
+            font-weight: 800;
+        }
+
+        .spec-list {
+            list-style: none;
+            padding-left: 20px;
+
+            li {
+                margin-bottom: 6px;
+                color: #333;
+                font-size: 16px;
+                font-family: "Open Sans", sans-serif;
+
+                strong {
+                    color: #333;
+                }
+            }
+        }
+    }
+}
