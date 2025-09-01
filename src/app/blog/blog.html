@@ -29,7 +29,7 @@
               <span class="post-date">{{ post.date }}</span>
               <h3 class="post-title">{{ post.title }}</h3>
               <p class="post-subtitle">{{ post.subtitle }}</p>
-              <a href="#" class="read-more">Read more &rarr;</a>
+              <a [routerLink]="['/blog', post.slug]"  class="read-more">Read more &rarr;</a>
             </div>
           </div>
 

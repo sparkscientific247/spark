@@ -25,6 +25,7 @@ import { ProductCard } from './general-laboratory-instruments/product-card/produ
 import { Breadcumb } from './general-laboratory-instruments/breadcumb/breadcumb';
 import { Search } from './search/search';
 import { HighlightSearchPipe } from './pipes/highlight-search-pipe';
+import { BlogDetail } from './blog-detail/blog-detail';
 @NgModule({
   declarations: [
     App,
@@ -42,7 +43,8 @@ import { HighlightSearchPipe } from './pipes/highlight-search-pipe';
     ProductCard,
     Breadcumb,
     Search,
-    HighlightSearchPipe
+    HighlightSearchPipe,
+    BlogDetail
   ],
   imports: [
     BrowserModule,

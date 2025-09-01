@@ -11,9 +11,10 @@ export class Blog implements OnInit {
   blogPosts = [
     {
       id: 1,
-      title: 'Breakthrough Discoveries',
-      subtitle: 'Unveiling Revolutionary Biotechnologies',
+      title: 'Magnetic Hotplate Stirrer',
+      subtitle: ' A Complete Guide for Laboratory Use',
       date: 'July 10, 2025',
+       slug: 'magnetic-hotplate-stirrer-a-complete-guide-for-laboratory-use'
     },
     {
       id: 2,

@@ -9,6 +9,7 @@ import { NotFound } from './not-found/not-found';
 import { Search } from './search/search';
 import { SlugResolver } from './slug-resolver/slug-resolver';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
+import { BlogDetail } from './blog-detail/blog-detail';
 
 const routes: Routes = [
   {
@@ -37,6 +38,7 @@ const routes: Routes = [
     path: 'blog',
     component: Blog,
   },
+   { path: 'blog/:slug', component: BlogDetail },
   {
     path: 'contact-us',
     component: ContactUs,
