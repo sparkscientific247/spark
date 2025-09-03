@@ -1,0 +1,135 @@
+{
+    "meta": {
+        "title": "MS–H–ProA | Digital Magnetic Hotplate Stirrer | High-Performance Lab Equipment",
+        "description": "Discover the MS–H–ProA, a high-performance digital magnetic hotplate stirrer designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications.",
+        "keywords": "MS–H–ProA, Digital Magnetic Hotplate Stirrer, Laboratory Equipment, Precision Mixing, Efficient Heating, Brushless DC Motor, Ceramic-Coated Plate, Digital Controls, Lab Safety, Chemical Applications"
+    },
+    "heading": "HP380-Pro",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications, the MS–H–ProA ensures reliable stirring and precise thermal control for demanding lab tasks.",
+        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability."
+    ],
+    "product_images": [
+        "MS-H-ProA-1.png",
+        "MS-H-ProA-2.png",
+        "MS-H-ProA-3.png",
+        "MS-H-ProA-4 (1).png",
+        "MS-H-ProA-7.png"
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High-precision temperature control",
+                "Powerful brushless DC motor",
+                "Consistent stirring performance",
+                "±1°C temperature accuracy"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Ceramic-coated heating surface",
+                "Digital LED display",
+                "Compact laboratory design",
+                "Chemical resistant materials"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection",
+                "Dry heating protection",
+                "Timer with auto shut-off",
+                "Fume hood compatible"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient to 380°C"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±1°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "Digital LED"
+                },
+                {
+                    "key": "Heating Power",
+                    "value": "750W"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "50-1500 rpm"
+                },
+                {
+                    "key": "Motor Type",
+                    "value": "Brushless DC"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "5L"
+                },
+                {
+                    "key": "Speed Accuracy",
+                    "value": "±1%"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "280 × 280 × 85mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.2kg"
+                },
+                {
+                    "key": "Plate Material",
+                    "value": "Ceramic-coated aluminum"
+                },
+                {
+                    "key": "Plate Size",
+                    "value": "135 × 135mm"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "220-240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Over-temp protection"
+                },
+                {
+                    "key": "Certification",
+                    "value": "CE, RoHS"
+                },
+                {
+                    "key": "Timer",
+                    "value": "1min - 999min"
+                }
+            ]
+        }
+    ]
+}
