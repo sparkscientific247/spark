@@ -1,82 +1,10 @@
 [
     {
-        "id": "ms-h-proa",
+        "id": "ms-h-proa1",
         "name": "MS-H-ProA",
         "sub_category_id": "magnetic-hotplate-stirrer",
         "img_path": "MS-H-ProA-1.png",
         "keywords": "MS-H-ProA, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
         "description": "The MS-H-ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h280-pro",
-        "name": "MS-H280 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h280-pro.png",
-        "keywords": "MS-H280 Pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-280 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h-pro+",
-        "name": "MS-H-Pro+",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "MS-H-ProA-1.png",
-        "keywords": "Ms-h-pro+, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-Pro+ is an advanced digital magnetic hotplate stirrer, engineered for precise mixing and effective heating in laboratory settings."
-    },
-    {
-        "id": "ms-h-prot",
-        "name": "MS-H-ProT",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "MS-H-Prot.png",
-        "keywords": "MS-H-ProT, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-ProT is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h-s",
-        "name": "MS-H-S",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h-ss.png",
-        "keywords": "MS-H-S, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-S is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h380-pro",
-        "name": "MS-H380 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h380.png",
-        "keywords": "ms-h380-pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-380 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms7-h550-pro",
-        "name": "MS7-H550 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h550.png",
-        "keywords": "ms7-h550-pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS7-H550 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms7-h550-s",
-        "name": "MS7-H550-S",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms7-h550-p.png",
-        "keywords": "ms7-h550-s, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS7-H550-S is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "hp550-s",
-        "name": "HP550-S",
-        "sub_category_id": "hotplates",
-        "img_path": "hp550-s.png",
-        "keywords": "hp550s, Hotplate, laboratory hotplate, laboratory equipment, chemical-resistant hotplate, digital hotplate, laboratory instruments",
-        "description": "The HP550-S is a reliable and efficient hotplate, designed for consistent heating in various laboratory applications."
-    },
-    {
-        "id": "hp380-pro",
-        "name": "HP380-Pro",
-        "sub_category_id": "hotplates",
-        "img_path": "hp380-pro.png",
-        "keywords":"hp380-pro, Hotplate, laboratory hotplate, laboratory equipment, chemical-resistant hotplate, digital hotplate, laboratory instruments",
-        "description": "The HP380-Pro is a high-performance hotplate, engineered for precise temperature control and uniform heating in laboratory settings."
     }
 ]

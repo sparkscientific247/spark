@@ -13,14 +13,14 @@ export class Product implements OnInit, AfterViewInit {
   activeTab: string = 'overview';
   activeBtn: string = 'demo';
 
-  productImages: string[] = [
-    '/images/products/ms-h-proa/MS-H-ProA-1.png',
-    '/images/products/ms-h-proa/MS-H-ProA-2.png',
-    '/images/products/ms-h-proa/MS-H-ProA-3.png',
-    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
-    '/images/products/ms-h-proa/MS-H-ProA-7.png',
-    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
-  ];
+  // productImages: string[] = [
+  //   '/images/products/ms-h-proa/MS-H-ProA-1.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-2.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-3.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-7.png',
+  //   // '/images/products/ms-h-proa/MS-H-ProA-5.png',
+  // ];
 
   productData: any;
   breadCumbs: any[] = [];
