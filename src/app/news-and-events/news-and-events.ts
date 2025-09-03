@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import Aos from 'aos';
 
 export interface NewsEvent {
   id: number;
@@ -11,6 +12,7 @@ export interface NewsEvent {
   description: string;
   type: 'news' | 'event';
 }
+
 @Component({
   selector: 'app-news-and-events',
   standalone: false,
@@ -139,9 +141,23 @@ export class NewsAndEvents implements OnInit {
   constructor() {}
 
   ngOnInit(): void {
+    // Initialize AOS
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+
+    // Scroll to top on load
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh();
+    }, 100);
+
+    // Update category counts
     this.updateCategoryCounts();
   }
-
   updateCategoryCounts() {
     const categoryMap: { [key: string]: number } = {};
 
