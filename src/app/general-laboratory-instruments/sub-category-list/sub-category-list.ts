@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, Input, OnInit } from '@angular/core';
 import { DataService } from '../../services/data-service';
 import { map } from 'rxjs';
 import { Router } from '@angular/router';
@@ -15,7 +15,9 @@ export class SubCategoryList implements OnInit {
   highlightedSubcategory: string = '';
   constructor(
     private dataService: DataService,
-    private router: Router
+    private router: Router,
+    private cdr: ChangeDetectorRef
+
   ) { }
 
   ngOnInit() {
@@ -26,6 +28,7 @@ export class SubCategoryList implements OnInit {
       ).subscribe(subCategories => {
         if (subCategories.length > 0) {
           this.subCategories = subCategories;
+          this.cdr.detectChanges(); // Ensure view updates with new subcategories
         }
       });
     }

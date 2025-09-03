@@ -102,21 +102,21 @@
                 </div>
             </div>
             <!-- . key features -->
-            @if(productData.features) {
+            @if(productData?.features) {
             <div id="features">
                 <app-product-features [features]="productData.features"></app-product-features>
             </div>
             }
             <!--  technical specs -->
-            @if(productData.specifications) {
+            @if(productData?.specifications) {
             <div id="specifications">
                 <app-product-specs [specifications]="productData.specifications"></app-product-specs>
             </div>
             }
             <!-- our product-->
-            @if(productData?.related_categories?.length){
+            @if(product_related_categories.length){
             <app-product-related-categories
-                [categories]="productData.related_categories"></app-product-related-categories>
+                [categories]="product_related_categories"></app-product-related-categories>
             }
 
         </div>
