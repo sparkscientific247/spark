@@ -25,11 +25,17 @@ export class GeneralLaboratoryInstruments {
 
   @ViewChild('ourShopSection') ourShopSection!: ElementRef;
   @ViewChildren('categoryCard') categoryCards!: QueryList<ElementRef>;
+  stateParam: any;
 
   constructor(
     private router: Router,
     private dataService: DataService
-  ) { }
+  ) {
+    const navigation = this.router.getCurrentNavigation();
+    if (navigation && navigation.extras.state) {
+      this.stateParam = navigation.extras.state;
+    }
+  }
 
   ngOnInit(): void {
     Aos.init({
@@ -43,10 +49,14 @@ export class GeneralLaboratoryInstruments {
   }
 
   ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
-      Aos.refresh();
-    }, 100); // slight delay to allow DOM to render
+    if (this.stateParam && this.stateParam['category']) {
+      this.setActiveCategory(this.stateParam['category'].id);
+    } else {
+      setTimeout(() => {
+        window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
+        Aos.refresh();
+      }, 100); // slight delay to allow DOM to render
+    }
   }
 
   getCategories() {
@@ -71,6 +81,7 @@ export class GeneralLaboratoryInstruments {
         });
       } else {
         const index = this.categories.findIndex((v) => v.id === id);
+        console.log('Scrolling to category index:', index, this.categoryCards);
         if (index !== -1 && this.categoryCards) {
           const cardElement = this.categoryCards.get(index);
           cardElement?.nativeElement.scrollIntoView({

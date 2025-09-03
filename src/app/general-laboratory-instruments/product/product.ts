@@ -1,0 +1,138 @@
+import { Component, AfterViewInit, OnInit, Inject } from '@angular/core';
+import Aos from 'aos';
+import { DataService } from '../../services/data-service';
+import { Router } from '@angular/router';
+declare var $: any;
+@Component({
+  selector: 'app-product',
+  standalone: false,
+  templateUrl: './product.html',
+  styleUrl: './product.scss'
+})
+export class Product implements OnInit, AfterViewInit {
+  activeTab: string = 'overview';
+  activeBtn: string = 'demo';
+
+  productImages: string[] = [
+    '/images/products/ms-h-proa/MS-H-ProA-1.png',
+    '/images/products/ms-h-proa/MS-H-ProA-2.png',
+    '/images/products/ms-h-proa/MS-H-ProA-3.png',
+    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
+    '/images/products/ms-h-proa/MS-H-ProA-7.png',
+    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
+  ];
+
+  productData: any;
+  breadCumbs: any[] = [];
+
+  constructor(
+    private router: Router,
+    private dataService: DataService,
+    @Inject('subCategory') public subcategory_slug: string,
+    @Inject('productId') public product_slug: string
+  ) { }
+
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+
+    if (this.product_slug && this.subcategory_slug) {
+      this.getProductBreadCumbs();
+      this.getProductDetails();
+      this.getProductRelatedCategories();
+    }
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Recalculate AOS after view init
+    }, 100);
+    this.initializeSliders();
+  }
+
+
+  getProductBreadCumbs() {
+    this.dataService.getProductBreadCumbs(this.product_slug).subscribe((data) => {
+      console.log('Product BreadCumbs:', data);
+      this.breadCumbs = data;
+    });
+  }
+
+  getProductDetails() {
+    this.dataService.getProductDetails(this.product_slug).subscribe((data) => {
+      console.log('Product Details:', data);
+      if (data) {
+        this.productData = data;
+      }
+    });
+  }
+
+  getProductRelatedCategories() {
+    this.dataService.getProductRelatedCategories(this.subcategory_slug).subscribe((data) => {
+      this.productData.related_categories = data;
+    });
+  }
+
+
+
+  initializeSliders() {
+    // setTimeout(() => {
+    // Initialize Slick sliders
+    // $('.main-slider').slick({
+    //   slidesToShow: 1,
+    //   slidesToScroll: 1,
+    //   arrows: false,
+    //   fade: true,
+    //   asNavFor: '.thumb-slider',
+    // });
+
+    // $('.thumb-slider').slick({
+    //   slidesToShow: 4,
+    //   slidesToScroll: 1,
+    //   asNavFor: '.main-slider',
+    //   dots: false,
+    //   centerMode: false,
+    //   focusOnSelect: true,
+    //   arrows: true,
+    //   prevArrow: '<button class="slick-prev slick-arrow"><</button>',
+    //   nextArrow: '<button class="slick-next slick-arrow">></button>',
+    // });
+    // Our Products section slider
+    // $('.product-slider').slick({
+    //   slidesToShow: 4,
+    //   slidesToScroll: 3,
+    //   autoplay: true,
+    //   autoplaySpeed: 3000, // wait 3 seconds before sliding
+    //   speed: 1000, // animation takes 1 second
+    //   arrows: true,
+    //   dots: true,
+    //   prevArrow: '<button class="slick-prev slick-arrow"><</button>',
+    //   nextArrow: '<button class="slick-next slick-arrow">></button>',
+    //   responsive: [
+    //     { breakpoint: 992, settings: { slidesToShow: 3 } },
+    //     { breakpoint: 768, settings: { slidesToShow: 2 } },
+    //     { breakpoint: 576, settings: { slidesToShow: 1 } },
+    //   ],
+    // });
+    // }, 2000);
+  }
+  scrollTo(section: string): void {
+    this.activeTab = section;
+    const element = document.getElementById(section);
+    if (element) {
+      const yOffset = -80; // <-- 90px margin from top
+      const y =
+        element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
+  }
+
+  setActiveBtn(button: string): void {
+    this.activeBtn = button;
+  }
+}

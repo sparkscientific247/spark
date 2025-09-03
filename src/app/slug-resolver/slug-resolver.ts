@@ -5,6 +5,7 @@ import { HttpClient } from '@angular/common/http';
 import { filter, map } from 'rxjs';
 import { SubCategory } from '../general-laboratory-instruments/sub-category/sub-category';
 import { NotFound } from '../not-found/not-found';
+import { Product } from '../general-laboratory-instruments/product/product';
 
 @Component({
   selector: 'app-slug-resolver',
@@ -68,7 +69,7 @@ export class SlugResolver implements OnInit {
         this.dataService.isProduct(product).subscribe({
           next: (data) => {
             if (data) {
-              this.componentToRender = SubCategory;
+              this.componentToRender = Product;
               this.customInjector = this.dataService.createInjector(subcategory, product);
             } else {
               this.componentToRender = NotFound;

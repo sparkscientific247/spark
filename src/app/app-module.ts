@@ -25,6 +25,11 @@ import { ProductCard } from './general-laboratory-instruments/product-card/produ
 import { Breadcumb } from './general-laboratory-instruments/breadcumb/breadcumb';
 import { Search } from './search/search';
 import { HighlightSearchPipe } from './pipes/highlight-search-pipe';
+import { Product } from './general-laboratory-instruments/product/product';
+import { ProductSlider } from './general-laboratory-instruments/product-slider/product-slider';
+import { ProductFeatures } from './general-laboratory-instruments/product-features/product-features';
+import { ProductSpecs } from './general-laboratory-instruments/product-specs/product-specs';
+import { ProductRelatedCategories } from './general-laboratory-instruments/product-related-categories/product-related-categories';
 import { BlogDetail } from './blog-detail/blog-detail';
 @NgModule({
   declarations: [
@@ -44,6 +49,11 @@ import { BlogDetail } from './blog-detail/blog-detail';
     Breadcumb,
     Search,
     HighlightSearchPipe,
+    Product,
+    ProductSlider,
+    ProductFeatures,
+    ProductSpecs,
+    ProductRelatedCategories,
     BlogDetail
   ],
   imports: [
