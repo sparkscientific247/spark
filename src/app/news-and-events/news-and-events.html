@@ -22,70 +22,83 @@
       <div class="row">
         <!-- Sidebar -->
         <div class="col-md-3">
-        <div class="sidebar">
-          <h5 class="h4_20"><i class="fa-regular fa-folder"></i> Categories</h5>
-          <ul>
-            <li
-              class="h5_20"
-              (click)="selectedCategory='all'"
-              [class.active]="selectedCategory==='all'"
-            >
-              All <span>{{ items.length }}</span>
-            </li>
-            <li
-              class="h5_20"
-              *ngFor="let cat of categories"
-              (click)="selectedCategory=cat.name"
-              [class.active]="selectedCategory===cat.name"
-            >
-              {{cat.name}} <span>{{cat.count}}</span>
-            </li>
-          </ul>
+          <div class="sidebar">
+            <h5 class="h4_20">
+              <i class="fa-regular fa-folder"></i> Categories
+            </h5>
+            <ul>
+              <li
+                class="h5_20"
+                (click)="selectedCategory='all'; currentPageNews=1"
+                [class.active]="selectedCategory==='all'"
+              >
+                All <span>{{ items.length }}</span>
+              </li>
+              <li
+                class="h5_20"
+                *ngFor="let cat of categories"
+                (click)="selectedCategory=cat.name; currentPageNews=1"
+                [class.active]="selectedCategory===cat.name"
+              >
+                {{cat.name}} <span>{{cat.count}}</span>
+              </li>
+            </ul>
+          </div>
         </div>
-</div>
         <!-- Main Content -->
         <div class="col-md-9">
-<div class="least-news">
-          <!-- Latest News -->
-          <h4>Latest News</h4>
-          <div *ngIf="filteredNews.length > 0; else noNews">
-            <div class="row">
-              <div
-                class="col-md-4 mb-4"
-                *ngFor="let news of filteredNews | slice:(currentPageNews-1)*itemsPerPage:(currentPageNews)*itemsPerPage"
-              >
-                <div class="card h-100">
-                  <img
-                    [src]="news.image"
-                    class="card-img-top"
-                    alt="{{news.title}}"
-                  />
-                  <div class="card-body">
-                    <h6 class="category">{{ news.category }}</h6>
-                    <h5 class="h5_20 card-title">{{ news.title }}</h5>
-                    <p class="card-text">{{ news.description }}</p>
-                    <p class="authors">
-                      <small><i class="fa-solid fa-user"></i>{{ news.author }}</small>
-                      <span><small><i class="fa-solid fa-calendar"></i> {{ news.date }}</small></span>
-                    </p>
-                    <div class="share-icon d-flex">
-                      <button class="btn btn-color read-btn">
-                        {{ news.btn }}
-                      </button>
-                      <p><i class="fa-solid fa-share-from-square"></i></p>
+          <div class="least-news">
+            <!-- Latest News -->
+            <h4>Latest News</h4>
+            <div *ngIf="filteredNews.length > 0; else noNews">
+              <div class="row">
+                <div
+                  class="col-md-4 mb-4"
+                  *ngFor="let news of filteredNews | slice:(currentPageNews-1)*itemsPerPage:(currentPageNews)*itemsPerPage"
+                >
+                  <div class="card h-100">
+                    <img
+                      [src]="news.image"
+                      class="card-img-top"
+                      alt="{{news.title}}"
+                    />
+                    <div class="card-body">
+                      <h6 class="category">{{ news.category }}</h6>
+                      <h5 class="h5_20 card-title">{{ news.title }}</h5>
+                      <p class="card-text">{{ news.description }}</p>
+                      <p class="authors">
+                        <small
+                          ><i class="fa-solid fa-user"></i>{{ news.author
+                          }}</small
+                        >
+                        <span
+                          ><small
+                            ><i class="fa-solid fa-calendar"></i> {{ news.date
+                            }}</small
+                          ></span
+                        >
+                      </p>
+                      <div class="share-icon d-flex">
+                        <button class="btn btn-color read-btn">
+                          {{ news.btn }}
+                        </button>
+                        <p><i class="fa-solid fa-share-from-square"></i></p>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          </div>
           <ng-template #noNews>
             <p class="text-muted text-center">Sorry, no Latest News found.</p>
           </ng-template>
 
           <!-- News Pagination -->
-          <nav class="custom-pagination" *ngIf="filteredNews.length > itemsPerPage">
+          <nav
+            class="custom-pagination"
+            *ngIf="filteredNews.length > itemsPerPage"
+          >
             <ul class="pagination">
               <li
                 class="page-item"
@@ -113,30 +126,35 @@
           </nav>
 
           <!-- Upcoming Events -->
-           <div class="upcoming">
-          <h4 class="mt-5">Upcoming Events</h4>
-          <div *ngIf="filteredEvents.length > 0; else noEvents">
-            <div class="row">
-              <div
-                class="col-md-4 mb-4"
-                *ngFor="let event of filteredEvents | slice:(currentPageEvents-1)*itemsPerPage:(currentPageEvents)*itemsPerPage"
-              >
-                <div class="card h-100">
-                  <img
-                    [src]="event.image"
-                    class="card-img-top"
-                    alt="{{ event.title }}"
-                  />
-                  <div class="card-body">
-                    <h5 class="h5_20 card-title">{{ event.title }}</h5>
-                    <small class="up-new"><span> Date: </span> {{ event.date }}</small>
-                    <p class="card-text"><span class="location">Location:</span> {{ event.description }}</p>
-                    <button class="btn btn-color w-100 mt-2">Join Us</button>
+          <div class="upcoming">
+            <h4 class="mt-5">Upcoming Events</h4>
+            <div *ngIf="filteredEvents.length > 0; else noEvents">
+              <div class="row">
+                <div
+                  class="col-md-4 mb-4"
+                  *ngFor="let event of filteredEvents | slice:(currentPageEvents-1)*itemsPerPage:(currentPageEvents)*itemsPerPage"
+                >
+                  <div class="card h-100">
+                    <img
+                      [src]="event.image"
+                      class="card-img-top"
+                      alt="{{ event.title }}"
+                    />
+                    <div class="card-body">
+                      <h5 class="h5_20 card-title">{{ event.title }}</h5>
+                      <small class="up-new"
+                        ><span> Date: </span> {{ event.date }}</small
+                      >
+                      <p class="card-text">
+                        <span class="location">Location:</span> {{
+                        event.description }}
+                      </p>
+                      <button class="btn btn-color w-100 mt-2">Join Us</button>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
           </div>
           <ng-template #noEvents>
             <p class="text-muted text-center">
@@ -145,7 +163,10 @@
           </ng-template>
 
           <!-- Events Pagination -->
-          <nav class="custom-pagination" *ngIf="filteredEvents.length > itemsPerPage">
+          <nav
+            class="custom-pagination"
+            *ngIf="filteredEvents.length > itemsPerPage"
+          >
             <ul class="pagination">
               <li
                 class="page-item"
@@ -171,7 +192,6 @@
               </li>
             </ul>
           </nav>
-
         </div>
       </div>
     </div>
