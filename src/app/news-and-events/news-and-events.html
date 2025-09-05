@@ -6,7 +6,9 @@
         src="/images/blog-banner.jpeg"
         width="100%"
         class="rounded-4"
-        alt="Banner" data-aos="zoom-in" data-aos-delay="300"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
       />
       <!-- <div  data-aos="zoom-in" data-aos-delay="500"> -->
       <div class="search-bar container">
@@ -31,15 +33,16 @@
             <ul>
               <li
                 class="h5_20"
-                (click)="selectedCategory='all'; currentPageNews=1"
+                (click)="selectedCategory='all'; currentPageNews=1; currentPageEvents=1"
                 [class.active]="selectedCategory==='all'"
               >
                 All <span>{{ items.length }}</span>
               </li>
+
               <li
                 class="h5_20"
                 *ngFor="let cat of categories"
-                (click)="selectedCategory=cat.name; currentPageNews=1"
+                (click)="selectedCategory=cat.name; currentPageNews=1; currentPageEvents=1"
                 [class.active]="selectedCategory===cat.name"
               >
                 {{cat.name}} <span>{{cat.count}}</span>
@@ -143,6 +146,8 @@
                       alt="{{ event.title }}"
                     />
                     <div class="card-body">
+                      <h6 class="category">{{ event.category }}</h6>
+
                       <h5 class="h5_20 card-title">{{ event.title }}</h5>
                       <small class="up-new"
                         ><span> Date: </span> {{ event.date }}</small
