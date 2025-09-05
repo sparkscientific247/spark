@@ -39,8 +39,8 @@ export class SubCategory implements OnInit {
 
     if (this.slug) {
       this.getBreadCumbs();
-      this.getCategoryProducts();
-      this.getCategoryDetails();
+      this.getSubCategoryProducts();
+      this.getSubCategoryDetails();
     }
   }
 
@@ -62,7 +62,7 @@ export class SubCategory implements OnInit {
     })
   }
 
-  getCategoryProducts() {
+  getSubCategoryProducts() {
     this.dataService.getSubCategoryProducts(this.slug).subscribe({
       next: (res) => {
         this.products = res;
@@ -72,12 +72,17 @@ export class SubCategory implements OnInit {
     });
   }
 
-  getCategoryDetails() {
-    this.dataService.getCategoryDetails(this.slug).subscribe({
+  getSubCategoryDetails() {
+    this.dataService.getSubCategoryDetails(this.slug).subscribe({
       next: (res) => {
         this.sub_title = res.sub_title;
         this.subCategoryName = res.name;
         this.description = res.description;
+        this.dataService.updatemeta(
+          res.meta?.title || "",
+          res.meta?.description || '',
+          res.meta?.keywords || ''
+        );
       },
       error: (error) => { },
       complete: () => { }

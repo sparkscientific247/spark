@@ -13,17 +13,18 @@ export class Product implements OnInit, AfterViewInit {
   activeTab: string = 'overview';
   activeBtn: string = 'demo';
 
-  productImages: string[] = [
-    '/images/products/ms-h-proa/MS-H-ProA-1.png',
-    '/images/products/ms-h-proa/MS-H-ProA-2.png',
-    '/images/products/ms-h-proa/MS-H-ProA-3.png',
-    '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
-    '/images/products/ms-h-proa/MS-H-ProA-7.png',
-    // '/images/products/ms-h-proa/MS-H-ProA-5.png',
-  ];
+  // productImages: string[] = [
+  //   '/images/products/ms-h-proa/MS-H-ProA-1.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-2.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-3.png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-4 (1).png',
+  //   '/images/products/ms-h-proa/MS-H-ProA-7.png',
+  //   // '/images/products/ms-h-proa/MS-H-ProA-5.png',
+  // ];
 
   productData: any;
   breadCumbs: any[] = [];
+  product_related_categories: any[] = [];
 
   constructor(
     private router: Router,
@@ -58,7 +59,7 @@ export class Product implements OnInit, AfterViewInit {
 
   getProductBreadCumbs() {
     this.dataService.getProductBreadCumbs(this.product_slug).subscribe((data) => {
-      console.log('Product BreadCumbs:', data);
+      // console.log('Product BreadCumbs:', data);
       this.breadCumbs = data;
     });
   }
@@ -67,6 +68,11 @@ export class Product implements OnInit, AfterViewInit {
     this.dataService.getProductDetails(this.product_slug).subscribe((data) => {
       console.log('Product Details:', data);
       if (data) {
+        this.dataService.updatemeta(
+          data.meta?.title || "",
+          data.meta?.description || '',
+          data.meta?.keywords || ''
+        );
         this.productData = data;
       }
     });
@@ -74,7 +80,7 @@ export class Product implements OnInit, AfterViewInit {
 
   getProductRelatedCategories() {
     this.dataService.getProductRelatedCategories(this.subcategory_slug).subscribe((data) => {
-      this.productData.related_categories = data;
+      this.product_related_categories = data;
     });
   }
 

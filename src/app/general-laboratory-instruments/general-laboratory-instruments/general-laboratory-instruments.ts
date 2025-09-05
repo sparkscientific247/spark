@@ -4,6 +4,8 @@ import {
   ViewChild,
   ViewChildren,
   QueryList,
+  ChangeDetectionStrategy,
+  ChangeDetectorRef,
 } from '@angular/core';
 import Aos from 'aos';
 import { Router } from '@angular/router';
@@ -13,7 +15,8 @@ import { DataService } from '../../services/data-service';
   selector: 'app-general-laboratory-instruments',
   standalone: false,
   templateUrl: './general-laboratory-instruments.html',
-  styleUrl: './general-laboratory-instruments.scss'
+  styleUrl: './general-laboratory-instruments.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class GeneralLaboratoryInstruments {
 
@@ -29,9 +32,18 @@ export class GeneralLaboratoryInstruments {
 
   constructor(
     private router: Router,
-    private dataService: DataService
+    private dataService: DataService,
+    private cdr: ChangeDetectorRef
   ) {
     const navigation = this.router.getCurrentNavigation();
+    // if (performance && performance.getEntriesByType) {
+    //   const perfEntries = performance.getEntriesByType("navigation");
+    //   console.log("Performance API - navigation entries: ", perfEntries);
+    //   if (perfEntries && perfEntries.length > 0 && (perfEntries[0] as PerformanceNavigationTiming).type === 'reload') {
+    //     console.log("Page reloaded");
+    //     history.state && history.replaceState({}, '');
+    //   }
+    // }
     if (navigation && navigation.extras.state) {
       this.stateParam = navigation.extras.state;
     }
@@ -44,7 +56,11 @@ export class GeneralLaboratoryInstruments {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-
+    this.dataService.updatemeta(
+      'General Laboratory Instruments - Spark Scientific',
+      'Explore our wide range of General Laboratory Instruments including Microscopes, Centrifuges, Spectrophotometers, and more. Quality equipment for all your lab needs.',
+      'Laboratory Instruments, Microscopes, Centrifuges, Spectrophotometers, Lab Equipment'
+    );
     this.getCategories();
   }
 
@@ -63,8 +79,8 @@ export class GeneralLaboratoryInstruments {
     this.dataService.getCategories().subscribe((categories) => {
       if (categories.length > 0) {
         this.categories = categories;
+        this.cdr.detectChanges(); // Ensure view updates with new categories
       }
-
     });
   }
 
@@ -81,7 +97,7 @@ export class GeneralLaboratoryInstruments {
         });
       } else {
         const index = this.categories.findIndex((v) => v.id === id);
-        console.log('Scrolling to category index:', index, this.categoryCards);
+        // console.log('Scrolling to category index:', index, this.categoryCards);
         if (index !== -1 && this.categoryCards) {
           const cardElement = this.categoryCards.get(index);
           cardElement?.nativeElement.scrollIntoView({
@@ -99,7 +115,7 @@ export class GeneralLaboratoryInstruments {
     }
 
     const selected = this.categories.find((v) => v.id === this.activeCategory);
-    this.activeCategoryName = selected ? selected.display : 'General Laboratory Instruments';
+    this.activeCategoryName = selected ? selected.name : 'General Laboratory Instruments';
   }
 
 

@@ -1,5 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, Injector } from '@angular/core';
+import { Meta, Title } from '@angular/platform-browser';
 import { forkJoin, map, switchMap } from 'rxjs';
 
 @Injectable({
@@ -7,7 +8,11 @@ import { forkJoin, map, switchMap } from 'rxjs';
 })
 export class DataService {
 
-  constructor(private http: HttpClient) { }
+  constructor(
+    private http: HttpClient,
+    private metaService: Meta,
+    private titleService: Title
+  ) { }
 
   getCategories() {
     return this.http.get<any>('assets/categories.json');
@@ -78,7 +83,7 @@ export class DataService {
     );
   }
 
-  getCategoryDetails(subCategoryFilePath: string) {
+  getSubCategoryDetails(subCategoryFilePath: string) {
     return this.http.get<any>(`${'assets/subcategories/' + subCategoryFilePath + '.json'}`);
   }
 
@@ -129,6 +134,23 @@ export class DataService {
         { provide: 'subCategory', useValue: subCategory },
         { provide: 'productId', useValue: productId }
       ]
+    });
+  }
+
+
+  updatemeta(title: string, description: string, keywords: string) {
+    this.titleService.setTitle(title);
+
+    // ✅ Update meta description
+    this.metaService.updateTag({
+      name: 'description',
+      content: description
+    });
+
+    // ✅ Update meta keywords
+    this.metaService.updateTag({
+      name: 'keywords',
+      content: keywords
     });
   }
 }
