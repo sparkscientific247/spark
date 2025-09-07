@@ -1,15 +1,15 @@
-<div class="main-slider">
-    @for(image of productData?.product_images; track image;) {
-    <div>
-        <img [src]="'images/products/'+ product_slug + '/' + image" class="main-img w-100" alt="Product Image" />
-    </div>
-    }
-</div>
+@if (productData?.product_images?.length > 0) {
+<swiper-container style="--swiper-navigation-color: #000; --swiper-pagination-color: #000; --swiper-navigation-size: 32"
+    class="mySwiper" thumbs-swiper=".mySwiper2" space-between="10" navigation="true">
+    <swiper-slide *ngFor="let image of productData?.product_images;">
+        <img [src]="'images/products/'+ product_slug + '/' + image" class="img-fluid" />
+    </swiper-slide>
+</swiper-container>
 
-<div class="thumb-slider mt-3">
-    @for(image of productData?.product_images; track image;) {
-    <div>
-        <img [src]="'images/products/'+ product_slug + '/' + image" class="thumb-img" alt="Thumbnail" />
-    </div>
-    }
-</div>
+<swiper-container class="mySwiper2" style="--swiper-navigation-color: #000; --swiper-pagination-color: #000; "
+    space-between="10" slides-per-view="4" free-mode="true" watch-slides-progress="true">
+    <swiper-slide *ngFor="let image of productData?.product_images;">
+        <img [src]="'images/products/'+ product_slug + '/' + image" class="img-fluid" />
+    </swiper-slide>
+</swiper-container>
+}

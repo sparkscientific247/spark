@@ -1,49 +1,5 @@
-:host {
-    .main-slider {
-        img.main-img {
-            height: 450px;
-            object-fit: contain;
-        }
-    }
-
-    .thumb-slider {
-        display: flex;
-        gap: 5px;
-        justify-content: center;
-        align-items: center;
-        background-color: #fbfbfb;
-        padding: 10px 20px;
-
-        .slick-current img {
-            border: 2px solid #ff0020;
-            /* Change color as needed */
-            border-radius: 6px;
-            /* Optional for rounded corners */
-        }
-
-        .thumb-img {
-            border: 2px solid transparent;
-            cursor: pointer;
-            border-radius: 6px;
-            height: 90px;
-            width: 90px;
-        }
-
-        .thumb-img.active {
-            border: 2px solid #ff0020;
-        }
-
-        ::ng-deep .slick-prev:before,
-        ::ng-deep .slick-next:before {
-            color: #ff0020;
-        }
-    }
-
-    ::ng-deep .thumb-slider .slick-prev {
-        left: 0px !important;
-    }
-
-    ::ng-deep .thumb-slider .slick-next {
-        right: 0px !important;
-    }
+.mySwiper2 .swiper-slide-thumb-active {
+    opacity: 1;
+    border: 2px solid #ff0020;
+    border-radius: 6px;
 }
