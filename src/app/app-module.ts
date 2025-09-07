@@ -31,6 +31,7 @@ import { ProductFeatures } from './general-laboratory-instruments/product-featur
 import { ProductSpecs } from './general-laboratory-instruments/product-specs/product-specs';
 import { ProductRelatedCategories } from './general-laboratory-instruments/product-related-categories/product-related-categories';
 import { BlogDetail } from './blog-detail/blog-detail';
+import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
 @NgModule({
   declarations: [
     App,
@@ -54,7 +55,8 @@ import { BlogDetail } from './blog-detail/blog-detail';
     ProductFeatures,
     ProductSpecs,
     ProductRelatedCategories,
-    BlogDetail
+    BlogDetail,
+    EnquiryForm
   ],
   imports: [
     BrowserModule,

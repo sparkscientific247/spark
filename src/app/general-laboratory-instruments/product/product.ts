@@ -2,6 +2,8 @@ import { Component, AfterViewInit, OnInit, Inject } from '@angular/core';
 import Aos from 'aos';
 import { DataService } from '../../services/data-service';
 import { Router } from '@angular/router';
+import { MatDialog } from '@angular/material/dialog';
+import { EnquiryForm } from '../../dialog/enquiry-form/enquiry-form';
 declare var $: any;
 @Component({
   selector: 'app-product',
@@ -25,10 +27,12 @@ export class Product implements OnInit, AfterViewInit {
   productData: any;
   breadCumbs: any[] = [];
   product_related_categories: any[] = [];
+  modalTitle: string = 'Enquire Now';
 
   constructor(
     private router: Router,
     private dataService: DataService,
+    private dialog: MatDialog,
     @Inject('subCategory') public subcategory_slug: string,
     @Inject('productId') public product_slug: string
   ) { }
@@ -66,7 +70,7 @@ export class Product implements OnInit, AfterViewInit {
 
   getProductDetails() {
     this.dataService.getProductDetails(this.product_slug).subscribe((data) => {
-      console.log('Product Details:', data);
+      // console.log('Product Details:', data);
       if (data) {
         this.dataService.updatemeta(
           data.meta?.title || "",
@@ -140,5 +144,20 @@ export class Product implements OnInit, AfterViewInit {
 
   setActiveBtn(button: string): void {
     this.activeBtn = button;
+
+    if (button === 'demo') {
+      this.modalTitle = 'Request Demo';
+    } else if (button === 'pricing') {
+      this.modalTitle = 'Get Pricing';
+    } else if (button === 'download') {
+      this.modalTitle = 'Download Brochure';
+    } else {
+      this.modalTitle = 'Enquire Now';
+    }
+    // open popup
+    const modal: any = document.getElementById('enquiryModal');
+    if (modal) {
+      (window as any).bootstrap.Modal.getOrCreateInstance(modal).show();
+    }
   }
 }

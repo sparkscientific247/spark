@@ -84,7 +84,7 @@
 
                         <div class="button-group mt-2 d-flex flex-wrap gap-3">
                             <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-                                (click)="setActiveBtn('demo')">
+                                (click)=" setActiveBtn('demo');">
                                 Request Demo
                             </button>
 
@@ -115,10 +115,16 @@
             }
             <!-- our product-->
             @if(product_related_categories.length){
-            <app-product-related-categories
-                [categories]="product_related_categories"></app-product-related-categories>
+            <app-product-related-categories [categories]="product_related_categories"></app-product-related-categories>
             }
 
         </div>
     </div>
+</div>
+
+<!-- Enquiry Form Modal -->
+<div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
+    @if(modalTitle && productData?.heading) {
+    <app-enquiry-form [modalTitle]="modalTitle" [product]="productData?.heading"></app-enquiry-form>
+    }
 </div>
