@@ -37,7 +37,7 @@ constructor(private router: Router, private renderer: Renderer2) {
 
       // Special case: product page background
   if (
-  url.includes('/verticals/magnetic-hotplate-stirrer/ms-h-proa') || url.includes ('/verticals/columns-consumables') ||
+  url.includes('/verticals/magnetic-hotplate-stirrer/ms-h-proa') || url.includes ('/columns-consumables') ||
   url.includes('/verticals/hotplates/hp550-s') || url.includes('/verticals/life-sciences-page/life-sciences/li-cor/odyssey-xf')
 || url.includes('/not-found') || url.includes('/search')  || url.includes('/verticals/life-sciences-page/life-sciences/precision/x-rad320') ){
         setTimeout(() => {
@@ -60,8 +60,12 @@ constructor(private router: Router, private renderer: Renderer2) {
         });
       }
       else {
-        this.renderer.setStyle(document.body, 'background-image', 'none');
-        this.renderer.setStyle(document.body, 'background-color', '#fff');
+         this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
+          this.renderer.setStyle(document.body, 'background-size', 'cover');
+          this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
+          this.renderer.setStyle(document.body, 'background-position', 'center');
+          this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
+          this.renderer.setStyle(document.body, 'background-color', 'transparent');
       }
     }
   });
