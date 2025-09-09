@@ -162,10 +162,11 @@
       .share-icon {
         display: flex;
         align-items: baseline;
-        justify-content: space-between;
+        // justify-content: space-between;
 
         button {
           padding: 5px 50px;
+          width: 100%;
         }
       }
     }
