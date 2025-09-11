@@ -97,7 +97,8 @@ export class ColumnsConsumables implements AfterViewInit {
       Aos.refresh(); // Recalculate AOS after view init
     }, 100);
   }
-  getCompanyLink(company: any): string {
-    return '/company-detail/' + company.slug;
-  }
+ getCompanyLink(company: any): string {
+  return '/' + company.slug;
+}
+
 }
