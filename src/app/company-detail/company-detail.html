@@ -1,0 +1,143 @@
+<section class="company-details">
+  <div class="container-fluid">
+    <!-- Banner -->
+    <div class="company-details-banner position-relative">
+      <img
+        src="/images/columns-consumables/Macherey-Nagel_logo.jpg"
+        width="100%"
+        class="rounded-4"
+        alt="Macherey-Nagel Logo"
+      />
+    </div>
+
+    <div class="container">
+      <div *ngIf="companyData" class="company py-5">
+        <!-- Section Title -->
+        <div class="section-title">
+          <h1 class="main-title">Macherey Nagel HPLC Columns</h1>
+
+          <!-- Series Tabs -->
+          <ul class="nav-tabs list-inline mb-5">
+            <li
+              class="li_fnt list-inline-item"
+              [class.active]="selectedSeries === 'NUCLEOSIL'"
+              (click)="selectSeries('NUCLEOSIL')"
+            >
+
+             <h3 class="h4_20"><img src="images/columns-consumables/compressed/flask01.svg" alt="">NUCLEOSIL</h3>
+            </li>
+            <li
+              class="li_fnt list-inline-item"
+              [class.active]="selectedSeries === 'NUCLEODUR'"
+              (click)="selectSeries('NUCLEODUR')"
+            >
+
+             <h3 class="h4_20"><img src="images/columns-consumables/compressed/test-tube02.svg" alt="">NUCLEODUR</h3>
+            </li>
+            <li
+              class="li_fnt list-inline-item"
+              [class.active]="selectedSeries === 'NUCLEOSHELL'"
+              (click)="selectSeries('NUCLEOSHELL')"
+            >
+
+            <h3 class="h4_20"> <img src="images/columns-consumables/compressed/test-tubes03.svg" alt=""> NUCLEOSHELL</h3>
+            </li>
+            <li
+              class="li_fnt list-inline-item"
+              [class.active]="selectedSeries === 'SpecialApplications'"
+              (click)="selectSeries('SpecialApplications')"
+            >
+              <img src="/images/columns-consumables/icons-05.png" class="icon" alt="">
+              <h3 class="h4_20"> <img src="images/columns-consumables/compressed/test-tubes03.svg" alt="">Columns for Special Applications</h3>
+
+            </li>
+          </ul>
+
+          <!-- Series Info -->
+          <div
+            *ngIf="company.description || company.highlights || company.service"
+            class="series-title"
+          >
+            <h4 class="h4_20 mb-3">
+              {{ company.series || company.service || selectedSeries }}
+            </h4>
+            <p *ngIf="company.description">{{ company.description }}</p>
+
+            <!-- Highlights -->
+            <ul
+              *ngIf="company.highlights && company.highlights.length"
+              class="highlights list-unstyled my-4 text-muted"
+            >
+              <li *ngFor="let item of company.highlights">{{ item }}</li>
+            </ul>
+
+            <h5 *ngIf="company.heading_line" class="mb-3">{{ company.heading_line }}</h5>
+          </div>
+        </div>
+
+        <!-- Table for Phases -->
+        <div *ngIf="company.phases?.length" class="table-responsive">
+          <table class="table table-bordered table-striped">
+            <thead class="table">
+              <tr>
+                <th>Phase</th>
+                <th>Modification </th>
+                <th>% C</th>
+                <th>pH Range</th>
+                <th>Particle Sizes [µm]</th>
+                <th>USP Classification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let phase of company.phases">
+                <td class="text-start" style="color: #ff0000">
+                  {{ phase.phase }}
+                </td>
+                <td class="text-start">
+                  {{ phase.description || phase.modification }}
+                </td>
+                <td>{{ phase.carbon_load || phase['%C'] || '-' }}</td>
+                <td>{{ phase.ph_range || phase.pH_range || '-' }}</td>
+                <td>{{ phase.particle_size || '-' }}</td>
+                <td>{{ phase.usp || phase.USP_classification || '-' }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Special Applications Layout -->
+        <div
+          *ngIf="selectedSeries === 'SpecialApplications' && company.applications?.length"
+        >
+          <div class="special-applications">
+               <div
+          *ngIf="selectedSeries === 'SpecialApplications' && company.applications?.length"
+          class="table-responsive"
+        >
+          <table class="table table-bordered table-striped">
+            <thead class="table">
+              <tr>
+                <th>Separation / Mechanism</th>
+                <th>Recommended Column</th>
+                <th>Specification Of The Phase</th>
+                <th>USP Classification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let app of company.applications">
+                <td class="text-start" style="color: #ff0000">
+                  {{ app.separation_mechanism }}
+                </td>
+                <td class="text-start">{{ app.recommended_column }}</td>
+                <td>{{ app.specification_of_the_phase }}</td>
+                <td>{{ app.USP_classification }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

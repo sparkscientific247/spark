@@ -30,15 +30,15 @@ export class LifeSciences implements OnInit, AfterViewInit {
           description: 'Enhanced performance in protein analysis.',
         },
         {
-          id: 'CDiGit',
-          name: 'C-DiGit',
+          id: 'CDiGitBlotScanner',
+          name: 'C-DiGit Blot Scanner',
           image:
             'images/Life-Sciences-PRECISION/Life Sciences Licor/c-digit.png',
           description: 'Compact digital imaging system.',
         },
         {
-          id: 'DDiGit',
-          name: 'D-DiGit',
+          id: 'DDiGitGelScanner',
+          name: 'D-DiGit® Gel Scanner',
           image:
             'images/Life-Sciences-PRECISION/Life Sciences Licor/d-digit.png',
           description: 'High-resolution digital blot imaging.',
@@ -150,13 +150,16 @@ export class LifeSciences implements OnInit, AfterViewInit {
   //   }, 100); // slight delay to allow DOM to render
   // }
 
-  scrollToProduct(id: string): void {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      this.activeProduct = id;
-    }
+ scrollToProduct(id: string): void {
+  const el = document.getElementById(id);
+  if (el) {
+    const yOffset = -80; // same offset as General Lab
+    const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+    this.activeProduct = id;
   }
+}
+
 
 toggleBrand(brand: string): void {
   if (this.expandedBrand === brand) {

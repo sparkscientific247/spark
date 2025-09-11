@@ -1,82 +1,82 @@
 [
-    {
-        "id": "ms-h-proa",
-        "name": "MS-H-ProA",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "MS-H-ProA-1.png",
-        "keywords": "MS-H-ProA, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h280-pro",
-        "name": "MS-H280 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h280-pro.png",
-        "keywords": "MS-H280 Pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-280 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h-pro+",
-        "name": "MS-H-Pro+",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "MS-H-ProA-1.png",
-        "keywords": "Ms-h-pro+, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-Pro+ is an advanced digital magnetic hotplate stirrer, engineered for precise mixing and effective heating in laboratory settings."
-    },
-    {
-        "id": "ms-h-prot",
-        "name": "MS-H-ProT",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "MS-H-Prot.png",
-        "keywords": "MS-H-ProT, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-ProT is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h-s",
-        "name": "MS-H-S",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h-ss.png",
-        "keywords": "MS-H-S, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-S is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms-h380-pro",
-        "name": "MS-H380 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h380.png",
-        "keywords": "ms-h380-pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS-H-380 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms7-h550-pro",
-        "name": "MS7-H550 Pro",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms-h550.png",
-        "keywords": "ms7-h550-pro, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS7-H550 Pro is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "ms7-h550-s",
-        "name": "MS7-H550-S",
-        "sub_category_id": "magnetic-hotplate-stirrer",
-        "img_path": "ms7-h550-p.png",
-        "keywords": "ms7-h550-s, Magnetic Hotplate Stirrer, hotplate and magnetic stirrer, laboratory hotplate mixer, temperature sensor, Chemical-restistant hotplate, laboratory equipment, digital hotplate, laboratory instruments",
-        "description": "The MS7-H550-S is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments."
-    },
-    {
-        "id": "hp550-s",
-        "name": "HP550-S",
-        "sub_category_id": "hotplates",
-        "img_path": "hp550-s.png",
-        "keywords": "hp550s, Hotplate, laboratory hotplate, laboratory equipment, chemical-resistant hotplate, digital hotplate, laboratory instruments",
-        "description": "The HP550-S is a reliable and efficient hotplate, designed for consistent heating in various laboratory applications."
-    },
-    {
-        "id": "hp380-pro",
-        "name": "HP380-Pro",
-        "sub_category_id": "hotplates",
-        "img_path": "hp380-pro.png",
-        "keywords":"hp380-pro, Hotplate, laboratory hotplate, laboratory equipment, chemical-resistant hotplate, digital hotplate, laboratory instruments",
-        "description": "The HP380-Pro is a high-performance hotplate, engineered for precise temperature control and uniform heating in laboratory settings."
-    }
+  {
+    "id": "ms-h-proa",
+    "name": "MS-H-ProA",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H-ProA-1.png",
+    "keywords": "MS-H-ProA, Magnetic hotplate stirrer, hot plate and magnetic stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, laboratory equipment, digital hot plate, laboratory instruments",
+    "description": "Discover the MS-H-ProA Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a digital LCD display, 340°C heating, 20L capacity, and brushless DC motor for precise and efficient lab mixing."
+  },
+  {
+    "id": "ms-h280-pro",
+    "name": "MS-H280 Pro",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "ms-h280-pro.png",
+    "keywords": "MS-H280-Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, PT1000 temperature sensor, Chemical-resistant hotplate, digital control system, physical-chemical analysis, temperature humidity chamber, temperature sensor pt1000",
+    "description": "Discover the  MS-H280-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a digital LED display, 280°C heating capacity, and 3L stirring volume—ideal for accurate and efficient lab mixing."
+  },
+  {
+    "id": "ms-h-pro+",
+    "name": "MS-H-Pro+",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H-ProA-1.png",
+    "keywords": "MS-H-Pro+, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, digital control system physical-chemical analysis",
+    "description": "Explore the MS-H-Pro+ Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 340°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating."
+  },
+  {
+    "id": "ms-h-prot",
+    "name": "MS-H-ProT",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H-Prot.png",
+    "keywords": "MS-H-ProT Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H-ProT, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate",
+    "description": "Explore the MS-H-ProT Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 340°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating."
+  },
+  {
+    "id": "ms-h-s",
+    "name": "MS-H-S",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "ms-h-ss.png",
+    "keywords": "MS-H-S , Magnetic hotplate stirrer, Laboratory hotplate mixer, MS-H-S LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Brushless DC motor stirrer, Ceramic-coated hotplate, 20L magnetic stirrer, Chemical-resistant hotplate",
+    "description": "Discover the MS-H-S Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, 340°C max temperature, and 20L stirring capacity. Ideal for consistent laboratory mixing and heating."
+  },
+  {
+    "id": "ms-h380-pro",
+    "name": "MS-H380 Pro",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "ms-h380.png",
+    "keywords": "MS-H380 Pro ,  Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H380 Pro, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 5L magnetic stirrer, chemical analysis, lab equipmentChemical-resistant hotplate",
+    "description": "Explore the  MS-H380 Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 380°C max temperature, and 5L stirring capacity. Ideal for precise laboratory mixing and heating."
+  },
+  {
+    "id": "ms7-h550-pro",
+    "name": "MS7-H550 Pro",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "ms-h550.png",
+    "keywords": "MS7-H550 Pro,  Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer,  Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, chemical analysis ",
+    "description": "Explore the MS7-H550 Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 550°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating."
+  },
+  {
+    "id": "ms7-h550-s",
+    "name": "MS7-H550-S",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "ms7-h550-p.png",
+    "keywords": "MS7-H550-S, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550-S LED Digital Magnetic Hotplate Stirrer,  Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment",
+    "description": "Discover the MS7-H550-S Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a shaded pole motor, LED digital control, 550°C max temperature, and 10L stirring capacity. Ideal for precise laboratory mixing and heating."
+  },
+  {
+    "id": "hp550-s",
+    "name": "HP550-S",
+    "sub_category_id": "hotplates",
+    "img_path": "hp550-s.png",
+    "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550 Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment",
+    "description": "MS7-H550 Pro, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550 Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment"
+  },
+  {
+    "id": "hp380-pro",
+    "name": "HP380-Pro",
+    "sub_category_id": "hotplates",
+    "img_path": "hp380-pro.png",
+    "keywords": " ",
+    "description": ""
+  }
 ]

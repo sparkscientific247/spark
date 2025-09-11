@@ -1,0 +1,51 @@
+.columns-consumables-page {
+  margin-top: 90px;
+  .columns-consumables-banner {
+    position: relative;
+    text-align: center;
+  }
+  a{
+    text-decoration: none;
+
+  .partner-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+
+
+  img {
+    max-width: 200px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 15px;
+    text-align: center;
+    color: #333;
+    list-style: none;
+  }
+}
+  }
+
+  .hero {
+    h2{
+    color: #333;
+    }
+    p{
+      text-align: justify;
+    }
+  }
+}

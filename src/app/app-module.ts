@@ -32,11 +32,15 @@ import { ProductSpecs } from './general-laboratory-instruments/product-specs/pro
 import { ProductRelatedCategories } from './general-laboratory-instruments/product-related-categories/product-related-categories';
 import { BlogDetail } from './blog-detail/blog-detail';
 import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
+import { ColumnsConsumables } from './columns-consumables/columns-consumables';
+import { CompanyDetail } from './company-detail/company-detail';
+
 @NgModule({
   declarations: [
     App,
     Home,
     About,
+    ColumnsConsumables,
     ContactUs,
     NewsAndEvents,
     Blog,
@@ -56,7 +60,8 @@ import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
     ProductSpecs,
     ProductRelatedCategories,
     BlogDetail,
-    EnquiryForm
+    EnquiryForm,
+    CompanyDetail
   ],
   imports: [
     BrowserModule,

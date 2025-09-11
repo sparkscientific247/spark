@@ -2,13 +2,12 @@
     "meta": {
         "title": "MS–H–ProA | Digital Magnetic Hotplate Stirrer | High-Performance Lab Equipment",
         "description": "Discover the MS–H–ProA, a high-performance digital magnetic hotplate stirrer designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications.",
-        "keywords": "MS–H–ProA, Digital Magnetic Hotplate Stirrer, Laboratory Equipment, Precision Mixing, Efficient Heating, Brushless DC Motor, Ceramic-Coated Plate, Digital Controls, Lab Safety, Chemical Applications"
+        "keywords": " MS-H280-Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, PT1000 temperature sensor, Chemical-resistant hotplate, digital control system, physical-chemical analysis, temperature humidity chamber, temperature sensor pt1000"
     },
-    "heading": "MS–H–280-Pro",
+    "heading": "MS-H280-Pro",
     "sub_heading": "Digital Magnetic Hotplate Stirrer",
     "overview": [
-        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications, the MS–H–ProA ensures reliable stirring and precise thermal control for demanding lab tasks.",
-        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability."
+        "The MS-H280-Pro LED Digital Magnetic Hotplate Stirrer is a compact and efficient solution for laboratories requiring precision and durability. This advanced magnetic hotplate stirrer functions as a reliable laboratory hotplate mixer, equipped with a digital control system for stable operation. With a PT1000 temperature sensor, the lab stirrer with temperature control ensures accurate heating up to 280°C. Its chemical-resistant hotplate withstands demanding applications in physical-chemical analysis. Designed by DLAB and distributed by Spark, the digital magnetic stirrer supports pharmaceutical, educational, and industrial research. It also integrates effectively with a temperature humidity chamber for versatile laboratory use."
     ],
     "product_images": [
         "MS-H-ProA-1.png",
@@ -17,119 +16,120 @@
         "MS-H-ProA-4 (1).png",
         "MS-H-ProA-7.png"
     ],
-    "features": [
-        {
-            "name": "Performance",
-            "value": [
-                "High-precision temperature control",
-                "Powerful brushless DC motor",
-                "Consistent stirring performance",
-                "±1°C temperature accuracy"
-            ]
-        },
-        {
-            "name": "Design",
-            "value": [
-                "Ceramic-coated heating surface",
-                "Digital LED display",
-                "Compact laboratory design",
-                "Chemical resistant materials"
-            ]
-        },
-        {
-            "name": "Safety",
-            "value": [
-                "Over-temperature protection",
-                "Dry heating protection",
-                "Timer with auto shut-off",
-                "Fume hood compatible"
-            ]
-        }
-    ],
-    "specifications": [
-        {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "key": "Range",
-                    "value": "Ambient to 380°C"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "±1°C"
-                },
-                {
-                    "key": "Display",
-                    "value": "Digital LED"
-                },
-                {
-                    "key": "Heating Power",
-                    "value": "750W"
-                }
-            ]
-        },
-        {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "50-1500 rpm"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "Brushless DC"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "5L"
-                },
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±1%"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "280 × 280 × 85mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "3.2kg"
-                },
-                {
-                    "key": "Plate Material",
-                    "value": "Ceramic-coated aluminum"
-                },
-                {
-                    "key": "Plate Size",
-                    "value": "135 × 135mm"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "220-240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Over-temp protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "CE, RoHS"
-                },
-                {
-                    "key": "Timer",
-                    "value": "1min - 999min"
-                }
-            ]
-        }
-    ]
+   "features": [
+    {
+        "name": "Performance",
+        "value": [
+            "High-precision LED digital control",
+            "Powerful brushless DC motor",
+            "Stable stirring up to 3L",
+            "Accurate heating up to 280°C"
+        ]
+    },
+    {
+        "name": "Design",
+        "value": [
+            "Ceramic-coated work plate",
+            "Compact laboratory hotplate mixer",
+            "Chemical-resistant surface",
+            "Easy-to-read LED display"
+        ]
+    },
+    {
+        "name": "Safety",
+        "value": [
+            "Over-temperature protection",
+            "PT1000 external temperature sensor",
+            "Durable, long-lasting operation",
+            "Reliable for continuous laboratory use"
+        ]
+    }
+],
+  "specifications": [
+    {
+        "name": "Temperature Control",
+        "value": [
+            {
+                "key": "Range",
+                "value": "Ambient to 280°C"
+            },
+            {
+                "key": "Accuracy with Sensor",
+                "value": "±1°C (using PT1000)"
+            },
+            {
+                "key": "Display",
+                "value": "LED Digital"
+            },
+            {
+                "key": "Heating Power",
+                "value": "500W"
+            }
+        ]
+    },
+    {
+        "name": "Stirring Performance",
+        "value": [
+            {
+                "key": "Speed Range",
+                "value": "100 – 1500 rpm"
+            },
+            {
+                "key": "Motor Type",
+                "value": "Brushless DC motor"
+            },
+            {
+                "key": "Max Stirring Volume",
+                "value": "3L (H₂O)"
+            },
+            {
+                "key": "Speed Accuracy",
+                "value": "±2%"
+            }
+        ]
+    },
+    {
+        "name": "Physical Specifications",
+        "value": [
+            {
+                "key": "Dimensions",
+                "value": "230 × 180 × 120 mm"
+            },
+            {
+                "key": "Weight",
+                "value": "2.8 kg"
+            },
+            {
+                "key": "Plate Material",
+                "value": "Ceramic-coated stainless steel"
+            },
+            {
+                "key": "Plate Size",
+                "value": "Ø 135 mm"
+            }
+        ]
+    },
+    {
+        "name": "Power & Safety",
+        "value": [
+            {
+                "key": "Power Supply",
+                "value": "220–240V, 50/60Hz"
+            },
+            {
+                "key": "Safety",
+                "value": "Over-temperature protection"
+            },
+            {
+                "key": "External Sensor",
+                "value": "PT1000 temperature probe"
+            },
+            {
+                "key": "Certification",
+                "value": "CE, RoHS"
+            }
+        ]
+    }
+]
+
 }

@@ -1,0 +1,548 @@
+{
+  "NUCLEOSIL": {
+    "brand": "Macherey-Nagel",
+    "series": "NUCLEOSIL",
+    "description": "NUCLEOSIL® is a family of totally porous spherical silicas with a very pure and uniform SiO2 structure",
+    "highlights": [
+      "Wide acceptance as routine packings for very different fields of chromatography.",
+      "One of the first spherical silicas used in HPLC.",
+      "An absolutely reliable choice in HPLC.",
+      "The largest variety of modified HPLC silicas available on the market."
+    ],
+    "heading_line": " Summary OfAvailable NUCLEOSIL Phases",
+    "phases": [
+      {
+        "phase": "RP phases",
+        "description": "",
+        "particle_size": "",
+        "carbon_load": "",
+        "ph_range": "",
+        "usp": ""
+      },
+      {
+        "phase": "NUCLEOSIL C18",
+        "description": "medium density octadecyl, endcapped",
+        "particle_size": "3, 5, 7, 10 µm",
+        "carbon_load": "15",
+        "ph_range": "2–Aug",
+        "usp": "L1"
+      },
+      {
+        "phase": "NUCLEOSIL C18 AB",
+        "description": "crosslinked octadecyl, endcapped, high steric selectivity",
+        "particle_size": "5 µm",
+        "carbon_load": "25",
+        "ph_range": "1–Sep",
+        "usp": "L1"
+      },
+      {
+        "phase": "NUCLEOSIL C18 HD",
+        "description": "high density octadecyl, endcapped",
+        "particle_size": "3, 5 µm",
+        "carbon_load": "20",
+        "ph_range": "2–Sep",
+        "usp": "L1"
+      },
+      {
+        "phase": "NUCLEOSIL SiOH",
+        "description": "Unmodified",
+        "particle_size": "5 µm",
+        "carbon_load": "-",
+        "ph_range": "2–Aug",
+        "usp": "L3"
+      },
+      {
+        "phase": "NUCLEOSIL C8 ec",
+        "description": "medium density octyl, endcapped",
+        "particle_size": "5 µm",
+        "carbon_load": "8.5",
+        "ph_range": "2–Aug",
+        "usp": "L7"
+      },
+      {
+        "phase": "NUCLEOSIL C8",
+        "description": "standard octyl, not endcapped",
+        "particle_size": "3, 5, 7, 10 µm",
+        "carbon_load": "8.5",
+        "ph_range": "2–Aug",
+        "usp": "L7"
+      },
+      {
+        "phase": "NUCLEOSIL C8 HD",
+        "description": "high density octyl, endcapped",
+        "particle_size": "5 µm",
+        "carbon_load": "13",
+        "ph_range": "2–Aug",
+        "usp": "L7"
+      },
+      {
+        "phase": "NUCLEOSIL NH2",
+        "description": "aminopropyl -(CH2)3-NH2",
+        "particle_size": "5, 10 µm",
+        "carbon_load": "3.5",
+        "ph_range": "2–Aug",
+        "usp": "L8"
+      },
+      {
+        "phase": "NUCLEOSIL SA",
+        "description": "benzenesulfonic acid, strongly acidic cation exchanger (SCX)",
+        "particle_size": "5, 10 µm",
+        "carbon_load": "6.5",
+        "ph_range": "2–Aug",
+        "usp": "L9"
+      },
+      {
+        "phase": "NUCLEOSIL CN",
+        "description": "cyanopropyl (nitrile)",
+        "particle_size": "5, 7, 10 µm",
+        "carbon_load": "5",
+        "ph_range": "2–Aug",
+        "usp": "L10"
+      },
+      {
+        "phase": "NUCLEOSIL Phenyl",
+        "description": "standard phenyl, not endcapped",
+        "particle_size": "5, 7 µm",
+        "carbon_load": "8",
+        "ph_range": "2–Aug",
+        "usp": "L11"
+      },
+      {
+        "phase": "NUCLEOSIL SB",
+        "description": "quaternary ammonium groups, strongly basic anion exchanger (SAX)",
+        "particle_size": "5, 10 µm",
+        "carbon_load": "10",
+        "ph_range": "2–Aug",
+        "usp": "L14"
+      },
+      {
+        "phase": "NUCLEOSIL C2",
+        "description": "dimethyl",
+        "particle_size": "7 µm",
+        "carbon_load": "3.5",
+        "ph_range": "2–Aug",
+        "usp": "L16"
+      },
+      {
+        "phase": "NUCLEOSIL OH",
+        "description": "diol (dihydroxypropyl)",
+        "particle_size": "5, 7 µm",
+        "carbon_load": "5",
+        "ph_range": "2–Aug",
+        "usp": "L20"
+      },
+      {
+        "phase": "NUCLEOSIL C4",
+        "description": "medium density butyl, endcapped",
+        "particle_size": "5 µm",
+        "carbon_load": "2",
+        "ph_range": "2–Aug",
+        "usp": "L26"
+      },
+      {
+        "phase": "NUCLEOSIL C18 Nautilus",
+        "description": "hydrophilic octadecyl, embedded polar group, endcapped",
+        "particle_size": "3, 5 µm",
+        "carbon_load": "16",
+        "ph_range": "2–Aug",
+        "usp": "L60"
+      },
+      {
+        "phase": "NUCLEOSIL Protect I",
+        "description": "special RP phase with protective polar group, endcapped",
+        "particle_size": "5 µm",
+        "carbon_load": "11",
+        "ph_range": "2–Aug",
+        "usp": "-"
+      }
+    ]
+  },
+  "NUCLEODUR": {
+    "service": "NUCLEODUR®",
+    "description": "NUCLEODUR® is a fully synthetical type B silica (silica of 3rd generation) offering highly advanced physical properties:",
+    "highlights": [
+      "Totally spherical particle shape",
+      "Outstanding surface microstructure",
+      "High pressure stability",
+      "Low metal content"
+    ],
+    "heading_line": " Summary OfAvailable NUCLEODUR® Phases",
+    "phases": [
+      {
+        "phase": "NUCLEODUR® C18 Gravity",
+        "modification": "Octadecyl, high density coating, multi-endcapping",
+        "%C": "18",
+        "pH_range": "1–11",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® C18 Gravity SB",
+        "modification": "Monomeric octadecyl modification, extensive endcapping",
+        "%C": "13",
+        "pH_range": "01-Sep",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® C18 HTec",
+        "modification": "Octadecyl, high density coating, high capacity, multi-endcapping",
+        "%C": "18",
+        "pH_range": "01-Nov",
+        "particle_size": "1.8, 3, 5, 7, 10",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® C18 Isis",
+        "modification": "Octadecyl, specially cross-linked modification, endcapped",
+        "%C": "20",
+        "pH_range": "01-Oct",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® C18 Pyramid",
+        "modification": "Octadecyl with polar endcapping",
+        "%C": "14",
+        "pH_range": "01-Sep",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® PolarTec",
+        "modification": "Octadecyl with embedded polar group",
+        "%C": "17",
+        "pH_range": "01-Sep",
+        "particle_size": "3, 5",
+        "USP_classification": "L1 L60"
+      },
+      {
+        "phase": "NUCLEODUR® C18 ec",
+        "modification": "Octadecyl, medium density, endcapping",
+        "%C": "17.5",
+        "pH_range": "1–9",
+        "particle_size": "3, 5 and larger",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEODUR® SiOH",
+        "modification": "Unmodified NUCLEODUR®",
+        "%C": "-",
+        "pH_range": "",
+        "particle_size": "3, 5 and larger",
+        "USP_classification": "L3"
+      },
+      {
+        "phase": "NUCLEODUR® C8 Gravity",
+        "modification": "Octyl, high density coating, multi-endcapping",
+        "%C": "11",
+        "pH_range": "01-Nov",
+        "particle_size": "1.8, 5",
+        "USP_classification": "L7"
+      },
+      {
+        "phase": "NUCLEODUR® C8 ec",
+        "modification": "Octyl, medium density, endcapping",
+        "%C": "10.5",
+        "pH_range": "01-Sep",
+        "particle_size": "3, 5",
+        "USP_classification": "L7"
+      },
+      {
+        "phase": "NUCLEODUR® NH2/NH2-RP",
+        "modification": "Aminopropyl for NP and RP separations",
+        "%C": "2.5",
+        "pH_range": "2–8",
+        "particle_size": "3, 5",
+        "USP_classification": "L8"
+      },
+      {
+        "phase": "NUCLEODUR®  CN/CN-RP",
+        "modification": "Cyano (nitrile) for NP and RP separations",
+        "%C": "7",
+        "pH_range": "01-Aug",
+        "particle_size": "3,5",
+        "USP_classification": "L10"
+      },
+      {
+        "phase": "NUCLEODUR® π²",
+        "modification": "Hydrophobic phase with alternative selectivity compared to classical C18 modifications",
+        "%C": "17",
+        "pH_range": "03-Oct",
+        "particle_size": "5",
+        "USP_classification": "L11"
+      },
+      {
+        "phase": "NUCLEODUR® PFP",
+        "modification": "Pentafluorophenyl-propyl with multi-endcapping",
+        "%C": "8",
+        "pH_range": "01-Sep",
+        "particle_size": "3, 5",
+        "USP_classification": "L43"
+      },
+      {
+        "phase": "NUCLEODUR® Sphinx RP",
+        "modification": "Bifunctional, balanced ratio of propylphenyl and octadecyl, endcapping",
+        "%C": "15",
+        "pH_range": "01-Oct",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": "L1 L11"
+      },
+      {
+        "phase": "NUCLEODUR® HILIC",
+        "modification": "Ammonium – sulphonic acid",
+        "%C": "7",
+        "pH_range": "2–8.5",
+        "particle_size": "1.8, 3, 5",
+        "USP_classification": ""
+      }
+    ]
+  },
+  "NUCLEOSHELL": {
+    "service": "NUCLEOSHELL®",
+    "highlights": [
+      "Solid core of silicon dioxide, homogeneous shell of porous silica",
+      "Highest efficiency compared to traditional totally porous materials.",
+      "Pore size 90 Å; particle size 2.7 µm (core 1.7 µm); specific surface 130 m2/g.",
+      "Lower back pressure also allows use on conventional LC systems.",
+      "Pressure stability up to 600 bar."
+    ],
+    "phases": [
+      {
+        "phase": "NUCLEOSHELL® RP 18",
+        "modification": "Octadecyl modification, multi-endcapped",
+        "%C": "7.8 for 2.7 µm",
+        "pH_range": "1–11.0",
+        "particle_size": "2.7 µm, 5 µm",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEOSHELL® RP 18plus",
+        "modification": "Polar octadecyl modification, multi-endcapped",
+        "%C": "5.7 for 2.7 µm",
+        "pH_range": "02–Sep",
+        "particle_size": "2.7 µm, 5 µm",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEOSHELL® Bluebird RP18",
+        "modification": "Special octadecyl core-shell phase with hydrophilic endcapping",
+        "%C": "5",
+        "pH_range": "01–Aug",
+        "particle_size": "2.7 µm (core-shell)",
+        "USP_classification": "L1"
+      },
+      {
+        "phase": "NUCLEOSHELL® Phenyl-Hexyl",
+        "modification": "Phenyl-hexyl modification, multi-endcapped, 4.5 % C",
+        "%C": "4.5",
+        "pH_range": "01–Oct",
+        "particle_size": "2.7 µm",
+        "USP_classification": "L11"
+      },
+      {
+        "phase": "NUCLEOSHELL® HILIC",
+        "modification": "Ammonium – sulfonic acid modification",
+        "%C": "1.3",
+        "pH_range": "2–8.5",
+        "particle_size": "2.7 µm",
+        "USP_classification": ""
+      },
+      {
+        "phase": "NUCLEOSHELL® PFP",
+        "modification": "Pentafluorophenyl modification, multi-endcapped",
+        "%C": "~3",
+        "pH_range": "1.0–9.0",
+        "particle_size": "2.7 µm",
+        "USP_classification": "L43"
+      }
+    ]
+  },
+  "SpecialApplications": {
+    "service": "Columns for Special Applications",
+    "applications": [
+      {
+        "separation_mechanism": "Environmental analysis ",
+        "recommended_column": "",
+        "specification_of_the_phase": "",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "anion exchangechromatography of inorganic anions ",
+        "recommended_column": "NUCLEOGEL®Anion I",
+        "specification_of_the_phase": "strongly basic polymer-based anion exchanger",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOSIL® Anion II",
+        "specification_of_the_phase": "strongly basic silica-based anion exchanger",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "RP chromatography of PAHs",
+        "recommended_column": "NUCLEODUR® C18PAH, 3µm",
+        "specification_of_the_phase": "NUCLEODUR® polymer-coated with C18 groups",
+        "USP_classification": "L1"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOSIL® 100-5 C18PAH",
+        "specification_of_the_phase": "NUCLEOSIL® 100 polymer-coated with C18 groups",
+        "USP_classification": "L1"
+      },
+      {
+        "separation_mechanism": "Enantiomer separation",
+        "recommended_column": "",
+        "specification_of_the_phase": "",
+        "USP_classification": ""
+      },
+
+      {
+        "separation_mechanism": " based on formation of inclusion complexes",
+        "recommended_column": "NUCLEODEX α-PM, β-PM, γ-PM and β-OH",
+        "specification_of_the_phase": "silica-based permethylated and underivatized cyclodextrin phases",
+        "USP_classification": "L45"
+      },
+      {
+        "separation_mechanism": "based on polar and π-π interactions",
+        "recommended_column": "NUCLEOCEL DELTA",
+        "specification_of_the_phase": "silica-based modified cellulose phases",
+        "USP_classification": "L40"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOCEL ALPHA",
+        "specification_of_the_phase": "silica-based modified amylose phases",
+        "USP_classification": "L51"
+      },
+      {
+        "separation_mechanism": "based on ligand exchange",
+        "recommended_column": "NUCLEOSIL® CHIRAL-1",
+        "specification_of_the_phase": "covalently bonded amino acid – Cu(II) complexes",
+        "USP_classification": "L32"
+      },
+      {
+        "separation_mechanism": "based on charge-transfer-, dipole-dipole interactions and others",
+        "recommended_column": "NUCLEOSIL® CHIRAL-2, NUCLEOSIL® CHIRAL-3",
+        "specification_of_the_phase": "silica-based brush type phases",
+        "USP_classification": "L36"
+      },
+      {
+        "separation_mechanism": "based on enantioselective binding to chiral protein surface structures",
+        "recommended_column": "RESOLVOSIL BSA-7",
+        "specification_of_the_phase": "silica-based protein phase (BSA)",
+        "USP_classification": ""
+      },
+       {
+        "separation_mechanism": "Biological macromolecules",
+        "recommended_column": "",
+        "specification_of_the_phase": "",
+        "USP_classification": ""
+      },
+
+      {
+        "separation_mechanism": "anion exchange chromatography of proteins and peptide",
+        "recommended_column": "NUCLEOSIL® 4000-7 PEI",
+        "specification_of_the_phase": "silica-based polymeric poly ethyleneimine network",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "anion exchange chromatography of oligonucleotides and nucleic acids",
+        "recommended_column": "NUCLEOGEN® DEAE",
+        "specification_of_the_phase": "silica-based DEAE anion exchanger",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "anion exchange chromatography of peptides, large proteins and oligonucleotides",
+        "recommended_column": "NUCLEOGEL® SAX",
+        "specification_of_the_phase": "polymer-based strongly basic anion exchanger",
+        "USP_classification": "L23"
+      },
+      {
+        "separation_mechanism": "cation exchange chromatography of proteins, peptides and carbohydrates",
+        "recommended_column": "NUCLEOGEL® SCX",
+        "specification_of_the_phase": "polymer-based strong cation exchanger",
+        "USP_classification": "L22"
+      },
+      {
+        "separation_mechanism": "reversed phase chromatography of proteins, peptides and oligonucleotides",
+        "recommended_column": "NUCLEOSIL® MPN",
+        "specification_of_the_phase": "monomerically bonded alkyl chains on silica",
+        "USP_classification": "L11 L26"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOSIL® PPN",
+        "specification_of_the_phase": "polymerically bonded alkyl chains on silica",
+        "USP_classification": "L1"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOGEL® RP 300",
+        "specification_of_the_phase": "polystyrene – divinylbenzene polymer",
+        "USP_classification": "L21"
+      },
+      {
+        "separation_mechanism": "reversed phasechromatography of small molecules",
+        "recommended_column": "NUCLEOGEL® RP 100",
+        "specification_of_the_phase": "small pore macroporous PS-DVB polymer",
+        "USP_classification": "L21"
+      },
+       {
+        "separation_mechanism": "Food analysis – Sugars",
+        "recommended_column": "",
+        "specification_of_the_phase": "",
+        "USP_classification": ""
+      },
+      {
+        "separation_mechanism": "RP chromatography of mono- and oligo-saccharides",
+        "recommended_column": "NUCLEOSIL® Carbohydrate",
+        "specification_of_the_phase": "silica-based special amino phase",
+        "USP_classification": "L8"
+      },
+      {
+        "separation_mechanism": "separation of sugars, alcohols, organic acids based on ion exclusion, ion exchange, size exclusion, ligand exchange, NP and RP effects",
+        "recommended_column": "NUCLEOGEL® SUGAR 810 H",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in H form",
+        "USP_classification": "L17"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOGEL® SUGAR 810 Ca",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in Ca form",
+        "USP_classification": "L19"
+      },
+      {
+        "separation_mechanism": "separation of sugars, alcohols, organic acids based on steric exclusion, ligand exchange and partition effects",
+        "recommended_column": "NUCLEOGEL® ION 300 OA",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in H form",
+        "USP_classification": "L17"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOGEL® SUGAR Ca",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in Ca form",
+        "USP_classification": "L19"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOGEL® SUGAR Pb",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in Pb form",
+        "USP_classification": "L34"
+      },
+      {
+        "separation_mechanism": "",
+        "recommended_column": "NUCLEOGEL® SUGAR Na",
+        "specification_of_the_phase": "PS-DVB resins with sulphonic acid modification in Na form",
+        "USP_classification": "L58"
+      },
+      {
+        "separation_mechanism": "Gel permeation chromatography (GPC) - water-insoluble compounds",
+        "recommended_column": "NUCLEOGEL® GPC",
+        "specification_of_the_phase": "polystyrene – divinylbenzene polymer",
+        "USP_classification": ""
+      }
+    ]
+  }
+}

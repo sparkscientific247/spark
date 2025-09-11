@@ -78,7 +78,9 @@ companies = [
       easing: 'ease-out-cubic',
     });
   }
-
+getCompanyLink(company: any): string {
+  return '/columns-consumables/' + company.slug;
+}
   ngAfterViewInit(): void {
     setTimeout(() => {
       window.scrollTo({ top: 0, behavior: 'smooth' });

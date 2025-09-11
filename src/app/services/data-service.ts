@@ -26,6 +26,11 @@ export class DataService {
     return this.http.get<any>('assets/products.json');
   }
 
+getCompanyDetails(companyFileName: string) {
+  return this.http.get<any>(`assets/columns-consumables/${companyFileName}.json`);
+}
+
+
   getSubCategoryProducts(sub_category_id: string) {
     return this.http.get<any>('assets/products.json').pipe(
       map((products: any[]) => {
@@ -153,4 +158,5 @@ export class DataService {
       content: keywords
     });
   }
+
 }

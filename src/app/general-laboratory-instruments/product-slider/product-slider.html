@@ -6,7 +6,7 @@
     </swiper-slide>
 </swiper-container>
 
-<swiper-container class="mySwiper2" style="--swiper-navigation-color: #000; --swiper-pagination-color: #000; "
+<swiper-container class="mySwiper2" style="--swiper-navigation-color: #000; cursor: pointer; --swiper-pagination-color: #000; background-color: #fbfbfb; "
     space-between="10" slides-per-view="4" free-mode="true" watch-slides-progress="true">
     <swiper-slide *ngFor="let image of productData?.product_images;">
         <img [src]="'images/products/'+ product_slug + '/' + image" class="img-fluid" />

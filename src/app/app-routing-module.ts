@@ -10,6 +10,9 @@ import { Search } from './search/search';
 import { SlugResolver } from './slug-resolver/slug-resolver';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { BlogDetail } from './blog-detail/blog-detail';
+import { ColumnsConsumables } from './columns-consumables/columns-consumables';
+import { CompanyDetail } from './company-detail/company-detail';
+
 
 const routes: Routes = [
   {
@@ -28,6 +31,14 @@ const routes: Routes = [
     path: 'verticals',
     loadChildren: () =>
       import('./verticals/verticals-module').then((m) => m.VerticalsModule),
+  },
+  {
+    path: 'columns-consumables',
+    component: ColumnsConsumables,
+  },
+  {
+    path: 'company-detail/:company',
+    component: CompanyDetail,
   },
   {
     path: 'careers',
