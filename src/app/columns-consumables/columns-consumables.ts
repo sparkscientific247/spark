@@ -98,7 +98,7 @@ export class ColumnsConsumables implements AfterViewInit {
     }, 100);
   }
  getCompanyLink(company: any): string {
-  return '/' + company.slug;
+  return '/columns-consumables/' + company.slug;
 }
 
 }

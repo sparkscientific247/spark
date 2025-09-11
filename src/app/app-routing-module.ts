@@ -36,7 +36,8 @@ const routes: Routes = [
     path: 'columns-consumables',
     component: ColumnsConsumables,
   },
-   { path: ':company', component: CompanyDetail },
+ { path: 'columns-consumables/:company', component: CompanyDetail },
+
   {
     path: 'careers',
     loadChildren: () =>
