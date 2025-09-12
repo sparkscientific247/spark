@@ -1,71 +1,93 @@
 <div class="product-page">
-    <div class="container-fluid">
-        <div class="product-detail-page">
-            <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
-                <!-- Top Navigation Tabs -->
-                <!--  BREADCRUMB SECTION -->
-                <div class="breadcrumb-section">
-                    <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
-                        <ol class="breadcrumb mb-0">
-                            @for(breadCumb of breadCumbs; track breadCumb;) {
-                            <li class="breadcrumb-item" [ngClass]="{'active': $last || breadCumb.id === null}">
-                                @if(breadCumb.id) {
-                                <a [routerLink]="[breadCumb.id]" class="breadcrumb-link">{{breadCumb.name}}</a>
-                                }@else {
-                                {{breadCumb.name}}
-                                }
-                            </li>
-                            }
-                        </ol>
-                    </nav>
+  <div class="container-fluid">
+    <div class="product-detail-page">
+      <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
+        <!-- Top Navigation Tabs -->
+        <!--  BREADCRUMB SECTION -->
+        <div class="breadcrumb-section">
+          <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
+            <ol class="breadcrumb mb-0">
+              @for(breadCumb of breadCumbs; track breadCumb;) {
+              <li
+                class="breadcrumb-item"
+                [ngClass]="{'active': $last || breadCumb.id === null}"
+              >
+                @if(breadCumb.id) {
+                <a [routerLink]="[breadCumb.id]" class="breadcrumb-link"
+                  >{{breadCumb.name}}</a
+                >
+                }@else { {{breadCumb.name}} }
+              </li>
+              }
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <!-- Only show this block for Overview -->
+      <!-- Hero Section -->
+      <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+        <div class="container-fluid">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="product-cont text-center text-white">
+                <h1
+                  class="display-4 text-start mt-4 mb-5"
+                  data-aos="zoom-in"
+                  data-aos-delay="500"
+                >
+                  {{productData?.heading}} <br />
+                  <span>{{productData?.sub_heading}}</span>
+                </h1>
+                <!-- Tabs -->
+                <div class="nav mt-5 mb-5">
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'overview'"
+                    (click)="scrollTo('overview')"
+                  >
+                    Overview
+                  </button>
+
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'features'"
+                    (click)="scrollTo('features')"
+                  >
+                    Features
+                  </button>
+
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'specifications'"
+                    (click)="scrollTo('specifications')"
+                  >
+                    Specifications
+                  </button>
                 </div>
+                <div id="overview" class="overview section mb-2">
+                  <h4 class="h5_22 mb-3">Product Overview</h4>
+                  @for(overview of productData?.overview; track overview;) {
+                  <p
+                    data-aos="zoom-in"
+                    data-aos-delay="700"
+                    style="text-align: justify"
+                  >
+                    {{overview}}
+                  </p>
+                  }
+                </div>
+              </div>
             </div>
-            <!-- Only show this block for Overview -->
-            <!-- Hero Section -->
-            <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
-                <div class="container-fluid">
-                    <div class="row d-flex justify-content-between align-items-center">
-                        <div class="col-12 col-md-6">
-                            <div class="product-cont text-center text-white">
-                                <h1 class="display-4 text-start mt-4 mb-5" data-aos="zoom-in" data-aos-delay="500">
-                                    {{productData?.heading}} <br />
-                                    <span>{{productData?.sub_heading}}</span>
-                                </h1>
-                                <!-- Tabs -->
-                                <div class="nav mt-5 mb-5">
-                                    <button class="btn me-2" [class.active]="activeTab === 'overview'"
-                                        (click)="scrollTo('overview')">
-                                        Overview
-                                    </button>
-
-                                    <button class="btn me-2" [class.active]="activeTab === 'features'"
-                                        (click)="scrollTo('features')">
-                                        Features
-                                    </button>
-
-                                    <button class="btn me-2" [class.active]="activeTab === 'specifications'"
-                                        (click)="scrollTo('specifications')">
-                                        Specifications
-                                    </button>
-                                </div>
-                                <div id="overview" class="overview section mb-2">
-                                    <h4 class="h5_22 mb-3">Product Overview</h4>
-                                    @for(overview of productData?.overview; track overview;) {
-                                    <p data-aos="zoom-in" data-aos-delay="700" style="text-align: justify">
-                                        {{overview}}
-                                    </p>
-                                    }
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-12 col-md-6">
-                            <!-- product-gallery.component.html -->
-                            @if(productData?.product_images?.length > 0) {
-                            <app-product-slider [productData]="productData"
-                                [product_slug]="product_slug"></app-product-slider>
-                            }
-                            <!-- Previous hardcoded slider code -->
-                            <!-- <div class="main-slider">
+            <div class="col-12 col-md-6">
+              <!-- product-gallery.component.html -->
+              @if(productData?.product_images?.length > 0) {
+              <app-product-slider
+                [productData]="productData"
+                [product_slug]="product_slug"
+              ></app-product-slider>
+              }
+              <!-- Previous hardcoded slider code -->
+              <!-- <div class="main-slider">
                                 @for(image of productImages; track image;) {
                                 <div>
                                     <img [src]="image" class="main-img w-100" alt="Product Image" />
@@ -80,51 +102,73 @@
                                 </div>
                                 }
                             </div> -->
-                        </div>
+            </div>
 
-                        <div class="button-group mt-2 d-flex flex-wrap gap-3">
-                            <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-                                (click)=" setActiveBtn('demo');">
-                                Request Demo
-                            </button>
+            <div class="button-group mt-2 d-flex flex-wrap gap-3">
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                (click)=" setActiveBtn('demo');"
+              >
+                Request Demo
+              </button>
 
-                            <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
-                                (click)="setActiveBtn('pricing')">
-                                Get Pricing
-                            </button>
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                (click)="setActiveBtn('pricing')"
+              >
+                Get Pricing
+              </button>
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                (click)="setActiveBtn('download')"
+              >
+                Download Brochure
+              </button>
 
-                            <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'download' }"
-                                (click)="setActiveBtn('download')">
+              <!-- <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'download' }"
+
+                                >
                                 Download Brochure
-                            </button>
-                        </div>
-                    </div>
-                </div>
+                            </button> -->
             </div>
-            <!-- . key features -->
-            @if(productData?.features) {
-            <div id="features">
-                <app-product-features [features]="productData.features"></app-product-features>
-            </div>
-            }
-            <!--  technical specs -->
-            @if(productData?.specifications) {
-            <div id="specifications">
-                <app-product-specs [specifications]="productData.specifications"></app-product-specs>
-            </div>
-            }
-            <!-- our product-->
-            @if(product_related_categories.length){
-            <app-product-related-categories [categories]="product_related_categories"></app-product-related-categories>
-            }
-
+          </div>
         </div>
+      </div>
+      <!-- . key features -->
+      @if(productData?.features) {
+      <div id="features">
+        <app-product-features
+          [features]="productData.features"
+        ></app-product-features>
+      </div>
+      }
+      <!--  technical specs -->
+      @if(productData?.specifications) {
+      <div id="specifications">
+        <app-product-specs
+          [specifications]="productData.specifications"
+        ></app-product-specs>
+      </div>
+      }
+      <!-- our product-->
+      @if(product_related_categories.length){
+      <app-product-related-categories
+        [categories]="product_related_categories"
+      ></app-product-related-categories>
+      }
     </div>
+  </div>
 </div>
 
 <!-- Enquiry Form Modal -->
 <div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
-    @if(modalTitle && productData?.heading) {
-    <app-enquiry-form [modalTitle]="modalTitle" [product]="productData?.heading"></app-enquiry-form>
-    }
+  @if(modalTitle && productData?.heading) {
+  <app-enquiry-form
+    [modalTitle]="modalTitle"
+    [product]="productData?.heading"
+  ></app-enquiry-form>
+  }
 </div>

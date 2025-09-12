@@ -3,17 +3,19 @@
   border: 2px solid #ff0020;
   border-radius: 6px;
 }
-// .mySwiper2 img {
-//   cursor: pointer;
-//   margin: auto;
-//   height: 100px;
-//   // width: 90px;
-// }
-
-// .mySwiper img{
-//   height: 450px;
-//   object-fit: contain;
-//   display: block;
-//   margin: auto;
-//   text-align: center;
-
+.mySwiper2 img {
+  display: block;
+  margin: auto;
+  text-align: center;
+  height: 90px;
+  width: 90px;
+}
+.swiper-button-next svg, .swiper-button-prev svg{
+      width: 14px;
+    height: 14px;
+    fill: #fff;
+    background-color: red;
+    color: #fff;
+    border-radius: 20px;
+    padding: 3px 3px;
+}

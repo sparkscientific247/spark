@@ -150,7 +150,9 @@ export class Product implements OnInit, AfterViewInit {
     } else if (button === 'pricing') {
       this.modalTitle = 'Get Pricing';
     } else if (button === 'download') {
-      this.modalTitle = 'Download Brochure';
+      this.downloadBrochure();
+       return;
+      // this.modalTitle = 'Download Brochure';
     } else {
       this.modalTitle = 'Enquire Now';
     }
@@ -160,4 +162,23 @@ export class Product implements OnInit, AfterViewInit {
       (window as any).bootstrap.Modal.getOrCreateInstance(modal).show();
     }
   }
+
+    downloadBrochure() {
+  if (!this.productData?.heading) return;
+
+  // Make file name safe
+  const fileName = this.productData.heading.replace(/\s+/g, '-') + '.pdf';
+
+  // Assuming PDFs are stored in `public/images/products/download-brochure/Magnetic-Hotplate-Stirrer/`
+  const filePath = `/images/products/download -brochure/Magnetic-Hotplate-Stirrer/${fileName}`;
+
+  // Create a hidden link and click to download
+  const link = document.createElement('a');
+  link.href = filePath;
+  link.download = fileName;
+  link.target = '_blank';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
 }
