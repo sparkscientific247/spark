@@ -10,12 +10,25 @@
   height: 90px;
   width: 90px;
 }
-.swiper-button-next svg, .swiper-button-prev svg{
-      width: 14px;
-    height: 14px;
-    fill: #fff;
-    background-color: red;
-    color: #fff;
-    border-radius: 20px;
-    padding: 3px 3px;
+.mySwiper img {
+  height: 500px;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+  text-align: center;
+}
+.swiper-button-next svg,
+.swiper-button-prev svg {
+  width: 14px;
+  height: 14px;
+  fill: #fff;
+  background-color: red;
+  color: #fff;
+  border-radius: 20px;
+  padding: 3px 3px;
+}
+@media screen and (max-width: 768px) {
+  .mySwiper2 img {
+    height: 100% !important;
+  }
 }

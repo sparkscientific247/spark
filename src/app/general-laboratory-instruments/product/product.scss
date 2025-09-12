@@ -1,187 +1,248 @@
 :host {
-    // src/styles/product-page.scss
+  // src/styles/product-page.scss
 
-    .product-page {
-        margin-top: 60px;
-        font-family: "Open Sans", sans-serif;
+  .product-page {
+    margin-top: 60px;
+    font-family: "Open Sans", sans-serif;
 
-        .product-detail-page {
-            .breadcrumb-section {
-                padding: 20px 75px !important;
+    .product-detail-page {
+      .breadcrumb-section {
+        padding: 20px 75px !important;
 
-                .breadcrumb {
-                    margin-bottom: 0;
-                    background-color: transparent;
+        .breadcrumb {
+          margin-bottom: 0;
+          background-color: transparent;
 
-                    .breadcrumb-item {
-                        font-size: 16px;
-                        color: #333;
+          .breadcrumb-item {
+            font-size: 16px;
+            color: #333;
 
-                        a {
-                            color: #333;
-                            text-decoration: none;
-                            font-size: 16px;
-                            line-height: 25px;
+            a {
+              color: #333;
+              text-decoration: none;
+              font-size: 16px;
+              line-height: 25px;
 
-                            &:hover {
-                                text-decoration: underline;
-                            }
-                        }
-
-                        &.active {
-                            font-weight: 600;
-                            font-size: 17px;
-                            line-height: 25px;
-                            color: #333;
-                        }
-
-                        +.breadcrumb-item::before {
-                            content: "\203A"; // Unicode for '›'
-                            color: #333;
-                            padding: 0 8px;
-                            font-weight: 900;
-                            font-size: 16px;
-                            line-height: 25px;
-                        }
-                    }
-                }
+              &:hover {
+                text-decoration: underline;
+              }
             }
 
-            .hero-section {
-                position: relative;
-
-                img {
-                    width: 100%;
-                    display: block;
-                    margin: auto;
-                    text-align: center;
-                }
-
-                .product-cont {
-                    position: relative;
-
-                    h1 {
-                        font-weight: 700;
-                        color: #333;
-                        font-size: 40px;
-
-                        span {
-                            font-size: 30px;
-                            font-weight: 500;
-                        }
-                    }
-
-                    .nav {
-
-                        .btn.active,
-                        .btn:hover {
-                            background-color: #ff0020; // or your brand
-                            color: #fff;
-                            border: 1px solid #ff0020;
-                        }
-                    }
-
-                    p {
-                        color: #333;
-                    }
-                }
-
-                .button-group {
-                    .btn {
-                        background-color: #ff0020;
-                        color: #fff;
-                    }
-                }
-
-                .overview {
-                    h4 {
-                        text-align: left;
-                        color: #333;
-                        font-weight: 600;
-                    }
-                }
-
-                .main-slider {
-                    img.main-img {
-                        height: 450px;
-                        object-fit: contain;
-                    }
-                }
-
-                .thumb-slider {
-                    display: flex;
-                    gap: 5px;
-                    justify-content: center;
-                    align-items: center;
-                    background-color: #fbfbfb;
-                    padding: 10px 20px;
-
-                    .slick-current img {
-                        border: 2px solid #ff0020;
-                        /* Change color as needed */
-                        border-radius: 6px;
-                        /* Optional for rounded corners */
-                    }
-
-                    .thumb-img {
-                        border: 2px solid transparent;
-                        cursor: pointer;
-                        border-radius: 6px;
-                        height: 90px;
-                        width: 90px;
-                    }
-
-                    .thumb-img.active {
-                        border: 2px solid #ff0020;
-                    }
-
-                    ::ng-deep .slick-prev:before,
-                    ::ng-deep .slick-next:before {
-                        color: #ff0020;
-                    }
-                }
-
-                .active-red {
-                    background-color: #ff0020 !important; // bright
-                    color: white !important;
-                    border: 1px solid #ff0020;
-                }
-            }
-        }
-
-        ::ng-deep .thumb-slider .slick-prev {
-            left: 0px !important;
-        }
-
-        ::ng-deep .thumb-slider .slick-next {
-            right: 0px !important;
-        }
-
-        .row {
-            margin: 0 50px;
-        }
-
-        @media screen and (max-width: 765px) {
-
-            .hero-section .row,
-            .row {
-                margin: auto;
-            }
-        }
-
-        .product-detail-page {
-            .breadcrumb-section {
-                padding: 10px 20px;
+            &.active {
+              font-weight: 600;
+              font-size: 17px;
+              line-height: 25px;
+              color: #333;
             }
 
-            .hero-section .product-cont h1 span {
-                font-size: 20px;
+            + .breadcrumb-item::before {
+              content: "\203A"; // Unicode for '›'
+              color: #333;
+              padding: 0 8px;
+              font-weight: 900;
+              font-size: 16px;
+              line-height: 25px;
             }
+          }
+        }
+      }
+
+      .hero-section {
+        position: relative;
+
+        img {
+          width: 100%;
+          display: block;
+          margin: auto;
+          text-align: center;
         }
 
-        .slick-next {
-            left: 0;
-            right: 0;
+        .product-cont {
+          position: relative;
+
+          h1 {
+            font-weight: 700;
+            color: #333;
+            font-size: 40px;
+            line-height: 1.2;
+
+            span {
+              font-size: 30px;
+              font-weight: 500;
+            }
+          }
+
+          .nav {
+            display: flex;
+            flex-wrap: wrap;
+            // justify-content: center;
+
+            .btn {
+              margin: 5px;
+
+              &.active,
+              &:hover {
+                background-color: #ff0020;
+                color: #fff;
+                border: 1px solid #ff0020;
+              }
+            }
+          }
+
+          p {
+            color: #333;
+          }
         }
+
+        .button-group {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+
+          .btn {
+            background-color: #ff0020;
+            color: #fff;
+            white-space: nowrap;
+          }
+        }
+
+        .overview {
+          h4 {
+            text-align: left;
+            color: #333;
+            font-weight: 600;
+          }
+        }
+
+        .main-slider {
+          img.main-img {
+            height: 450px;
+            object-fit: contain;
+          }
+        }
+
+        .thumb-slider {
+          display: flex;
+          gap: 5px;
+          justify-content: center;
+          align-items: center;
+          background-color: #fbfbfb;
+          padding: 10px 20px;
+
+          .slick-current img {
+            border: 2px solid #ff0020;
+            border-radius: 6px;
+          }
+
+          .thumb-img {
+            border: 2px solid transparent;
+            cursor: pointer;
+            border-radius: 6px;
+            height: 90px;
+            width: 90px;
+
+            &.active {
+              border: 2px solid #ff0020;
+            }
+          }
+
+          ::ng-deep .slick-prev:before,
+          ::ng-deep .slick-next:before {
+            color: #ff0020;
+          }
+        }
+
+        .active-red {
+          background-color: #ff0020 !important;
+          color: white !important;
+          border: 1px solid #ff0020;
+        }
+      }
     }
+
+    ::ng-deep .thumb-slider .slick-prev {
+      left: 0px !important;
+    }
+
+    ::ng-deep .thumb-slider .slick-next {
+      right: 0px !important;
+    }
+
+    .row {
+      margin: 0 50px;
+    }
+
+    // ✅ Mobile Styles
+    @media screen and (max-width: 768px) {
+      .row {
+        margin: 0 10px !important;
+      }
+
+      .product-detail-page {
+        .breadcrumb-section {
+          padding: 10px 20px !important;
+        }
+
+        .hero-section {
+          .product-cont {
+            h1 {
+              font-size: 26px;
+              margin-bottom: 15px !important;
+              margin-top: 10px !important;
+            }
+
+            h1 span {
+              font-size: 18px;
+            }
+
+            .nav {
+              margin-bottom: 10px !important;
+              margin-top: 0px !important;
+
+              .btn {
+                // flex: 1 1 100%;
+                // width: 100%;
+                margin: 5px 0;
+              }
+            }
+          }
+
+          .row {
+            margin: auto;
+          }
+
+          .main-slider img.main-img {
+            height: auto !important;
+            max-height: 200px;
+          }
+
+          .thumb-slider {
+            .thumb-img {
+              height: 50px;
+              width: 50px;
+            }
+          }
+
+          .button-group {
+            // flex-direction: column;
+
+            .btn {
+              // width: 100%;
+            }
+          }
+        }
+      }
+      .slick-prev{
+        left: 0% !important;
+      }
+
+      .slick-next {
+           right: 0px !important;
+      }
+
+      .mySwiper2 img {
+        height: auto !important;
+      }
+    }
+  }
 }
