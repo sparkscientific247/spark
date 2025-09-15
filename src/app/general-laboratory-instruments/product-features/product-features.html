@@ -6,7 +6,7 @@
             @if(features){
             @for(feature of features; track feature;) {
             <div class="col-lg-4 ">
-                <h5 class="h4_20"><span>•</span> {{feature.name}}</h5>
+                <h3 class="h4_20"><span>•</span> {{feature.name}}</h3>
                 <ul class="feature-list">
                     @for(v of feature.value; track v;) {
                     <li>{{v}}</li>

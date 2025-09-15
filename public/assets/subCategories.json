@@ -65,6 +65,12 @@
         "category_id": "centrifuges",
         "category_name": "Centrifuges"
     },
+      {
+        "id": "palm-micro-centrifuge",
+        "name": "Palm Micro Centrifuge",
+        "category_id": "centrifuges",
+        "category_name": "Centrifuges"
+    },
     {
         "id": "digital-dry-baths",
         "name": "Digital Dry Baths",

@@ -7,7 +7,7 @@
             @for(spec of specifications; track spec;) {
             <div class="col-12 col-lg-3 ">
                 <!-- Temperature Control -->
-                <h5 class="h4_20 mb-3"><span>•</span> {{spec.name}}</h5>
+                <h3 class="h4_20 mb-3"><span>•</span> {{spec.name}}</h3>
                 <ul class="spec-list">
                     @for(v of spec.value; track v;) {
                     <li><strong>{{v.key}}:</strong> {{v.value}}</li>
