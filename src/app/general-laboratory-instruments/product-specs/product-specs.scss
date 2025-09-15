@@ -26,4 +26,10 @@
             }
         }
     }
+    @media screen and (max-width: 768px) {
+  .technical-specs h2{
+    margin-bottom: 20px !important;
+    font-size: 25px;
+  }
+}
 }

@@ -23,7 +23,7 @@ export class ProductRelatedCategories implements AfterViewInit {
       autoplaySpeed: 3000, // wait 3 seconds before sliding
       speed: 1000, // animation takes 1 second
       arrows: true,
-      dots: true,
+      // dots: true,
       prevArrow: '<button class="slick-prev slick-arrow"><</button>',
       nextArrow: '<button class="slick-next slick-arrow">></button>',
       responsive: [

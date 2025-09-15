@@ -70,4 +70,16 @@
             }
         }
     }
+        @media screen and (max-width: 768px) {
+          .card-box{
+            width: 100% !important;
+          }
+          ::ng-deep .slick-prev{
+            left: 0px !important;
+          }
+          ::ng-deep .slick-next{
+            right: 0px !important;
+          }
+        }
+
 }

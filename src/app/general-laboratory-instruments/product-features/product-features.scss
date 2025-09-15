@@ -35,4 +35,11 @@
             }
         }
     }
+
+@media screen and (max-width: 768px) {
+  .key-features-section h2{
+    margin-bottom: 20px !important;
+    font-size: 25px;
+  }
+}
 }

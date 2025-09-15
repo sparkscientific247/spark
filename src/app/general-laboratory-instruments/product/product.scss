@@ -2,7 +2,7 @@
   // src/styles/product-page.scss
 
   .product-page {
-    margin-top: 60px;
+    margin-top: 70px;
     font-family: "Open Sans", sans-serif;
 
     .product-detail-page {
@@ -175,12 +175,13 @@
     // ✅ Mobile Styles
     @media screen and (max-width: 768px) {
       .row {
-        margin: 0 10px !important;
+        margin: 0 1px !important;
       }
 
       .product-detail-page {
         .breadcrumb-section {
-          padding: 10px 20px !important;
+          margin-top: 10px;
+          padding: 10px 10px !important;
         }
 
         .hero-section {
@@ -227,7 +228,7 @@
             // flex-direction: column;
 
             .btn {
-              // width: 100%;
+              width: 100%;
             }
           }
         }
