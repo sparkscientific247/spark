@@ -185,7 +185,7 @@
     "id": "os20-pro",
     "name": "OS20-Pro",
     "sub_category_id": "overhead-stirrers-20-40-70l",
-    "img_path": " ",
+    "img_path": "OS20-Pro.png",
     "alt": "OS20-Pro",
     "keywords": "OS20-Pro, OS20‑Pro overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments",
     "description": "The OS20-Pro Overhead Stirrer is a reliable and efficient solution for laboratory mixing applications "
@@ -218,6 +218,15 @@
     "description": " The OS40-S overhead stirrer is a reliable and efficient solution for laboratory mixing needs, designed to handle up to 40 "
   },
   {
+    "id": "os70-pro",
+    "name": "OS70-Pro",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS70-Pro.png",
+    "alt": "OS70-Pro",
+    "keywords": "OS70-Pro, OS70-Pro overhead stirrer, Overhead Stirrers, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "TThe OS70-Pro is a high-performance overhead stirrer designed for demanding labora "
+  },
+  {
   "id": "d-160",
   "name": "D-160",
   "sub_category_id": "homogenizers",
@@ -239,7 +248,7 @@
   "id": "re200-pro",
   "name": "RE200-PRO",
   "sub_category_id": "industrial-rotary-evaporator",
-  "img_path": "RE200-PRO.png",
+  "img_path": "RE200-Pro.png",
   "alt": "RE200-PRO",
   "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
   "description": "The RE200-Pro is a reliable and efficient solution for evaporation processes in research "

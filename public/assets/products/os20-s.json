@@ -11,7 +11,9 @@
   ],
   "product_images": [
     { "src": "OS20-S.png", "alt": "OS20-S" },
-    { "src": "OS20-S-(2).png", "alt": "OS20-S" }
+    { "src": "OS20-S-(1).png", "alt": "OS20-S" },
+    { "src": "OS20-S-(2).png", "alt": "OS20-S" },
+    { "src": "OS20-S-(3).png", "alt": "OS20-S" }
   ],
   "features": [
     {
