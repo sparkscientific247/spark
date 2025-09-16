@@ -9,7 +9,9 @@
   "overview": [
     "The MS-H-Pro+ Magnetic Hotplate Stirrer from DLAB, distributed through Spark, is designed for high-volume laboratory applications requiring precision and safety. This advanced digital magnetic stirrer features a brushless DC motor stirrer that supports up to 20L magnetic stirring with stable performance. Its lab stirrer with temperature control, paired with a PT1000 temperature sensor, ensures accurate heating and monitoring. The durable chemical-resistant hotplate and intuitive digital control system with LCD interface provide reliable operation for extended use. Ideal for pharmaceuticals, education, industry, and physical-chemical analysis, the MS-H-Pro+ LCD hotplate stirrer combines efficiency, durability, and innovation in one solution."
   ],
-  "product_images": ["MS-H-Pro-plus-1.webp"],
+  "product_images": [
+  { "src": "MS-H-Pro-plus-1.webp", "alt": "MS-H-Pro+ Magnetic Hotplate Stirrer with LCD Display and Ceramic-Coated Work Plate" }
+  ],
   "features": [
     {
       "name": "Performance",

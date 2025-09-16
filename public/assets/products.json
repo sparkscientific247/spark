@@ -4,6 +4,7 @@
     "name": "MS-H-ProA",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-ProA-1.png",
+    "alt": "MS-H-ProA Magnetic Hotplate Stirrer",
     "keywords": "MS-H-ProA, Magnetic hotplate stirrer, hot plate and magnetic stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, laboratory equipment, digital hot plate, laboratory instruments",
     "description": "The MS-H-ProA Magnetic Hotplate Stirrer from DLAB is a top-tier digital magnetic stirrer designed for demanding lab applications."
   },
@@ -12,6 +13,7 @@
     "name": "MS-H280 Pro",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H280-Pro-1.png",
+    "alt": "MS-H280-Pro Magnetic Hotplate Stirrer",
     "keywords": "MS-H280-Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, PT1000 temperature sensor, Chemical-resistant hotplate, digital control system, physical-chemical analysis, temperature humidity chamber, temperature sensor pt1000",
     "description": "The MS-H280-Pro LED Digital Magnetic Hotplate Stirrer is a compact and efficient solution for laboratories requiring precision and durability."
   },
@@ -20,6 +22,7 @@
     "name": "MS-H-Pro+",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-Pro-plus-1.webp",
+    "alt": "MS-H-Pro+ Magnetic Hotplate Stirrer with LCD Display and Ceramic-Coated Work Plate",
     "keywords": "MS-H-Pro+, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, digital control system physical-chemical analysis",
     "description": "The MS-H-Pro+ Magnetic Hotplate Stirrer from DLAB, distributed through Spark, is designed for high-volume laboratory"
   },
@@ -28,15 +31,17 @@
     "name": "MS-H-ProT",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-Prot-1.png",
+    "alt": "MS-H-ProT Magnetic Hotplate Stirrer",
     "keywords": "MS-H-ProT Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H-ProT, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate",
-     "description": "The MS-H-ProT Magnetic Hotplate Stirrer from DLAB’s advanced laboratory solutions, distributed by Spark"
-    },
+    "description": "The MS-H-ProT Magnetic Hotplate Stirrer from DLAB’s advanced laboratory solutions, distributed by Spark"
+  },
   {
     "id": "ms-h-s",
     "name": "MS-H-S",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "ms-h-s-1.png",
-    "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate ",
+    "alt": "MS-H-S Magnetic Hotplate Stirrer",
+    "keywords": "MS-H-S , Magnetic hotplate stirrer, Laboratory hotplate mixer, MS-H-S LED Digital Magnetic Hotplate Stirrer,  Lab stirrer with temperature control, Brushless DC motor stirrer, Ceramic-coated hotplate, 20L magnetic stirrer, Chemical-resistant hotplate ",
     "description": "The MS-H-S LED Digital Magnetic Hotplate Stirrer from DLAB, available through Spark,"
   },
   {
@@ -44,6 +49,7 @@
     "name": "MS-H380 Pro",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "ms-h380-1.png",
+    "alt": "MS-H380 Pro Magnetic Hotplate Stirrer",
     "keywords": "MS-H380 Pro , Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H380 Pro, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 5L magnetic stirrer, chemical analysis, lab equipmentChemical-resistant hotplate",
     "description": "The MS-H380 Pro Magnetic Hotplate Stirrer is a high-quality laboratory hotplate mixer designed for precision and durability."
   },
@@ -52,6 +58,7 @@
     "name": "MS7-H550 Pro",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "ms-h550-1.png",
+    "alt": "MS7-H550 Pro Magnetic Hotplate Stirrer",
     "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, chemical analysis",
     "description": "The MS7-H550 Pro Magnetic Hotplate Stirrer is a powerful and reliable laboratory hotplate mixer"
   },
@@ -60,6 +67,7 @@
     "name": "MS7-H550-S",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "Ms7-H550-Pro.png",
+    "alt": "MS7-H550-S Magnetic Hotplate Stirrer",
     "keywords": "MS7-H550-S, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550-S LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment",
     "description": "The MS7-H550-S LED Digital Magnetic Hotplate Stirrer is a reliable and efficient laboratory hotplate mixer"
   },
@@ -67,16 +75,191 @@
     "id": "hp550-s",
     "name": "HP550-S",
     "sub_category_id": "hotplates",
-    "img_path": "hp550-s.png",
-    "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550 Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment",
-    "description": "MS7-H550 Pro, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550 Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment"
+    "img_path": "Hp550-S.png",
+    "alt": "HP550-S Magnetic Hotplate Stirrer",
+    "keywords": "HP550-S, Hotplates, Hotplate with Magnetic Stirrer, HP550-S LED Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate",
+    "description": " The HP550-S LED Hotplate is a reliable solution for efficient heating in laboratory environments. Designed as part of the advanced Hotplates series"
   },
   {
     "id": "hp380-pro",
     "name": "HP380-Pro",
     "sub_category_id": "hotplates",
-    "img_path": "hp380-pro.png",
-    "keywords": " ",
-    "description": ""
-  }
+    "img_path": "Hp380-pro(Heating Bath).png",
+    "alt": "HP380-Pro Magnetic Hotplate Stirrer ",
+    "keywords": " HP380-Pro , HP380-Pro Hotplate, Hotplates, Hotplate Magnetic Stirrer HP380-Pro, Digital HP380-Pro Hotplate, LCD hotplate stirrer Section 1 - Words Count - 100",
+    "description": "The HP380-Pro Hotplate is a high-performance solution from our Hotplates range, designed for precise and efficient laboratory heating."
+  },
+  {
+    "id": "ms-h-s10",
+    "name": "MS-H-S10",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-H-S10.png",
+    "alt": "MS-H-S10",
+    "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate",
+    "description": "The MS-H-S10 Magnetic Stirrer is a high-capacity Digital Magnetic Stirrer designed for precise and efficient multi-sample mixing. "
+  },
+  {
+    "id": "ms-h340-s4",
+    "name": "MS-H340-S4",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "Ms-H340-S4.png",
+    "alt": "MS-H340-S4",
+    "keywords": "MS-H340-S4, MS-H340-S4 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H340-S4 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments",
+    "description": "The MS-H340-S4 Magnetic Stirrer is a high-performance Digital Magnetic Stirrer designed with four independent stirring positions"
+  },
+  {
+    "id": "ms-m-s10",
+    "name": "MS-M-S10",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-M-S10（1）.png",
+    "alt": "MS-M-S10",
+    "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments",
+    "description": "The MS-M-S10 Magnetic Stirrer is a reliable Digital Magnetic Stirrer designed with ten stirring positions for efficient multi-sample mixing."
+  },
+
+  {
+    "id": "ecostir",
+    "name": "EcoStir",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "EcoStir(disk).png",
+    "alt": "EcoStir",
+    "keywords": "Discover EcoStir by Spark Scientific Pvt. Ltd.—a compact, energy-efficient magnetic stirrer with quiet operation and consistent performance for everyday lab use.",
+    "description": "The EcoStir Magnetic Stirrer is a compact and cost-effective choice from DLAB, designed for reliable performance in everyday laboratory mixing."
+  },
+  {
+    "id": "flatspin",
+    "name": "FlatSpin",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "FlatSpin.png",
+    "alt": "FlatSpin",
+    "keywords": " Shop FlatSpin from Spark Scientific Pvt. Ltd.—an ultra-slim magnetic stirrer with space-saving design, reliable stirring, and durable construction for modern labs.",
+    "description": "The FlatSpin Magnetic Stirrer is a compact and innovative addition to our Magnetic Stirrers (Non-Heating) range, "
+  },
+  {
+    "id": "ms6-pro",
+    "name": "MS6-Pro",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS6-Pro.png",
+    "alt": "MS6-Pro",
+    "keywords": "The MS6-Pro from Spark Scientific Pvt. Ltd. delivers advanced performance with precise heating, digital control, and robust stirring capacity for demanding applications.",
+    "description": "The MS6-Pro Magnetic Stirrer is a professional-grade solution from our Magnetic Stirrers (Non-Heating) range,"
+  },
+  {
+    "id": "ms7-s",
+    "name": "MS7-S",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS7-S.png",
+    "alt": "S7-S",
+    "keywords": "Spark Scientific Pvt. Ltd. presents the MS7-S Magnetic Hotplate Stirrer, combining digital accuracy, reliable heating, and consistent stirring for professional laboratories. ",
+    "description": "The MS7-S Magnetic Stirrer is a reliable choice in the Magnetic Stirrers (Non-Heating) category, "
+  },
+  {
+    "id": "ms-s",
+    "name": "MS-S",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-S.png",
+    "alt": "MS-S",
+    "keywords": "MS-S by Spark Scientific Pvt. Ltd. is a trusted magnetic hotplate stirrer with durable design, steady performance, and precise temperature control for lab experiments.",
+    "description": "The MS-S Magnetic Stirrer is a compact and efficient solution from the Magnetic Stirrers (Non-Heating) range,"
+  },
+  {
+    "id": "ms-pa",
+    "name": "MS-PA",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-PA.png",
+    "alt": "MS-PA",
+    "keywords": "The MS-PA Magnetic Stirrer from Spark Scientific Pvt. Ltd. offers reliable heating and mixing with easy operation—ideal for educational and routine lab applications.",
+    "description": "The MS-PA Magnetic Stirrer is a high-quality model from the Magnetic Stirrers (Non-Heating) range"
+  },
+  {
+    "id": "ms-pb",
+    "name": "MS-PB",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-PB.png",
+    "alt": "MS-PB",
+    "keywords": "MS-PB from Spark Scientific Pvt. Ltd. is a digital magnetic stirrer with heating, designed for accuracy, safety, and consistent results in laboratory environments.",
+    "description": "The MS-PB Magnetic Stirrer is a reliable model from the Magnetic Stirrers (Non-Heating) range"
+  },
+
+  {
+    "id": "os20-pro",
+    "name": "OS20-Pro",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": " ",
+    "alt": "OS20-Pro",
+    "keywords": "OS20-Pro, OS20‑Pro overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "The OS20-Pro Overhead Stirrer is a reliable and efficient solution for laboratory mixing applications "
+  },
+  {
+    "id": "os20-s",
+    "name": "OS20-S",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS20-S.png",
+    "alt": "OS20-S",
+    "keywords": " OS20‑S, OS20‑S overhead stirrer, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "The OS20-S Overhead Stirrer is a versatile and efficient solution designed for mixing low to medium viscosity samples"
+  },
+  {
+    "id": "os40-pro",
+    "name": "OS40-Pro",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS40-Pro.png",
+    "alt": "OS40-Pro",
+    "keywords": "OS40‑Pro, OS40‑Pro overhead stirrer, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments ",
+    "description": "The OS40-Pro Overhead Stirrer is a high-performance solution designed for demanding laboratory mixing applications. "
+  },
+  {
+    "id": "os40-s",
+    "name": "OS40-S",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS40-S.png",
+    "alt": "OS40-S",
+    "keywords": "OS40‑S, OS40‑S overhead stirrer, digital LCD overhead stirrer, 40 L overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": " The OS40-S overhead stirrer is a reliable and efficient solution for laboratory mixing needs, designed to handle up to 40 "
+  },
+  {
+  "id": "d-160",
+  "name": "D-160",
+  "sub_category_id": "homogenizers",
+  "img_path": "D-160.png",
+  "alt": "D-160",
+  "keywords": "D-160, D‑160 homogenizer, lab homogenizer D‑160, Homogenizers, DLAB Homogenizers, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
+  "description": "The D-160 homogenizer is a compact and efficient solution for sample preparation, ideal for biological, chemical,"
+},
+{
+  "id": "d-500",
+  "name": "D-500",
+  "sub_category_id": "homogenizers",
+  "img_path": "D-500.png",
+  "alt": "D-500",
+  "keywords": "D-500, D-500 homogenizer, lab homogenizer D-500, Homogenizers, DLAB Homogenizers, stainless steel homogenizer, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
+  "description": "The D-500 homogenizer is a powerful and versatile solution for large-volume sample processing"
+},
+{
+  "id": "re200-pro",
+  "name": "RE200-PRO",
+  "sub_category_id": "industrial-rotary-evaporator",
+  "img_path": "RE200-PRO.png",
+  "alt": "RE200-PRO",
+  "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+  "description": "The RE200-Pro is a reliable and efficient solution for evaporation processes in research "
+},
+{
+  "id": "re100-pro",
+  "name": "RE100 - PRO",
+  "sub_category_id": "standard-lab-models",
+  "img_path": "RE100-PRO.png",
+  "alt": "RE100-PRO",
+  "keywords": "RE100 - PRO, RE100-Pro rotary evaporator, DLAB RE100-Pro rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+  "description": "The RE100-Pro is a reliable and efficient model from the Standard Lab Models range, "
+},
+{
+  "id": "re100-s",
+  "name": "RE100-S",
+  "sub_category_id": "standard-lab-models",
+  "img_path": "RE100-S.png",
+  "alt": "RE100-S",
+  "keywords": "RE100-S, RE100-S rotary evaporator, DLAB RE100-S rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+  "description": "The RE100-S is an entry-level model in the Standard Lab Models range, offering"
+}
 ]

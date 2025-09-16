@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "OS40-Pro | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
+    "description": "Discover the OS40-Pro Overhead Stirrer at Spark Scientific Pvt. Ltd.—engineered for up to 40L capacity with strong torque, safety features, and digital precision.",
+    "keywords": "OS40-Pro, OS40-Pro overhead stirrer, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "OS40-Pro",
+  "sub_heading": "Digital LCD / LED Overhead Stirrer",
+  "overview": [
+    "The OS40-Pro Overhead Stirrer is a high-performance solution designed for demanding laboratory mixing applications. As a powerful OS40-Pro overhead stirrer, it delivers strong torque and precise control, making it ideal for medium to high viscosity samples. Equipped with a digital LCD overhead stirrer interface, it provides accurate speed monitoring, while the optional LED overhead stirrer version ensures clear visibility during operation. Built with durability, safety, and reliability in mind, the OS40-Pro offers consistent stirring for research, education, and industrial laboratories. Recognized as advanced laboratory equipment and trusted laboratory instruments, the OS40-Pro guarantees efficient, stable, and long-lasting performance."
+  ],
+  "product_images": [
+    { "src": "OS40-Pro.png", "alt": "OS40-Pro" },
+    { "src": "OS40-Pro-(2).png", "alt": "OS40-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Strong torque for medium to high viscosity samples",
+        "Wide speed range with stable control",
+        "Reliable for large-volume stirring tasks",
+        "Consistent and precise mixing results"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD overhead stirrer interface",
+        "Torque Display : LCD",
+        "Ergonomic and durable construction",
+        "Compact design for lab efficiency"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "Auto-stop during overload conditions",
+        "Reliable for continuous operation",
+        "Certified for laboratory safety"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Stirring Control",
+      "value": [
+        { "key": "Speed Range", "value": "50 – 2200 rpm" },
+        { "key": "Max Torque", "value": "60 N cm" },
+        { "key": "Max Viscosity", "value": "50,000 mPa·s" },
+        { "key": "Display", "value": "LED" }
+      ]
+    },
+    {
+      "name": "Stirring Capacity",
+      "value": [
+        { "key": "Max Stirring Volume", "value": "40 L (H₂O)" },
+        { "key": "Speed Accuracy", "value": "±3 rpm" },
+        { "value": "Overload detection system" },
+        { "value": "Stable and quiet operation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
+        { "key": "Weight", "value": "2.8 kg" },
+        { "key": "Chuck Range", "value": "0.5 – 10 mm" },
+        { "value": "Compact footprint for lab space" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "value": "Safety: Overload & overheating protection" },
+        { "key": "Certification", "value": "IP21 Protection class" },
+        { "value": "Reliable for continuous laboratory use" }
+      ]
+    }
+  ]
+}

@@ -1,135 +1,128 @@
 {
-    "meta": {
-        "title": "MS–H–ProA | Digital Magnetic Hotplate Stirrer | High-Performance Lab Equipment",
-        "description": "Discover the MS–H–ProA, a high-performance digital magnetic hotplate stirrer designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications.",
-        "keywords": "MS–H–ProA, Digital Magnetic Hotplate Stirrer, Laboratory Equipment, Precision Mixing, Efficient Heating, Brushless DC Motor, Ceramic-Coated Plate, Digital Controls, Lab Safety, Chemical Applications"
+  "meta": {
+    "title": "HP550-S Magnetic Hotplate Stirrer  | Spark Scientific Pvt Ltd",
+    "description": "The HP550-S is a high-performance laboratory hotplate reaching up to 550 °C. Features include glass-ceramic plate, external PT1000 sensor, digital LED display & safety circuits.",
+    "keywords": " HP550-S, HP550-S hotplate, high temp hotplate 550°C, glass ceramic hotplate, safety circuit hotplate, PT1000 external sensor hotplate"
+  },
+  "heading": "HP550-S",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The HP550-S LED Hotplate is a reliable solution for efficient heating in laboratory environments. Designed as part of the advanced Hotplates series, it ensures uniform temperature distribution for consistent experimental results. This versatile Hotplate with Magnetic Stirrer option supports a wide range of applications in research, education, and industry. The HP550-S LED Hotplate Stirrer for Scientific Research is equipped with digital precision controls for accuracy and ease of use, making it suitable for routine heating tasks and demanding experiments. With its durable design, intuitive interface, and compact structure, the HP550-S Digital Hotplate is essential laboratory equipment for modern science."
+  ],
+ "product_images": [
+  { "src": "Hp550-S.png", "alt": "HP550-S Magnetic Hotplate Stirrer" }
+],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Powerful heating up to 550°C",
+        "Uniform temperature distribution",
+        "Fast and stable heat conduction",
+        "Suitable for scientific research applications"
+      ]
     },
-    "heading": "HP550-S",
-    "sub_heading": "Digital Magnetic Hotplate Stirrer",
-    "overview": [
-        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability. Ideal for chemical, biological, and analytical applications, the MS–H–ProA ensures reliable stirring and precise thermal control for demanding lab tasks.",
-        "The MS–H–ProA is a high-performance digital magnetic hotplate stirrer, designed for precision mixing and efficient heating in laboratory environments. Featuring a powerful brushless DC motor, ceramic-coated stainless steel plate, and intuitive digital controls, this unit ensures consistent performance, safety, and durability."
-    ],
-    "product_images": [
-        "MS-H-ProA-1.png",
-        "MS-H-ProA-2.png",
-        "MS-H-ProA-3.png",
-        "MS-H-ProA-4 (1).png",
-        "MS-H-ProA-7.png"
-    ],
-    "features": [
-        {
-            "name": "Performance",
-            "value": [
-                "High-precision temperature control",
-                "Powerful brushless DC motor",
-                "Consistent stirring performance",
-                "±1°C temperature accuracy"
-            ]
-        },
-        {
-            "name": "Design",
-            "value": [
-                "Ceramic-coated heating surface",
-                "Digital LED display",
-                "Compact laboratory design",
-                "Chemical resistant materials"
-            ]
-        },
-        {
-            "name": "Safety",
-            "value": [
-                "Over-temperature protection",
-                "Dry heating protection",
-                "Timer with auto shut-off",
-                "Fume hood compatible"
-            ]
-        }
-    ],
-    "specifications": [
-        {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "key": "Range",
-                    "value": "Ambient to 380°C"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "±1°C"
-                },
-                {
-                    "key": "Display",
-                    "value": "Digital LED"
-                },
-                {
-                    "key": "Heating Power",
-                    "value": "750W"
-                }
-            ]
-        },
-        {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "50-1500 rpm"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "Brushless DC"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "5L"
-                },
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±1%"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "280 × 280 × 85mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "3.2kg"
-                },
-                {
-                    "key": "Plate Material",
-                    "value": "Ceramic-coated aluminum"
-                },
-                {
-                    "key": "Plate Size",
-                    "value": "135 × 135mm"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "220-240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Over-temp protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "CE, RoHS"
-                },
-                {
-                    "key": "Timer",
-                    "value": "1min - 999min"
-                }
-            ]
-        }
-    ]
+    {
+      "name": "Design",
+      "value": [
+        "LED digital display for easy monitoring",
+        "Durable ceramic-coated hotplate",
+        "Compact, space-saving structure",
+        "User-friendly digital controls"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Chemical-resistant hotplate surface",
+        "Long-term reliable operation",
+        "Certified for laboratory use"
+      ]
+    }
+  ],
+"specifications": [
+    {
+        "name": "Temperature Control",
+        "value": [
+            {
+                "key": "Range",
+                "value": "Ambient to 550°C"
+            },
+            {
+                "key": "Display",
+                "value": "LED Digital"
+            },
+            {
+                "key": "Heating Power",
+                "value": "1030W"
+            },
+            {
+
+                "value": "Accurate temperature regulation"
+            }
+        ]
+    },
+    {
+        "name": "Stirring Performance",
+        "value": [
+          {
+            "value":  "Not applicable (Heating-only model)"
+          },
+          {
+            "value":  "Optimized for consistent heating"
+          },
+          {
+            "value": "Uniform heat across surface"
+          },
+          {
+            "value": "Stable temperature maintenance"
+          }
+
+        ]
+    },
+    {
+        "name": "Physical Specifications",
+        "value": [
+            {
+                "key": "Dimensions",
+                "value": "360 × 220 × 112 mm"
+            },
+            {
+                "key": "Weight",
+                "value": "4.5 kg"
+            },
+            {
+                "key": "Plate Material",
+                "value": "Ceramic-coated stainless steel"
+            },
+            {
+                "key": "Plate Size",
+                "value": "184 × 184 mm (7-inch)"
+            }
+        ]
+    },
+    {
+        "name": "Power & Safety",
+        "value": [
+            {
+                "key": "Power Supply",
+                "value": "220–240V, 50/60Hz"
+            },
+            {
+
+                "value": "Over-temperature protection"
+            },
+            {
+
+                "value": "CE, RoHS"
+            },
+            {
+
+                "value": "Reliable for continuous lab use"
+            }
+        ]
+    }
+]
+
 }

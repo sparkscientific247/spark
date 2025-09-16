@@ -1,0 +1,83 @@
+{
+  "meta": {
+      "title": "RE100-S| Standard Lab Models | Spark Scientific Pvt. Ltd.",
+      "description": "The RE100-S Rotary Evaporator from Spark Scientific Pvt. Ltd. is designed for standard lab use, ensuring dependable operation and consistent evaporation.",
+      "keywords": "RE100-S, RE100-S rotary evaporator, DLAB RE100-S rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments"
+    },
+    "heading": "RE100-S",
+    "sub_heading": "Digital Rotary Evaporator",
+    "overview": [
+      "The RE100-S is an entry-level model in the Standard Lab Models range, offering reliable evaporation performance for everyday laboratory needs. Designed as a compact and efficient RE100-S rotary evaporator, it provides smooth operation for solvent recovery and concentration processes. The DLAB RE100-S rotary evaporator features an easy-to-use digital interface with adjustable speed and temperature controls, ensuring accuracy and safety during operation. Recognized as a dependable digital rotary evaporator, it is ideal for academic, chemical, and pharmaceutical applications. Built as high-quality laboratory equipment and trusted laboratory instruments, the RE100-S delivers durability, precision, and consistent results in routine evaporation workflows."
+    ],
+    "product_images": [
+      { "src": "RE100-S.png", "alt": "RE100-S" },
+      { "src": "RE100-S-(2).png", "alt": "RE100-S" }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Smooth and stable rotation for solvent recovery",
+          "Reliable for routine evaporation tasks",
+          "Adjustable speed and heating functions",
+          "Consistent performance for daily lab use"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Compact benchtop digital rotary evaporator",
+          "Ergonomic controls for easy operation",
+          "Durable construction for long-term reliability",
+          "Vertical condenser for space-saving efficiency"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overheating protection system",
+          "Secure flask attachment mechanism",
+          "Auto-stop during abnormal conditions",
+          "Certified for laboratory safety compliance"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Control System",
+        "value": [
+          { "key": "Rotation Speed", "value": "20 – 200 rpm" },
+          { "key": "Motor Type", "value": "Brushless DC motor" },
+          { "key": "Heating Bath", "value": "Digital temperature control" },
+          { "key": "Display", "value": "LED" }
+        ]
+      },
+      {
+        "name": "Capacity",
+        "value": [
+          { "key": "Evaporating Flask", "value": "50 – 3000 mL" },
+          { "key": "Heating Power", "value": "1200 W" },
+          { "key": "Condenser", "value": "Vertical type" },
+          { "value": "Suitable for small-scale evaporation tasks" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Dimensions", "value": "Main Unit: 440 × 320 × 450 mm; Heating Bath: 300 × 300 × 240 mm" },
+          { "key": "Weight", "value": "Main Unit: 7 kg; Heating Bath: 3 kg" },
+          { "value": "Compact benchtop design" },
+          { "value": "Stable frame for routine use" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power Supply", "value": "200–240V, 50/60Hz" },
+          { "value": "Safety: Over-temperature protection" },
+          { "key": "Certification", "value": "IP20 Protection class" },
+          { "value": "Designed for safe and reliable operation" }
+        ]
+      }
+    ]
+  }

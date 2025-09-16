@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "MS-M-S10 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Explore the MS-M-S10 by Spark Scientific Pvt Ltd – a magnetic stirrer with integrated hotplate, delivering reliable heating and stirring for media up to 10 positions. Perfect for research labs requiring uniform temperature and mixing control.",
+    "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments"
+  },
+  "heading": "MS-M-S10",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-M-S10 Magnetic Stirrer is a reliable Digital Magnetic Stirrer designed with ten stirring positions for efficient multi-sample mixing. Compact yet powerful, the MS-M-S10 Lab Stirrer ensures uniform speed across all positions, making it ideal for high-throughput applications in chemistry, biology, and material science. Its durable stainless steel work plate provides excellent chemical resistance, ensuring long-term performance in demanding laboratory conditions. Easy-to-use controls and stable operation make this model a trusted choice among modern laboratory equipment and laboratory instruments. The MS-M-S10 delivers consistent performance, allowing researchers and educators to conduct multiple experiments simultaneously with precision and reliability"
+  ],
+ "product_images": [
+    { "src": "MS-M-S10（1）.png", "alt": "MS-M-S10" },
+    { "src": "MS-M-S10-2.png", "alt": "MS-M-S10" },
+    { "src": "MS-M-S10-3.png", "alt": "MS-M-S10" },
+    { "src": "MS-M-S10-4.png", "alt": "MS-M-S10" }
+],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Ten stirring positions with uniform mixing",
+        "Reliable digital magnetic stirrer",
+        "Consistent results for multiple samples",
+        "Suitable for high-throughput labs"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Stainless steel work plate",
+        "Compact multi-position structure",
+        "Easy-to-use digital controls",
+        "Chemical-resistant, durable surface"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable long-term operation",
+        "Overload protection system",
+        "Reliable for continuous use",
+        "Ideal for education, research, and industry"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "value": "Heating function: Not applicable" },
+        { "value": "Digital speed control system" },
+        { "value": "Stable stirring performance" },
+        { "value": "Designed for routine lab use" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "0–1100 rpm" },
+        { "key": "Number of Positions", "value": "10" },
+        { "key": "Max Stirring Volume", "value": "400 ml per position" },
+        { "value": "Independent drive for consistent stirring" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Work Plate Material", "value": "Stainless steel" },
+        { "key": "Dimensions", "value": "622 × 205 × 65 mm" },
+        { "key": "Weight", "value": "3.2 kg" },
+        { "value": "Compact, bench-friendly design" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–120/200–240V, 50/60Hz" },
+        { "value": "Overload protection" },
+        { "value": "IP20 Protection class" },
+        { "value": "Reliable for safe laboratory operation" }
+      ]
+    }
+  ]
+}

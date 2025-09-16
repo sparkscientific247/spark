@@ -9,14 +9,15 @@
   "overview": [
     " The MS7-H550-S LED Digital Magnetic Hotplate Stirrer is a reliable and efficient laboratory hotplate mixer designed for precision in everyday lab applications. This advanced magnetic hotplate stirrer features a durable shaded pole motor stirrer that supports up to 10L magnetic stirring, ensuring stable and consistent results. With its intuitive LED hotplate stirrer interface and integrated lab stirrer with temperature control, it allows accurate heating for a wide range of experiments. The inclusion of a PT1000 temperature sensor enhances monitoring, while the chemical-resistant hotplate ensures long-term durability. Compact, versatile, and high-performing, the MS7-H550-S is ideal science equipment for education, research, and chemical analysis."
   ],
-  "product_images": [
-    "Ms7-H550-Pro.png",
-    "ms7-h550-s-1.png",
-    "ms7-h550-s-2.png",
-    "ms7-h550-s-3.png",
-    "ms7-h550-s-4.png",
-    "ms7-h550-s-5.png"
-  ],
+"product_images": [
+  { "src": "Ms7-H550-Pro.png", "alt": "ms7-h550-s magnetic hotplate stirrer " },
+  { "src": "ms7-h550-s-1.png", "alt": "ms7-h550-s magnetic hotplate stirrer " },
+  { "src": "ms7-h550-s-2.png", "alt": "ms7-h550-s magnetic hotplate stirrer " },
+  { "src": "ms7-h550-s-3.png", "alt": "ms7-h550-s magnetic hotplate stirrer " },
+  { "src": "ms7-h550-s-4.png", "alt": "ms7-h550-s magnetic hotplate stirrer " },
+  { "src": "ms7-h550-s-5.png", "alt": "ms7-h550-s magnetic hotplate stirrer " }
+],
+
   "features": [
     {
       "name": "Performance",

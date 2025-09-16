@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "MS-S | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
+    "description": "MS-S by Spark Scientific Pvt. Ltd. is a trusted magnetic hotplate stirrer with durable design, steady performance, and precise temperature control for lab experiments.",
+    "keywords":"MS-S, Magnetic Stirrers (Non-Heating), MS-S Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS-S,  laboratory equipment, laboratory instruments"
+  },
+  "heading": "MS-S",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-S Magnetic Stirrer is a compact and efficient solution from the Magnetic Stirrers (Non-Heating) range, designed for reliable laboratory mixing without heating. As a trusted MS-S Magnetic Stirrer, it delivers smooth and stable operation, making it suitable for routine experiments, research, and educational labs. Built as a Magnetic Stirrer Without Heating, it provides consistent performance with precise speed control. With its sturdy stainless steel plate and durable design, this Laboratory Magnetic Stirrer ensures long-lasting use. The Digital Magnetic Stirrer MS-S is an essential part of modern laboratory equipment and dependable laboratory instruments for professional applications."
+  ],
+  "product_images": [
+    { "src": "MS-S.png", "alt": "MS-S" },
+    { "src": "MS-S-(2).png", "alt": "MS-S" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Smooth and stable non-heating magnetic stirring",
+        "Reliable speed control for accurate results",
+        "Suitable for small-scale experiments",
+        "Consistent operation for routine tasks"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact and lightweight structure",
+        "Durable stainless steel work plate",
+        "User-friendly control knob",
+        "Space-saving laboratory design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable continuous performance",
+        "Chemical-resistant plate surface",
+        "Long-term reliable operation",
+        "Certified for safe use in labs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "value": "Heating function: Not applicable" },
+        { "value": "Non-heating magnetic stirrer design" },
+        { "value": "Stable digital speed adjustment" },
+        { "value": "Reliable for daily laboratory work" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "0–1500 rpm" },
+        { "key": "Max Stirring Volume", "value": "20 L (H₂O)" },
+        { "key": "Drive", "value": "Permanent magnet motor" },
+        { "value": "Consistent speed stability" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Work Plate Material", "value": "Stainless steel" },
+        { "key": "Plate Size", "value": "135 mm diameter (5 inch)" },
+        { "key": "Dimensions", "value": "160 × 280 × 85 mm" },
+        { "key": "Weight", "value": "2.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "value": "Energy-efficient performance" },
+        { "key": "Safety", "value": "Overload protection" },
+        { "key": "Certification", "value": "IP21 Protection class" }
+      ]
+    }
+  ]
+}

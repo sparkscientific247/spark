@@ -10,9 +10,9 @@
     "The MS-H280-Pro LED Digital Magnetic Hotplate Stirrer is a compact and efficient solution for laboratories requiring precision and durability. This advanced magnetic hotplate stirrer functions as a reliable laboratory hotplate mixer, equipped with a digital control system for stable operation. With a PT1000 temperature sensor, the lab stirrer with temperature control ensures accurate heating up to 280°C. Its chemical-resistant hotplate withstands demanding applications in physical-chemical analysis. Designed by DLAB and distributed by Spark, the digital magnetic stirrer supports pharmaceutical, educational, and industrial research. It also integrates effectively with a temperature humidity chamber for versatile laboratory use."
   ],
   "product_images": [
-    "MS-H280-Pro-1.png",
-    "MS-H280-Pro-2.png",
-    "MS-H280-Pro-3.png"
+    { "src": "MS-H280-Pro-1.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" },
+  { "src": "MS-H280-Pro-2.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" },
+  { "src": "MS-H280-Pro-3.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" }
   ],
   "features": [
     {

@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "OS20-Pro | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
+    "description": "The OS20-Pro Overhead Stirrer from Spark Scientific Pvt. Ltd. delivers powerful mixing for up to 20L with digital control, high torque, and reliable performance.",
+    "keywords": "OS20-Pro, OS20-Pro overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "OS20-Pro",
+  "sub_heading": "Digital LCD Overhead Stirrer",
+  "overview": [
+    "The OS20-Pro Overhead Stirrer is a reliable and efficient solution for laboratory mixing applications. Designed for versatility, the OS20-Pro overhead stirrer offers powerful torque and smooth speed control, making it suitable for low to medium viscosity samples. Equipped with a digital LCD overhead stirrer interface, it provides clear real-time monitoring of speed and performance for precise operation. Built with durability and safety features, the OS20-Pro ensures long-term stable use in research, education, and industrial settings. Compact and easy to operate, it is an essential part of modern laboratory equipment and a trusted choice among professional laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "OS20-Pro.png", "alt": "OS20-Pro" },
+    { "src": "OS20-Pro-(2).png", "alt": "OS20-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Powerful torque for mixing low to medium viscosity samples",
+        "Smooth and stable stirring operation",
+        "Digital speed control with precise adjustments",
+        "Consistent results for laboratory applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact and ergonomic overhead stirrer",
+        "Digital LCD overhead stirrer display for clear monitoring",
+        "Durable construction for long-term use",
+        "Easy-to-use interface with simple controls"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "Automatic stop when overload occurs",
+        "Reliable for continuous laboratory operation",
+        "Certified to meet safety standards"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Stirring Control",
+      "value": [
+        { "key": "Speed Range", "value": "50 – 2200 rpm" },
+        { "key": "Max Torque", "value": "40 Ncm" },
+        { "key": "Max Viscosity", "value": "10,000 mPa·s" },
+        { "key": "Display", "value": "Digital LCD" }
+      ]
+    },
+    {
+      "name": "Stirring Capacity",
+      "value": [
+        { "key": "Max Stirring Volume", "value": "20 L (H₂O)" },
+        { "key": "Speed Accuracy", "value": "±3 rpm" },
+        { "value": "Overload detection system" },
+        { "value": "Quiet and stable operation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
+        { "key": "Weight", "value": "2.8 kg" },
+        { "key": "Chuck Range", "value": "0.5 – 10 mm" },
+        { "value": "Compact design for space-saving use" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety", "value":" Overload and overheating protection" },
+        { "key": "Certification", "value": "IP21 Protection class" },
+        { "value": "Designed for continuous safe operation" }
+      ]
+    }
+  ]
+}

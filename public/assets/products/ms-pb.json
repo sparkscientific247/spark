@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "MS-PB | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
+    "description": "MS-PB from Spark Scientific Pvt. Ltd. is a digital magnetic stirrer with heating, designed for accuracy, safety, and consistent results in laboratory environments.",
+    "keywords": "MS‑PB, Magnetic Stirrers (Non-Heating), MS‑PB magnetic stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS‑PB,Stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "MS-PB",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-PB Magnetic Stirrer is a reliable model from the Magnetic Stirrers (Non-Heating) range, designed for smooth and efficient laboratory mixing. As a Magnetic Stirrer Without Heating, it delivers stable stirring performance, making it ideal for education, research, and routine laboratory applications. Built with durability and precision, the MS-PB Magnetic Stirrer offers consistent operation for small to medium sample volumes. Easy to use and compact, it ensures excellent control and quiet performance in every application. The Digital Magnetic Stirrer MS-PB is a trusted choice in laboratory equipment and advanced laboratory instruments, supporting accurate and efficient lab workflows."
+  ],
+  "product_images": [{ "src": "MS-PB.png", "alt": "MS-PB" }],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Stable non-heating magnetic stirring",
+        "Quiet and efficient operation",
+        "Reliable for routine laboratory tasks",
+        "Consistent mixing for small volumes"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact and lightweight structure",
+        "Durable stainless steel work plate",
+        "Easy-to-use speed control",
+        "Space-saving lab instrument"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable continuous performance",
+        "Chemical-resistant plate surface",
+        "Reliable long-term operation",
+        "Certified for lab safety standards"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Heating function", "value": " Not applicable" },
+        { "value": "Designed for non-heating mixing" },
+        { "value": "Stable digital speed adjustment" },
+        { "value": "Energy-efficient operation" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "0–1500 rpm" },
+        { "key": "Max Stirring Volume", "value": "3 L (H₂O)" },
+        { "key": "Motor Type", "value": "Brushless DC Motor" },
+        { "value": "Consistent speed control" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Work Plate Material", "value": "Nylon + GF" },
+        { "key": "Plate Size", "value": "135 mm diameter" },
+        { "key": "Dimensions", "value": "150 × 260 × 80 mm" },
+        { "key": "Weight", "value": "1.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "value": "Safety: Overload protection" },
+        { "key": "Certification", "value": "IP42 Protection class" },
+        { "value": "Reliable for routine lab use" }
+      ]
+    }
+  ]
+}

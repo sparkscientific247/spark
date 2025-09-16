@@ -9,12 +9,12 @@
     "overview": [
       "The MS-H380 Pro Magnetic Hotplate Stirrer is a high-quality laboratory hotplate mixer designed for precision and durability. This advanced digital magnetic stirrer features a powerful brushless DC motor stirrer, supporting up to 5L magnetic stirring with stable performance. The lab stirrer with temperature control, combined with a reliable PT1000 temperature sensor, ensures accurate heating and monitoring for demanding experiments. Its LCD hotplate stirrer interface provides easy operation, while the chemical-resistant hotplate delivers long-lasting performance in challenging environments. Compact yet efficient, the MS-H380 Pro is ideal for education, industry, research, and chemical analysis, ensuring consistent and safe laboratory results."
       ],
-    "product_images": [
-        "ms-h380-1.png",
-        "ms-h380-2.png",
-        "ms-h380-3.png",
-        "ms-h380-4.png"
-    ],
+   "product_images": [
+  { "src": "ms-h380-1.png", "alt": "ms-h380 pro magnetic hotplate stirrer " },
+  { "src": "ms-h380-2.png", "alt": "ms-h380 pro magnetic hotplate stirrer " },
+  { "src": "ms-h380-3.png", "alt": "ms-h380 pro magnetic hotplate stirrer " },
+  { "src": "ms-h380-4.png", "alt": "ms-h380 pro magnetic hotplate stirrer " }
+],
     "features": [
         {
             "name": "Performance",

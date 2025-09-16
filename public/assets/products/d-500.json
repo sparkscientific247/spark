@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "D-500 | Homogenizers | Spark Scientific Pvt. Ltd.",
+    "description": "Spark Scientific Pvt. Ltd. presents the D-500 High-Speed Homogenizer—ideal for larger volumes, ensuring fast, reliable, and uniform sample homogenization.",
+    "keywords": "D-500, D-500 homogenizer, lab homogenizer D-500, Homogenizers, DLAB Homogenizers, stainless steel homogenizer, laboratory homogenizer, Overhead Stirrers, Stirrers, laboratory equipment, laboratory instruments"
+  },
+  "heading": "D-500",
+  "sub_heading": "High-Performance Homogenizer",
+  "overview": [
+    "The D-500 homogenizer is a powerful and versatile solution for large-volume sample processing in research and industrial applications. As a reliable lab homogenizer D-500, it is engineered to handle demanding homogenization tasks with precision and efficiency. Part of the advanced Homogenizers range, this model features a durable stainless steel homogenizer shaft for long-lasting performance and consistent results. Trusted worldwide, DLAB Homogenizers like the D-500 are designed for high-speed, reliable operation across biological, chemical, and pharmaceutical labs. As an essential laboratory homogenizer, it works seamlessly with Overhead Stirrers, stirrers, and other professional laboratory equipment and laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "D-500.png", "alt": "D-500" },
+    { "src": "D-500-(2).png", "alt": "D-500" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High-speed homogenization up to 30,000 rpm",
+        "Reliable for large-volume and viscous samples",
+        "Consistent and precise homogenizing results",
+        "Ideal for chemical, biological, and industrial labs"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Durable stainless steel homogenizer shaft",
+        "Compact yet powerful motor system",
+        "Easy to assemble and operate",
+        "Built for long-term, intensive use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "Stable performance during continuous operation",
+        "Low noise and vibration design",
+        "Certified for laboratory safety compliance"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control & Speed",
+      "value": [
+        { "key": "Speed Range", "value": "10,000 – 30,000 rpm" },
+        { "key": "Speed Accuracy", "value": "±5%" },
+        { "key": "Motor Type", "value": "AC Carbon Brush motor" },
+        { "value": "Adjustable speed control" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Processing Volume", "value": "10 – 40,000 ml" },
+        { "value": "Suitable for medium to large samples" },
+        { "value": "High efficiency in homogenizing liquids" },
+        { "value": "Reliable for research and industrial workflows" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "75 × 75 × 280 mm" },
+        { "key": "Weight", "value": "1.7 kg" },
+        { "value": "Sturdy design for stability" },
+        { "value": "Easy integration into lab setups" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "220–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Overload protection" },
+        { "key": "Certification", "value": "IP20 Protection Class" },
+        { "value": "Designed for continuous, safe operation" }
+      ]
+    }
+  ]
+}

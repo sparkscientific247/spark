@@ -9,18 +9,18 @@
     "overview": [
         "The MS-H-ProA Magnetic Hotplate Stirrer from DLAB is a top-tier digital magnetic stirrer designed for demanding lab applications. It features a chemical-resistant hotplate capable of handling up to 20L volumes, ensuring durability against corrosive substances. Equipped with a precision PT1000 temperature sensor, it provides uniform heat control for consistent results. The brushless DC motor delivers powerful, maintenance-free stirring. Its clear LCD interface shows digital hot plate temperature and stirring speed, enabling precise, easy operation. As a versatile laboratory hotplate mixer, the MS-H-ProA is essential laboratory equipment and instruments for stable temperature and stirring control."
     ],
-    "product_images": [
-        "MS-H-ProA-1.png",
-        "MS-H-ProA-2.png",
-        "MS-H-ProA-3.png",
-        "MS-H-ProA-4 (1).png",
-        "MS-H-ProA-5.png",
-        "MS-H-ProA-6 (2).png",
-        "MS-H-ProA-8.png",
-        "MS-H-ProA-9.png",
-        "MS-H-ProA-10.png",
-        "MS-H-ProA-11.png"
-    ],
+  "product_images": [
+  { "src": "MS-H-ProA-1.png", "alt": "MS-H-ProA Magnetic Hotplate Stirrer" },
+  { "src": "MS-H-ProA-2.png", "alt": "ms-h-proa magnetic hotplate stirrer"},
+  { "src": "MS-H-ProA-3.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-4 (1).png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-5.png", "alt": "ms-h-proa magnetic hotplate stirrer"},
+  { "src": "MS-H-ProA-6 (2).png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-8.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-9.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-10.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
+  { "src": "MS-H-ProA-11.png", "alt": "ms-h-proa magnetic hotplate stirrer" }
+],
     "features": [
         {
             "name": "Performance",

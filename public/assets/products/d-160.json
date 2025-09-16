@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "D-160 | Homogenizers | Spark Scientific Pvt. Ltd.",
+    "description": "The D-160 Homogenizer from Spark Scientific Pvt. Ltd. is portable and efficient, delivering precise sample processing for research and laboratory applications.",
+    "keywords": "D-160, D-160 homogenizer, lab homogenizer D-160, Homogenizers, DLAB Homogenizers, laboratory homogenizer, Overhead Stirrers, Stirrers, laboratory equipment, laboratory instruments"
+  },
+  "heading": "D-160",
+  "sub_heading": "Compact High-Speed Homogenizer",
+  "overview": [
+    "The D-160 homogenizer is a compact and efficient solution for sample preparation, ideal for biological, chemical, and pharmaceutical applications. As a reliable lab homogenizer D-160, it delivers high-speed homogenization with precision and consistency. Part of the advanced Homogenizers range, this model ensures smooth operation and accurate results for routine and research workflows. Trusted worldwide, DLAB Homogenizers like the D-160 are designed for durability and ease of use, making them a valuable tool in any lab. Recognized as professional laboratory homogenizer technology, it integrates seamlessly with Overhead Stirrers, stirrers, and other essential laboratory equipment and laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "D-160.png", "alt": "D-160" },
+    { "src": "D-160-(2).png", "alt": "D-160" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High-speed homogenization 8000 to 30,000 rpm",
+        "Precise sample processing for reliable results",
+        "Ideal for biological, chemical, and pharmaceutical labs",
+        "Consistent performance with repeatable accuracy"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact and lightweight structure",
+        "Easy-to-use control system",
+        "Ergonomic design for comfortable operation",
+        "Low-noise performance for lab environments"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "Durable construction for long-term use",
+        "Stable performance during continuous operation",
+        "Certified for laboratory safety standards"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control & Speed",
+      "value": [
+        { "key": "Speed Range", "value": "8,000 – 30,000 rpm" },
+        { "key": "Speed Accuracy", "value": "±5%" },
+        { "key": "Motor Type", "value": "AC Carbon Brush motor" },
+        { "value": "Simple speed adjustment" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Processing Volume", "value": "0.1 – 50 ml" },
+        { "value": "Homogenizing for liquid samples" },
+        { "value": "Reliable for small-volume tasks" },
+        { "value": "Quick sample preparation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "45 × 55 × 190 mm" },
+        { "key": "Weight", "value": "0.54 kg" },
+        { "value": "Lightweight handheld design" },
+        { "value": "Easy portability in the lab" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Overload protection" },
+        { "key": "Certification", "value": "IP20 Protection class" },
+        { "value": "Built for routine lab safety and reliability" }
+      ]
+    }
+  ]
+}
