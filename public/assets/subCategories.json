@@ -79,6 +79,20 @@
 
     },
     {
+        "id": "mini-bry-bath",
+        "name": "Mini Dry Bath",
+        "category_id": "thermal-control",
+        "category_name": "Thermal Control"
+
+    },
+    {
+        "id": "thermo-mix",
+        "name": "Thermo Mix",
+        "category_id": "thermal-control",
+        "category_name": "Thermal Control"
+
+    },
+    {
         "id": "3d-shakers",
         "name": "3D-Shakers",
         "category_id": "shakers",
