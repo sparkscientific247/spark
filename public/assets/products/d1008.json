@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "D1008 - Palm Micro Centrifuge | Spark Scientific Pvt. Ltd.",
+    "description": "Get the D1008 Palm Micro Centrifuge at Spark Scientific Pvt. Ltd. Lightweight, efficient, and perfect for rapid microtube centrifugation.",
+    "keywords": "D1008, D1008 centrifuge, D1008 palm micro centrifuge, palm microcentrifuge, mini centrifuge, Micro centrifuges, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "D1008",
+  "sub_heading": "Palm Micro Centrifuge",
+  "overview": [
+    "The D1008 centrifuge is a high-performance palm micro centrifuge designed for quick spin-downs of small-volume samples in clinical and research laboratories. As a compact mini centrifuge, it is ideal for PCR tubes, microtubes, and routine molecular biology applications. Part of the Micro Centrifuges series, the D1008 palm micro centrifuge combines efficiency, quiet operation, and ease of use. Trusted among DLAB clinical centrifuges, it ensures reliable separation of biological components with consistent results. With durable construction and a user-friendly digital display centrifuge interface, the D1008 is an essential choice for modern labs seeking dependable laboratory equipment and precision laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "D1008.png", "alt": "D1008" },
+    { "src": "D1008_2-(1).png", "alt": "D1008" },
+    { "src": "D1008_2(2).png", "alt": "D1008" },
+    { "src": "D1008-2.png", "alt": "D1008" },
+    { "src": "D1008-3.png", "alt": "D1008" },
+    { "src": "D1008-4.png", "alt": "D1008" },
+    { "src": "D1008E.png", "alt": "D1008" },
+    { "src": "D1008E-2.png", "alt": "D1008" },
+    { "src": "D1008E-3.png", "alt": "D1008" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Quick spin-downs for PCR tubes and micro-samples",
+        "Stable and reliable separation results",
+        "Low noise operation for comfortable use",
+        "Consistent performance for clinical and research labs"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact palm micro centrifuge for space-saving use",
+        "Durable body with long service life",
+        "Transparent lid for easy monitoring",
+        "Simple one-touch operation"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic lid lock during operation",
+        "Overheating protection system",
+        "Imbalance detection for safe runs",
+        "CE and RoHS certified"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Speed Control",
+      "value": [
+        { "key": "Max Speed", "value": "7,000 rpm" },
+        { "key": "Max RCF", "value": "2,680 × g" },
+        { "value": "Fixed speed operation for quick spin-downs" },
+        { "value": "Simple start/stop function" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        {
+          "value": "8×0.2/0.5/1.5/2mL tubes, 32×0.2mL PCR tubes, 4×0.2mL PCR 8-tube strip"
+        },
+        { "value": "Adapters for 0.2 ml and 0.5 ml tubes" },
+        { "value": "Suitable for PCR tubes and strips" },
+        { "value": "Efficient handling of small-volume samples" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "160 × 170 × 122 mm" },
+        { "key": "Weight", "value": "0.5 kg (lightweight and portable)" },
+        { "value": "Compact design for benchtop use" },
+        { "value": "Quiet operation <=45 dB" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "AC100-240V, 50Hz/60Hz, 20W" },
+        { "value": "Safety: Lid lock, imbalance protection, vibration-free" },
+        {
+          "key": "Driving Motor",
+          "value": "DC Motor, maintenance-free, long-lasting"
+        }
+      ]
+    }
+  ]
+}

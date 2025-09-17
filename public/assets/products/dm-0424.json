@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "DM-0424 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
+    "keywords":"Get the DM-0424 Clinical Centrifuge at Spark Scientific Pvt. Ltd. Designed for precision, durability, and efficient blood and sample separation.",
+    "description": "DM-0424, DM-0424 centrifuge, mini microcentrifuge DM-0424, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DM-0424",
+  "sub_heading": "Clinical Centrifuge",
+  "overview": [
+"The DM-0424 centrifuge is a high-performance model from the Clinical Centrifuges series, engineered for precise and efficient separation of biological samples. As a reliable mini microcentrifuge DM-0424, it is ideal for processing blood, serum, and plasma in hospitals, diagnostic centers, and research facilities. Known for its stability and durability, this centrifuge offers quiet operation and a digital display centrifuge interface for accurate monitoring. Trusted among DLAB clinical centrifuges, the DM-0424 ensures consistent results for routine and advanced applications. It stands out as dependable laboratory equipment and essential laboratory instruments for modern clinical and research laboratories."
+  ],
+  "product_images": [
+    { "src": "DM0424.png", "alt": "DM-0412" },
+    { "src": "DM0424(2).png", "alt": "DM-0412" },
+    { "src": "DM0424(3).png", "alt": "DM-0412" },
+    { "src": "DM0424(4).png", "alt": "DM-0412" },
+    { "src": "DM0424-2.png", "alt": "DM-0412" },
+    { "src": "DM0424-3.png", "alt": "DM-0412" },
+    { "src": "DM0424-4.png", "alt": "DM-0412" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High-speed mini microcentrifuge DM-0424 for routine clinical use",
+        "Efficient separation of serum, plasma, and blood samples",
+        "Stable performance with low noise operation",
+        "Designed for accuracy and consistency in results"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact benchtop model saves space",
+        "Transparent lid for real-time observation",
+        "Intuitive digital display centrifuge interface",
+        "Durable build for long-term reliability"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic lid lock during operation",
+        "Imbalance detection system for user protection",
+        "Overheating protection for extended runs",
+        "Certified with CE and RoHS standards"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Speed Control",
+      "value": [
+        { "key": "Max Speed", "value": "500-4000 rpm (increment: 100 rpm)" },
+        { "key": "Max RCF", "value": "2500 × g" },
+        {
+          "key": "Control",
+          "value": "Digital control with precise monitoring"
+        },
+        { "key": "Start/Stop", "value": "Simple start/stop functionality" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Speed Accuracy", "value": "±100 rpm" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "value": "Ideal for clinical and diagnostic labs" },
+        { "value": "Suitable for blood and plasma processing" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "364 × 440 × 268 mm" },
+        { "key": "Weight", "value": "14.5 kg" },
+        { "value": "Compact and robust structure" },
+        { "value": "Quiet operation ≤62 dB(A)" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "Single phase, 100-240V, 50Hz/60Hz, 110W"
+        },
+        { "key": "Safety Features", "value": "Automatic internal diagnosis" },
+        { "key": "Display", "value": "LCD" },
+        { "value": "Reliable for daily clinical operations" }
+      ]
+    }
+  ]
+}

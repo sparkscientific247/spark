@@ -1,0 +1,351 @@
+<div class="odyssey">
+  <div class="container-fluid">
+    <div class="product-detail-page">
+      <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
+        <!-- Top Navigation Tabs -->
+        <!--  BREADCRUMB SECTION -->
+        <div class="breadcrumb-section">
+          <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item">
+                <a
+                  [routerLink]="['/life-sciences-page/life-sciences/li-cor']"
+                  class="breadcrumb-link"
+                  >LI-COR</a
+                >
+              </li>
+              <li class="breadcrumb-item active" aria-current="page">
+                Odyssey XF
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <!-- Hero Section -->
+      <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+        <div class="container-fluid">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="product-cont text-center text-white">
+                <h1
+                  class="display-4 text-start mt-4 mb-3"
+                  data-aos="zoom-in"
+                  data-aos-delay="500"
+                >
+                  Odyssey XF
+                  <!-- <span>Digital Magnetic Hotplate Stirrer</span> -->
+                </h1>
+                <h2 class="display-4 text-start mb-5">
+                  Odyssey XF Imaging System
+                </h2>
+                <!-- Tabs -->
+                <div class="nav mt-5 mb-5">
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'overview'"
+                    (click)="scrollTo('overview')"
+                  >
+                    Overview
+                  </button>
+
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'applications'"
+                    (click)="scrollTo('applications')"
+                  >
+                    Applications
+                  </button>
+                  <button
+                    class="btn me-2"
+                    [class.active]="activeTab === 'specifications'"
+                    (click)="scrollTo('specifications')"
+                  >
+                    Specifications
+                  </button>
+                </div>
+                <div id="overview" class="overview section mb-2">
+                  <h4 class="h5_22 mb-3">Product Overview</h4>
+                  <p
+                    data-aos="zoom-in"
+                    data-aos-delay="700"
+                    style="text-align: justify"
+                  >
+                    The Odyssey XF Imaging System is an advanced,
+                    high-performance solution designed for fluorescent and
+                    chemiluminescent imaging in modern research laboratories.
+                    Engineered for precision, it offers exceptional sensitivity,
+                    wide dynamic range, and reliable quantification of proteins,
+                    nucleic acids, and other biomolecules. With user-friendly
+                    software and cutting-edge optics, the Odyssey XF ensures
+                    accurate, reproducible results while saving valuable time.
+                  </p>
+                  <p
+                    data-aos="zoom-in"
+                    data-aos-delay="700"
+                    style="text-align: justify"
+                  >
+                    Ideal for western blot imaging, gel documentation, and
+                    multiplex analysis, this versatile system supports a wide
+                    range of applications across life sciences. Enhance your
+                    workflow with powerful imaging technology that delivers
+                    consistent, publication-quality results every time. The
+                    Odyssey XF is trusted by scientists worldwide for its
+                    durability and proven performance. It is the perfect choice
+                    for labs seeking innovation, accuracy, and efficiency in
+                    imaging.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <!-- product-gallery.component.html -->
+              <div class="main-slider">
+                <img
+                  src="images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-xf-2.png"
+                  class="main-img w-100"
+                  alt="Product Image"
+                />
+              </div>
+            </div>
+
+            <div class="button-group mt-2 d-flex flex-wrap gap-3">
+              <button
+                class="btn px-4 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                (click)="setActiveBtn('demo')"
+              >
+                Request Demo
+              </button>
+
+              <!-- Pricing Button -->
+              <button
+                class="btn px-4 mx-2 py-2"
+                [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                (click)="setActiveBtn('pricing')"
+              >
+                {{ activeBtn === 'pricing' ? 'Send Enquiry' : 'Get Pricing' }}
+              </button>
+
+              <button class="btn px-4 py-2">Download Brochure</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <!-- Header -->
+          <div class="modal-header">
+            <h5 class="modal-title">{{ modalTitle }} Enquire</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <!-- Body -->
+          <div class="modal-body">
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder=" Your name"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder=" Your email"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Phone number"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Company name"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="City" />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Odyssey XF"
+                    value="Odyssey XF"
+                    readonly
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea
+                    rows="3"
+                    class="form-control"
+                    placeholder="Type your enquiry"
+                  ></textarea>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Footer -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-danger">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- application -->
+  <div id="applications" class="applications-specs py-5">
+  <div class="container" data-aos-delay="400">
+    <h2 class="text-center h2_20 mb-5">Applications</h2>
+    <div class="row justify-content-center text-start align-items-stretch">
+
+      <!-- Image Column -->
+      <div class="col-12 col-md-6 d-flex">
+        <div class="image w-100 h-100">
+          <img
+            src="/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp"
+            alt=""
+            class="w-100 h-100 object-fit-cover"
+          />
+        </div>
+      </div>
+
+      <!-- Text Column -->
+      <div class="col-12 col-md-6 d-flex">
+        <div class="applications-list-wrapper w-100 h-100 d-flex">
+          <ul class="applications-list m-auto">
+            <li>Glycoprotein Staining</li>
+            <li>Nucleic Acid Gel Imaging</li>
+            <li>Fluorescent Gel Staining</li>
+            <li>Quantitative Western Blots</li>
+            <li>Chemiluminescent Western Blots</li>
+            <li>Protein Arrays</li>
+            <li>Fluorescent Proteins</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    <!-- . key features -->
+    <div
+      id="specifications"
+      class="specifications-section rounded-4 py-5"
+      data-aos="zoom-in"
+      data-aos-delay="300"
+    >
+      <h2 class="text-center h2_20 mb-5">Specifications</h2>
+      <div class="container">
+        <div class="row text-start">
+          <!-- Performance -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Optical System</h5>
+            <ul class="specifications-list">
+              <li>
+                <strong>Image Field Size:</strong><br />
+                12 cm W × 10 cm D (4.7” W × 3.9” D)
+              </li>
+              <li>
+                <strong>XF Imaging Tray (Inside Dimensions):</strong><br />
+                14 cm W × 12 cm D (5.5” W × 4.7” D)
+              </li>
+              <li><strong>Resolution:</strong> 125 µm</li>
+              <li><strong>Dynamic Range*:</strong> &gt;6 logs</li>
+              <li>
+                <strong>Detectors:</strong><br />
+                Low-noise CCD, thermoelectrically cooled
+              </li>
+              <li><strong>CCD pixel size:</strong> 6.45 µm</li>
+            </ul>
+          </div>
+
+          <!-- Design -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20 pt-3"></h5>
+            <ul class="specifications-list">
+              <li>
+                <strong>Laser Lifetime:</strong><br />
+                20,000 hours of operation<br />
+                Class 1 Laser Product
+              </li>
+              <li>
+                <strong>Light Sources:</strong>525 nm LED
+                <!-- <ul>
+                  <li>525 nm LED</li>
+                </ul> -->
+              </li>
+
+              <p class="m-0">Solid-state diode laser at 685 nm</p>
+              <p class="m-0">Solid-state diode laser at 785 nm</p>
+              <li>
+                <strong>Patented FieldBrite™ XT2 Technology:</strong><br />CV
+                &lt;3% across field
+              </li>
+              <div></div>
+            </ul>
+          </div>
+
+          <!-- Safety -->
+          <div class="col-lg-4 mb-4">
+            <h5 class="h4_20"><span>•</span> Size and Weight</h5>
+            <ul class="specifications-list">
+              <li>
+                <strong>Dimensions (Instrument Only):</strong><br />
+                41.4 cm W × 47 cm D × 67.3 cm H<br />
+                (16.3" W × 18.5" D × 26.5" H)<br />
+              </li>
+              <li>
+                <strong>Depth with imaging drawer open:</strong><br />
+                59.7 cm (23.5")
+              </li>
+              <li><strong>Weight:</strong> 27 kg (60 lbs)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  technical specs -->
+    <!-- our product-->
+    <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
+      <div class="container">
+        <h2 class="h3_20 mb-4 text-center">Our Products</h2>
+      </div>
+
+      <div class="container product-slider">
+        <div class="slider-item" *ngFor="let item of productList">
+          <div class="card-box p-3 d-flex flex-column" [routerLink]="item.link">
+            <div class="d-flex align-items-center">
+              <div
+                class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+              >
+                <img
+                  [src]="'images/Life-Sciences-PRECISION/LI-COR' + item.icon"
+                  alt="{{ item.title }}"
+                />
+              </div>
+              <h5 class="h5_20 mb-0" [innerHTML]="item.title"></h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

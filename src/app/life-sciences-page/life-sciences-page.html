@@ -1,0 +1,81 @@
+<div class="life-sciences-page">
+  <div class="container-fluid">
+    <div class="life-sciences-banner position-relative mb-4">
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Laboratory Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+    <div class="container text-center my-5">
+      <h2 class="h2_28">
+        <span class="text-dark">Our</span>
+        <span class="fw-bold"> Brands</span>
+      </h2>
+      <p class="mb-4" data-aos="zoom-in"
+        data-aos-delay="500">
+        Spark Scientific delivers trusted life science solutions with advanced
+        instruments for accurate and efficient research
+      </p>
+
+      <div class="row justify-content-center mb-5">
+        <div
+          class="col-12 col-sm-4 col-md-3 mb-4"
+          *ngFor="let brand of brands"
+          style="cursor: pointer"
+        >
+          <div class="card h-100" data-aos="zoom-in"
+        data-aos-delay="600" [routerLink]="['life-sciences',  brand.title.toLowerCase()]"
+          [state]="{ expandedBrand: brand.title.toUpperCase() }"
+>
+            <img
+              [src]="brand.image"
+              class="card-img-top p-3"
+              alt="{{ brand.title }}"
+            />
+            <div class="card-body">
+              <h5 class="card-title h6_20">{{ brand.title }}</h5>
+              <p class="card-text">{{ brand.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <h2 class="fs_20 fw-bold" data-aos="zoom-in"
+        data-aos-delay="300">
+          Advanced Life Science Solutions for Cutting-Edge Research
+        </h2>
+        <p class="mt-3" data-aos="zoom-in"
+        data-aos-delay="500" style="text-align: justify">
+          At Spark Scientific, we are committed to empowering innovation in life
+          sciences research by delivering cutting-edge instruments and solutions
+          for laboratories across India. From molecular biology to biochemistry,
+          our range of advanced life science equipment ensures high precision,
+          performance, and reproducibility for critical experiments. Whether
+          you’re conducting protein analysis, cell imaging, or DNA/RNA
+          quantification, we provide the right tools to support your research
+          goals.
+        </p>
+        <p style="text-align: justify" data-aos="zoom-in"
+        data-aos-delay="600">
+          Our portfolio includes world-class products from leading global
+          brands, covering Western blotting systems, spectrophotometers, gel
+          documentation systems, microplate readers, and more...
+        </p>
+        <p style="text-align: justify" data-aos="zoom-in"
+        data-aos-delay="700">
+          With a strong focus on customer satisfaction and scientific
+          excellence, we also offer installation, training, and after-sales
+          support tailored to your specific needs. Our mission is to bridge the
+          gap between scientific innovation and laboratory application, enabling
+          scientists to push the boundaries of discovery.
+        </p>
+      </div>
+    </div>
+  </div>
+  <router-outlet></router-outlet>
+</div>

@@ -227,48 +227,192 @@
     "description": "TThe OS70-Pro is a high-performance overhead stirrer designed for demanding labora "
   },
   {
-  "id": "d-160",
-  "name": "D-160",
-  "sub_category_id": "homogenizers",
-  "img_path": "D160.png",
-  "alt": "D-160",
-  "keywords": "D-160, D‑160 homogenizer, lab homogenizer D‑160, Homogenizers, DLAB Homogenizers, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
-  "description": "The D-160 homogenizer is a compact and efficient solution for sample preparation, ideal for biological, chemical,"
-},
-{
-  "id": "d-500",
-  "name": "D-500",
-  "sub_category_id": "homogenizers",
-  "img_path": "D500(1).png",
-  "alt": "D-500",
-  "keywords": "D-500, D-500 homogenizer, lab homogenizer D-500, Homogenizers, DLAB Homogenizers, stainless steel homogenizer, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
-  "description": "The D-500 homogenizer is a powerful and versatile solution for large-volume sample processing"
-},
-{
-  "id": "re200-pro",
-  "name": "RE200-PRO",
-  "sub_category_id": "industrial-rotary-evaporator",
-  "img_path": "RE200-Pro.png",
-  "alt": "RE200-PRO",
-  "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
-  "description": "The RE200-Pro is a reliable and efficient solution for evaporation processes in research "
-},
-{
-  "id": "re100-pro",
-  "name": "RE100 - PRO",
-  "sub_category_id": "standard-lab-models",
-  "img_path": "RE100-Pro(1).png",
-  "alt": "RE100-PRO",
-  "keywords": "RE100 - PRO, RE100-Pro rotary evaporator, DLAB RE100-Pro rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
-  "description": "The RE100-Pro is a reliable and efficient model from the Standard Lab Models range, "
-},
-{
-  "id": "re100-s",
-  "name": "RE100-S",
-  "sub_category_id": "standard-lab-models",
-  "img_path": "RE100-S(1).png",
-  "alt": "RE100-S",
-  "keywords": "RE100-S, RE100-S rotary evaporator, DLAB RE100-S rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
-  "description": "The RE100-S is an entry-level model in the Standard Lab Models range, offering"
-}
+    "id": "d-160",
+    "name": "D-160",
+    "sub_category_id": "homogenizers",
+    "img_path": "D160.png",
+    "alt": "D-160",
+    "keywords": "D-160, D‑160 homogenizer, lab homogenizer D‑160, Homogenizers, DLAB Homogenizers, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
+    "description": "The D-160 homogenizer is a compact and efficient solution for sample preparation, ideal for biological, chemical,"
+  },
+  {
+    "id": "d-500",
+    "name": "D-500",
+    "sub_category_id": "homogenizers",
+    "img_path": "D500(1).png",
+    "alt": "D-500",
+    "keywords": "D-500, D-500 homogenizer, lab homogenizer D-500, Homogenizers, DLAB Homogenizers, stainless steel homogenizer, laboratory homogenizer, Overhead Stirrers, Stirrers , laboratory equipment, laboratory instruments",
+    "description": "The D-500 homogenizer is a powerful and versatile solution for large-volume sample processing"
+  },
+  {
+    "id": "re200-pro",
+    "name": "RE200-PRO",
+    "sub_category_id": "industrial-rotary-evaporator",
+    "img_path": "RE200-Pro.png",
+    "alt": "RE200-PRO",
+    "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+    "description": "The RE200-Pro is a reliable and efficient solution for evaporation processes in research "
+  },
+  {
+    "id": "re100-pro",
+    "name": "RE100-PRO",
+    "sub_category_id": "standard-lab-models",
+    "img_path": "RE100-Pro(1).png",
+    "alt": "RE100-PRO",
+    "keywords": "RE100 - PRO, RE100-Pro rotary evaporator, DLAB RE100-Pro rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+    "description": "The RE100-Pro is a reliable and efficient model from the Standard Lab Models range, "
+  },
+  {
+    "id": "re100-s",
+    "name": "RE100-S",
+    "sub_category_id": "standard-lab-models",
+    "img_path": "RE100-S(1).png",
+    "alt": "RE100-S",
+    "keywords": "RE100-S, RE100-S rotary evaporator, DLAB RE100-S rotary evaporator, Standard Lab Models, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+    "description": "The RE100-S is an entry-level model in the Standard Lab Models range, offering"
+  },
+  {
+    "id": "ccp5mini",
+    "name": "CCP5 Mini",
+    "sub_category_id": "chillers",
+    "img_path": "CCP5-Mini.png",
+    "alt": "CCP5 Mini",
+    "keywords": " CCP5 Mini, laboratory CCP5 Mini, chiller, laboratory chiller, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments",
+    "description": "The CCP5 Mini is a compact low temperature circulator designed for reliable cooling and precise temperature control in laboratory and industrial environments"
+  },
+  {
+    "id": "dm-1424",
+    "name": "DM-1424",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "DM1424.png",
+    "alt": "DM-1424",
+    "keywords": "DM-1424, DM‑1424 centrifuge, DM‑1424 high‑speed centrifuge, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge,  laboratory equipment, laboratory instruments",
+    "description": "The DM-1424 is a compact and efficient high-speed centrifuge designed for precision and reliability in modern laboratories."
+  },
+  {
+    "id": "d-1524r",
+    "name": "D-1524R (Refrigerated)",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "D1524R.png",
+    "alt": "D-1524R (Refrigerated)",
+    "keywords": "D‑1524R, D‑1524R centrifuge, D‑1524R high‑speed centrifuge,refrigerated D‑1524R, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge,  laboratory equipment, laboratory instruments",
+    "description": "The D-1524R centrifuge is a powerful and reliable solution designed for high-speed separation needs"
+  },
+  {
+    "id": "d2012plus",
+    "name": "D2012+",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "D2012plus-1.png",
+    "alt": "D2012+",
+    "keywords": "D2012 Plus centrifuge, high speed mini centrifuge best micro centrifuge for laboratory use, compact centrifuge machine for labs centrifuge with LCD display, mini centrifuge for molecular biology, high performance centrifuge for DNA and RNA, portable centrifuge for research labs, reliable micro centrifuge equipment",
+    "description": "The D2012+ centrifuge is a high-speed mini centrifuge designed for precision and reliability in modern laboratories."
+  },
+  {
+    "id": "d3024",
+    "name": "D3024",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "D3024.png",
+    "alt": "D3024",
+    "keywords": "D3024, D3024 centrifuge, D3024 high‑speed centrifuge,refrigerated D3024, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge,  laboratory equipment, laboratory instruments",
+    "description": "The D3024 centrifuge is a premium high-speed centrifuge designed for advanced molecular biology and clinical applications."
+  },
+  {
+    "id": "dm-1224",
+    "name": "DM-1224",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "DM1224.png",
+    "alt": "DM-1224",
+    "keywords": "DM-1224, DM-1224 centrifuge, DM-1224 high‑speed centrifuge,refrigerated DM-1224, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge,  laboratory equipment, laboratory instruments",
+    "description": "The DM-1224 centrifuge is a reliable and efficient solution for small-volume separation in research and clinical applications."
+  },
+  {
+    "id": "dm-0408",
+    "name": "DM-0408",
+    "sub_category_id": "clinical-centrifuges",
+    "img_path": "DM0408-part1.png",
+    "alt": "DM-0408",
+    "keywords": "DM-0408, DM‑0408 centrifuge, mini centrifuge DM‑0408, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+    "description": "The DM-0408 centrifuge is a compact and efficient solution designed for quick separation of small-volume samples in clinical and research laboratories."
+  },
+  {
+    "id": "dm-0412",
+    "name": "DM-0412",
+    "sub_category_id": "clinical-centrifuges",
+    "img_path": "DM0412.png",
+    "alt": "DM-0412",
+    "keywords": "DM-0408, DM‑0408 centrifuge, mini centrifuge DM‑0408, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+    "description": "The DM-0412 centrifuge is a reliable and efficient model from the Clinical Centrifuges range, designed for processing"
+  },
+  {
+    "id": "dm-0424",
+    "name": "DM-0424",
+    "sub_category_id": "clinical-centrifuges",
+    "img_path": "DM0424.png",
+    "alt": "DM-0424",
+    "keywords": "Get the DM-0424 Clinical Centrifuge at Spark Scientific Pvt. Ltd. Designed for precision, durability, and efficient blood and sample separation.",
+    "description": "The DM-0424 centrifuge is a high-performance model from the Clinical Centrifuges series,"
+  },
+  {
+    "id": "dm-0636",
+    "name": "DM-0636",
+    "sub_category_id": "clinical-centrifuges",
+    "img_path": "DM0636.png",
+    "alt": "DM-0636",
+    "keywords": "DM-0636, DM-0636 centrifuge, mini microcentrifuge DM-0636, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+    "description": "The DM-0636 centrifuge is a compact and efficient model within the Clinical Centrifuges series,"
+  },
+  {
+    "id": "d1008",
+    "name": "D1008",
+    "sub_category_id": "palm-micro-centrifuge",
+    "img_path": "D1008.png",
+    "alt": "D1008",
+    "keywords": "D1008, D1008 centrifuge, D1008 palm micro centrifuge, palm microcentrifuge, mini centrifuge, Micro centrifuges, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+    "description": "The D1008 centrifuge is a high-performance palm micro centrifuge designed for quick spin-downs "
+  },
+  {
+    "id": "hb120-S",
+    "name": "HB120-S",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB120-S.png",
+    "alt": "HB120-S",
+    "keywords": "",
+    "description": "The HB120-S dry bath is a compact and efficient solution for precise sample heating in laboratories."
+  },
+  {
+    "id": "hb105-S1",
+    "name": "HB105-S1",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB105-S1.png",
+    "alt": "HB105-S1",
+    "keywords": "",
+    "description": "The HB105-S1 dry bath is a reliable and compact solution designed for precise sample heating and incubation."
+  },
+  {
+    "id": "hb105-S2",
+    "name": "HB105-S2",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB105-S2.png",
+    "alt": "HB105-S2",
+    "keywords": "",
+    "description": "The HB105-S2 dry bath is a versatile and efficient solution for precise heating and incubation of samples."
+  },
+  {
+    "id": "hb150-S1",
+    "name": "HB150-S1",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB150-S1.png",
+    "alt": "HB150-S1",
+    "keywords": "",
+    "description": "The HB150-S1 dry bath is designed for precise temperature control and reliable sample incubation"
+  },
+  {
+    "id": "hb150-S2",
+    "name": "HB150-S2",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB150-S2.png",
+    "alt": "HB150-S2",
+    "keywords": "",
+    "description": "The HB150-S2 dry bath delivers advanced Thermal Control with dual-block capacity, making"
+  }
 ]

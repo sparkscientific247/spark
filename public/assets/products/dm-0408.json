@@ -1,0 +1,84 @@
+{
+  "meta": {
+   "title": "DM-0408 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
+    "description": "Buy the DM-0408 Clinical Centrifuge at Spark Scientific Pvt. Ltd. Compact, efficient, and reliable for healthcare and laboratory testing applications.",
+    "keywords": "DM-0408, DM‑0408 centrifuge, mini centrifuge DM‑0408, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DM-0408",
+  "sub_heading": "Mini Clinical Centrifuge",
+  "overview": [
+    "The DM-0408 centrifuge is a compact and efficient solution designed for quick separation of small-volume samples in clinical and research laboratories. As a versatile mini centrifuge DM-0408, it is ideal for processing serum, plasma, and other biological fluids with precision and reliability. Built with a user-friendly interface, this model ensures ease of operation and consistent performance. Widely recognized among Clinical Centrifuges and trusted as a DLAB clinical centrifuge, the DM-0408 offers safety, durability, and accuracy. It is an essential choice for laboratories requiring dependable centrifuges, high-quality laboratory equipment, and precision laboratory instruments for daily clinical workflows."
+  ],
+  "product_images": [
+    { "src": "DM0408-part1.png", "alt": "DM-0408" },
+    { "src": "DM0408-part2.png", "alt": "DM-0408" },
+    { "src": "DM0412-part1.png", "alt": "DM-0408" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Fixed speed mini centrifuge for rapid separations",
+        "Designed for serum, plasma, and routine clinical use",
+        "Reliable processing of small-volume samples",
+        "Quiet and stable operation"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact and lightweight benchtop model",
+        "Easy-to-use one-touch operation",
+        "Transparent lid for sample visibility",
+        "Durable construction for long service life"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic lid lock during operation",
+        "Safety switch to prevent accidental opening",
+        "Overheating protection for extended use",
+        "CE and RoHS certified safety compliance"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Speed Control",
+      "value": [
+        { "key": "Fixed Speed", "value": "300 to 4,000 rpm" },
+        { "key": "Max RCF", "value": "1900 × g" },
+        { "key": "Control", "value": "Simple on/off operation" },
+        { "key": "Display", "value": "LED" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Acceleration/Deceleration", "value": "25s ↑ / 35s ↓" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "value": "Suitable for clinical and educational labs" },
+        { "value": "Designed for rapid sample separation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "286 × 367 × 227 mm" },
+        { "key": "Weight", "value": "9.2 kg" },
+        { "value": "Compact, space-saving design" },
+        { "value": "Low noise <60 dB(A)" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100-240V, 50Hz/60Hz, 85W" },
+        { "key": "Safety Features", "value": "Automatic internal diagnosis" },
+        { "key": "Run Time", "value": "1-99 min" },
+        { "value": "Built for safe routine operation" }
+      ]
+    }
+  ]
+}

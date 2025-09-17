@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "DM-0412 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
+   "keywords": "DM-0412, DM-0412 centrifuge, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+  "description": "Discover the DM-0412 Clinical Centrifuge from Spark Scientific Pvt. Ltd. Ideal for clinical diagnostics with superior speed and safety."
+
+  },
+  "heading": "DM-0412",
+  "sub_heading": "Clinical Centrifuge",
+  "overview": [
+    "The DM-0412 centrifuge is a reliable and efficient model from the Clinical Centrifuges range, designed for processing biological samples with precision. Widely trusted among DLAB clinical centrifuges, this unit supports the separation of blood, serum, plasma, and other clinical samples. Its compact design and quiet operation make it suitable for routine use in clinical labs, research facilities, and diagnostic centers. With a clear digital display centrifuge interface, it offers accurate speed and time control for consistent results. The DM-0412 is durable, easy to operate, and recognized as dependable laboratory equipment and essential laboratory instruments for healthcare and research."
+  ],
+  "product_images": [
+    { "src": "DM0412.png", "alt": "DM-0412" },
+    { "src": "DM0412-2.png", "alt": "DM-0412" },
+    { "src": "DM0412-3.png", "alt": "DM-0412" },
+    { "src": "DM0412-part1.png", "alt": "DM-0412" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Fixed speed centrifuge designed for routine clinical use",
+        "Efficient separation of serum, plasma, and blood samples",
+        "Stable and quiet operation for reliable results",
+        "Consistent performance for daily laboratory needs"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact benchtop structure saves space",
+        "Transparent lid for easy sample observation",
+        "Simple control panel for ease of use",
+        "Durable construction for long service life"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic lid lock during runs",
+        "Imbalance detection for secure operation",
+        "Overheating protection for extended use",
+        "CE and RoHS certified safety compliance"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Speed Control",
+      "value": [
+        { "key": "Fixed Speed", "value": "300-4500 rpm" },
+        { "key": "Max RCF", "value": "2,490 × g" },
+        { "key": "Control", "value": "Simple analog operation" },
+        { "key": "Display", "value": "Basic indicator panel" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Run time", "value": "30sec-99min" },
+        { "key": "Rotor Type", "value": "A12-10P, A6-50P" },
+        { "value": "Designed for clinical and diagnostic labs" },
+        { "value": "Supports common blood and plasma tests" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "354 × 304 × 215 mm" },
+        { "key": "Weight", "value": "6 kg" },
+        { "value": "Compact and lightweight design" },
+        { "value": "Low noise during operation" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "Single-phase, 100V-240V, 50Hz/60Hz, 3A 70W" },
+        { "key": "Safety Features", "value": "Door interlock, Overspeed detector: Automatic internal diagnosis" },
+        { "key": "Display", "value": "LCD" },
+        { "value": "Built for dependable routine operation" }
+      ]
+    }
+  ]
+}

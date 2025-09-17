@@ -1,0 +1,83 @@
+ {
+    "meta": {
+      "title": "D3024 | High-Speed Centrifuge | Spark Scientific Pvt. Ltd.",
+      "description": "Order the D3024 High-Speed Centrifuge from Spark Scientific Pvt. Ltd. with advanced features for high-performance centrifugation and reliable lab results.",
+      "keywords": "D3024, D3024 centrifuge, D3024 high‑speed centrifuge,refrigerated D3024, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+    },
+    "heading": "D3024",
+    "sub_heading": "High-Speed Centrifuge",
+    "overview": [
+      "The D3024 centrifuge is a premium high-speed centrifuge designed for advanced molecular biology and clinical applications. With its powerful motor and precision engineering, the D3024 high-speed centrifuge ensures rapid separation of DNA, RNA, proteins, and other biological samples. The model offers a digital display centrifuge interface for clear monitoring of speed and time, enhancing accuracy and ease of use. Available in both standard and refrigerated D3024 versions, it guarantees sample integrity and reliable performance. Trusted as high-quality laboratory equipment and durable laboratory instruments, the D3024 is an ideal choice for demanding research, diagnostics, and high-throughput laboratory workflows."
+    ],
+    "product_images": [
+      { "src": "D3024.png", "alt": "D3024" },
+        { "src": "D3024-part1.png", "alt": "D3024" }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Max speed up to 15,000 rpm for rapid separations",
+          "High RCF for DNA, RNA, and protein analysis",
+          "Reliable operation for molecular biology and clinical labs",
+          "Quiet and stable performance with minimal vibration"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Compact benchtop footprint",
+          "Clear digital display centrifuge interface",
+          "Ergonomic lid design for easy rotor handling",
+          "Built with durable, long-lasting materials"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Automatic lid lock during operation",
+          "Imbalance detection system",
+          "Over-speed and overheating protection",
+          "Certified safety compliance for lab use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Speed Control",
+        "value": [
+          { "key": "Max Speed", "value": "15,000 rpm" },
+          { "key": "Max RCF", "value": "21,380 × g" },
+          { "key": "Control Type", "value": "Digital adjustment" },
+          { "key": "Speed Accuracy", "value": "±20 rpm" }
+        ]
+      },
+      {
+        "name": "Capacity",
+        "value": [
+          { "key": "Noise Level", "value": "<=64 dB" },
+          { "key": "Rotor Type", "value": "Fixed angle rotor" },
+          { "value": "Suitable for molecular and clinical samples" },
+          { "value": "High throughput capability" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Dimensions", "value": "280 × 364 × 266 mm" },
+          { "key": "Weight", "value": "12 kg" },
+          { "value": "Compact benchtop design" },
+          { "value": "Low-noise operation" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power Supply", "value": "Single-phase, AC200V-400V, 50Hz/60Hz, 5A; AC100V-120V, 50Hz/60Hz, 8A, 200W" },
+          { "key": "Safety Features", "value": "Lid lock, imbalance, over-speed protection" },
+          { "key": "Run Time", "value": "30 sec - 99 min" },
+          { "value": "Designed for safe, continuous laboratory use" }
+        ]
+      }
+    ]
+  }

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "CCP5 Mini | Chillers | Spark Scientific Pvt. Ltd.",
+    "description": "The CCP5 Mini Chiller from Spark Scientific Pvt. Ltd. provides compact, energy-efficient cooling with reliable temperature control for laboratory and research applications.",
+    "keywords": "CCP5 Mini, laboratory CCP5 Mini, chiller, laboratory chiller, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments"
+  },
+  "heading": "CCP5 Mini",
+  "sub_heading": "Low Temperature Circulator",
+  "overview": [
+    "The CCP5 Mini is a compact low temperature circulator designed for reliable cooling and precise temperature control in laboratory and industrial environments. Ideal for rotary evaporators (up to 3L), reaction kettle systems, bioreactors, and analytical instruments, this laboratory CCP5 Mini ensures stable operation across various applications. With a wide temperature range of –20℃ to ambient, it provides consistent performance using environmentally friendly refrigerants and PID control technology for enhanced stability. Built as durable and efficient laboratory equipment, the CCP5 Mini integrates seamlessly with digital rotary evaporators, Industrial Rotary Evaporators, and standard Rotary Evaporator setups, making it an essential laboratory instrument for long-term dependable cooling."
+  ],
+  "product_images": [
+    { "src": "CCP5Mini.png", "alt": "CCP5 Mini" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide temperature range: –20℃ to ambient",
+        "PID temperature control for high stability (±0.3℃)",
+        "Powerful 700 W cooling capacity",
+        "Maintenance-free pressure/suction pump with auto-adjustment"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact size (220 × 420 × 495 mm), space-saving structure",
+        "Can be placed on desktop, under bench, or in fume hood",
+        "Intuitive LED temperature display (accuracy 0.1℃)",
+        "4.5 L water tank with overflow and drain protection"
+      ]
+    },
+    {
+      "name": "Safety & Convenience",
+      "value": [
+        "Optional low-level alarm for added safety",
+        "Liquid level window for easy monitoring",
+        "Reliable closed-loop circulation with silicone tubing",
+        "Optional RS232/485 communication interface"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Range", "value": "–20℃ to Ambient" },
+        { "key": "Stability", "value": "±0.3℃" },
+        { "key": "Display", "value": "LED, accuracy 0.1℃" },
+        { "key": "Refrigerating Capacity", "value": "700 W" }
+      ]
+    },
+    {
+      "name": "Circulation System",
+      "value": [
+        { "key": "Pump Flow Rate", "value": "Max. 22 L/min" },
+        { "key": "Pump Pressure", "value": "0.3 bar" },
+        { "key": "Pump Suction", "value": "0.2 bar" },
+        { "key": "Tank Capacity", "value": "4.5 L" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "220 × 420 × 495 mm" },
+        { "key": "Operating Environment", "value": "5–32 ℃" },
+        { "key": "Cooling Water Tubing", "value": "Silicone (standard 8 mm)" },
+        { "key": "Communication Interface", "value": "RS232/485 heating function" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "220 V, 50 Hz" },
+        { "key": "Options", "value": "Low-level alarm" },
+        { "value": "Built for safe and continuous operation" },
+        {"value": "Low Temperature Circulator"}
+      ]
+    }
+  ]
+}

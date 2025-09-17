@@ -12,7 +12,10 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-
+import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
+import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
+import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
+import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
 
 const routes: Routes = [
   {
@@ -33,10 +36,28 @@ const routes: Routes = [
       import('./verticals/verticals-module').then((m) => m.VerticalsModule),
   },
   {
+    path: 'life-sciences-page',
+    component: LifeSciencesPage,
+  },
+
+  {
+    path: 'life-sciences-page/life-sciences/:brand',
+    component: LifeSciences,
+  },
+
+  {
+    path: 'life-sciences-page/life-sciences/li-cor/odyssey-xf',
+    component: OdysseyXf,
+  },
+  {
+    path: 'life-sciences-page/life-sciences/precision/x-rad320',
+    component: XRad320,
+  },
+  {
     path: 'columns-consumables',
     component: ColumnsConsumables,
   },
- { path: 'columns-consumables/:company', component: CompanyDetail },
+  { path: 'columns-consumables/:company', component: CompanyDetail },
 
   {
     path: 'careers',
@@ -47,7 +68,7 @@ const routes: Routes = [
     path: 'blog',
     component: Blog,
   },
-   { path: 'blog/:slug', component: BlogDetail },
+  { path: 'blog/:slug', component: BlogDetail },
   {
     path: 'contact-us',
     component: ContactUs,
@@ -62,11 +83,11 @@ const routes: Routes = [
   // Note: this should be the last route in the array
   {
     path: ':subcategory',
-    component: SlugResolver
+    component: SlugResolver,
   },
   {
     path: ':subcategory/:product',
-    component: SlugResolver
+    component: SlugResolver,
   },
   {
     path: '',
@@ -75,12 +96,12 @@ const routes: Routes = [
   },
   {
     path: '**',
-    component: NotFound
-  }
+    component: NotFound,
+  },
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes, { useHash: true })],
   exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}
