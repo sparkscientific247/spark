@@ -371,48 +371,186 @@
     "description": "The D1008 centrifuge is a high-performance palm micro centrifuge designed for quick spin-downs "
   },
   {
-    "id": "hb120-S",
+    "id": "hb120-s",
     "name": "HB120-S",
     "sub_category_id": "digital-dry-baths",
-    "img_path": "HB120-S.png",
+    "img_path": "HB120-S-2.png",
     "alt": "HB120-S",
-    "keywords": "",
+    "keywords": "HB120-S, HB120‑S dry bath, digital dry bath HB120‑S, Digital Dry Baths,LED dry bath incubator, Thermal Control laboratory equipment, laboratory instruments",
     "description": "The HB120-S dry bath is a compact and efficient solution for precise sample heating in laboratories."
   },
   {
-    "id": "hb105-S1",
+    "id": "hb105-s1",
     "name": "HB105-S1",
     "sub_category_id": "digital-dry-baths",
     "img_path": "HB105-S1.png",
     "alt": "HB105-S1",
-    "keywords": "",
+    "keywords": "HB105‑S1, HB105‑S1 dry bath, digital dry bath HB105‑S1, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
     "description": "The HB105-S1 dry bath is a reliable and compact solution designed for precise sample heating and incubation."
   },
   {
-    "id": "hb105-S2",
+    "id": "hb105-s2",
     "name": "HB105-S2",
     "sub_category_id": "digital-dry-baths",
     "img_path": "HB105-S2.png",
     "alt": "HB105-S2",
-    "keywords": "",
+    "keywords": "HB105-S2, HB105-S2 dry bath, digital dry bath HB105-S2, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
     "description": "The HB105-S2 dry bath is a versatile and efficient solution for precise heating and incubation of samples."
   },
   {
-    "id": "hb150-S1",
+    "id": "hb150-s1",
     "name": "HB150-S1",
     "sub_category_id": "digital-dry-baths",
     "img_path": "HB150-S1.png",
     "alt": "HB150-S1",
-    "keywords": "",
+    "keywords": "HB150-S1, HB150-S1 dry bath, digital dry bath HB150-S1, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
     "description": "The HB150-S1 dry bath is designed for precise temperature control and reliable sample incubation"
   },
   {
-    "id": "hb150-S2",
+    "id": "hb150-s2",
     "name": "HB150-S2",
     "sub_category_id": "digital-dry-baths",
     "img_path": "HB150-S2.png",
     "alt": "HB150-S2",
-    "keywords": "",
+    "keywords": "HB150-S2, HB150-S2 dry bath, digital dry bath HB150-S2, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
     "description": "The HB150-S2 dry bath delivers advanced Thermal Control with dual-block capacity, making"
+  },
+  {
+    "id": "mini-h100",
+    "name": "Mini H100",
+    "sub_category_id": "mini-bry-bath",
+    "img_path": "MiniH100.png",
+    "alt": "Mini H100",
+    "keywords": "Mini H100, Mini H100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
+    "description": "We offer the Mini-Dry Bath, a compact dry bath incubator designed to deliver precise Thermal Control"
+  },
+  {
+    "id": "mini-hc100",
+    "name": "Mini HC100",
+    "sub_category_id": "mini-bry-bath",
+    "img_path": "MiniHC100.png",
+    "alt": "Mini HC100",
+    "keywords": "Mini HC100, Mini HC100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
+    "description": "The Mini HC100 is a compact and efficient dry bath designed for precise heating in molecular biology,"
+  },
+  {
+    "id": "mini-hcl100",
+    "name": "Mini HCL100",
+    "sub_category_id": "mini-bry-bath",
+    "img_path": "MiniHCL100.png",
+    "alt": "Mini HCL100",
+    "keywords": "Mini HCL100, Mini HCL100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
+    "description": "The Mini HCL100 dry bath is a reliable and compact thermal control solution designed for precise laboratory heating needs. "
+  },
+
+  {
+    "id": "hcm100-pro",
+    "name": "HCM100-Pro",
+    "sub_category_id": "thermo-mix",
+    "img_path": "HCM100-Pro (1).png",
+    "alt": "HCM100-Pro",
+    "keywords": "HCM100‑Pro , HCM100‑Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "The HCM100-Pro Thermo Mix is a high-performance system from DLAB Thermo Mix, designed to integrate precise thermal control,"
+  },
+  {
+    "id": "hm100-pro",
+    "name": "HM100-Pro",
+    "sub_category_id": "thermo-mix",
+    "img_path": "HM100-Pro(1).png",
+    "alt": "HM100-Pro",
+    "keywords": "HM100-Pro , HM100-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "The HM100-Pro Thermo Mix from DLAB Thermo Mix is a high-performance system designed to deliver accurate thermal control,"
+  },
+  {
+    "id": "hc110-pro",
+    "name": "HC110-Pro",
+    "sub_category_id": "thermo-mix",
+    "img_path": "HC110-Pro(1).png",
+    "alt": "HC110-Pro",
+    "keywords": "HC110-Pro, HC110-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "The HC110-Pro Thermo Mix from DLAB Thermo Mix is an advanced solution combining precise thermal control,"
+  },
+  {
+    "id": "sk-d3309-pro",
+    "name": "SK-D3309-Pro",
+    "sub_category_id": "3d-shakers",
+    "img_path": "SK-D3309-Pro.png",
+    "alt": "SK-D3309-Pro",
+    "keywords": "SK-D3309-Pro, SK-D3309-Pro shaker, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-D3309-Pro shaker is a high-capacity digital 3D shaker designed to deliver reliable and uniform mixing for demanding laborator"
+  },
+  {
+    "id": "sk-l330-pro",
+    "name": "SK-L330-Pro",
+    "sub_category_id": "linear-shakers",
+    "img_path": "SK-L330-Pro.png",
+    "alt": "SK-L330-Pro",
+    "keywords": "SK-L330-Pro, SK-L330-Pro linear shaker, digital linear shaker Linear Shakers,Linear laboratory shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-L330-Pro linear shaker is a high-performance laboratory shaker designed for reliable mixing "
+  },
+  {
+    "id": "sk-l180-pro",
+    "name": "SK-L180-Pro",
+    "sub_category_id": "linear-shakers",
+    "img_path": "SK-L180-Pro.png",
+    "alt": "SK-L180-Pro",
+    "keywords": "SK-L180-Pro, SK-L180-Pro linear shaker, digital linear shaker Linear Shakers,Linear laboratory shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-L180-Pro linear shaker is a high-performance digital linear shaker from the Linear Shakers"
+  },
+  {
+    "id": "sk-l180-s",
+    "name": "SK-L180-S",
+    "sub_category_id": "linear-shakers",
+    "img_path": "SK-L180-S-（1）.png",
+    "alt": "SK-L180-S",
+    "keywords": "SK-L180-S, SK-L180-S linear shaker, digital linear shaker Linear Shakers,Linear laboratory shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-L180-S linear shaker is a reliable and efficient digital linear shaker from the Linear Shakers range,"
+  },
+  {
+    "id": "sk-o330-pro",
+    "name": "SK-O330-Pro",
+    "sub_category_id": "orbital-shakers",
+    "img_path": "SK-O330-Pro(1).png",
+    "alt": "SK-O330-Pro",
+    "keywords": "SK-O330-Pro, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-O330-Pro is a high-performance model from the Orbital Shakers range, engineered for precise orbital motion to"
+  },
+  {
+    "id": "sk-o180-pro",
+    "name": "SK-O180-Pro",
+    "sub_category_id": "orbital-shakers",
+    "img_path": "SK-O180-Pro-1.png",
+    "alt": "SK-O180-Pro",
+    "keywords": "SK-O180-Pro, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-O180-Pro is a versatile model from the Orbital Shakers series, designed for precise orbital motion"
+  },
+  {
+    "id": "sk-o180-s",
+    "name": "SK-O180-S",
+    "sub_category_id": "orbital-shakers",
+    "img_path": "SK-O180-S（1）.png",
+    "alt": "SK-O180-S",
+    "keywords": "SK-O180-S, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-O180-S is a reliable model from the Orbital Shakers series, designed to deliver "
+  },
+
+  {
+    "id": "sk-r330-pro",
+    "name": "SK-R330-Pro",
+    "sub_category_id": "rocking-shakers",
+    "img_path": "SK-R330-Pro.png",
+    "alt": "SK-R330-Pro",
+    "keywords": "SK-R330-Pro, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-R330-Pro is a high-performance laboratory rocking shaker designed for precise and efficient sample mixing."
+  },
+  {
+    "id": "sk-r1807-s",
+    "name": "SK-R1807-S",
+    "sub_category_id": "rocking-shakers",
+    "img_path": "SK-R1807-S(1).png",
+    "alt": "SK-R1807-S",
+    "keywords": "SK-R1807-S, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-R1807-S is a versatile Laboratory Rocking Shaker designed for efficient and ge"
   }
+
 ]

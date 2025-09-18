@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "SK-R330-Pro - Rocking Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Get the SK-R330-Pro Rocking Shaker at Spark Scientific Pvt. Ltd. Powerful, durable, and designed for precision laboratory work.",
+    "keywords": "SK-R330-Pro, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-R330-Pro",
+  "sub_heading": "Digital Rocking Shaker",
+  "overview": [
+    "The SK-R330-Pro is a high-performance laboratory rocking shaker designed for precise and efficient sample mixing. This digital 3D shaker ensures uniform rocking and consistent results for a variety of applications, including cell culture, staining, and hybridization. Featuring intuitive digital controls, adjustable speed, and reliable performance, the SK-R330-Pro integrates seamlessly with other laboratory equipment and instruments. Ideal for research, clinical, and industrial laboratories, it supports both routine and advanced workflows. Trusted in academic and professional settings, this DLAB digital rocking shaker delivers accuracy, durability, and user-friendly operation, making it an essential tool for all laboratory mixing and shaking applications."
+  ],
+  "product_images": [
+    { "src": "SK-R330-Pro.png", "alt": "SK-R330-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise and uniform 3D rocking for reliable sample mixing",
+        "Adjustable speed for various laboratory applications",
+        "Ideal for cell culture, staining, and hybridization",
+        "Ensures consistent results for routine and advanced workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital controls for easy operation",
+        "Compact, ergonomic benchtop design",
+        "Durable construction for continuous laboratory use",
+        "Integrates seamlessly with other lab instruments"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable platform to prevent sample spillage",
+        "Built with robust lab-grade materials",
+        "Safe for daily laboratory operation",
+        "Reliable performance under continuous use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Performance",
+      "value": [
+        { "key": "Motion Type", "value": "3D rocking motion for thorough mixing" },
+        { "key": "Speed Range", "value": "10–70 rpm" },
+        { "key": "Time Settings", "value": "1 min–19 h 59 min" },
+        { "key": "Applications", "value": "Cell culture, staining, hybridization, and general sample mixing" },
+        { "value": "Supports microplates, flasks, and tubes" },
+        { "value": "Compatible with academic, biotech, and pharmaceutical labs" },
+        { "value": "Supports routine and advanced laboratory workflows" },
+        { "value": "Enhances efficiency in lab operations" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "value": "Built-in safety mechanisms for reliable operation" },
+        { "value": "Stable and consistent performance" },
+        { "value": "Safe for continuous laboratory use" }
+      ]
+    },
+    {
+      "name": "Physical & Build",
+      "value": [
+        { "key": "Display", "value": "LCD" },
+        { "value": "Durable construction for long-term use" },
+        { "key": "Weight", "value": "9 kg" },
+        { "value": "Easy to clean and maintain" }
+      ]
+    }
+  ]
+}

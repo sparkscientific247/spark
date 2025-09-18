@@ -1,0 +1,82 @@
+{
+   "meta": {
+    "title": "SK-L180-Pro - Linear Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Get the SK-L180-Pro Linear Shaker at Spark Scientific Pvt. Ltd. Designed for flexibility, accuracy, and long-term performance.",
+    "keywords": "SK-L180-Pro, SK-L180-Pro linear shaker, digital linear shaker Linear Shakers,Linear laboratory shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-L180-Pro",
+  "sub_heading": "Digital Linear Shaker",
+  "overview": [
+    "The SK-L180-Pro linear shaker is a high-performance digital linear shaker from the Linear Shakers series, designed to deliver precise back-and-forth motion for accurate and reproducible results. Unlike a digital 3D shaker or 3D-Shakers, which provide rocking motion, the SK-L180-Pro ensures smooth linear mixing, making it ideal for staining, de-staining, hybridization, and molecular biology applications. Compact, durable, and easy to operate, this advanced laboratory shaker features adjustable speed and time control with digital display for enhanced accuracy. Trusted as reliable laboratory equipment and essential laboratory instruments, the SK-L180-Pro is the perfect choice for routine and advanced mixing workflows."
+  ],
+  "product_images": [
+    { "src": "SK-L180-Pro.png", "alt": "SK-L180-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Smooth linear back-and-forth motion for accurate sample mixing",
+        "Adjustable speed and time settings for versatile applications",
+        "Reliable for staining, de-staining, washing, and hybridization",
+        "Ensures reproducible results in molecular biology and biochemical workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD interface for precise monitoring and control",
+        "Compact, space-saving digital linear shaker design",
+        "Quiet and stable operation for continuous use",
+        "Durable construction suited for routine and advanced laboratory research"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection for stable and safe performance",
+        "Certified to international safety standards",
+        "Continuous operation with reliable durability",
+        "Safe for both biological and chemical applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Display", "value": "Digital LCD" },
+        { "key": "Speed Range", "value": "Adjustable depending on application needs" },
+        { "key": "Timer", "value": "Programmable for timed or continuous shaking" },
+        { "key": "Max Load Capacity", "value": "2.5 kg" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Motion Type", "value": "Linear back-and-forth movement" },
+        { "key": "Applications", "value": "Staining, de-staining, washing, hybridization, molecular biology" },
+        { "key": "Mixing Uniformity", "value": "Consistent and gentle sample processing" },
+        { "key": "Weight", "value": "8.1 kg" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Design", "value": "Compact bench-top unit" },
+        { "key": "Material", "value": "Durable, laboratory-grade construction" },
+        { "key": "Dimensions", "value": "300 × 340 × 100 mm" },
+        { "key": "Speed Range", "value": "100–350 rpm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety Features", "value": "Overload and overheat protection" },
+        { "key": "Efficiency", "value": "Energy-efficient operation" },
+        { "key": "Certification", "value": "International safety certified" }
+      ]
+    }
+  ]
+}

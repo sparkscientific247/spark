@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "HB105-S1 - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
+    "description": "Get the HB105-S1 Digital Dry Bath at Spark Scientific Pvt. Ltd. Reliable temperature control for versatile laboratory applications.",
+    "keywords": "HB105‑S1, HB105‑S1 dry bath, digital dry bath HB105‑S1, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
+  },
+  "heading": "HB105-S1",
+  "sub_heading": "Digital Dry Bath",
+  "overview": [
+    "The HB105-S1 dry bath is a reliable and compact solution designed for precise sample heating and incubation. As a digital dry bath HB105-S1, it delivers accurate Thermal Control for applications such as enzyme reactions, sample preparation, and DNA studies. Equipped with an LED dry bath incubator display, it ensures easy monitoring and stable performance across a wide temperature range. Its versatile heating block design accommodates multiple tube sizes, making it suitable for various laboratory tasks. Built with durability and user convenience, the HB105-S1 is trusted as essential laboratory equipment and laboratory instruments for research, clinical, and industrial use."
+  ],
+  "product_images": [
+    { "src": "HB105-S1.png", "alt": "HB105-S1" },
+    { "src": "HB105-S1-1.png", "alt": "HB105-S1" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Accurate Thermal Control up to 105°C",
+        "Fast heating with uniform temperature distribution",
+        "Reliable for DNA, enzyme reactions, and incubation",
+        "Stable performance for consistent results"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact, space-saving construction",
+        "LED dry bath incubator display for clear monitoring",
+        "Interchangeable heating blocks for flexibility",
+        "Durable and long-lasting build"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Reliable operation for sensitive samples",
+        "Certified for lab safety standards",
+        "Ensures protection of biological materials"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Range", "value": "Ambient +5°C to 105°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "Display", "value": "LED Digital" },
+        { "key": "Operating Humidity", "value": "<80% RH" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Heating Time", "value": "25–105°C" },
+        { "key": "Block type", "value": "Interchangeable" },
+        { "key": "Weight", "value": "3.2 kg" },
+        { "key": "Application", "value": "DNA denaturation, enzyme reactions" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "290 × 210 × 120 mm" },
+        { "key": "Power", "value": "100W" },
+        { "key": "Block capacity", "value": "Supports multiple tube formats" },
+        { "key": "Material", "value": "Chemical and heat-resistant body" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Protection", "value": "Over-temperature safeguard" },
+        { "key": "Temperature Setting Range", "value": "25–150°C" },
+        { "value": "Built for continuous lab operation" }
+      ]
+    }
+  ]
+}

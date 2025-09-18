@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Mini HCL100 - Mini-Dry Bath | Spark Scientific Pvt. Ltd.",
+    "description": "Get the Mini HCL100 Dry Bath at Spark Scientific Pvt. Ltd. Lightweight, precise, and efficient for quick sample heating.",
+    "keywords": "Mini HCL100, Mini HCL100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
+
+
+  },
+  "heading": "Mini HCL100",
+  "sub_heading": "Compact LCD Digital Dry Bath Incubator",
+  "overview": [
+    "The Mini HCL100 dry bath is a reliable and compact thermal control solution designed for precise laboratory heating needs. With an advanced LCD display, it provides accurate temperature monitoring and intuitive operation, making it ideal for DNA, RNA, and enzyme-related workflows. This mini-dry bath incubator supports multiple interchangeable blocks, ensuring compatibility with various tube sizes. Built with durable construction and stable performance, the Mini HCL100 ensures uniform heating and high accuracy for sensitive samples. Lightweight, portable, and energy-efficient, it is a must-have laboratory instrument for modern research facilities seeking precision, convenience, and reliability in thermal incubation."
+  ],
+  "product_images": [
+    { "src": "MiniHCL100.png", "alt": "Mini HCL100" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Accurate thermal control up to 100°C",
+        "Rapid heating with uniform distribution",
+        "Reliable for DNA, RNA, and enzyme reactions",
+        "±0.1°C stability for consistent results"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "LCD dry bath display for clear monitoring",
+        "Compact and portable construction",
+        "Interchangeable block options for flexibility",
+        "Built for routine and advanced laboratory use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Certified to international safety standards",
+        "Stable performance during continuous operation",
+        "Safe for biological and chemical applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        {
+          "key": "Range",
+          "value": "Ambient +0°C to 100°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5°C"
+        },
+        {
+          "key": "Display",
+          "value": "LCD Digital"
+        },
+        {
+          "key": "Stability",
+          "value": "±0.1°C"
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        {
+          "value": "Heating Time: (23°C–100°C)"
+        },
+        {
+          "value": "Block Capacity: Supports multiple interchangeable types"
+        },
+        {
+          "value": "Uniform heating for sensitive biological samples"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        {
+          "key": "Design",
+          "value": "Compact bench-top, lightweight, portable"
+        },
+        {
+          "key": "Material",
+          "value": "Durable, laboratory-grade construction"
+        },
+        {
+          "key": "Compatibility",
+          "value": "Suitable for a wide range of tube sizes"
+        },
+        {
+          "key": "Dimensions",
+          "value": "110 × 162 × 140 mm"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz or DC12V"
+        },
+        {
+          "value": "Over-temperature protection"
+        },
+        {
+          "value": "Energy-efficient system"
+        },
+        {
+          "value": "International safety certified"
+        }
+      ]
+    }
+  ]
+}

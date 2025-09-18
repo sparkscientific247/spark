@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "HCM100-Pro - Thermo Mix | Spark Scientific Pvt. Ltd.",
+    "description": "Buy the HCM100-Pro Thermo Mix at Spark Scientific Pvt. Ltd. Reliable, versatile, and designed for precise thermal mixing.",
+    "keywords": "HCM100‑Pro , HCM100‑Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
+  },
+  "heading": "HCM100-Pro",
+  "sub_heading": "Thermo Mix with Heating, Cooling & Mixing",
+  "overview": [
+    "The HCM100-Pro Thermo Mix is a high-performance system from DLAB Thermo Mix, designed to integrate precise thermal control, efficient cooling and mixing, and reliable programmability in one instrument. This compact laboratory equipment is ideal for molecular biology, biochemistry, and clinical research, supporting DNA/RNA preparation, enzyme reactions, and protein analysis. With intuitive controls, interchangeable blocks, and uniform heating, the HCM100-Pro ensures reproducible and accurate results. Built with advanced safety features and durable construction, this laboratory instrument offers stability, flexibility, and energy efficiency. The HCM100-Pro Thermo Mix is the perfect all-in-one solution for modern labs requiring precise cooling and mixing applications."
+  ],
+  "product_images": [
+    { "src": "HCM100-Pro (1).png", "alt": "HCM100-Pro " },
+    { "src": "HCM100-Pro (2).png", "alt": "HCM100-Pro " },
+    { "src": "HCM100-Pro (3).png", "alt": "HCM100-Pro " },
+    { "src": "HCM100-Pro (4).png", "alt": "HCM100-Pro " },
+    { "src": "HCM100-Pro (5).png", "alt": "HCM100-Pro " },
+    { "src": "HCM100-Pro (6).png", "alt": "HCM100-Pro " }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Integrated heating, cooling and mixing in one system",
+        "Precise thermal control from low to high temperatures",
+        "Uniform heating and mixing for reproducible results",
+        "Ideal for DNA, RNA, enzyme, and protein workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact, space-saving DLAB Thermo Mix instrument",
+        "Intuitive TFT interface for easy operation",
+        "Interchangeable blocks for flexible sample formats",
+        "Programmable functions for advanced laboratory use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Built-in over-temperature protection",
+        "Stable performance for continuous operation",
+        "Certified to international safety standards",
+        "Reliable for biological and chemical applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        {
+          "key": "Range",
+          "value": "Ambient 15°C to 100°C (heating & cooling)"
+        },
+        { "key": "Accuracy", "value": "±0.5°C" },
+        { "key": "Display", "value": "TFT" },
+        { "key": "Stability", "value": "±0.5°C" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        {
+          "key": "Heating/Cooling Time",
+          "value": "Rapid transition between setpoints"
+        },
+        {
+          "key": "Mixing Function",
+          "value": "Variable speed with uniform sample processing"
+        },
+        {
+          "key": "Block Capacity",
+          "value": "Supports multiple interchangeable blocks"
+        },
+        {
+          "key": "Applications",
+          "value": "DNA/RNA preparation, enzyme reactions, protein studies"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Design", "value": "Compact bench-top construction" },
+        { "key": "Weight", "value": "7.3 kg" },
+        {
+          "key": "Compatibility",
+          "value": "Wide range of tube sizes and sample formats"
+        },
+        { "key": "Dimensions", "value": "200 × 235 × 120 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Safety", "value": "Over-temperature protection" },
+        { "key": "Efficiency", "value": "Energy-efficient system" },
+        { "key": "Certification", "value": "International safety certified" }
+      ]
+    }
+  ]
+}

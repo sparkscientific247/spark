@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "HB105-S2 - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
+    "description": "Shop the HB105-S2 Digital Dry Bath from Spark Scientific Pvt. Ltd. High performance and stability for efficient sample heating.",
+    "keywords": "HB105-S2, HB105-S2 dry bath, digital dry bath HB105-S2, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
+  },
+  "heading": "HB105-S2",
+  "sub_heading": "Digital Dry Bath",
+  "overview": [
+    "The HB105-S2 dry bath is a versatile and efficient solution for precise heating and incubation of samples. As a digital dry bath HB105-S2, it delivers stable and accurate Thermal Control, making it ideal for enzyme reactions, DNA studies, and routine laboratory applications. Equipped with an LED dry bath incubator display, it allows easy monitoring and reliable performance across a wide temperature range. Designed with dual-block capacity, the HB105-S2 provides flexibility for multiple tube formats while ensuring uniform heating. Built with durability, safety, and convenience, it is a trusted choice in laboratory equipment and laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "HB105-S2.png", "alt": "HB105-S2" },
+    { "src": "HB105-S2-1", "alt": "HB105-S2" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise Thermal Control up to 105°C",
+        "Uniform heating across dual blocks",
+        "Reliable for DNA, enzyme reactions & incubation",
+        "Consistent stability for sensitive applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Dual-block capacity for higher efficiency",
+        "LED dry bath incubator display for clear readings",
+        "Interchangeable heating blocks for flexibility",
+        "Durable, compact, and user-friendly build"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Safe handling of biological and chemical samples",
+        "Certified for laboratory safety standards",
+        "Stable operation for long-term reliability"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Range", "value": "Ambient +5°C to 105°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "Display", "value": "LED Digital" },
+        { "key": "Power", "value": "200W" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Heating Time", "value": "25–105°C" },
+        { "key": "System", "value": "Dual-block for higher throughput" },
+        { "key": "Operating Temperature", "value": "10–40°C" },
+        { "key": "Applications", "value": "DNA denaturation, enzyme reactions, incubation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "290 × 210 × 120 mm" },
+        { "key": "Weight", "value": "3.2 kg" },
+        { "key": "Block Capacity", "value": "Dual-block, multiple tube formats" },
+        { "key": "Material", "value": "Heat & chemical-resistant body" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Safety", "value": "Over-temperature protection" },
+        { "key": "Time Setting Range", "value": "0 min – 99 h 59 min" },
+        { "value": "Reliable for continuous operation" }
+      ]
+    }
+  ]
+}

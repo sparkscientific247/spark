@@ -1,0 +1,83 @@
+{
+   "meta": {
+    "title": "SK-O180-Pro - Orbital Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Get the SK-O180-Pro Orbital Shaker from Spark Scientific Pvt. Ltd. Compact, accurate, and designed for smooth sample mixing.",
+    "keywords": "SK-O180-Pro, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-O180-Pro",
+  "sub_heading": "Orbital Laboratory Shaker",
+  "overview": [
+    "The SK-O180-Pro is a versatile model from the Orbital Shakers series, designed for precise orbital motion to ensure efficient and uniform mixing. Unlike a digital 3D shaker or 3D-Shakers, which provide rocking movement, the SK-O180-Pro orbital lab shaker offers continuous circular motion, making it ideal for staining, de-staining, cell culture, hybridization, and molecular biology workflows. As part of the trusted DLAB shakers range, it features adjustable speed and programmable timing for consistent performance. Compact, quiet, and durable, the SK-O180-Pro laboratory shaker is widely used as essential laboratory equipment and reliable laboratory instruments for routine and advanced mixing tasks."
+  ],
+  "product_images": [
+    { "src": "SK-O180-Pro-1.png", "alt": "SK-O180-Pro" },
+     { "src": "SK-O180-Pro-2.png", "alt": "SK-O180-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise orbital motion for efficient sample mixing",
+        "Adjustable speed and timer for versatile applications",
+        "Reliable for cell culture, staining, and hybridization",
+        "Ensures reproducible results in molecular biology workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD interface for easy operation",
+        "Compact and space-saving orbital shaker",
+        "Quiet performance for continuous laboratory use",
+        "Durable construction for long-term reliability"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Built-in overload protection system",
+        "Certified to international safety standards",
+        "Stable operation during extended use",
+        "Safe for both biological and chemical applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Display", "value": "Digital LCD" },
+        { "key": "Speed", "value": "100–800 rpm" },
+        { "key": "Timer", "value": "1 min–19 h 59 min" },
+        { "value": "Simple, user-friendly controls" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Motion Type", "value": "Orbital circular motion" },
+        { "key": "Applications", "value": "Staining, cell culture, hybridization, molecular biology" },
+        { "key": "Mixing Uniformity", "value": "Consistent and reproducible results" },
+        { "key": "Max Load Capacity", "value": "2.5 kg" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Compact bench-top shaker" },
+        { "value": "Durable, lab-grade construction" },
+        { "value": "Space-efficient design" },
+        { "key": "Weight", "value": "8.1 kg" },
+        { "key": "Dimensions", "value": "300 × 340 × 100 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety Features", "value": "Overload/overheat protection" },
+        { "value": "Energy-efficient system" }
+      ]
+    }
+  ]
+}

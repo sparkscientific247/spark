@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "SK-R1807-S - Rocking Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Order the SK-R1807-S Rocking Shaker from Spark Scientific Pvt. Ltd. Compact, efficient, and reliable for consistent results.",
+    "keywords": "SK-R1807-S, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-R1807-S",
+  "sub_heading": "Digital Rocking Shaker",
+  "overview": [
+    "The SK-R1807-S is a versatile Laboratory Rocking Shaker designed for efficient and gentle mixing of laboratory samples. As a reliable Digital Rocking Shaker Machine from the Rocking Shakers series, it provides smooth see-saw motion, making it ideal for staining, de-staining, gel work, hybridization, and molecular biology applications. Unlike a digital 3D shaker or 3D-Shakers, which deliver orbital or tilting motion, the SK-R1807-S ensures precise rocking action with adjustable speed and time settings. Compact, durable, and quiet, this advanced laboratory shaker is trusted worldwide as essential laboratory equipment and dependable laboratory instruments for both research and teaching laboratories."
+  ],
+  "product_images": [
+    { "src": "SK-R1807-S(1).png", "alt": "SK-R1807-S" },
+    { "src": "SK-R1807-S(2).png", "alt": "SK-R1807-S" },
+    { "src": "SK-R1807-S(3).png", "alt": "SK-R1807-S" },
+    { "src": "SK-R1807-S(Multifunctional models)-1.png", "alt": "SK-R1807-S" },
+    { "src": "SK-R1807-S(Multifunctional models)-2.png", "alt": "SK-R1807-S" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Gentle rocking motion for uniform sample mixing",
+        "Adjustable speed and timer for versatile applications",
+        "Reliable for staining, de-staining, gel work, and hybridization",
+        "Consistent results for molecular biology workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD interface for easy operation",
+        "Compact and lightweight rocking shaker",
+        "Quiet performance for continuous use",
+        "Durable construction for routine laboratory tasks"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection for safe performance",
+        "Certified to international safety standards",
+        "Stable operation during extended use",
+        "Safe for biological and chemical samples"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Display", "value": "Digital LED" },
+        { "key": "Speed Range", "value": "10–80 rpm" },
+        { "key": "Timer", "value": "1 min–99 h 59 min" },
+        { "value": "User-friendly control panel" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Weight", "value": "3.1 kg" },
+        {
+          "key": "Applications",
+          "value": "Staining, de-staining, gel work, hybridization"
+        },
+        { "key": "Mixing Uniformity", "value": "Gentle yet reproducible" },
+        { "value": "Optimized for molecular biology applications" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Compact bench-top design" },
+        { "value": "Durable, laboratory-grade construction" },
+        { "value": "Space-saving and portable" },
+        { "key": "Dimensions", "value": "294 × 348 × 123 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "value": "Overload and overheat protection" },
+        { "value": "Energy-efficient operation" },
+        { "key": "Max Load Capacity", "value": "2 kg" }
+      ]
+    }
+  ]
+}

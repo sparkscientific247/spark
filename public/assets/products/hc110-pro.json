@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "HC110-Pro - Thermo Mix | Spark Scientific Pvt. Ltd.",
+    "description": "Discover the HC110-Pro Thermo Mix at Spark Scientific Pvt. Ltd. Engineered for precision, durability, and consistent laboratory results.",
+    "keywords": "HC110-Pro, HC110-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
+  },
+  "heading": "HC110-Pro",
+  "sub_heading": "Thermo Mix with Heating, Cooling & Mixing",
+  "overview": [
+    "The HC110-Pro Thermo Mix from DLAB Thermo Mix is an advanced solution combining precise thermal control, efficient cooling and mixing, and user-friendly programmability in one compact system. Designed for modern laboratories, this versatile laboratory equipment ensures accuracy and uniformity for DNA/RNA workflows, enzyme reactions, and protein studies. With its intuitive interface, interchangeable blocks, and reliable performance, the HC110-Pro delivers consistent results across diverse applications. Built for durability, energy efficiency, and safety, this premium laboratory instrument provides stability during continuous operation. The HC110-Pro Thermo Mix is the perfect choice for research facilities seeking high-performance cooling and mixing capabilities in a single instrument."
+  ],
+  "product_images": [
+    { "src": "HC110-Pro(1).png", "alt": "HC110-Pro " },
+    { "src": "HC110-Pro (2).png", "alt": "HC110-Pro " },
+    { "src": "HC110-Pro (3).png", "alt": "HC110-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Integrated heating, cooling, and mixing in one advanced system",
+        "Precise thermal control with uniform distribution",
+        "Wide temperature range for diverse molecular biology workflows",
+        "Reliable for DNA, RNA, enzyme, and protein studies"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "TFT digital interface for intuitive operation",
+        "Compact and versatile DLAB Thermo Mix construction",
+        "Interchangeable blocks for multiple tube sizes",
+        "Programmable functions for advanced research flexibility"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Certified to international safety standards",
+        "Stable operation for extended laboratory use",
+        "Safe for both biological and chemical applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Range", "value": "Ambient –5°C to 110°C" },
+        { "key": "Accuracy", "value": "±0.5°C" },
+        { "key": "Display", "value": "TFT Digital" },
+        { "key": "Stability", "value": "±0.5°C" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Heating/Cooling Time", "value": "Rapid transition between temperature setpoints" },
+        { "key": "Mixing Function", "value": "Variable speed for uniform and consistent processing" },
+        { "key": "Block Capacity", "value": "Compatible with multiple interchangeable blocks" },
+        { "key": "Applications", "value": "DNA/RNA workflows, enzyme reactions, protein studies" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Design", "value": "Compact bench-top, robust construction" },
+        { "key": "Material", "value": "Durable, laboratory-grade build" },
+        { "key": "Compatibility", "value": "Suitable for a wide range of sample formats" },
+        { "key": "Dimensions", "value": "200 × 235 × 120 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Safety", "value": "Over-temperature protection" },
+        { "key": "Efficiency", "value": "Energy-efficient system" },
+        { "key": "Certification", "value": "International safety certified" }
+      ]
+    }
+  ]
+}
