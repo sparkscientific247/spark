@@ -1,0 +1,84 @@
+{
+   "meta": {
+    "title": "SK-R30L-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Buy the SK-R30L-E Deck Rocking Shaker at Spark Scientific Pvt. Ltd. Reliable and built for consistent lab performance.",
+    "keywords": "SK-R30L-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-R30L-E",
+  "sub_heading": "High-Capacity Deck Rocking Laboratory Shaker",
+  "overview": [
+    "The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers series, designed to deliver smooth and reliable mixing for Diagnostic Labs and research facilities. As an advanced Digital Rocking Shaker Machine, it provides gentle see-saw motion, making it ideal for staining, de-staining, hybridization, and gel treatments. Unlike smaller Rocking Shakers or a digital 3D shaker, the SK-R30L-E features a large deck platform to handle bigger sample volumes efficiently. Built under the trusted DLAB shakers range, this durable laboratory shaker combines adjustable speed and timing with quiet, stable operation, making it essential laboratory equipment and dependable laboratory instruments for precise and reproducible workflows."
+  ],
+  "product_images": [
+    { "src": ".png", "alt": "SK-R30L-E" },
+    { "src": ".png", "alt": "SK-R30L-E" },
+    { "src": ".png", "alt": "SK-R30L-E" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Gentle see-saw rocking motion for uniform mixing",
+        "Adjustable speed and timer for versatile workflows",
+        "Ideal for staining, de-staining, gel treatments, and hybridization",
+        "Reliable results for diagnostic and molecular biology labs"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Speed range : 0~30 rpm",
+        "Large deck platform for high sample capacity",
+        "Quiet and stable operation for continuous use",
+        "Durable construction for routine and advanced applications"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection ensures reliable performance",
+        "Certified to international safety standards",
+        "Stable during extended operation",
+        "Safe for biological and chemical sample handling"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Weight", "value": "2 kg" },
+        { "key": "Speed Range", "value": "Adjustable settings" },
+        { "key": "Timer", "value": "Continuous or timed modes" },
+        { "value": "Easy-to-use control interface" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Motion Type", "value": "Rocking/see-saw motion" },
+        { "key": "Applications", "value": "Staining, gel treatments, hybridization, diagnostic workflows" },
+        { "key": "Mixing Uniformity", "value": "Gentle yet consistent results" },
+        { "value": "Optimized for large-volume laboratory tasks" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Large deck platform for higher sample capacity" },
+        { "key": "Dimensions", "value": "405×160×120 mm" },
+        { "value": "Bench-top design with space efficiency" },
+        { "key": "Max. Load Capacity", "value": "1 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety Features", "value": "Overload/overheat protection" },
+        { "value": "Energy-efficient performance" },
+        { "key": "Power", "value": "15W" }
+      ]
+    }
+  ]
+}

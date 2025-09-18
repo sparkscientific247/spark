@@ -1,0 +1,84 @@
+{
+ "meta": {
+    "title": "SK-R30D-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
+    "description": "Discover the SK-R30D-E Deck Rocking Shaker from Spark Scientific Pvt. Ltd. Designed for precision and long-lasting reliability.",
+    "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-R30D-E",
+  "sub_heading": "Dual-Deck Rocking Laboratory Shaker",
+  "overview": [
+    "The SK-R30D-E is an advanced model from the Deck Rocking Shakers range, designed to deliver smooth and efficient mixing in Diagnostic Labs and research facilities. As a versatile Digital Rocking Shaker Machine, it features a dual-deck platform that maximizes sample capacity, making it ideal for staining, de-staining, gel treatments, and hybridization. Unlike smaller Rocking Shakers or a digital 3D shaker, the SK-R30D-E provides consistent see-saw motion with adjustable speed and timing. Built under the trusted DLAB shakers series, this durable laboratory shaker ensures quiet, stable operation, making it essential laboratory equipment and dependable laboratory instruments for high-throughput and reproducible workflows."
+  ],
+  "product_images": [
+    { "src": ".png", "alt": "SK-R30D-E" },
+    { "src": ".png", "alt": "SK-R30D-E" },
+    { "src": ".png", "alt": "SK-R30D-E" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Gentle see-saw rocking motion",
+        "Adjustable speed and timer",
+        "Dual-deck platform for higher capacity",
+        "Reliable for staining, gel work, and hybridization"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Dimensions : 405×160×160 mm",
+        "Compact dual-deck layout",
+        "Quiet continuous operation",
+        "Durable, lab-grade build"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "International safety certified",
+        "Stable during long runs",
+        "Safe for bio and chemical samples"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Max. Load Capacity", "value": "1 kg" },
+        { "key": "Speed Range", "value": "Adjustable" },
+        { "key": "Timer", "value": "Timed or continuous use" },
+        { "value": "Easy-to-use controls" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Motion Type", "value": "Rocking/see-saw motion" },
+        { "key": "Applications", "value": "Staining, hybridization, diagnostics" },
+        { "key": "Mixing Uniformity", "value": "Gentle and consistent mixing" },
+        { "value": "Optimized for high-capacity workflows" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Weight", "value": "2.2 kg" },
+        { "value": "Compact bench-top build" },
+        { "value": "Durable construction" },
+        { "value": "Space-efficient platform" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety Features", "value": "Overload/overheat protection" },
+        { "value": "Energy-efficient system" },
+        { "key": "Power", "value": "15 W" }
+      ]
+    }
+  ]
+}

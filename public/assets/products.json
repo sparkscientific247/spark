@@ -551,6 +551,32 @@
     "alt": "SK-R1807-S",
     "keywords": "SK-R1807-S, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
     "description": "The SK-R1807-S is a versatile Laboratory Rocking Shaker designed for efficient and ge"
+  },
+  {
+    "id": "sk-r30s-e",
+    "name": "SK-R30S-E",
+    "sub_category_id": "deck-rocking-shakers",
+    "img_path": "SK-R30S-E.png",
+    "alt": "SK-R30S-E",
+    "keywords": "SK-R30S-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
+    "description": "The SK-R30S-E is a reliable model from the Deck Rocking Shakers series, designed for "
+  },
+  {
+    "id": "sk-r30l-e",
+    "name": "SK-R30L-E",
+    "sub_category_id": "deck-rocking-shakers",
+    "img_path": "SK-R30L-E.png",
+    "alt": "SK-R30L-E",
+    "keywords": "SK-R30L-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
+    "description": "The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers series, designed"
+  },
+  {
+    "id": "sk-r30d-e",
+    "name": "SK-R30D-E",
+    "sub_category_id": "deck-rocking-shakers",
+    "img_path": "SK-R30D-E.png",
+    "alt": "SK-R30D-E",
+    "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
+    "description": "The SK-R30D-E is an advanced model from the Deck Rocking Shakers range, designed to "
   }
-
 ]
