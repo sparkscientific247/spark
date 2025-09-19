@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "MX-F - Vortex Mixers | Spark Scientific Pvt. Ltd.",
+    "description": "The MX-F Vortex Mixer from Spark Scientific Pvt. Ltd. provides variable speed control for reliable and precise mixing results.",
+    "keywords": "MX-F, MX-F Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-F",
+  "sub_heading": "Vortex Mixer",
+  "overview": [
+    "The MX-F Vortex Mixer is a versatile Vortex Mixer for Laboratory designed to provide fast and uniform mixing of samples in test tubes, microplates, and vials. Equipped with advanced digital controls, the MX-F delivers precise speed adjustment and consistent performance, making it ideal for molecular biology, microbiology, and biochemical applications. Its compact and durable design ensures easy operation, minimal noise, and long-lasting reliability. As a Digital Vortex Mixer, the MX-F enhances laboratory efficiency while maintaining accuracy in every mix. Explore our range of Mixers & Rotators laboratory equipment for high-quality, dependable laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "MX-F.png", "alt": "MX-F" },
+    { "src": "MX-F(2).png", "alt": "MX-F" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Fast and efficient mixing for test tubes, vials, and microplates",
+        "Adjustable speed for precise and reproducible results",
+        "Ideal for molecular biology, microbiology, and biochemical applications",
+        "Consistent performance for routine and advanced laboratory workflows"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Motor Type : Shaded pole motor",
+        "Compact, space-saving bench-top design",
+        "Quiet operation for continuous laboratory use",
+        "Durable construction for long-term reliability"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable base ensures vibration-free mixing",
+        "Certified to international safety standards",
+        "Safe for handling biological and chemical samples",
+        "Overload protection for secure performance"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Orbital Diameter", "value": "4 mm" },
+        { "key": "Speed Range", "value": "2500 rpm" },
+        { "key": "Operation Modes", "value": "Touch and continuous mixing" },
+        { "value": "User-friendly control panel" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Motion Type", "value": "Orbital mixing" },
+        {
+          "key": "Applications",
+          "value": "Sample mixing, homogenization, reagent preparation"
+        },
+        {
+          "key": "Mixing uniformity",
+          "value": "Fast, reliable, and reproducible"
+        },
+        {
+          "value": "Optimized for molecular biology and biochemistry workflows"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Compact bench-top design" },
+        { "value": "Durable, laboratory-grade construction" },
+        { "key": "Weight", "value": "3.5 kg" },
+        { "value": "Suitable for small to medium sample volumes" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        {
+          "key": "Safety Features",
+          "value": "Overload and stability protection"
+        },
+        { "value": "Energy-efficient operation" },
+        { "key": "Power", "value": "60 W" }
+      ]
+    }
+  ]
+}

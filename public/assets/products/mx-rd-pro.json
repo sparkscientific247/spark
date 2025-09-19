@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "MX-RD-Pro - Tube Rotators | Spark Scientific Pvt. Ltd.",
+    "description": "MX-RD-Pro Tube Rotator by Spark Scientific Pvt. Ltd. delivers flexible speed settings for accurate and consistent sample rotation.",
+    "keywords": "MX-RD-Pro , MX-RD-Pro Tube Rotator, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-RD-Pro",
+  "sub_heading": "Digital Tube Rotator",
+  "overview": [
+    "The MX-RD-Pro Tube Rotator is a high-performance solution designed for accurate and efficient sample mixing in laboratories. This Laboratory Tube Rotator MX-RD-Pro provides adjustable speed and time settings with a clear LCD digital display, ensuring reliable and reproducible results. Ideal for mixing biological samples, suspensions, and reagents, the MX-RD-Pro combines versatility with quiet operation. As part of DLAB’s advanced Mixers & Rotators, this Digital Tube Rotator is compact, durable, and user-friendly, making it essential laboratory equipment for clinical, research, and diagnostic applications. Choose the MX-RD-Pro to enhance workflow efficiency and achieve consistent performance with trusted laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "MX-RD-Pro.png", "alt": "MX-RD-Pro" },
+    { "src": "MX-RD-Pro(2).png", "alt": "MX-RD-Pro" },
+     { "src": "MX-RD-Pro(3).png", "alt": "MX-RD-Pro" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Adjustable speed range from 10–70 rpm",
+        "360° rotation for uniform sample mixing",
+        "Continuous and timed operation modes",
+        "Ideal for biological samples, reagents, and suspensions"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "LCD display with clear time and speed settings",
+        "Adjustable tilt angle from 0–90°",
+        "Compact, lightweight benchtop design",
+        "Multiple interchangeable tube holders available"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Quiet and stable operation for long use",
+        "Overload protection system",
+        "Durable build for continuous lab work",
+        "Reliable for clinical, research, and diagnostic applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature",
+      "value": [
+        { "key": "Operating Temperature", "value": "5°C – 40°C" },
+        { "key": "Operation Mode", "value": "Timer / Continuous" },
+        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
+        { "value": "Suitable for continuous lab operation" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "value": "Holds up to 12 tubes (Ø15 mm)" },
+        { "value": "Compatible with multiple tube sizes" },
+        { "value": "Flexible adapters for varied applications" },
+        { "value": "Designed for research and clinical labs" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "280 × 210 × 300 mm" },
+        { "key": "Timer", "value": "1–1199 min" },
+        { "value": "Compact benchtop footprint" },
+        { "value": "Quiet motorized operation" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
+        { "value": "Stable and reliable motor performance" },
+        { "value": "Certified safe for laboratory use" },
+        { "key": "Power", "value": "40 W" }
+      ]
+    }
+  ]
+}

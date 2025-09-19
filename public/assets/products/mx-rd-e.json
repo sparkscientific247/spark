@@ -1,0 +1,83 @@
+{
+   "meta": {
+    "title": "MX-RD-E - Tube Rotators | Spark Scientific Pvt. Ltd.",
+    "description": "The MX-RD-E Tube Rotator from Spark Scientific Pvt. Ltd. provides stable and efficient mixing performance for lab research needs.",
+    "keywords": "MX-RD-E , MX-RD-E Tube Rotator, Laboratory Tube Rotator MX-RD-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-RD-E",
+  "sub_heading": "Digital Tube Rotator",
+  "overview": [
+    "The MX-RD-E Tube Rotator is an economical and effective solution for routine laboratory mixing. Designed for dependable performance, the Laboratory Tube Rotator MX-RD-E provides smooth rotation for biological samples, reagents, and suspensions. With simple controls and quiet operation, it ensures consistent and reproducible results across everyday workflows. As part of DLAB’s trusted Tube Rotators series, the MX-RD-E combines affordability with durability, making it suitable for teaching, clinical, and research environments. Compact and user-friendly, this Tube Rotator for Laboratory applications delivers practical performance in essential Mixers & Rotators laboratory equipment, ensuring reliability in professional laboratory instruments."
+  ],
+  "product_images": [
+    { "src": "MX-RD-E.png", "alt": "MX-RD-E" },
+    { "src": "MX-RD-E（2）.png", "alt": "MX-RD-E" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Provides gentle and effective 360° tube rotation",
+        "Suitable for routine mixing of samples and suspensions",
+        "Economical design for everyday laboratory tasks",
+        "Reliable for teaching, clinical, and research applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Simple, easy-to-use controls",
+        "Compact and lightweight benchtop design",
+        "Compatible with a variety of tube holders",
+        "Quiet operation for comfortable lab use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable and consistent performance",
+        "Built with durable materials for daily operation",
+        "Reliable for continuous use in laboratories",
+        "Suitable for entry-level laboratory equipment needs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature",
+      "value": [
+        { "key": "Operating Temperature", "value": "5°C – 40°C" },
+        { "key": "Storage Temperature", "value": "-20°C – 70°C" },
+        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
+        { "value": "Designed for safe, continuous operation" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "value": "Holds multiple tubes with standard holders" },
+        { "value": "Compatible with various tube sizes" },
+        { "value": "Flexible for routine laboratory applications" },
+        { "value": "Ideal for biological and chemical samples" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Display", "value": "Scale" },
+        { "key": "Speed Range", "value": "0–80 rpm" },
+        { "value": "Quiet motor operation" },
+        { "key": "Dimensions", "value": "300 × 220 × 310 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
+        { "value": "Stable and efficient motor system" },
+        { "value": "Certified safe for laboratory use" },
+        { "key": "Power", "value": "20 W" }
+      ]
+    }
+  ]
+}

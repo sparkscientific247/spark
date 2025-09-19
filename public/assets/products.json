@@ -578,5 +578,131 @@
     "alt": "SK-R30D-E",
     "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30D-E is an advanced model from the Deck Rocking Shakers range, designed to "
+  },
+  {
+    "id": "mx-m",
+    "name": "MX-M",
+    "sub_category_id": "microplate-mixer",
+    "img_path": "MX-M.png",
+    "alt": "MX-M",
+    "keywords": "MX-M , MX-M Microplate Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-M is a compact and efficient MX-M Microplate Mixer designed for reliable "
+  },
+  {
+    "id": "mx-s",
+    "name": "MX-S",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-S（1）.png",
+    "alt": "MX-S",
+    "keywords": "MX-S, MX-S Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-S Vortex Mixer is a high-performance Vortex Mixer"
+  },
+  {
+    "id": "mx-f",
+    "name": "MX-F",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-F.png",
+    "alt": "MX-F",
+    "keywords": "MX-F, MX-F Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-F Vortex Mixer is a versatile Vortex Mixer for Laboratory"
+  },
+  {
+    "id": "mx-e",
+    "name": "MX-E",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-E.png",
+    "alt": "MX-E",
+    "keywords": "MX-E, MX-E Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-E Vortex Mixer is a reliable and efficient Vortex Mixer"
+  },
+  {
+    "id": "mx-rd-pro",
+    "name": "MX-RD-Pro",
+    "sub_category_id": "tube-rotators",
+    "img_path": "MX-RD-Pro.png",
+    "alt": "MX-RD-Pro",
+    "keywords": "MX-RD-Pro , MX-RD-Pro Tube Rotator, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-RD-Pro Tube Rotator is a high-performance solution designed for accurate"
+  },
+  {
+    "id": "mx-rl-e",
+    "name": "MX-RL-E",
+    "sub_category_id": "tube-rotators",
+    "img_path": "MX-RL-E.png",
+    "alt": "MX-RL-E",
+    "keywords": "MX-RL-E , MX-RL-E Tube Rotator, Laboratory Tube Rotator MX-RL-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-RL-E Tube Rotator is an economical and reliable solution for routine laboratory "
+  },
+  {
+    "id": "mx-rl-pro",
+    "name": "MX-RL-Pro",
+    "sub_category_id": "tube-rotators",
+    "img_path": "MX-RL-Pro.png",
+    "alt": "MX-RL-PRO",
+    "keywords": "MX-RL-PRO , MX-RL-PRO Tube Rotator, Laboratory Tube Rotator MX-RL-PRO, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-RL-Pro Tube Rotator is a versatile and precise instrument designed for advanced "
+  },
+  {
+    "id": "mx-rd-e",
+    "name": "MX-RD-E",
+    "sub_category_id": "tube-rotators",
+    "img_path": "MX-RD-E.png",
+    "alt": "MX-RD-E",
+    "keywords": "MX-RD-E , MX-RD-E Tube Rotator, Laboratory Tube Rotator MX-RD-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-RD-E Tube Rotator is an economical and effective solution for routine laboratory"
+  },
+  {
+    "id": "mx-t6-pro",
+    "name": "MX-T6-Pro",
+    "sub_category_id": "tube-rollers",
+    "img_path": "MX-T6-Pro.png",
+    "alt": "MX-T6-Pro",
+    "keywords": "MX-T6-Pro, MX-T6-Pro Tube Roller, Tube Rollers, digital Tube Rollers, Tube Roller for Laboratory, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-T6-Pro Tube Roller is a digital mixing solution designed to deliver precise and "
+  },
+  {
+    "id": "mx-t6-s",
+    "name": "MX-T6-S",
+    "sub_category_id": "tube-rollers",
+    "img_path": "MX-T6-S.png",
+    "alt": "MX-T6-S",
+    "keywords": "MX-T6-S, MX-T6-S Tube Roller, Tube Rollers, digital Tube Rollers, Tube Roller for Laboratory, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The MX-T6-S Tube Roller is a versatile instrument designed for gentle and effective mixing of "
+  },
+  {
+    "id": "tc1000-g",
+    "name": "TC1000-G (Gradient)",
+    "sub_category_id": "thermal-cyclers",
+    "img_path": "TC1000-G-1.png",
+    "alt": "TC1000-G (Gradient)",
+    "keywords": "TC1000-G (Gradient), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
+    "description": "The TC1000-G (Gradient) is a premium model from DLAB Thermal Cyclers, designed"
+  },
+  {
+    "id": "tc1000-s",
+    "name": "TC1000-S (Standard)",
+    "sub_category_id": "thermal-cyclers",
+    "img_path": "TC1000-S (Standard).png",
+    "alt": "TC1000-S (Standard)",
+    "keywords": "TC1000-S (Standard), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
+    "description": "The TC1000-S (Standard) from DLAB Thermal Cyclers is a reliable and efficient"
+  },
+  {
+    "id": "sp-v1100",
+    "name": "SP-V1100",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-V1100-1.png",
+    "alt": "SP-V1100",
+    "keywords": "SP-V1100, SP-V1100 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-V1100 is a high-quality Laboratory Spectrophotometer "
+  },
+  {
+    "id": "sp-v1000",
+    "name": "SP-V1000",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-V1000-1.png",
+    "alt": "SP-V1000",
+    "keywords": "SP-V1000, SP-V1000 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-V1000 is a reliable and efficient Laboratory Spectrophotometer"
   }
 ]

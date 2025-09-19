@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "TC1000-G Pro(Gradient) - Thermal Cyclers | Spark Scientific Pvt. Ltd.",
+    "description": "The TC1000-G Pro Gradient Thermal Cycler ensures flexible, accurate, and efficient PCR performance by Spark Scientific Pvt. Ltd.",
+    "keywords": "TC1000-G (Gradient), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
+  },
+  "heading": "TC1000-G (Gradient)",
+  "sub_heading": "Digital Thermal Cycler with Gradient",
+  "overview": [
+    "The TC1000-G (Gradient) is a premium model from DLAB Thermal Cyclers, designed to deliver precision and flexibility in PCR and RT-PCR applications. This digital Thermal Cycler features advanced gradient technology that allows accurate optimization of annealing temperatures across samples, ensuring consistent and reliable amplification results. Compact yet powerful, the TC1000-G is an essential choice for modern laboratories requiring dependable Thermal Cyclers & RT-PCR solutions. Built for durability and ease of use, it supports high-performance workflows in research, clinical, and academic settings. As trusted laboratory equipment and laboratory instruments, it ensures accuracy, efficiency, and reproducibility in nucleic acid amplification."
+  ],
+  "product_images": [
+    { "src": "TC1000-G-1.png", "alt": "TC1000-G Gradient" },
+    { "src": "TC1000-G-2.png", "alt": "TC1000-G Gradient" },
+    { "src": "TC1000-G-4.png", "alt": "TC1000-G Gradient" },
+    { "src": "TC1000-G-Pro-2.png", "alt": "TC1000-G Gradient" },
+    { "src": "TC1000-G-Pro-3.png", "alt": "TC1000-G Gradient" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Gradient function for precise annealing optimization",
+        "Accurate temperature control for PCR & RT-PCR",
+        "Uniform block heating ensures reproducibility",
+        "Reliable for molecular biology and diagnostics"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "High-resolution LCD display with easy programming",
+        "Compact benchtop footprint saves lab space",
+        "Durable construction for long-term use",
+        "Compatible with standard PCR consumables"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overheat protection for safe operation",
+        "Stable performance with low noise",
+        "Built with quality laboratory-grade materials",
+        "Suitable for sensitive molecular applications"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature",
+      "value": [
+        { "key": "Range", "value": "4°C – 105°C" },
+        { "key": "Accuracy", "value": "±0.1°C" },
+        { "key": "Gradient Range", "value": "1°C – 42°C" },
+        { "key": "Lid Temperature Range", "value": "30–110°C" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Sample Capacity", "value": "96 × 0.2 mL wells, 8×12 strips, or 96-well plate" },
+        { "value": "Supports standard PCR tubes and strips" },
+        { "value": "Flexible setup for various applications" },
+        { "value": "Ideal for PCR and RT-PCR workflows" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Compact and lightweight benchtop design" },
+        { "key": "Display", "value": "7” LCD, 800x480" },
+        { "value": "Quiet operation for continuous use" },
+        { "value": "Ergonomic layout for easy handling" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
+        { "value": "Stable heating and motor system" },
+        { "value": "Built-in over-temperature protection" },
+        { "value": "Certified safe for laboratory environments" }
+      ]
+    }
+  ]
+}

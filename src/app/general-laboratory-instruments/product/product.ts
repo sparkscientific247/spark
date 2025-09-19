@@ -169,7 +169,7 @@ export class Product implements OnInit, AfterViewInit {
   // Make file name safe
   const fileName = this.productData.heading.replace(/\s+/g, '-') + '.pdf';
   // Assuming PDFs are stored in `public/images/products/download-brochure/Magnetic-Hotplate-Stirrer/`
-  const filePath = `/images/products/download -brochure/Magnetic-Hotplate-Stirrer/${fileName}`;
+  const filePath = `/images/download-brochure/Magnetic-Hotplate-Stirrer/${fileName}`;
 
   // Create a hidden link and click to download
   const link = document.createElement('a');

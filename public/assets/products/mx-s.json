@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "MX-S - Vortex Mixers | Spark Scientific Pvt. Ltd.",
+    "keywords": "MX-S, MX-S Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "MX-S Vortex Mixer by Spark Scientific Pvt. Ltd. delivers smooth and efficient mixing for small volumes with advanced durability."
+  },
+  "heading": "MX-S",
+  "sub_heading": "Vortex Mixer",
+  "overview": [
+    "The MX-S Vortex Mixer is a high-performance Vortex Mixer for Laboratory applications, designed to deliver rapid and uniform mixing for test tubes, microplates, and vials. Featuring advanced digital controls, the MX-S ensures precise speed adjustment and consistent results for both routine and specialized laboratory tasks. Compact, durable, and easy to operate, this Digital Vortex Mixer minimizes noise while maximizing efficiency. Ideal for molecular biology, microbiology, and biochemical workflows, the MX-S enhances productivity and reliability. As part of our Mixers & Rotators laboratory equipment, the MX-S is a must-have laboratory instrument for scientists seeking precision, durability, and convenience in one versatile mixer."
+  ],
+  "product_images": [
+    { "src": "MX-S（1）.png", "alt": "MX-S" },
+    { "src": "MX-S（2）.png", "alt": "MX-S" },
+    { "src": "MX-S（3）.png", "alt": "MX-S" },
+    { "src": "MX-S(4).png", "alt": "MX-S" },
+    { "src": "MX-S(5).png", "alt": "MX-S" },
+    { "src": "MX-S（6）.png", "alt": "MX-S" },
+    { "src": "MX-S（7）.png", "alt": "MX-S" },
+    { "src": "MX-S（8）.png", "alt": "MX-S" },
+    { "src": "MX-S（9）.png", "alt": "MX-S" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Rapid mixing for test tubes, microplates, and vials",
+        "Adjustable speed for precise and reproducible results",
+        "Suitable for molecular biology, microbiology, and biochemical workflows",
+        "Consistent and reliable performance for laboratory applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital interface for easy operation",
+        "Compact and durable design for bench-top use",
+        "Quiet operation for uninterrupted laboratory work",
+        "Robust construction for routine and long-term use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable base prevents vibration during operation",
+        "Certified to international safety standards",
+        "Safe for handling biological and chemical samples",
+        "Reliable performance during extended use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Display", "value": "Scale" },
+        { "key": "Mixing motion", "value": "Orbital" },
+        { "key": "Operation Modes", "value": "Touch and continuous modes" },
+        { "value": "User-friendly control panel" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Speed Range", "value": "0-2800 rpm" },
+        {
+          "key": "Applications",
+          "value": "Sample mixing, homogenization, reagent preparation"
+        },
+        { "key": "Mixing uniformity", "value": "Rapid and reproducible" },
+        {
+          "value": "Optimized for laboratory workflows in molecular biology and biochemistry"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "value": "Compact bench-top design" },
+        { "value": "Durable, laboratory-grade construction" },
+        { "value": "Space-saving and portable" },
+        { "key": "Weight", "value": "3.5 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        {
+          "key": "Safety Features",
+          "value": "Overload protection, stable operation"
+        },
+        { "value": "Energy-efficient operation" },
+        { "key": "Power", "value": "60 W" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "MX-RL-E - Tube Rotators | Spark Scientific Pvt. Ltd.",
+    "description": "MX-RL-E Tube Rotator from Spark Scientific Pvt. Ltd. is engineered for reliable, quiet, and efficient laboratory sample rotation.",
+    "keywords": "MX-RL-E , MX-RL-E Tube Rotator, Laboratory Tube Rotator MX-RL-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-RL-E",
+  "sub_heading": "Digital Tube Rotator",
+  "overview": [
+    "The MX-RL-E Tube Rotator is an economical and reliable solution for routine laboratory mixing needs. Designed for everyday use, the Laboratory Tube Rotator MX-RL-E ensures gentle yet effective rotation, making it suitable for mixing biological samples, reagents, and suspensions. This compact model provides smooth performance with stable operation, delivering consistent results across different applications. As part of the DLAB Tube Rotators range, the MX-RL-E offers simple functionality with durable construction, ideal for teaching, clinical, and research environments. A trusted Tube Rotator for Laboratory use, it combines quality, affordability, and ease of operation in essential Mixers & Rotators laboratory equipment."
+  ],
+  "product_images": [
+    { "src": "MX-RL-E.png", "alt": "MX-RL-E" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Provides gentle and reliable tube rotation",
+        "Suitable for mixing biological samples and suspensions",
+        "Economical design for routine laboratory applications",
+        "Stable operation for consistent results"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Horizontal tube rotation for effective mixing",
+        "Compact and lightweight benchtop structure",
+        "Simple, easy-to-use interface",
+        "Durable construction for daily laboratory use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Quiet and vibration-free performance",
+        "Reliable for continuous operation",
+        "Built with high-quality, long-lasting materials",
+        "Suitable for teaching, clinical, and research labs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature",
+      "value": [
+        { "key": "Operating Temperature", "value": "5°C – 40°C" },
+        { "key": "Speed Display", "value": "Scale" },
+        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
+        { "value": "Designed for continuous laboratory operation" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "value": "Holds multiple tubes in horizontal rotation" },
+        { "value": "Compatible with different tube sizes" },
+        { "value": "Flexible for a variety of sample applications" },
+        { "value": "Ideal for standard laboratory workflows" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Speed", "value": "0-80 rpm" },
+        { "value": "Lightweight and portable design" },
+        { "value": "Quiet motorized operation" },
+        { "key": "Dimensions", "value": "150 x 530 x 190 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
+        { "value": "Stable and efficient performance" },
+        { "value": "Certified safe for laboratory environments" },
+        { "key": "Power", "value": "20 W" }
+      ]
+    }
+  ]
+}

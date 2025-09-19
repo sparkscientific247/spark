@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "SP-V1100 - Spectrophotometer | Spark Scientific Pvt. Ltd.",
+    "description": "SP-V1100 Spectrophotometer by Spark Scientific Pvt. Ltd. delivers precise optical performance and reliable data accuracy.",
+    "keywords": "SP-V1100, SP-V1100 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SP-V1100",
+  "sub_heading": "Digital Spectrophotometer for Labs",
+  "overview": [
+    "The SP-V1100 is a high-quality Laboratory Spectrophotometer designed to deliver accurate, reliable, and reproducible results. Equipped with precise wavelength measurement and stable optical performance, it is ideal for research, teaching, and clinical laboratories. This Digital Spectrophotometer combines intuitive controls, a clear display, and user-friendly operation to ensure efficiency in daily workflows. Built with robust design and durable components, the SP-V1100 is essential laboratory equipment for molecular biology, chemistry, and biochemistry applications."
+  ],
+    "product_images": [
+    { "src": "SP-V1100-1.png", "alt": "SP-V1100 " },
+    { "src": "SP-V1100-2.png", "alt": "SP-V1100 " },
+    { "src": "SP-V1100-3.png", "alt": "SP-V1100 " }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Accurate wavelength measurement for reliable results",
+        "High stability with excellent reproducibility",
+        "Suitable for a wide range of laboratory applications",
+        "Trusted for research, teaching, and clinical analysis"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Clear digital display for easy data viewing",
+        "Simple, intuitive user interface",
+        "Compact benchtop structure for space-saving use",
+        "Durable construction for long-term performance"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable operation with minimal maintenance",
+        "Built with quality laboratory-grade materials",
+        "Reliable for sensitive biological and chemical samples",
+        "Designed for safe, daily laboratory use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        { "key": "Wavelength Range", "value": "325 – 1000 nm" },
+        { "key": "Wavelength Accuracy", "value": "±0.5 nm" },
+        { "key": "Spectral Bandwidth", "value": "2 nm" },
+        { "key": "Photometric Range", "value": "-0.3-3.0 A, 0-200%T" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "value": "Supports standard cuvettes" },
+        { "value": "Ideal for molecular biology, chemistry, and biochemistry" },
+        { "value": "Flexible use in routine and advanced testing" },
+        { "value": "Reliable for quantitative and qualitative analysis" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Design", "value": "Compact benchtop" },
+        { "key": "Weight", "value": "12 kg" },
+        { "key": "Display", "value": "Dot Matrix LCD" },
+        { "key": "Dimensions", "value": "490 × 360 × 210 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "110/220VAC, 50/60Hz, 80W" },
+        { "value": "Energy-efficient design for laboratories" },
+        { "value": "Built-in safety protection features" },
+        { "value": "Certified safe for laboratory environments" }
+      ]
+    }
+  ]
+}
