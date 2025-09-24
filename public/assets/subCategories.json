@@ -158,12 +158,7 @@
         "category_id": "spectrophotometer-gelsmart",
         "category_name": "Spectrophotometer & GelSmart"
     },
-    {
-        "id": "gelsmart",
-        "name": "GelSmart",
-        "category_id": "spectrophotometer-gelsmart",
-        "category_name": "Spectrophotometer & GelSmart"
-    },
+
     {
         "id": "mechanical-pipettes",
         "name": "Mechanical Pipettes",
@@ -203,6 +198,12 @@
     {
         "id": "vacuum-aspiration-system",
         "name": "Vacuum Aspiration System",
+        "category_id": "liquid-handling",
+        "category_name": "Liquid Handling"
+    },
+      {
+        "id": "electronic-dispenser-and-titrator",
+        "name": "Electronic Dispenser and Titrator",
         "category_id": "liquid-handling",
         "category_name": "Liquid Handling"
     }

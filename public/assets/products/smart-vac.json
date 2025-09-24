@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Smart Vac - Vacuum Aspiration System | Spark Scientific Pvt. Ltd.",
+    "description": "Smart Vac by Spark Scientific Pvt. Ltd. provides advanced safety features and precision for laboratory aspiration needs.",
+    "keywords": "Smart Vac, Vacuum power, Vacuum Aspiration System, Liquid Handling, laboratory waste recovery,cell culture, DNA extraction, microplate waste, laboratory equipment, laboratory instruments"
+  },
+  "heading": "Smart Vac",
+  "sub_heading": "Vacuum Aspiration System",
+  "overview": [
+    "Smart Vac is a high-efficiency Vacuum Aspiration System designed to simplify liquid handling and laboratory waste recovery. Equipped with adjustable vacuum power, it enables precise and safe removal of liquids, making it ideal for cell culture, DNA extraction, microplate waste, and general lab waste management. Its ergonomic and compact design ensures seamless integration with other laboratory equipment and instruments, while maintaining a clean, contamination-free workspace."
+  ],
+  "product_images": [
+    { "src": "SmartVac.png", "alt": "Smart Vac" },
+    { "src": "SmartVac-Acc1.png", "alt": "Smart Vac" },
+    { "src": "SmartVac-2.png", "alt": "Smart Vac" },
+    { "src": "SmartVac-2.png", "alt": "Smart Vac" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Adjustable vacuum for precise liquid handling",
+        "Reliable for routine and advanced lab tasks",
+        "Handles cell culture, DNA extraction, and microplate waste",
+        "Maintains a clean, contamination-free workspace"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Compact, ergonomic benchtop design",
+        "Durable for continuous laboratory use",
+        "Integrates easily with other lab instruments",
+        "Simple, user-friendly controls"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Leak-proof aspiration mechanism",
+        "Reduces chemical and biohazard exposure",
+        "Built with robust lab-grade materials",
+        "Safe for daily lab operations"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Vacuum Power",
+      "value": [
+        {
+          "key": "Suction",
+          "value": "Adjustable suction for precise aspiration"
+        },
+        { "key": "Performance", "value": "Consistent, reliable performance" },
+        { "key": "Volume", "value": "Suitable for various liquid volumes" },
+        {
+          "key": "Workflow",
+          "value": "Ideal for sensitive laboratory workflows"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "key": "Usage", "value": "Supports cell culture and DNA extraction" },
+        { "key": "Waste", "value": "Handles microplate and general lab waste" },
+        {
+          "key": "Lab Types",
+          "value": "Fits academic, biotech, and pharmaceutical labs"
+        },
+        { "key": "Dimensions", "value": "127 x 144 x 244mm" }
+      ]
+    },
+    {
+      "name": "Physical Specs",
+      "value": [
+        { "key": "Ergonomics", "value": "Compact, lightweight, and ergonomic" },
+        {
+          "key": "Durability",
+          "value": "Durable construction for long-term use"
+        },
+        { "key": "Maintenance", "value": "Easy to clean and maintain" },
+        { "key": "Weight", "value": "0.5kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Operation", "value": "Operates on standard lab voltage" },
+        { "key": "Safety", "value": "Built-in safety and leak protection" },
+        {
+          "key": "Performance",
+          "value": "Stable and reliable daily performance"
+        },
+        { "key": "Usage", "value": "Safe for continuous laboratory operation" }
+      ]
+    }
+  ]
+}

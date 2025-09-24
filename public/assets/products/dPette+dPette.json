@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "dPette+/dPette - Electronic Pipettes | Spark Scientific Pvt. Ltd.",
+    "description": "dPette+/dPette from Spark Scientific Pvt. Ltd. ensure programmable accuracy and consistency in laboratory pipetting tasks.",
+    "keywords": "dPette+/dPette, dPette+, dPette, Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "dPette+ / dPette",
+  "sub_heading": "Electronic Pipettes",
+  "overview": [
+    "The dPette+ / dPette are high-precision electronic pipettes designed for reliable liquid handling in laboratories. Featuring programmable functions, adjustable volume settings, and a digital LCD, these pipettes ensure accurate and repeatable results for molecular biology, microbiology, and biochemical applications. Ergonomically designed for reduced hand fatigue, they are ideal for both single-channel and multi-channel operations. Durable and energy-efficient, dPette+ / dPette pipettes are certified laboratory equipment that meets international safety standards."
+  ],
+  "product_images": [
+    { "src": "dPette+.png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel（2）.png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel（3）.png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel（4）.png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel(5).png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel(6).png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel(8).png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel.png", "alt": "dPette+ / dPette" },
+    { "src": "dPette+-8channel-Acc.png", "alt": "dPette+ / dPette" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High precision and accuracy for all Liquid Handling tasks",
+        "Programmable functions for repetitive pipetting",
+        "Adjustable volume settings for flexible applications",
+        "Reliable results across molecular biology, microbiology, and biochemistry"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ergonomic and lightweight for reduced hand fatigue",
+        "Digital display for easy volume monitoring",
+        "Durable construction for routine and advanced research use",
+        "Compact design for convenient bench-top operation"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Calibration functions ensure consistent performance",
+        "Safe for handling biological and chemical liquids",
+        "Internationally certified for laboratory safety standards",
+        "Built-in protection against overuse and wear"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        {
+          "key": "Display",
+          "value": "Digital LCD for volume and mode settings"
+        },
+        { "key": "Volume Range", "value": "100-1000μL" },
+        {
+          "key": "Operation Modes",
+          "value": "Pipetting, multi-dispensing, mixing, reverse pipetting"
+        },
+        {
+          "key": "Interface",
+          "value": "User-friendly with programmable options"
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        {
+          "key": "Applications",
+          "value": "Precise liquid transfer and dispensing"
+        },
+        { "key": "Test Volume", "value": "1000μL | 500μL | 100μL" },
+        {
+          "key": "Optimized for",
+          "value": "Molecular biology, microbiology, and biochemical applications"
+        },
+        {
+          "key": "User Fatigue",
+          "value": "Reduces fatigue compared to Mechanical Pipettes"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Body Design", "value": "Lightweight and ergonomic" },
+        { "key": "Durability", "value": "Laboratory-grade" },
+        { "key": "Models", "value": "Single-channel and multi-channel" },
+        {
+          "key": "Portability",
+          "value": "Compact and portable for flexible lab use"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Source",
+          "value": "Rechargeable battery or direct power (model-dependent)"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Calibration, error alerts, overload protection"
+        },
+        { "key": "Efficiency", "value": "Energy-efficient operation" },
+        {
+          "key": "Certification",
+          "value": "Certified laboratory equipment meeting international safety standards"
+        }
+      ]
+    }
+  ]
+}

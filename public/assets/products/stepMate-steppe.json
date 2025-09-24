@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "StepMate Stepper | Liquid Handling | Spark Scientific Pvt. Ltd.",
+    "description": "",
+    "keywords": "StepMate Stepper, Stepper, repeater pipetter, Stepper pipette, Lab stepper pipettor, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "StepMate Stepper",
+  "sub_heading": "Repeater Pipetter / Stepper Pipette",
+  "overview": [
+    "The StepMate Stepper is an advanced solution for precision in repetitive dispensing, making it an essential tool for Liquid Handling in modern laboratories. As a reliable Stepper and repeater pipetter, it ensures accuracy, speed, and consistency across multiple dispensing tasks. The Stepper pipette design allows quick volume selection and effortless dispensing, reducing hand strain and saving time. This versatile Lab stepper pipettor is compatible with a wide range of dispenser tips, offering flexibility for various applications in research, diagnostics, and teaching labs. Built as dependable laboratory equipment and laboratory instruments, the StepMate Stepper combines innovation, ease of use, and long-term reliability."
+  ],
+  "product_images": [
+    { "src": "StepMate .png", "alt": "StepMate Stepper" },
+    { "src": "StepMate（2）.png", "alt": "StepMate Stepper" }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise and consistent repetitive dispensing",
+        "Quick volume selection for multiple aliquots",
+        "Reduces hand strain during long use",
+        "Reliable for research and diagnostics"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Lightweight and ergonomic build",
+        "Compatible with multiple dispenser tips",
+        "Simple one-hand operation",
+        "Durable structure for daily use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Stable and low-maintenance performance",
+        "Built with lab-grade materials",
+        "Safe for handling sensitive samples",
+        "Designed for continuous lab workflows"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Dispensing Range",
+      "value": [
+        { "key": "Volume Settings", "value": "Multiple volume settings available" },
+        { "key": "Range", "value": "10 μL to 5 mL" },
+        { "key": "Operation", "value": "Slim, light and robust design" },
+        { "key": "Application", "value": "Ideal for repetitive pipetting tasks" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Tip Compatibility", "value": "Works with various tip sizes" },
+        { "key": "Applications", "value": "Suitable for teaching, research, and clinical labs" },
+        { "key": "Disposable Tips", "value": "Fits polypropylene dispenser tips from 0.5 mL to 50 mL" },
+        { "key": "Reliability", "value": "Reliable for liquid handling tasks" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Design", "value": "Compact and lightweight" },
+        { "key": "Adjustment", "value": "Easy-to-read volume adjustment" },
+        { "key": "Operation", "value": "Smooth operation for daily use" },
+        { "key": "Steps", "value": "Up to 48 dispensing steps in succession" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "Manual operation, no external power required" },
+        { "key": "Performance", "value": "Consistent performance across applications" },
+        { "key": "Safety Features", "value": "Built-in safety features for lab use" },
+        { "key": "Certification", "value": "Certified as durable laboratory equipment" }
+      ]
+    }
+  ]
+}

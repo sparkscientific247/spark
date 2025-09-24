@@ -1,0 +1,82 @@
+ {
+   "meta": {
+    "title": "Multi Channel Pipettes (HiPette 8-Channel) - Mechanical Pipettes | Spark Scientific Pvt. Ltd.",
+    "description": "Multi Channel Pipettes (HiPette 8-Channel) from Spark Scientific Pvt. Ltd. provides efficient and reliable multi-channel pipetting solutions.",
+    "keywords": "Multi Channel Pipettes, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments "
+  },
+    "heading": "Multi Channel Pipettes",
+    "sub_heading": "Manual Pipettes",
+    "overview": [
+      "The Multi Channel Pipettes from DLAB are designed to streamline high-throughput liquid handling in modern laboratories. Built with precision and durability, these advanced lab pipettes ensure consistent performance across multiple wells, making them ideal for ELISA, PCR, and other microplate-based applications. With ergonomic design and smooth piston operation, these pipettes for the lab reduce hand fatigue while delivering accurate results. Part of the trusted Mechanical Pipettes series, they are available in 8-channel and 12-channel models to suit diverse laboratory needs. Reliable, efficient, and versatile, the Multi Channel Pipettes are essential laboratory equipment and instruments for research and diagnostics."
+    ],
+    "product_images": [
+      { "src": "MultiChannelPipettes.png", "alt": "Multi Channel Pipettes" }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "High accuracy",
+          "Smooth piston",
+          "Consistent dispensing",
+          "ISO compliant"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Ergonomic build",
+          "Lightweight structure",
+          "8/12-channel options",
+          "Durable construction"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Fully autoclavable",
+          "Chemical resistant",
+          "Secure volume lock",
+          "Safe for lab use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Temperature Control",
+        "value": [
+          { "key": "Autoclavable", "value": "Fully autoclavable at 121°C for 20 min" },
+          { "value": "Resistant to chemical corrosion" },
+          { "value": "Safe sterilization for contamination-free use" },
+          { "value": "Maintains durability after multiple cycles" }
+        ]
+      },
+      {
+        "name": "Pipetting Performance",
+        "value": [
+          { "key": "Volume Range", "value": "0.1 μL – 10,000 μL" },
+          { "key": "Accuracy", "value": "±0.6% – ±1.0% (volume dependent)" },
+          { "key": "Precision", "value": "CV ≤ 0.2% – 0.6%" },
+          { "value": "ISO8655-2 compliant performance" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "value": "Lightweight ergonomic design" },
+          { "value": "Clear digital volume display" },
+          { "value": "CE certified construction" },
+          { "value": "Built for long-term use in labs" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "value": "Manual operation, no external power required" },
+          { "value": "Secure volume locking mechanism" },
+          { "value": "Safe for both clinical and research labs" },
+          { "value": "Manufactured under international standards" }
+        ]
+      }
+    ]
+  }

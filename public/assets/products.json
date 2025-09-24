@@ -673,7 +673,7 @@
     "id": "tc1000-g",
     "name": "TC1000-G (Gradient)",
     "sub_category_id": "thermal-cyclers",
-    "img_path": ".png",
+    "img_path": "TC1000-G-1.png",
     "alt": "TC1000-G (Gradient)",
     "keywords": "TC1000-G (Gradient), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
     "description": "The TC1000-G (Gradient) is a premium model from DLAB Thermal Cyclers, designed"
@@ -704,5 +704,168 @@
     "alt": "SP-V1000",
     "keywords": "SP-V1000, SP-V1000 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
     "description": "The SP-V1000 is a reliable and efficient Laboratory Spectrophotometer"
-  }
+  },
+  {
+    "id": "sp-uv1000",
+    "name": "SP-UV1000",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV1000-1.png",
+    "alt": "SP-UV1000",
+    "keywords": "SP-UV1000, SP-UV1000 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV1000 is an advanced Laboratory Spectrophotometer designed "
+  },
+  {
+    "id": "sp-uv1100",
+    "name": "SP-UV1100",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV1100-1.png",
+    "alt": "SP-UV1100",
+    "keywords": "SP-UV1100, SP-UV1100 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV1100 is a high-performance Laboratory Spectrophotometer designed"
+  },
+  {
+    "id": "micropette-plus",
+    "name": "Micropette Plus",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "MicroPette Plus(2-20ul)Metal Tips.png",
+    "alt": "Micropette Plus",
+    "keywords": "Micropette Plus, Micropette Plus pipettor, lab pipette , dlab, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Micropette Plus is a premium lab pipette designed for accurate"
+  },
+  {
+    "id": "toppette",
+    "name": "TopPette",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "TopPette.png",
+    "alt": "TopPette",
+    "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The TopPette is a premium lab pipette from DLAB, designed for"
+  },
+  {
+    "id": "multi-channel-pipettes",
+    "name": "Multi Channel Pipettes",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "Multi-Channel-Pipettes.png",
+    "alt": "Multi Channel Pipettes",
+    "keywords": "Multi Channel Pipettes, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Multi Channel Pipettes from DLAB are designed to streamline high-throughput "
+  },
+  {
+    "id": "pipette-stands",
+    "name": "Pipette Stands",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "Pipette-stands.png",
+    "alt": "Pipette Stands",
+    "keywords": "Pipette Stands, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Pipette Stands are designed to provide safe, organized storage"
+  },
+  {
+    "id": "dPette+dPette",
+    "name": "dPette+/dPette",
+    "sub_category_id": "electronic-pipettes",
+    "img_path": "dPette+.png",
+    "alt": "dPette+/dPette",
+    "keywords": "dPette+/dPette, dPette+, dPette, Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The dPette+ / dPette are high-precision electronic pipet"
+  },
+  {
+    "id": "levo-plus",
+    "name": "Levo Plus",
+    "sub_category_id": "pipette-fillers",
+    "img_path": "levoplus.png",
+    "alt": "Levo Plus",
+    "keywords": "Levo Plus, Levo Plus pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments",
+
+    "description": "The Levo Plus Pipette Filler is an advanced solutio"
+  },
+  {
+    "id": "levo-me",
+    "name": "Levo ME",
+    "sub_category_id": "pipette-fillers",
+    "img_path": "Levo ME.png",
+    "alt": "Levo ME",
+    "keywords": "Levo ME, Levo ME pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Levo ME Pipette Filler is a precision Electronic Pipette"
+  },
+  {
+    "id": "levo",
+    "name": "Levo",
+    "sub_category_id": "pipette-controller",
+    "img_path": "Levo.png",
+    "alt": "Levo",
+    "keywords": "Levo, Levo pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Levo Pipette Filler is a versatile Pipette Controller designed"
+  },
+  {
+    "id": "levoE",
+    "name": "Levo E",
+    "sub_category_id": "pipette-controller",
+    "img_path":"Levo E.png",
+    "alt": "Levo E",
+    "keywords": "Levo E, Levo E pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Levo E Pipette Filler is a high-precision Pipette "
+  },
+  {
+  "id": "stepMate-steppe",
+  "name": "StepMate Steppe",
+  "sub_category_id": "stepper",
+  "img_path": "StepMate .png",
+  "alt": "StepMate Steppe",
+  "keywords": "StepMate Stepper, Stepper, repeater pipetter, Stepper pipette, Lab stepper pipettor, Liquid Handling, laboratory equipment, laboratory instruments",
+  "description": "The StepMate Stepper is an advanced solution for precision in repetitive dispensing,"
+},
+{
+  "id": "dispensMate",
+  "name": "DispensMate",
+  "sub_category_id": "bottle-top-dispensers",
+  "img_path": "DispensMate.png",
+  "alt": "DispensMate",
+  "keywords": "DispensMate, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments",
+  "description": "The DispensMate is a premium solution in Bottle Top Dispensers, "
+},
+{
+  "id": "dispensmate-pro-s",
+  "name": "DispensMate-Pro / S",
+  "sub_category_id": "bottle-top-dispensers",
+  "img_path":"DispensMate-Pro.png",
+  "alt": "DispensMate-Pro / S",
+  "keywords": "DispensMate-Pro / S, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments",
+  "description": "The DispensMate-Pro / S is a high-performance solution in Bottle Top Dispensers,"
+},
+{
+  "id": "safevac",
+  "name": "SAFEVAC",
+  "sub_category_id": "vacuum-aspiration-system",
+  "img_path": "SAFEVAC.png",
+  "alt": "SAFEVAC",
+  "keywords": "SAFEVAC, Vacuum power, Vacuum Aspiration System, Liquid Handling, laboratory waste recovery,cell culture, DNA extraction, microplate waste, laboratory equipment, laboratory instruments",
+  "description": "SAFEVAC is a high-performance Vacuum Aspiration"
+},
+{
+  "id": "smart-vac",
+  "name": "Smart Vac",
+  "sub_category_id": "vacuum-aspiration-system",
+  "img_path": "SmartVac.png",
+  "alt": "Smart Vac",
+  "keywords": "Smart Vac, Vacuum power, Vacuum Aspiration System, Liquid Handling, laboratory waste recovery,cell culture, DNA extraction, microplate waste, laboratory equipment, laboratory instruments",
+  "description": "Smart Vac is a high-efficiency Vacuum Aspiration System"
+},
+{
+  "id": "dflow",
+  "name": "dFlow",
+  "sub_category_id": "electronic-dispenser-and-titrator",
+  "img_path": "dFlow.png",
+  "alt": "dFlow",
+  "keywords": "dFlow, dFlow electronic dispenser, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments",
+  "description": "dFlow is a high-precision electronic dispenser and titrator designed to streamline liquid "
+},
+{
+  "id": "dtrite",
+  "name": "dTrite",
+  "sub_category_id": "electronic-dispenser-and-titrator",
+  "img_path": "dTirte.png",
+  "alt": "dTrite",
+  "keywords": "dTrite, dTrite electronic dispenser,dTrite titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments",
+  "description": "dTrite is a high-performance electronic dispenser and titrator design"
+}
 ]

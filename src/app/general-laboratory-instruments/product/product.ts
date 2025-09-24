@@ -167,7 +167,16 @@ export class Product implements OnInit, AfterViewInit {
   if (!this.productData?.heading) return;
 
   // Make file name safe
-  const fileName = this.productData.heading.replace(/\s+/g, '-') + '.pdf';
+
+  // Remove or replace invalid characters: / \ ? % * : | " < >
+  let safeName = this.productData.heading
+    .trim()
+    .replace(/[\/\\?%*:|"<>]/g, '-') // replace invalid chars with -
+    .replace(/\s+/g, '-')            // replace spaces with -
+    .replace(/-+/g, '-');            // remove duplicate dashes
+  const fileName = safeName + '.pdf';
+
+  // const fileName = this.productData.heading.replace(/\s+/g, '-') + '.pdf';
   // Assuming PDFs are stored in `public/images/products/download-brochure/Magnetic-Hotplate-Stirrer/`
   const filePath = `/images/download-brochure/Magnetic-Hotplate-Stirrer/${fileName}`;
 
@@ -181,3 +190,4 @@ export class Product implements OnInit, AfterViewInit {
   document.body.removeChild(link);
 }
 }
+

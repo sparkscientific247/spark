@@ -1,0 +1,81 @@
+{
+     "meta": {
+    "title": "Levo ME - Pipette Fillers | Spark Scientific Pvt. Ltd.",
+    "description": "Levo ME Pipette Filler offers precision and control for liquid aspiration, designed by Spark Scientific Pvt. Ltd.",
+    "keywords": "Levo ME, Levo ME pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
+  },
+    "heading": "Levo ME",
+    "sub_heading": "Electronic Pipette Filler",
+    "overview": [
+      "The Levo ME Pipette Filler is a precision Electronic Pipette Filler designed for effortless and accurate Liquid Handling in modern laboratories. Compatible with both glass and plastic pipettes, Levo ME ensures smooth aspiration and dispensing with minimal user fatigue. Its advanced electronic control provides adjustable speed and reliable performance, making it ideal for research, clinical, and educational laboratory workflows."
+    ],
+    "product_images": [
+      { "src": "Levo ME.png", "alt": "Levo ME Pipette Filler" }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Precise and efficient aspiration and dispensing",
+          "Adjustable speed control for versatile Liquid Handling",
+          "Compatible with glass and plastic pipettes",
+          "Reliable performance for research, clinical, and educational laboratories"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Ergonomic, lightweight design for comfortable operation",
+          "Charging Time: 2-3 hours",
+          "Compact and portable for bench-top convenience",
+          "Durable construction for long-term laboratory applications"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Replaceable hydrophobic filter to prevent liquid contamination",
+          "Stable operation for accurate pipetting",
+          "Certified to international laboratory safety standards",
+          "Safe for handling biological and chemical samples"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Control System",
+        "value": [
+          { "key": "Operation", "value": "Electronic control with adjustable speed" },
+          { "key": "Modes", "value": "Aspiration and dispensing via fingertip control" },
+          { "key": "Pipette Compatibility", "value": "Works with glass and plastic pipettes up to 100 ml" },
+          { "key": "Interface", "value": "User-friendly" }
+        ]
+      },
+      {
+        "name": "Temperature & Environment",
+        "value": [
+          { "key": "Operating Range", "value": "10°C–40°C" },
+          { "key": "Storage Range", "value": "0°C–50°C" },
+          { "key": "Humidity", "value": "20–80% RH, non-condensing" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Weight", "value": "200 g" },
+          { "key": "Durability", "value": "Laboratory-grade construction" },
+          { "key": "Footprint", "value": "Compact, bench-top friendly" },
+          { "key": "Pipette Types", "value": "Glass or Plastic Pipette (0.1-100 mL) Pasteur Pipettes" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power Supply", "value": "Rechargeable battery / direct charging (model-specific)" },
+          { "key": "Safety Features", "value": "Hydrophobic filter, overload protection" },
+          { "key": "Energy", "value": "Energy-efficient operation" },
+          { "key": "Certification", "value": "Certified laboratory equipment meeting international safety standards" }
+        ]
+      }
+    ]
+  }
