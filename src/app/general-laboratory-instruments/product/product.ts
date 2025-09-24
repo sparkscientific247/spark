@@ -171,9 +171,11 @@ export class Product implements OnInit, AfterViewInit {
   // Remove or replace invalid characters: / \ ? % * : | " < >
   let safeName = this.productData.heading
     .trim()
-    .replace(/[\/\\?%*:|"<>]/g, '-') // replace invalid chars with -
-    .replace(/\s+/g, '-')            // replace spaces with -
-    .replace(/-+/g, '-');            // remove duplicate dashes
+    .replace(/[\/\\?%*:|"<>+]/g, '-') // replace /, +, and other invalid chars with -
+  .replace(/\s+/g, '-')             // replace spaces with -
+  .replace(/-+/g, '-');             // remove duplicate dashes
+
+       // remove duplicate dashes
   const fileName = safeName + '.pdf';
 
   // const fileName = this.productData.heading.replace(/\s+/g, '-') + '.pdf';

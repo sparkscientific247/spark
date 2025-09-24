@@ -760,7 +760,7 @@
     "description": "The Pipette Stands are designed to provide safe, organized storage"
   },
   {
-    "id": "dPette+dPette",
+    "id": "dpette",
     "name": "dPette+/dPette",
     "sub_category_id": "electronic-pipettes",
     "img_path": "dPette+.png",
