@@ -72,13 +72,13 @@
     {
         "id": "electrochemistry",
         "name": "Electrochemistry",
-        "img_path": ".svg",
+        "img_path": "Electrochemistry.svg",
         "type": "General Lab Instruments",
         "type_id": "general-lab-instruments"
     },{
         "id": "benchtop-analyser",
         "name": "Benchtop Analyser",
-        "img_path": ".svg",
+        "img_path": "Benchtop-Analyser.svg",
         "type": "General Lab Instruments",
         "type_id": "general-lab-instruments"
     }
