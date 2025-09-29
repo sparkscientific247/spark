@@ -418,7 +418,7 @@
   {
     "id": "mini-h100",
     "name": "Mini H100",
-    "sub_category_id": "mini-bry-bath",
+    "sub_category_id": "mini-dry-bath",
     "img_path": "MiniH100.png",
     "alt": "Mini H100",
     "keywords": "Mini H100, Mini H100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
@@ -427,7 +427,7 @@
   {
     "id": "mini-hc100",
     "name": "Mini HC100",
-    "sub_category_id": "mini-bry-bath",
+    "sub_category_id": "mini-dry-bath",
     "img_path": "MiniHC100.png",
     "alt": "Mini HC100",
     "keywords": "Mini HC100, Mini HC100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
@@ -436,7 +436,7 @@
   {
     "id": "mini-hcl100",
     "name": "Mini HCL100",
-    "sub_category_id": "mini-bry-bath",
+    "sub_category_id": "mini-dry-bath",
     "img_path": "MiniHCL100.png",
     "alt": "Mini HCL100",
     "keywords": "Mini HCL100, Mini HCL100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",

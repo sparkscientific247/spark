@@ -6,9 +6,11 @@
   },
     "heading": "Multi Channel Pipettes",
     "sub_heading": "Manual Pipettes",
-    "overview": [
-      "The Multi Channel Pipettes from DLAB are designed to streamline high-throughput liquid handling in modern laboratories. Built with precision and durability, these advanced lab pipettes ensure consistent performance across multiple wells, making them ideal for ELISA, PCR, and other microplate-based applications. With ergonomic design and smooth piston operation, these pipettes for the lab reduce hand fatigue while delivering accurate results. Part of the trusted Mechanical Pipettes series, they are available in 8-channel and 12-channel models to suit diverse laboratory needs. Reliable, efficient, and versatile, the Multi Channel Pipettes are essential laboratory equipment and instruments for research and diagnostics."
-    ],
+   "overview": [
+  "DLAB's Multi Channel Pipettes are made to make it easier to handle a lot of liquids at once in modern labs.  These high-tech lab pipettes are made with care and will last a long time. They work the same way in all wells, making them perfect for ELISA, PCR, and other microplate-based applications.",
+  "These lab pipettes have an ergonomic shape and a smooth piston motion that makes them easy to use and gives precise results.  These are part of the renowned Mechanical Pipettes line and come in 8-channel and 12-channel varieties to meet the needs of different labs.  The Multi Channel Pipettes are important tools and equipment for research and diagnostics because they are reliable, efficient, and flexible."
+],
+
     "product_images": [
       { "src": "MultiChannelPipettes.png", "alt": "Multi Channel Pipettes" }
     ],

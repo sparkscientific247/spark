@@ -6,9 +6,11 @@
   },
     "heading": "Levo ME",
     "sub_heading": "Electronic Pipette Filler",
-    "overview": [
-      "The Levo ME Pipette Filler is a precision Electronic Pipette Filler designed for effortless and accurate Liquid Handling in modern laboratories. Compatible with both glass and plastic pipettes, Levo ME ensures smooth aspiration and dispensing with minimal user fatigue. Its advanced electronic control provides adjustable speed and reliable performance, making it ideal for research, clinical, and educational laboratory workflows."
-    ],
+   "overview": [
+  "The Levo ME Pipette Filler is an electronic pipette filler for accurate and easy liquid handling in modern labs. It can be used with glass or plastic pipettes for effortless aspiration and dispensing, requiring minimal effort from the user. The electronic controls offer adjustable speed along with consistent and reliable performance for laboratory pipette filling in research, clinical, or educational laboratories.",
+  "With a compact design, durability, and ease of use, the Levo ME Pipette Filler enhances performance while maintaining precision. As a reliable laboratory pipette filler, it is vital for maintaining professional laboratory equipment and instruments and achieving reproducible, dependable results."
+],
+
     "product_images": [
       { "src": "Levo ME.png", "alt": "Levo ME Pipette Filler" }
     ],

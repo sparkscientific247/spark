@@ -6,9 +6,11 @@
   },
   "heading": "EcoStir",
   "sub_heading": "Digital Hotplate Stirrer",
-  "overview": [
-    "The EcoStir Magnetic Stirrer is a compact and cost-effective choice from DLAB, designed for reliable performance in everyday laboratory mixing. Offered by Spark, this versatile model belongs to the Magnetic Stirrers (Non-Heating) series, delivering smooth and stable stirring for routine experiments. The EcoStir Lab Stirrer is recognized as a trusted Low-Cost Magnetic Stirrer, ideal for educational settings, R&D labs, and small-scale research. Its durable design ensures longevity, while the compact structure makes it a perfect Small Magnetic Stirrer for Labs. With a balance of affordability and reliability, the EcoStir supports essential laboratory workflows efficiently."
-  ],
+"overview": [
+  "The EcoStir Magnetic Stirrer is a small, inexpensive option from DLAB that is made to work well for routine lab mixing. This model from Spark is part of the Magnetic Stirrers (Non-Heating) line. It may be used for a variety of experiments and stirs smoothly and steadily. The EcoStir Lab Stirrer is a well-known low-cost magnetic stirrer that is great for schools, research and development labs, and small-scale research.",
+  "The small size and strong construction of this Small Magnetic Stirrer make it excellent for labs. The EcoStir is a great choice for labs because it is both affordable and reliable."
+],
+
   "product_images": [
     { "src": "EcoStir(disk).png", "alt": "EcoStir" },
     { "src": "Ecostir(square).png", "alt": "EcoStir" },

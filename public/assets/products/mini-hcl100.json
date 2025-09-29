@@ -8,9 +8,11 @@
   },
   "heading": "Mini HCL100",
   "sub_heading": "Compact LCD Digital Dry Bath Incubator",
-  "overview": [
-    "The Mini HCL100 dry bath is a reliable and compact thermal control solution designed for precise laboratory heating needs. With an advanced LCD display, it provides accurate temperature monitoring and intuitive operation, making it ideal for DNA, RNA, and enzyme-related workflows. This mini-dry bath incubator supports multiple interchangeable blocks, ensuring compatibility with various tube sizes. Built with durable construction and stable performance, the Mini HCL100 ensures uniform heating and high accuracy for sensitive samples. Lightweight, portable, and energy-efficient, it is a must-have laboratory instrument for modern research facilities seeking precision, convenience, and reliability in thermal incubation."
-  ],
+ "overview": [
+  "The Mini HCL100 dry bath is a compact, reliable solution for maintaining precise temperatures in laboratories. It features a high-tech LCD display for easy operation and accurate temperature monitoring, making it ideal for applications involving DNA, RNA, and enzymes. This mini-dry bath incubator supports interchangeable blocks, allowing it to accommodate tubes of various sizes.",
+ "The Mini HCL100 is built for durability and continuous operation, providing uniform and precise heating even for highly sensitive samples. For modern research labs requiring accurate, user-friendly, and dependable thermal incubation, this device is essential. It is lightweight, portable, and energy-efficient."
+],
+
   "product_images": [
     { "src": "MiniHCL100.png", "alt": "Mini HCL100" }
   ],
