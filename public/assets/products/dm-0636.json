@@ -1,91 +1,139 @@
 {
-  "meta": {
-    "title": "DM-0636 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
-    "keywords": "DM-0636, DM-0636 centrifuge, mini microcentrifuge DM-0636, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
-    "description": "Shop the DM-0636 Clinical Centrifuge from Spark Scientific Pvt. Ltd. Trusted for clinical use with high reliability and consistent outcomes."
-  },
-  "heading": "DM-0636",
-  "sub_heading": "Clinical Centrifuge",
-  "overview": [
-"The DM-0636 centrifuge is a small, efficient model from the Clinical Centrifuges series that is made to separate clinical and biological materials very accurately. The DM-0636 tiny microcentrifuge is a dependable tool for everyday lab tasks, such as serum, plasma, and diagnostic tests. This centrifuge is well-known among DLAB clinical centrifuges for being strong, sturdy, and easy to use.",
-"Users may easily check settings for better precision with a clear digital display on the centrifuge interface. The DM-0636 is a reliable piece of lab equipment that is a must-have for both clinical and research labs today."
-  ],
-  "product_images": [
-    { "src": "DM0636.png", "alt": "DM-0412" },
-    { "src": "DM0636-part1.png", "alt": "DM-0412" },
-    { "src": "DM0636-part2.png", "alt": "DM-0412" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High-speed mini microcentrifuge DM-0636 for precise sample separation",
-        "Reliable results for serum, plasma, and clinical analysis",
-        "Consistent operation with minimal vibration",
-        "Quiet performance ideal for routine use"
-      ]
+    "meta": {
+        "title": "DM-0636 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
+        "keywords": "DM-0636, DM-0636 centrifuge, mini microcentrifuge DM-0636, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments",
+        "description": "Shop the DM-0636 Clinical Centrifuge from Spark Scientific Pvt. Ltd. Trusted for clinical use with high reliability and consistent outcomes."
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact benchtop centrifuge with space-saving design",
-        "Transparent lid for easy sample monitoring",
-        "Intuitive digital display centrifuge interface",
-        "Durable structure for long service life"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Automatic lid lock for safe operation",
-        "Overheating protection ensures reliability",
-        "Imbalance detection system prevents accidents",
-        "CE and RoHS compliant for safety standards"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Speed Control",
-      "value": [
-        { "key": "Max Speed", "value": "300-6000 rpm" },
-        { "key": "Max RCF", "value": "4100 × g" },
-        { "key": "Display", "value": "Digital LCD for easy monitoring" },
-        { "key": "Control", "value": "Simple start/stop operation" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Max Capacity", "value": "4 × 100 mL" },
-        { "key": "Rotor Type", "value": "Fixed angle rotor included" },
-        { "value": "Suitable for clinical, diagnostic, and research labs" },
-        { "value": "Efficient handling of small-volume samples" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "570 × 445 × 295 mm" },
-        { "key": "Weight", "value": "36 kg" },
-        { "value": "Compact and lightweight build" },
-        { "value": "Low-noise operation <=65 dB" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
+    "heading": "DM-0636",
+    "sub_heading": "Clinical Centrifuge",
+    "overview": [
+        "The DM-0636 centrifuge is a small, efficient model from the Clinical Centrifuges series that is made to separate clinical and biological materials very accurately. The DM-0636 tiny microcentrifuge is a dependable tool for everyday lab tasks, such as serum, plasma, and diagnostic tests. This centrifuge is well-known among DLAB clinical centrifuges for being strong, sturdy, and easy to use.",
+        "Users may easily check settings for better precision with a clear digital display on the centrifuge interface. The DM-0636 is a reliable piece of lab equipment that is a must-have for both clinical and research labs today."
+    ],
+    "product_images": [
         {
-          "key": "Power Supply",
-          "value": "400W; Single-phase AC220V-240V, 50Hz/60Hz, 6.3A; AC110V-120V,50Hz/60Hz,10A"
+            "src": "DM0636.png",
+            "alt": "DM-0412"
         },
         {
-          "key": "Safety Features",
-          "value": "Door imbalance protection, Over-speed & Over-temperature detection"
+            "src": "DM0636-part1.png",
+            "alt": "DM-0412"
         },
-        { "key": "Program Memory", "value": "9" },
-        { "value": "Built for daily laboratory use" }
-      ]
-    }
-  ]
+        {
+            "src": "DM0636-part2.png",
+            "alt": "DM-0412"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High-speed mini microcentrifuge DM-0636 for precise sample separation",
+                "Reliable results for serum, plasma, and clinical analysis",
+                "Consistent operation with minimal vibration",
+                "Quiet performance ideal for routine use"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact benchtop centrifuge with space-saving design",
+                "Transparent lid for easy sample monitoring",
+                "Intuitive digital display centrifuge interface",
+                "Durable structure for long service life"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Automatic lid lock for safe operation",
+                "Overheating protection ensures reliability",
+                "Imbalance detection system prevents accidents",
+                "CE and RoHS compliant for safety standards"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Speed Control",
+            "value": [
+                {
+                    "key": "Max Speed",
+                    "value": "300-6000 rpm"
+                },
+                {
+                    "key": "Max RCF",
+                    "value": "4100 × g"
+                },
+                {
+                    "key": "Display",
+                    "value": "Digital LCD for easy monitoring"
+                },
+                {
+                    "key": "Control",
+                    "value": "Simple start/stop operation"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Max Capacity",
+                    "value": "4 × 100 mL"
+                },
+                {
+                    "key": "Rotor Type",
+                    "value": "Fixed angle rotor included"
+                },
+                {
+                    "value": "Suitable for clinical, diagnostic, and research labs"
+                },
+                {
+                    "value": "Efficient handling of small-volume samples"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "570 × 445 × 295 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "36 kg"
+                },
+                {
+                    "value": "Compact and lightweight build"
+                },
+                {
+                    "value": "Low-noise operation <=65 dB"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "400W; Single-phase AC220V-240V, 50Hz/60Hz, 6.3A; AC110V-120V,50Hz/60Hz,10A"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Door imbalance protection, Over-speed & Over-temperature detection"
+                },
+                {
+                    "key": "Program Memory",
+                    "value": "9"
+                },
+                {
+                    "value": "Built for daily laboratory use"
+                }
+            ]
+        }
+    ],
+    "id": "dm-0636",
+    "sub_category_id": "clinical-centrifuges"
 }

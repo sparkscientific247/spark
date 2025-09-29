@@ -1,83 +1,136 @@
 {
-  "meta": {
-    "title": "SK-D3309-Pro - 3D-Shakers | Spark Scientific Pvt. Ltd.",
-    "description": "Get the SK-D3309-Pro 3D-Shaker at Spark Scientific Pvt. Ltd. Compact, durable, and designed for smooth and consistent mixing.",
-    "keywords": "SK-D3309-Pro, SK-D3309-Pro shaker, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
-  },
-  "heading": "SK-D3309-Pro",
-  "sub_heading": "Digital 3D Shaker",
-  "overview": [
-"The SK-D3309-Pro shaker is a digital 3D shaker with a lot of capacity that is made to mix things up in a consistent and reliable way for tough scientific tasks. It is part of the 3D-Shakers series and has smooth three-dimensional motion, which makes it great for washing, staining, de-staining, hybridization, and molecular biology studies."  ,
-"The SK-D3309-Pro has a digital interface that lasts a long time, lets you change the speed and time, and ensures accuracy and repeatability. It has a strong frame and a big platform that can hold more samples, making it ideal for research that requires a lot of labor. The SK-D3309-Pro shaker is a reliable piece of scientific equipment that is widely used. It combines efficiency, capacity, and performance for modern labs."
-  ],
-  "product_images": [
-    { "src": "SK-D3309-Pro.png", "alt": "SK-D3309-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Smooth 3D rocking motion for reliable and uniform mixing",
-        "Adjustable speed and time settings for versatile applications",
-        "Large platform capacity for higher sample volumes",
-        "Ideal for staining, de-staining, washing, hybridization, and molecular biology"
-      ]
+    "meta": {
+        "title": "SK-D3309-Pro - 3D-Shakers | Spark Scientific Pvt. Ltd.",
+        "description": "Get the SK-D3309-Pro 3D-Shaker at Spark Scientific Pvt. Ltd. Compact, durable, and designed for smooth and consistent mixing.",
+        "keywords": "SK-D3309-Pro, SK-D3309-Pro shaker, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital LCD interface for precise control",
-        "Robust construction built for continuous laboratory use",
-        "Compact yet high-capacity digital 3D shaker",
-        "Quiet operation to maintain laboratory comfort"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection for safe and stable operation",
-        "Certified to international safety standards",
-        "Consistent performance during extended use",
-        "Safe for biological and chemical applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Display", "value": "Digital LCD" },
-        { "key": "Speed Range", "value": "Adjustable for different mixing needs" },
-        { "key": "Timer", "value": "Programmable for continuous or timed operation" },
-        { "key": "Motor Rating Output", "value": "24W" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Motion Type", "value": "3D rocking/tilting motion" },
-        { "key": "Applications", "value": "Staining, de-staining, washing, hybridization, molecular biology" },
-        { "key": "Mixing Uniformity", "value": "Consistent and reproducible sample processing" },
-        { "key": "Weight", "value": "9 kg" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Design", "value": "Sturdy bench-top shaker with enhanced load capacity" },
-        { "key": "Material", "value": "Durable, laboratory-grade build" },
-        { "key": "Dimensions", "value": "Spacious platform for larger workflows" },
-        { "key": "Max Load Capacity", "value": "5 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V" },
-        { "key": "Safety Features", "value": "Overload and overheat protection" },
-        { "key": "Efficiency", "value": "Energy-efficient operation" },
-        { "key": "Certification", "value": "International safety certified" }
-      ]
-    }
-  ]
+    "heading": "SK-D3309-Pro",
+    "sub_heading": "Digital 3D Shaker",
+    "overview": [
+        "The SK-D3309-Pro shaker is a digital 3D shaker with a lot of capacity that is made to mix things up in a consistent and reliable way for tough scientific tasks. It is part of the 3D-Shakers series and has smooth three-dimensional motion, which makes it great for washing, staining, de-staining, hybridization, and molecular biology studies.",
+        "The SK-D3309-Pro has a digital interface that lasts a long time, lets you change the speed and time, and ensures accuracy and repeatability. It has a strong frame and a big platform that can hold more samples, making it ideal for research that requires a lot of labor. The SK-D3309-Pro shaker is a reliable piece of scientific equipment that is widely used. It combines efficiency, capacity, and performance for modern labs."
+    ],
+    "product_images": [
+        {
+            "src": "SK-D3309-Pro.png",
+            "alt": "SK-D3309-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Smooth 3D rocking motion for reliable and uniform mixing",
+                "Adjustable speed and time settings for versatile applications",
+                "Large platform capacity for higher sample volumes",
+                "Ideal for staining, de-staining, washing, hybridization, and molecular biology"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Digital LCD interface for precise control",
+                "Robust construction built for continuous laboratory use",
+                "Compact yet high-capacity digital 3D shaker",
+                "Quiet operation to maintain laboratory comfort"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection for safe and stable operation",
+                "Certified to international safety standards",
+                "Consistent performance during extended use",
+                "Safe for biological and chemical applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Display",
+                    "value": "Digital LCD"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "Adjustable for different mixing needs"
+                },
+                {
+                    "key": "Timer",
+                    "value": "Programmable for continuous or timed operation"
+                },
+                {
+                    "key": "Motor Rating Output",
+                    "value": "24W"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Motion Type",
+                    "value": "3D rocking/tilting motion"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Staining, de-staining, washing, hybridization, molecular biology"
+                },
+                {
+                    "key": "Mixing Uniformity",
+                    "value": "Consistent and reproducible sample processing"
+                },
+                {
+                    "key": "Weight",
+                    "value": "9 kg"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Design",
+                    "value": "Sturdy bench-top shaker with enhanced load capacity"
+                },
+                {
+                    "key": "Material",
+                    "value": "Durable, laboratory-grade build"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "Spacious platform for larger workflows"
+                },
+                {
+                    "key": "Max Load Capacity",
+                    "value": "5 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload and overheat protection"
+                },
+                {
+                    "key": "Efficiency",
+                    "value": "Energy-efficient operation"
+                },
+                {
+                    "key": "Certification",
+                    "value": "International safety certified"
+                }
+            ]
+        }
+    ],
+    "id": "sk-d3309-pro",
+    "sub_category_id": "3d-shakers"
 }

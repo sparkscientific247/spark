@@ -1,89 +1,135 @@
 {
-  "meta": {
-    "title": "MS-H340-S4 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
-    "description": "Meet MS-H340-S4 from Spark Scientific Pvt Ltd: a high-precision hotplate stirrer engineered for laboratory accuracy, combining efficient heating, durable design, and consistent performance for your experimental needs.",
-    "keywords": "MS-H340-S4, MS-H340-S4 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H340-S4 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MS-H340-S4",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
- "overview": [
-"The MS-H340-S4 Magnetic Stirrer is a high-quality digital magnetic stirrer that has four separate stirring positions so that you can do multiple experiments at once.  The MS-H340-S4 Lab Stirrer is designed for accuracy and provides consistent speed control and reliable performance. This makes it perfect for use in research, teaching, and industrial labs.  The work plate is made of strong stainless steel, which makes it resistant to chemicals and allows it to last a long time in tough lab settings. ",
-"This new-generation laboratory instrument is small and easy to use. It works reliably for physical, chemical, and biological applications.  The MS-H340-S4 is a reliable way to mix many samples quickly."
-
-],
-
-  "product_images": [
-    { "src": "Ms-H340-S4.png", "alt": "MS-H340-S4" },
-    { "src": "MS-H340-S4-p1.png", "alt": "MS-H340-S4" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Four stirring positions with uniform speed",
-        "Reliable digital magnetic stirrer",
-        "Consistent mixing for parallel experiments",
-        "Suitable for routine laboratory use"
-      ]
+    "meta": {
+        "title": "MS-H340-S4 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
+        "description": "Meet MS-H340-S4 from Spark Scientific Pvt Ltd: a high-precision hotplate stirrer engineered for laboratory accuracy, combining efficient heating, durable design, and consistent performance for your experimental needs.",
+        "keywords": "MS-H340-S4, MS-H340-S4 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H340-S4 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Stainless steel work plate",
-        "Compact multi-position layout",
-        "Easy-to-use digital controls",
-        "Chemical-resistant surface for durability"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable long-term operation",
-        "Overload protection system",
-        "Reliable for continuous mixing tasks",
-        "Ideal for research, education, and industry"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Heating function", "value": "Not applicable" },
-        { "value": "Digital speed control system" },
-        { "value": "Stable stirring performance" },
-        { "value": "Reliable for long-term use" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "200–1500 rpm" },
-        { "key": "Number of Positions", "value": "4" },
-        { "key": "Max Stirring Volume", "value": "400 ml per position" },
+    "heading": "MS-H340-S4",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS-H340-S4 Magnetic Stirrer is a high-quality digital magnetic stirrer that has four separate stirring positions so that you can do multiple experiments at once.  The MS-H340-S4 Lab Stirrer is designed for accuracy and provides consistent speed control and reliable performance. This makes it perfect for use in research, teaching, and industrial labs.  The work plate is made of strong stainless steel, which makes it resistant to chemicals and allows it to last a long time in tough lab settings. ",
+        "This new-generation laboratory instrument is small and easy to use. It works reliably for physical, chemical, and biological applications.  The MS-H340-S4 is a reliable way to mix many samples quickly."
+    ],
+    "product_images": [
         {
-          "key": "Drive",
-          "value": "Independent stirring drive for each position"
+            "src": "Ms-H340-S4.png",
+            "alt": "MS-H340-S4"
+        },
+        {
+            "src": "MS-H340-S4-p1.png",
+            "alt": "MS-H340-S4"
         }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Work Plate Material", "value": "Stainless steel" },
-        { "key": "Dimensions", "value": "698 × 270 × 120 mm" },
-        { "key": "Weight", "value": "9.5 kg" },
-        { "value": "Compact bench-friendly design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–120/200–240V, 50/60Hz" },
-        { "key": "Safety", "value": "Overload protection" },
-        { "key": "Certification ", "value": "IP20 Protection class" },
-        { "value": "Designed for safe laboratory operation" }
-      ]
-    }
-  ]
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Four stirring positions with uniform speed",
+                "Reliable digital magnetic stirrer",
+                "Consistent mixing for parallel experiments",
+                "Suitable for routine laboratory use"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Stainless steel work plate",
+                "Compact multi-position layout",
+                "Easy-to-use digital controls",
+                "Chemical-resistant surface for durability"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable long-term operation",
+                "Overload protection system",
+                "Reliable for continuous mixing tasks",
+                "Ideal for research, education, and industry"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Heating function",
+                    "value": "Not applicable"
+                },
+                {
+                    "value": "Digital speed control system"
+                },
+                {
+                    "value": "Stable stirring performance"
+                },
+                {
+                    "value": "Reliable for long-term use"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "200–1500 rpm"
+                },
+                {
+                    "key": "Number of Positions",
+                    "value": "4"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "400 ml per position"
+                },
+                {
+                    "key": "Drive",
+                    "value": "Independent stirring drive for each position"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Work Plate Material",
+                    "value": "Stainless steel"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "698 × 270 × 120 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "9.5 kg"
+                },
+                {
+                    "value": "Compact bench-friendly design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–120/200–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Overload protection"
+                },
+                {
+                    "key": "Certification ",
+                    "value": "IP20 Protection class"
+                },
+                {
+                    "value": "Designed for safe laboratory operation"
+                }
+            ]
+        }
+    ],
+    "id": "ms-h340-s4",
+    "sub_category_id": "multi-channel-stirrers"
 }

@@ -1,88 +1,143 @@
 {
-  "meta": {
-    "title": "MS-H-S10 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
-    "description": " Discover MS-H-S10 by Spark Scientific Pvt Ltd  a 10-position multi-channel hotplate stirrer with brushless DC motor, stainless steel work plate, and heating up to 120°C. Ideal for uniform heating and reliable stirring in your lab.",
-    "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate"
-  },
-  "heading": "MS-H-S10",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-  "The MS-H-S10 Magnetic Stirrer is a powerful digital magnetic stirrer that can mix multiple samples accurately and quickly. The MS-H-S10 Lab Stirrer features ten stirring settings to ensure all samples are mixed evenly, making it ideal for laboratories handling large numbers of samples. A reliable motor powers each position, maintaining consistent speed and accuracy across parallel experiments.",
-  "The sturdy stainless steel work plate is chemical-resistant and built for long-lasting use. Compact, powerful, and user-friendly, the MS-H-S10 is suitable for educational, research, and industrial applications requiring reliable, simultaneous mixing with enhanced control and efficiency."
-],
-
-  "product_images": [
-    { "src": "MS-H-S10.png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10（2）.png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10 (2).png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10 (3).png", "alt": "MS-H-S10" }
-  ],
-
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "10 stirring positions with uniform speed",
-        "Reliable digital magnetic stirrer",
-        "Consistent mixing for multiple samples",
-        "Ideal for high-throughput labs"
-      ]
+    "meta": {
+        "title": "MS-H-S10 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
+        "description": " Discover MS-H-S10 by Spark Scientific Pvt Ltd  a 10-position multi-channel hotplate stirrer with brushless DC motor, stainless steel work plate, and heating up to 120°C. Ideal for uniform heating and reliable stirring in your lab.",
+        "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Stainless steel work plate",
-        "Compact multi-position structure",
-        "Easy-to-use digital interface",
-        "Durable chemical-resistant surface"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable operation for long use",
-        "Overload protection system",
-        "Reliable for continuous lab work",
-        "Suitable for education, research, and industry"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Heating function", "value": " Not applicable" },
-        { "value": "Digital speed control system" },
-        { "value": "Stable stirring performance" },
-        { "value": "Long-term reliability" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "0–1100 rpm" },
-        { "key": "Number of Positions", "value": "10" },
-        { "key": "Max Stirring Volume", "value": "0.4 L x 10" },
-        { "key": "Drive", "value": "Independent stirring for each position" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Work Plate Material", "value": "Stainless steel" },
-        { "key": "Dimensions", "value": "182 × 622 × 65 mm" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "value": "Compact benchtop design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–120/200–240V, 50/60Hz" },
-        { "key": "Safety", "value": "Overload protection" },
-        { "key": "Certificat", "value": "IP20 Protection class" },
-        { "value": "Reliable for continuous laboratory use" }
-      ]
-    }
-  ]
+    "heading": "MS-H-S10",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS-H-S10 Magnetic Stirrer is a powerful digital magnetic stirrer that can mix multiple samples accurately and quickly. The MS-H-S10 Lab Stirrer features ten stirring settings to ensure all samples are mixed evenly, making it ideal for laboratories handling large numbers of samples. A reliable motor powers each position, maintaining consistent speed and accuracy across parallel experiments.",
+        "The sturdy stainless steel work plate is chemical-resistant and built for long-lasting use. Compact, powerful, and user-friendly, the MS-H-S10 is suitable for educational, research, and industrial applications requiring reliable, simultaneous mixing with enhanced control and efficiency."
+    ],
+    "product_images": [
+        {
+            "src": "MS-H-S10.png",
+            "alt": "MS-H-S10"
+        },
+        {
+            "src": "MS-H-S10（2）.png",
+            "alt": "MS-H-S10"
+        },
+        {
+            "src": "MS-H-S10 (2).png",
+            "alt": "MS-H-S10"
+        },
+        {
+            "src": "MS-H-S10 (3).png",
+            "alt": "MS-H-S10"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "10 stirring positions with uniform speed",
+                "Reliable digital magnetic stirrer",
+                "Consistent mixing for multiple samples",
+                "Ideal for high-throughput labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Stainless steel work plate",
+                "Compact multi-position structure",
+                "Easy-to-use digital interface",
+                "Durable chemical-resistant surface"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable operation for long use",
+                "Overload protection system",
+                "Reliable for continuous lab work",
+                "Suitable for education, research, and industry"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Heating function",
+                    "value": " Not applicable"
+                },
+                {
+                    "value": "Digital speed control system"
+                },
+                {
+                    "value": "Stable stirring performance"
+                },
+                {
+                    "value": "Long-term reliability"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "0–1100 rpm"
+                },
+                {
+                    "key": "Number of Positions",
+                    "value": "10"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "0.4 L x 10"
+                },
+                {
+                    "key": "Drive",
+                    "value": "Independent stirring for each position"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Work Plate Material",
+                    "value": "Stainless steel"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "182 × 622 × 65 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.2 kg"
+                },
+                {
+                    "value": "Compact benchtop design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–120/200–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Overload protection"
+                },
+                {
+                    "key": "Certificat",
+                    "value": "IP20 Protection class"
+                },
+                {
+                    "value": "Reliable for continuous laboratory use"
+                }
+            ]
+        }
+    ],
+    "id": "ms-h-s10",
+    "sub_category_id": "multi-channel-stirrers"
 }

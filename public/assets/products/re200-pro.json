@@ -1,83 +1,131 @@
 {
-  "meta": {
-    "title": " RE200 - PRO| Industrial Rotary Evaporator | Spark Scientific Pvt. Ltd.",
-    "description": "The RE200-Pro Industrial Rotary Evaporator from Spark Scientific Pvt. Ltd. offers high efficiency, safety features, and consistent performance for advanced labs.",
-    "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments"
-  },
-  "heading": "RE200-PRO",
-  "sub_heading": "Digital Rotary Evaporator",
-  "overview": [
-"The RE200-Pro is a dependable and effective way to speed up evaporation in both research and industrial settings. The RE200-Pro rotary evaporator is small but powerful, and it performs solvent recovery and concentration operations with accuracy and safety. The DLAB RE200-Pro evaporator has easy-to-use digital controls that let you change the rotation speed and heating temperature with precision."  ,
-"It is a digital rotary evaporator that improves workflow efficiency by always working consistently. The RE200-Pro is a reliable tool for chemical, pharmaceutical, and academic applications in labs all over the world. It is known as advanced laboratory equipment and vital laboratory instruments, and it guarantees steady, long-lasting performance in evaporation operations."
-  ],
-  "product_images": [
-    { "src": "RE200-Pro.png", "alt": "RE200-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Smooth rotation for efficient solvent recovery",
-        "Precise digital speed and temperature control",
-        "Reliable for evaporation of various solvents",
-        "Consistent performance in routine applications"
-      ]
+    "meta": {
+        "title": " RE200 - PRO| Industrial Rotary Evaporator | Spark Scientific Pvt. Ltd.",
+        "description": "The RE200-Pro Industrial Rotary Evaporator from Spark Scientific Pvt. Ltd. offers high efficiency, safety features, and consistent performance for advanced labs.",
+        "keywords": "RE200 - PRO, RE200-Pro rotary evaporator, DLAB RE200-Pro evaporator, digital rotary evaporator, Industrial Rotary Evaporator, Rotary Evaporator, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact structure with ergonomic layout",
-        "Clear LCD display",
-        "Easy assembly and operation",
-        "Built for long-term durability"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overheat protection system",
-        "Secure flask attachment mechanism",
-        "Automatic shut-off features",
-        "Certified for lab safety standards"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Rotation Speed", "value": "10 – 150 rpm" },
-        { "key": "Power", "value": "4600W" },
-        { "key": "Heating Bath", "value": "Digital temperature control" },
-        { "key": "Display", "value": "Digital LCD interface" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Evaporating Flask", "value": "20 L" },
-        { "key": "Receiving Flask", "value": "10 L" },
-        { "key": "Condenser", "value": "Vertical type" },
-        { "value": "Reliable for small to medium-scale tasks" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "1160 × 600 × 1860 mm" },
-        { "key": "Time Setting Range", "value": "0-999 min" },
-        { "value": "Compact benchtop design" },
-        { "value": "Robust and stable frame" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "220V, 50/60Hz" },
-        { "value": "Safety: Overheat and overload protection" },
-        { "key": "Heating Power", "value": "4400W" },
-        { "value": "Designed for safe continuous operation" }
-      ]
-    }
-  ]
+    "heading": "RE200-PRO",
+    "sub_heading": "Digital Rotary Evaporator",
+    "overview": [
+        "The RE200-Pro is a dependable and effective way to speed up evaporation in both research and industrial settings. The RE200-Pro rotary evaporator is small but powerful, and it performs solvent recovery and concentration operations with accuracy and safety. The DLAB RE200-Pro evaporator has easy-to-use digital controls that let you change the rotation speed and heating temperature with precision.",
+        "It is a digital rotary evaporator that improves workflow efficiency by always working consistently. The RE200-Pro is a reliable tool for chemical, pharmaceutical, and academic applications in labs all over the world. It is known as advanced laboratory equipment and vital laboratory instruments, and it guarantees steady, long-lasting performance in evaporation operations."
+    ],
+    "product_images": [
+        {
+            "src": "RE200-Pro.png",
+            "alt": "RE200-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Smooth rotation for efficient solvent recovery",
+                "Precise digital speed and temperature control",
+                "Reliable for evaporation of various solvents",
+                "Consistent performance in routine applications"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact structure with ergonomic layout",
+                "Clear LCD display",
+                "Easy assembly and operation",
+                "Built for long-term durability"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overheat protection system",
+                "Secure flask attachment mechanism",
+                "Automatic shut-off features",
+                "Certified for lab safety standards"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Rotation Speed",
+                    "value": "10 – 150 rpm"
+                },
+                {
+                    "key": "Power",
+                    "value": "4600W"
+                },
+                {
+                    "key": "Heating Bath",
+                    "value": "Digital temperature control"
+                },
+                {
+                    "key": "Display",
+                    "value": "Digital LCD interface"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Evaporating Flask",
+                    "value": "20 L"
+                },
+                {
+                    "key": "Receiving Flask",
+                    "value": "10 L"
+                },
+                {
+                    "key": "Condenser",
+                    "value": "Vertical type"
+                },
+                {
+                    "value": "Reliable for small to medium-scale tasks"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "1160 × 600 × 1860 mm"
+                },
+                {
+                    "key": "Time Setting Range",
+                    "value": "0-999 min"
+                },
+                {
+                    "value": "Compact benchtop design"
+                },
+                {
+                    "value": "Robust and stable frame"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "220V, 50/60Hz"
+                },
+                {
+                    "value": "Safety: Overheat and overload protection"
+                },
+                {
+                    "key": "Heating Power",
+                    "value": "4400W"
+                },
+                {
+                    "value": "Designed for safe continuous operation"
+                }
+            ]
+        }
+    ],
+    "id": "re200-pro",
+    "sub_category_id": "industrial-rotary-evaporator"
 }

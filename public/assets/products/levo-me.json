@@ -1,83 +1,132 @@
 {
-     "meta": {
-    "title": "Levo ME - Pipette Fillers | Spark Scientific Pvt. Ltd.",
-    "description": "Levo ME Pipette Filler offers precision and control for liquid aspiration, designed by Spark Scientific Pvt. Ltd.",
-    "keywords": "Levo ME, Levo ME pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
+    "meta": {
+        "title": "Levo ME - Pipette Fillers | Spark Scientific Pvt. Ltd.",
+        "description": "Levo ME Pipette Filler offers precision and control for liquid aspiration, designed by Spark Scientific Pvt. Ltd.",
+        "keywords": "Levo ME, Levo ME pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
+    },
     "heading": "Levo ME",
     "sub_heading": "Electronic Pipette Filler",
-   "overview": [
-  "The Levo ME Pipette Filler is an electronic pipette filler for accurate and easy liquid handling in modern labs. It can be used with glass or plastic pipettes for effortless aspiration and dispensing, requiring minimal effort from the user. The electronic controls offer adjustable speed along with consistent and reliable performance for laboratory pipette filling in research, clinical, or educational laboratories.",
-  "With a compact design, durability, and ease of use, the Levo ME Pipette Filler enhances performance while maintaining precision. As a reliable laboratory pipette filler, it is vital for maintaining professional laboratory equipment and instruments and achieving reproducible, dependable results."
-],
-
+    "overview": [
+        "The Levo ME Pipette Filler is an electronic pipette filler for accurate and easy liquid handling in modern labs. It can be used with glass or plastic pipettes for effortless aspiration and dispensing, requiring minimal effort from the user. The electronic controls offer adjustable speed along with consistent and reliable performance for laboratory pipette filling in research, clinical, or educational laboratories.",
+        "With a compact design, durability, and ease of use, the Levo ME Pipette Filler enhances performance while maintaining precision. As a reliable laboratory pipette filler, it is vital for maintaining professional laboratory equipment and instruments and achieving reproducible, dependable results."
+    ],
     "product_images": [
-      { "src": "Levo ME.png", "alt": "Levo ME Pipette Filler" }
+        {
+            "src": "Levo ME.png",
+            "alt": "Levo ME Pipette Filler"
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "Precise and efficient aspiration and dispensing",
-          "Adjustable speed control for versatile Liquid Handling",
-          "Compatible with glass and plastic pipettes",
-          "Reliable performance for research, clinical, and educational laboratories"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Ergonomic, lightweight design for comfortable operation",
-          "Charging Time: 2-3 hours",
-          "Compact and portable for bench-top convenience",
-          "Durable construction for long-term laboratory applications"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Replaceable hydrophobic filter to prevent liquid contamination",
-          "Stable operation for accurate pipetting",
-          "Certified to international laboratory safety standards",
-          "Safe for handling biological and chemical samples"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "Precise and efficient aspiration and dispensing",
+                "Adjustable speed control for versatile Liquid Handling",
+                "Compatible with glass and plastic pipettes",
+                "Reliable performance for research, clinical, and educational laboratories"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Ergonomic, lightweight design for comfortable operation",
+                "Charging Time: 2-3 hours",
+                "Compact and portable for bench-top convenience",
+                "Durable construction for long-term laboratory applications"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Replaceable hydrophobic filter to prevent liquid contamination",
+                "Stable operation for accurate pipetting",
+                "Certified to international laboratory safety standards",
+                "Safe for handling biological and chemical samples"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Control System",
-        "value": [
-          { "key": "Operation", "value": "Electronic control with adjustable speed" },
-          { "key": "Modes", "value": "Aspiration and dispensing via fingertip control" },
-          { "key": "Pipette Compatibility", "value": "Works with glass and plastic pipettes up to 100 ml" },
-          { "key": "Interface", "value": "User-friendly" }
-        ]
-      },
-      {
-        "name": "Temperature & Environment",
-        "value": [
-          { "key": "Operating Range", "value": "10°C–40°C" },
-          { "key": "Storage Range", "value": "0°C–50°C" },
-          { "key": "Humidity", "value": "20–80% RH, non-condensing" }
-        ]
-      },
-      {
-        "name": "Physical Specifications",
-        "value": [
-          { "key": "Weight", "value": "200 g" },
-          { "key": "Durability", "value": "Laboratory-grade construction" },
-          { "key": "Footprint", "value": "Compact, bench-top friendly" },
-          { "key": "Pipette Types", "value": "Glass or Plastic Pipette (0.1-100 mL) Pasteur Pipettes" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Power Supply", "value": "Rechargeable battery / direct charging (model-specific)" },
-          { "key": "Safety Features", "value": "Hydrophobic filter, overload protection" },
-          { "key": "Energy", "value": "Energy-efficient operation" },
-          { "key": "Certification", "value": "Certified laboratory equipment meeting international safety standards" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Operation",
+                    "value": "Electronic control with adjustable speed"
+                },
+                {
+                    "key": "Modes",
+                    "value": "Aspiration and dispensing via fingertip control"
+                },
+                {
+                    "key": "Pipette Compatibility",
+                    "value": "Works with glass and plastic pipettes up to 100 ml"
+                },
+                {
+                    "key": "Interface",
+                    "value": "User-friendly"
+                }
+            ]
+        },
+        {
+            "name": "Temperature & Environment",
+            "value": [
+                {
+                    "key": "Operating Range",
+                    "value": "10°C–40°C"
+                },
+                {
+                    "key": "Storage Range",
+                    "value": "0°C–50°C"
+                },
+                {
+                    "key": "Humidity",
+                    "value": "20–80% RH, non-condensing"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Weight",
+                    "value": "200 g"
+                },
+                {
+                    "key": "Durability",
+                    "value": "Laboratory-grade construction"
+                },
+                {
+                    "key": "Footprint",
+                    "value": "Compact, bench-top friendly"
+                },
+                {
+                    "key": "Pipette Types",
+                    "value": "Glass or Plastic Pipette (0.1-100 mL) Pasteur Pipettes"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "Rechargeable battery / direct charging (model-specific)"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Hydrophobic filter, overload protection"
+                },
+                {
+                    "key": "Energy",
+                    "value": "Energy-efficient operation"
+                },
+                {
+                    "key": "Certification",
+                    "value": "Certified laboratory equipment meeting international safety standards"
+                }
+            ]
+        }
+    ],
+    "id": "levo-me",
+    "sub_category_id": "pipette-fillers"
+}

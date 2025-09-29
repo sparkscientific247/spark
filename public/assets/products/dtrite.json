@@ -1,84 +1,136 @@
 {
     "meta": {
-    "title": "dTrite - Electronic Dispenser and Titrator | Spark Scientific Pvt. Ltd.",
-    "description": "The dTrite Electronic Dispenser ensures consistent titration accuracy, offered by Spark Scientific Pvt. Ltd.",
-    "keywords": "dTrite, dTrite electronic dispenser,dTrite titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
+        "title": "dTrite - Electronic Dispenser and Titrator | Spark Scientific Pvt. Ltd.",
+        "description": "The dTrite Electronic Dispenser ensures consistent titration accuracy, offered by Spark Scientific Pvt. Ltd.",
+        "keywords": "dTrite, dTrite electronic dispenser,dTrite titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments "
+    },
     "heading": "dTrite",
     "sub_heading": "Electronic Dispenser and Titrator",
-   "overview": [
-"The dTrite mechanical dispensing and titration instrument offers reliable, high-precision handling of liquid samples, and has been designed to substantially improve liquid handling in modern laboratory environments. Equipped with fully digital controls for dispensing, it produces accurate and repeatable dispensing capabilities suitable for both routine laboratory experiments and advanced laboratory workflows. The dTrite mechanical dispenser and titrator is suitable for applications such as titration, reagent dispensing, and microplate applications to improve handling speed and improve precision, while reducing manual error.",
-"Made from durable construction, the compact design of the dTrite allows for easy integration with other laboratory instruments and equipment to improve lab space and keep your work surface organized. dTrite has been used extensively in academic, research, and industrial laboratories to provide reliability, precision, and safety for all your electronic dispensing and titration applications."
-],
-
+    "overview": [
+        "The dTrite mechanical dispensing and titration instrument offers reliable, high-precision handling of liquid samples, and has been designed to substantially improve liquid handling in modern laboratory environments. Equipped with fully digital controls for dispensing, it produces accurate and repeatable dispensing capabilities suitable for both routine laboratory experiments and advanced laboratory workflows. The dTrite mechanical dispenser and titrator is suitable for applications such as titration, reagent dispensing, and microplate applications to improve handling speed and improve precision, while reducing manual error.",
+        "Made from durable construction, the compact design of the dTrite allows for easy integration with other laboratory instruments and equipment to improve lab space and keep your work surface organized. dTrite has been used extensively in academic, research, and industrial laboratories to provide reliability, precision, and safety for all your electronic dispensing and titration applications."
+    ],
     "product_images": [
-      { "src": "dTirte.png", "alt": "dTrite" }
+        {
+            "src": "dTirte.png",
+            "alt": "dTrite"
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "High-precision electronic dispensing and titration",
-          "Reliable for routine and advanced laboratory tasks",
-          "Ensures accurate and repeatable liquid handling",
-          "Minimizes manual errors and improves workflow efficiency"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Compact, ergonomic benchtop design",
-          "Durable for continuous laboratory use",
-          "Integrates seamlessly with other lab instruments",
-          "User-friendly digital controls"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Leak-proof dispensing and titration mechanism",
-          "Reduces chemical handling risks",
-          "Built with robust lab-grade materials",
-          "Safe for daily laboratory operations"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "High-precision electronic dispensing and titration",
+                "Reliable for routine and advanced laboratory tasks",
+                "Ensures accurate and repeatable liquid handling",
+                "Minimizes manual errors and improves workflow efficiency"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact, ergonomic benchtop design",
+                "Durable for continuous laboratory use",
+                "Integrates seamlessly with other lab instruments",
+                "User-friendly digital controls"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Leak-proof dispensing and titration mechanism",
+                "Reduces chemical handling risks",
+                "Built with robust lab-grade materials",
+                "Safe for daily laboratory operations"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Functionality",
-        "value": [
-          { "key": "Support", "value": "Electronic dispensing & titration" },
-          { "key": "Volume Range", "value": "0.01–99.99 mL, resolution 10 µL" },
-          { "key": "Precision", "value": "High precision with digital control" },
-          { "key": "Consistency", "value": "Accurate, consistent performance" }
-        ]
-      },
-      {
-        "name": "Applications",
-        "value": [
-          { "key": "Usage", "value": "Ideal for titration & reagent dispensing" },
-          { "key": "Lab Types", "value": "Suitable for academic, research & industry labs" },
-          { "key": "Speed", "value": "16 Levels" },
-          { "key": "Efficiency", "value": "Boosts efficiency in lab workflows" }
-        ]
-      },
-      {
-        "name": "Physical Structure",
-        "value": [
-          { "key": "Ergonomics", "value": "Compact, ergonomic benchtop design" },
-          { "key": "Volume Accuracy", "value": "10 mL R=0.2%, CV=0.07%" },
-          { "key": "Lightweight", "value": "Lightweight & easy to operate" },
-          { "key": "Routine Use", "value": "Reliable for routine lab use" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Operation", "value": "Operates on standard lab power" },
-          { "key": "Safety", "value": "Built-in safety & leak protection" },
-          { "key": "Quality Control", "value": "CDIN EN ISO 8655" },
-          { "key": "Daily Use", "value": "Trusted for safe daily performance" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Functionality",
+            "value": [
+                {
+                    "key": "Support",
+                    "value": "Electronic dispensing & titration"
+                },
+                {
+                    "key": "Volume Range",
+                    "value": "0.01–99.99 mL, resolution 10 µL"
+                },
+                {
+                    "key": "Precision",
+                    "value": "High precision with digital control"
+                },
+                {
+                    "key": "Consistency",
+                    "value": "Accurate, consistent performance"
+                }
+            ]
+        },
+        {
+            "name": "Applications",
+            "value": [
+                {
+                    "key": "Usage",
+                    "value": "Ideal for titration & reagent dispensing"
+                },
+                {
+                    "key": "Lab Types",
+                    "value": "Suitable for academic, research & industry labs"
+                },
+                {
+                    "key": "Speed",
+                    "value": "16 Levels"
+                },
+                {
+                    "key": "Efficiency",
+                    "value": "Boosts efficiency in lab workflows"
+                }
+            ]
+        },
+        {
+            "name": "Physical Structure",
+            "value": [
+                {
+                    "key": "Ergonomics",
+                    "value": "Compact, ergonomic benchtop design"
+                },
+                {
+                    "key": "Volume Accuracy",
+                    "value": "10 mL R=0.2%, CV=0.07%"
+                },
+                {
+                    "key": "Lightweight",
+                    "value": "Lightweight & easy to operate"
+                },
+                {
+                    "key": "Routine Use",
+                    "value": "Reliable for routine lab use"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Operation",
+                    "value": "Operates on standard lab power"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Built-in safety & leak protection"
+                },
+                {
+                    "key": "Quality Control",
+                    "value": "CDIN EN ISO 8655"
+                },
+                {
+                    "key": "Daily Use",
+                    "value": "Trusted for safe daily performance"
+                }
+            ]
+        }
+    ],
+    "id": "dtrite",
+    "sub_category_id": "electronic-dispenser-and-titrator"
+}

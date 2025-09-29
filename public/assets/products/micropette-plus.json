@@ -1,91 +1,147 @@
 {
-  "meta": {
-    "title": "Micropette Plus - Mechanical Pipettes | Spark Scientific Pvt. Ltd.",
-    "description": "Micropette Plus by Spark Scientific Pvt. Ltd. ensures precise pipetting with enhanced comfort and durability.",
-    "keywords": "Micropette Plus, Micropette Plus pipettor, lab pipette , dlab, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
-  },
-  "heading": "Micropette Plus",
-  "sub_heading": "Manual Pipette",
-"overview": [
-"The Micropette Plus is a high-end lab pipette that is developed to accurately and reliably move liquids in modern labs. The DLAB Micropette Plus pipettor is a high-quality instrument that is light and easy to grasp, so it doesn't get tiring to use for long periods of time. It is one of the Mechanical Pipettes and boasts a smooth piston motion, the ability to control the volume exactly, and the ability to be autoclaved for long-lasting durability."  ,
-"The Micropette Plus is a popular tool for research and diagnostics since it satisfies ISO8655-2 standards and has a low error rate and good precision. It is a dependable pipette that is just as manual pipettes for the lab. It is one of the most important tools and pieces of equipment in the lab."
-],
-
-  "product_images": [
-    { "src": "MicroPette Plus(2-20ul)Metal Tips.png", "alt": "Micropette Plus Pipette" },
-    { "src": "MicroPette Plus8(magnetic suction model).png", "alt": "Micropette Plus Pipette" },
-    { "src": "MicroPette Plus8-Channel（100-1000）.png", "alt": "Micropette Plus Pipette" },
-    { "src": "MicroPette Plus8-Channel.png", "alt": "Micropette Plus Pipette" },
-    { "src": "MicroPette Plus12(magnetic suction model).png", "alt": "Micropette Plus Pipette" },
-        { "src": "MicroPette Plus12-Channel.png", "alt": "Micropette Plus Pipette" }
-
-
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High accuracy and precision, ISO8655-2 compliant",
-        "Smooth piston action for effortless pipetting",
-        "Low error rates for consistent results",
-        "Reliable performance in research and diagnostics"
-      ]
+    "meta": {
+        "title": "Micropette Plus - Mechanical Pipettes | Spark Scientific Pvt. Ltd.",
+        "description": "Micropette Plus by Spark Scientific Pvt. Ltd. ensures precise pipetting with enhanced comfort and durability.",
+        "keywords": "Micropette Plus, Micropette Plus pipettor, lab pipette , dlab, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Ergonomic and lightweight construction",
-        "Clear digital volume display window",
-        "Available in single and multi-channel models (8 & 12)",
-        "Fully autoclavable for contamination-free use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Resistant to chemical and physical wear",
-        "Autoclavable parts ensure safe sterilization",
-        "Manufactured under strict quality standards",
-        "Reliable for long-term laboratory use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Autoclavable", "value": "Fully autoclavable at 121°C" },
-        { "value": "Chemical and heat resistant" },
-        { "value": "Contamination-free operation" },
-        { "value": "Reusable after sterilization" }
-      ]
-    },
-    {
-      "name": "Pipetting Performance",
-      "value": [
-        { "key": "Volume", "value": "0.1 µL to 10 mL" },
-        { "key": "Accuracy", "value": "±0.6% – ±1.0%" },
-        { "key": "Precision", "value": "CV ≤ 0.2% – 0.6%" },
-        { "value": "ISO8655-2 compliant" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Design", "value": "Lightweight ergonomic design" },
-        { "key": "Test Volume", "value": "5000 μL" },
-        { "value": "Durable body construction" },
-        { "key": "Volume Range", "value": "5000 μL" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "value": "Manual, no power required" },
-        { "value": "Volume lock mechanism" },
-        { "value": "Reliable for labs and diagnostics" },
-        { "value": "Built for long-term use" }
-      ]
-    }
-  ]
+    "heading": "Micropette Plus",
+    "sub_heading": "Manual Pipette",
+    "overview": [
+        "The Micropette Plus is a high-end lab pipette that is developed to accurately and reliably move liquids in modern labs. The DLAB Micropette Plus pipettor is a high-quality instrument that is light and easy to grasp, so it doesn't get tiring to use for long periods of time. It is one of the Mechanical Pipettes and boasts a smooth piston motion, the ability to control the volume exactly, and the ability to be autoclaved for long-lasting durability.",
+        "The Micropette Plus is a popular tool for research and diagnostics since it satisfies ISO8655-2 standards and has a low error rate and good precision. It is a dependable pipette that is just as manual pipettes for the lab. It is one of the most important tools and pieces of equipment in the lab."
+    ],
+    "product_images": [
+        {
+            "src": "MicroPette Plus(2-20ul)Metal Tips.png",
+            "alt": "Micropette Plus Pipette"
+        },
+        {
+            "src": "MicroPette Plus8(magnetic suction model).png",
+            "alt": "Micropette Plus Pipette"
+        },
+        {
+            "src": "MicroPette Plus8-Channel（100-1000）.png",
+            "alt": "Micropette Plus Pipette"
+        },
+        {
+            "src": "MicroPette Plus8-Channel.png",
+            "alt": "Micropette Plus Pipette"
+        },
+        {
+            "src": "MicroPette Plus12(magnetic suction model).png",
+            "alt": "Micropette Plus Pipette"
+        },
+        {
+            "src": "MicroPette Plus12-Channel.png",
+            "alt": "Micropette Plus Pipette"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High accuracy and precision, ISO8655-2 compliant",
+                "Smooth piston action for effortless pipetting",
+                "Low error rates for consistent results",
+                "Reliable performance in research and diagnostics"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Ergonomic and lightweight construction",
+                "Clear digital volume display window",
+                "Available in single and multi-channel models (8 & 12)",
+                "Fully autoclavable for contamination-free use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Resistant to chemical and physical wear",
+                "Autoclavable parts ensure safe sterilization",
+                "Manufactured under strict quality standards",
+                "Reliable for long-term laboratory use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Autoclavable",
+                    "value": "Fully autoclavable at 121°C"
+                },
+                {
+                    "value": "Chemical and heat resistant"
+                },
+                {
+                    "value": "Contamination-free operation"
+                },
+                {
+                    "value": "Reusable after sterilization"
+                }
+            ]
+        },
+        {
+            "name": "Pipetting Performance",
+            "value": [
+                {
+                    "key": "Volume",
+                    "value": "0.1 µL to 10 mL"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±0.6% – ±1.0%"
+                },
+                {
+                    "key": "Precision",
+                    "value": "CV ≤ 0.2% – 0.6%"
+                },
+                {
+                    "value": "ISO8655-2 compliant"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Design",
+                    "value": "Lightweight ergonomic design"
+                },
+                {
+                    "key": "Test Volume",
+                    "value": "5000 μL"
+                },
+                {
+                    "value": "Durable body construction"
+                },
+                {
+                    "key": "Volume Range",
+                    "value": "5000 μL"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "value": "Manual, no power required"
+                },
+                {
+                    "value": "Volume lock mechanism"
+                },
+                {
+                    "value": "Reliable for labs and diagnostics"
+                },
+                {
+                    "value": "Built for long-term use"
+                }
+            ]
+        }
+    ],
+    "id": "micropette-plus",
+    "sub_category_id": "mechanical-pipettes"
 }

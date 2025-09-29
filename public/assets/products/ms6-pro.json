@@ -1,85 +1,133 @@
 {
-  "meta": {
-    "title": "MS6-Pro | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
-    "description": "The MS6-Pro from Spark Scientific Pvt. Ltd. delivers advanced performance with precise heating, digital control, and robust stirring capacity for demanding applications.",
-    "keywords": "MS6-Pro, Magnetic Stirrers (Non-Heating), MS6-Pro Magnetic Stirrer, Multi-Position Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS6-Pro, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MS6-Pro",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-  "The MS6-Pro Magnetic Stirrer is a professional-grade product from our Magnetic Stirrers (Non-Heating) series. It has six stirring settings for efficient parallel mixing. It is a reliable Multi-Position Magnetic Stirrer that works the same way on all samples, making it perfect for research, education, and industrial use. This high-tech Laboratory Magnetic Stirrer has digital controls that let you change the speed exactly, making it useful for a wide range of mixing tasks.",
-  "The Digital Magnetic Stirrer MS6-Pro will endure a long time because it is made of strong materials and has a surface that resists chemicals. The MS6-Pro is a must-have for modern labs because it is small and easy to operate."
-],
-
-  "product_images": [
-    { "src": "MS6-Pro.png", "alt": "MS6-Pro" },
-    { "src": "MS6-Pro-(2).png", "alt": "MS6-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "1 stirring position with uniform speed",
-        "Reliable digital magnetic stirrer",
-        "Consistent parallel sample mixing",
-        "Ideal for high-throughput applications"
-      ]
+    "meta": {
+        "title": "MS6-Pro | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
+        "description": "The MS6-Pro from Spark Scientific Pvt. Ltd. delivers advanced performance with precise heating, digital control, and robust stirring capacity for demanding applications.",
+        "keywords": "MS6-Pro, Magnetic Stirrers (Non-Heating), MS6-Pro Magnetic Stirrer, Multi-Position Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS6-Pro, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Durable stainless steel work plate",
-        "Compact multi-position structure",
-        "Easy-to-use digital controls",
-        "Chemical-resistant surface"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable long-term operation",
-        "Overload protection system",
-        "Reliable for continuous use",
-        "Certified for laboratory safety"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "value": "Heating function: Not applicable" },
-        { "value": "Digital speed control system" },
-        { "value": "Stable non-heating stirring" },
-        { "value": "Reliable long-term performance" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "200–1500 rpm" },
-        { "key": "Number of Positions", "value": "1" },
-        { "key": "Max Stirring Volume", "value": "5L per position" },
-        { "key": "Drive", "value": "Individual stirring for each point" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Work Plate Material", "value": "Aluminium cover with ceramic coating" },
-        { "key": "Dimensions", "value": "320 × 180 × 108 mm" },
-        { "key": "Weight", "value": "2.2 kg" },
-        { "value": "Space-saving laboratory design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Safety: Overload protection" },
-        { "key": "Certification", "value": "IP21 Protection class" },
-        { "value": "Reliable continuous lab operation" }
-      ]
-    }
-  ]
+    "heading": "MS6-Pro",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS6-Pro Magnetic Stirrer is a professional-grade product from our Magnetic Stirrers (Non-Heating) series. It has six stirring settings for efficient parallel mixing. It is a reliable Multi-Position Magnetic Stirrer that works the same way on all samples, making it perfect for research, education, and industrial use. This high-tech Laboratory Magnetic Stirrer has digital controls that let you change the speed exactly, making it useful for a wide range of mixing tasks.",
+        "The Digital Magnetic Stirrer MS6-Pro will endure a long time because it is made of strong materials and has a surface that resists chemicals. The MS6-Pro is a must-have for modern labs because it is small and easy to operate."
+    ],
+    "product_images": [
+        {
+            "src": "MS6-Pro.png",
+            "alt": "MS6-Pro"
+        },
+        {
+            "src": "MS6-Pro-(2).png",
+            "alt": "MS6-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "1 stirring position with uniform speed",
+                "Reliable digital magnetic stirrer",
+                "Consistent parallel sample mixing",
+                "Ideal for high-throughput applications"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Durable stainless steel work plate",
+                "Compact multi-position structure",
+                "Easy-to-use digital controls",
+                "Chemical-resistant surface"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable long-term operation",
+                "Overload protection system",
+                "Reliable for continuous use",
+                "Certified for laboratory safety"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "value": "Heating function: Not applicable"
+                },
+                {
+                    "value": "Digital speed control system"
+                },
+                {
+                    "value": "Stable non-heating stirring"
+                },
+                {
+                    "value": "Reliable long-term performance"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "200–1500 rpm"
+                },
+                {
+                    "key": "Number of Positions",
+                    "value": "1"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "5L per position"
+                },
+                {
+                    "key": "Drive",
+                    "value": "Individual stirring for each point"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Work Plate Material",
+                    "value": "Aluminium cover with ceramic coating"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "320 × 180 × 108 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "2.2 kg"
+                },
+                {
+                    "value": "Space-saving laboratory design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "value": "Safety: Overload protection"
+                },
+                {
+                    "key": "Certification",
+                    "value": "IP21 Protection class"
+                },
+                {
+                    "value": "Reliable continuous lab operation"
+                }
+            ]
+        }
+    ],
+    "id": "ms6-pro",
+    "sub_category_id": "magnetic-stirrers"
 }

@@ -1,77 +1,118 @@
 {
-  "meta": {
-    "title": "SK-R330-Pro - Rocking Shakers | Spark Scientific Pvt. Ltd.",
-    "description": "Get the SK-R330-Pro Rocking Shaker at Spark Scientific Pvt. Ltd. Powerful, durable, and designed for precision laboratory work.",
-    "keywords": "SK-R330-Pro, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
-  },
-  "heading": "SK-R330-Pro",
-  "sub_heading": "Digital Rocking Shaker",
-  "overview": [
-"The SK-R330-Pro is a high-performance rocking shaker for labs that mixes samples quickly and accurately. This computerized 3D shaker ensures that rocking is even and that results are always consistent for tasks such as cell culture, staining, and hybridization. The SK-R330-Pro has easy-to-use digital controls, adjustable speed, and dependable performance. It works well with other lab equipment and tools."  ,
-"It works well for both ordinary and sophisticated workflows in research, clinical, and industrial labs. This DLAB digital rocking shaker is trusted in both academic and professional settings. It is accurate, durable, and easy to use, making it a vital tool for all mixing and shaking tasks in the lab."
-  ],
-  "product_images": [
-    { "src": "SK-R330-Pro.png", "alt": "SK-R330-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Precise and uniform 3D rocking for reliable sample mixing",
-        "Adjustable speed for various laboratory applications",
-        "Ideal for cell culture, staining, and hybridization",
-        "Ensures consistent results for routine and advanced workflows"
-      ]
+    "meta": {
+        "title": "SK-R330-Pro - Rocking Shakers | Spark Scientific Pvt. Ltd.",
+        "description": "Get the SK-R330-Pro Rocking Shaker at Spark Scientific Pvt. Ltd. Powerful, durable, and designed for precision laboratory work.",
+        "keywords": "SK-R330-Pro, Laboratory Rocking Shaker, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital controls for easy operation",
-        "Compact, ergonomic benchtop design",
-        "Durable construction for continuous laboratory use",
-        "Integrates seamlessly with other lab instruments"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable platform to prevent sample spillage",
-        "Built with robust lab-grade materials",
-        "Safe for daily laboratory operation",
-        "Reliable performance under continuous use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Motion & Performance",
-      "value": [
-        { "key": "Motion Type", "value": "3D rocking motion for thorough mixing" },
-        { "key": "Speed Range", "value": "10–70 rpm" },
-        { "key": "Time Settings", "value": "1 min–19 h 59 min" },
-        { "key": "Applications", "value": "Cell culture, staining, hybridization, and general sample mixing" },
-        { "value": "Supports microplates, flasks, and tubes" },
-        { "value": "Compatible with academic, biotech, and pharmaceutical labs" },
-        { "value": "Supports routine and advanced laboratory workflows" },
-        { "value": "Enhances efficiency in lab operations" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "value": "Built-in safety mechanisms for reliable operation" },
-        { "value": "Stable and consistent performance" },
-        { "value": "Safe for continuous laboratory use" }
-      ]
-    },
-    {
-      "name": "Physical & Build",
-      "value": [
-        { "key": "Display", "value": "LCD" },
-        { "value": "Durable construction for long-term use" },
-        { "key": "Weight", "value": "9 kg" },
-        { "value": "Easy to clean and maintain" }
-      ]
-    }
-  ]
+    "heading": "SK-R330-Pro",
+    "sub_heading": "Digital Rocking Shaker",
+    "overview": [
+        "The SK-R330-Pro is a high-performance rocking shaker for labs that mixes samples quickly and accurately. This computerized 3D shaker ensures that rocking is even and that results are always consistent for tasks such as cell culture, staining, and hybridization. The SK-R330-Pro has easy-to-use digital controls, adjustable speed, and dependable performance. It works well with other lab equipment and tools.",
+        "It works well for both ordinary and sophisticated workflows in research, clinical, and industrial labs. This DLAB digital rocking shaker is trusted in both academic and professional settings. It is accurate, durable, and easy to use, making it a vital tool for all mixing and shaking tasks in the lab."
+    ],
+    "product_images": [
+        {
+            "src": "SK-R330-Pro.png",
+            "alt": "SK-R330-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Precise and uniform 3D rocking for reliable sample mixing",
+                "Adjustable speed for various laboratory applications",
+                "Ideal for cell culture, staining, and hybridization",
+                "Ensures consistent results for routine and advanced workflows"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Digital controls for easy operation",
+                "Compact, ergonomic benchtop design",
+                "Durable construction for continuous laboratory use",
+                "Integrates seamlessly with other lab instruments"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable platform to prevent sample spillage",
+                "Built with robust lab-grade materials",
+                "Safe for daily laboratory operation",
+                "Reliable performance under continuous use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Motion & Performance",
+            "value": [
+                {
+                    "key": "Motion Type",
+                    "value": "3D rocking motion for thorough mixing"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "10–70 rpm"
+                },
+                {
+                    "key": "Time Settings",
+                    "value": "1 min–19 h 59 min"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Cell culture, staining, hybridization, and general sample mixing"
+                },
+                {
+                    "value": "Supports microplates, flasks, and tubes"
+                },
+                {
+                    "value": "Compatible with academic, biotech, and pharmaceutical labs"
+                },
+                {
+                    "value": "Supports routine and advanced laboratory workflows"
+                },
+                {
+                    "value": "Enhances efficiency in lab operations"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "value": "Built-in safety mechanisms for reliable operation"
+                },
+                {
+                    "value": "Stable and consistent performance"
+                },
+                {
+                    "value": "Safe for continuous laboratory use"
+                }
+            ]
+        },
+        {
+            "name": "Physical & Build",
+            "value": [
+                {
+                    "key": "Display",
+                    "value": "LCD"
+                },
+                {
+                    "value": "Durable construction for long-term use"
+                },
+                {
+                    "key": "Weight",
+                    "value": "9 kg"
+                },
+                {
+                    "value": "Easy to clean and maintain"
+                }
+            ]
+        }
+    ],
+    "id": "sk-r330-pro",
+    "sub_category_id": "rocking-shakers"
 }

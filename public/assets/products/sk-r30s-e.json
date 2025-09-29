@@ -1,85 +1,137 @@
 {
-  "meta": {
-    "title ": "SK-R30S-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
-    "keywords": "SK-R30S-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
-    "description": "Shop the SK-R30S-E Deck Rocking Shaker at Spark Scientific Pvt. Ltd. Compact, durable, and efficient for laboratory mixing."
-  },
-  "heading": "SK-R30S-E",
-  "sub_heading": "Deck Rocking Laboratory Shaker",
-  "overview": [
-"The SK-R30S-E is a dependable model from the Deck Rocking Shakers line. It is made for gentle and effective mixing in research labs and diagnostic labs. This Digital Rocking Shaker Machine is very useful since it has a smooth see-saw motion that works well for staining, de-staining, gel treatments, and hybridization. The SK-R30S-E is different from regular Rocking Shakers or a digital 3D shaker since it has a deck-style platform that can hold a lot of samples for both simple and complex operations."  ,
-"This long-lasting laboratory shaker is part of the trusted DLAB shakers family. It has adjustable speed and timing and runs quietly, making it an essential piece of laboratory equipment and a reliable tool for getting consistent and reproducible results."
-  ],
-  "product_images": [
-    { "src": ".png", "alt": "SK-R30S-E" },
-    { "src": ".png", "alt": "SK-R30S-E" },
-    { "src": ".png", "alt": "SK-R30S-E" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Smooth see-saw rocking motion for gentle mixing",
-        "Adjustable speed and timer settings",
-        "Ideal for staining, de-staining, hybridization, and gel treatments",
-        "Reliable performance for diagnostic and research labs"
-      ]
+    "meta": {
+        "title ": "SK-R30S-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
+        "keywords": "SK-R30S-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
+        "description": "Shop the SK-R30S-E Deck Rocking Shaker at Spark Scientific Pvt. Ltd. Compact, durable, and efficient for laboratory mixing."
     },
-    {
-      "name": "Design",
-      "value": [
-        "Max. load capacity : 1 kg",
-        "Deck-style platform for higher sample capacity",
-        "Quiet and stable operation for continuous use",
-        "Durable construction for routine laboratory applications"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection for safe performance",
-        "Certified to international safety standards",
-        "Stable operation during extended workflows",
-        "Safe for both biological and chemical samples"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Dimensions", "value": "295×160×120 mm" },
-        { "key": "Speed Range", "value": "Adjustable" },
-        { "key": "Weight", "value": "1.8 kg" },
-        { "value": "User-friendly controls" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Speed Range", "value": "0–30 rpm" },
-        { "key": "Applications", "value": "Staining, gel treatments, hybridization, diagnostics" },
-        { "key": "Mixing Uniformity", "value": "Gentle yet consistent results" },
-        { "value": "Optimized for molecular biology and clinical workflows" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "value": "Deck platform design with large sample handling" },
-        { "value": "Durable laboratory-grade construction" },
-        { "key": "Ambient Temperature", "value": "5–40℃" },
-        { "value": "Space-efficient and easy to use" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload/overheat protection system" },
-        { "value": "Energy-efficient performance" },
-        { "value": "International safety certified" }
-      ]
-    }
-  ]
+    "heading": "SK-R30S-E",
+    "sub_heading": "Deck Rocking Laboratory Shaker",
+    "overview": [
+        "The SK-R30S-E is a dependable model from the Deck Rocking Shakers line. It is made for gentle and effective mixing in research labs and diagnostic labs. This Digital Rocking Shaker Machine is very useful since it has a smooth see-saw motion that works well for staining, de-staining, gel treatments, and hybridization. The SK-R30S-E is different from regular Rocking Shakers or a digital 3D shaker since it has a deck-style platform that can hold a lot of samples for both simple and complex operations.",
+        "This long-lasting laboratory shaker is part of the trusted DLAB shakers family. It has adjustable speed and timing and runs quietly, making it an essential piece of laboratory equipment and a reliable tool for getting consistent and reproducible results."
+    ],
+    "product_images": [
+        {
+            "src": ".png",
+            "alt": "SK-R30S-E"
+        },
+        {
+            "src": ".png",
+            "alt": "SK-R30S-E"
+        },
+        {
+            "src": ".png",
+            "alt": "SK-R30S-E"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Smooth see-saw rocking motion for gentle mixing",
+                "Adjustable speed and timer settings",
+                "Ideal for staining, de-staining, hybridization, and gel treatments",
+                "Reliable performance for diagnostic and research labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Max. load capacity : 1 kg",
+                "Deck-style platform for higher sample capacity",
+                "Quiet and stable operation for continuous use",
+                "Durable construction for routine laboratory applications"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection for safe performance",
+                "Certified to international safety standards",
+                "Stable operation during extended workflows",
+                "Safe for both biological and chemical samples"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "295×160×120 mm"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "Adjustable"
+                },
+                {
+                    "key": "Weight",
+                    "value": "1.8 kg"
+                },
+                {
+                    "value": "User-friendly controls"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "0–30 rpm"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Staining, gel treatments, hybridization, diagnostics"
+                },
+                {
+                    "key": "Mixing Uniformity",
+                    "value": "Gentle yet consistent results"
+                },
+                {
+                    "value": "Optimized for molecular biology and clinical workflows"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "value": "Deck platform design with large sample handling"
+                },
+                {
+                    "value": "Durable laboratory-grade construction"
+                },
+                {
+                    "key": "Ambient Temperature",
+                    "value": "5–40℃"
+                },
+                {
+                    "value": "Space-efficient and easy to use"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload/overheat protection system"
+                },
+                {
+                    "value": "Energy-efficient performance"
+                },
+                {
+                    "value": "International safety certified"
+                }
+            ]
+        }
+    ],
+    "id": "sk-r30s-e",
+    "sub_category_id": "deck-rocking-shakers"
 }

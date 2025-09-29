@@ -1,86 +1,148 @@
 {
-  "meta": {
-    "title": "SK-O330-Pro - Orbital Shakers | Spark Scientific Pvt. Ltd.",
-    "description": "The SK-O330-Pro Orbital Shaker delivers precise orbital motion for uniform mixing, ideal for cell culture, staining, hybridization, and molecular biology workflows.",
-    "keywords": "SK-O330-Pro, Orbital Shakers, Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers, laboratory shaker, laboratory equipment, laboratory instruments"
-  },
-  "heading": "SK-O330-Pro",
-  "sub_heading": "Orbital Laboratory Shaker",
-  "overview": [
-"The SK-O330-Pro is a high-performance model from the Orbital Shakers family. It is designed to move in a precise way so that mixing is even. The SK-O330-Pro orbital lab shaker is ideal for cell culture, staining, hybridization, and molecular biology processes compared to a digital 3D shaker or 3D-Shakers, which only provide rocking movement."  ,
-"It is part of DLAB shakers and has adjustable speed and programmable timing for the most flexibility. This small but strong lab shaker works quietly and gives consistent results. The SK-O330-Pro is the best choice for advanced laboratory mixing needs since it is trusted as reliable laboratory equipment and dependable laboratory instruments."
-  ],
-  "product_images": [
-    { "src": "SK-O330-Pro(1).png", "alt": "SK-O330-Pro" },
-     { "src": "SK-O330-Pro（2）.png", "alt": "SK-O330-Pro" },
-      { "src": "SK-O330-Pro(3).png", "alt": "SK-O330-Pro" },
-       { "src": "SK-O330-pro(4).png", "alt": "SK-O330-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Precise orbital motion for uniform mixing",
-        "Adjustable speed and timer settings",
-        "Suitable for cell culture, staining, and hybridization",
-        "Ensures reproducible results in molecular biology"
-      ]
+    "meta": {
+        "title": "SK-O330-Pro - Orbital Shakers | Spark Scientific Pvt. Ltd.",
+        "description": "The SK-O330-Pro Orbital Shaker delivers precise orbital motion for uniform mixing, ideal for cell culture, staining, hybridization, and molecular biology workflows.",
+        "keywords": "SK-O330-Pro, Orbital Shakers, Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers, laboratory shaker, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital LCD interface for accurate control",
-        "Compact yet high-capacity platform",
-        "Quiet and stable operation for continuous use",
-        "Durable construction for routine and advanced labs"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection for reliable performance",
-        "Certified to international safety standards",
-        "Stable during extended operation",
-        "Safe for biological and chemical applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Display", "value": "Digital LCD" },
-        { "key": "Speed", "value": "Adjustable range" },
-        { "key": "Timer", "value": "Programmable for timed/continuous use" },
-        { "key": "Max Load Capacity", "value": "7.5 kg" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Motion Type", "value": "Orbital circular motion" },
-        { "key": "Applications", "value": "Cell culture, staining, hybridization" },
-        { "key": "Mixing Uniformity", "value": "Consistent and precise" },
-        { "key": "Weight", "value": "12 kg" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Design", "value": "Bench-top orbital shaker design" },
-        { "key": "Material", "value": "Durable, laboratory-grade construction" },
-        { "key": "Size", "value": "Compact, space-saving" },
-        { "key": "Dimensions", "value": "370 × 420 × 100 mm" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload and overheat protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
-      ]
-    }
-  ]
+    "heading": "SK-O330-Pro",
+    "sub_heading": "Orbital Laboratory Shaker",
+    "overview": [
+        "The SK-O330-Pro is a high-performance model from the Orbital Shakers family. It is designed to move in a precise way so that mixing is even. The SK-O330-Pro orbital lab shaker is ideal for cell culture, staining, hybridization, and molecular biology processes compared to a digital 3D shaker or 3D-Shakers, which only provide rocking movement.",
+        "It is part of DLAB shakers and has adjustable speed and programmable timing for the most flexibility. This small but strong lab shaker works quietly and gives consistent results. The SK-O330-Pro is the best choice for advanced laboratory mixing needs since it is trusted as reliable laboratory equipment and dependable laboratory instruments."
+    ],
+    "product_images": [
+        {
+            "src": "SK-O330-Pro(1).png",
+            "alt": "SK-O330-Pro"
+        },
+        {
+            "src": "SK-O330-Pro（2）.png",
+            "alt": "SK-O330-Pro"
+        },
+        {
+            "src": "SK-O330-Pro(3).png",
+            "alt": "SK-O330-Pro"
+        },
+        {
+            "src": "SK-O330-pro(4).png",
+            "alt": "SK-O330-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Precise orbital motion for uniform mixing",
+                "Adjustable speed and timer settings",
+                "Suitable for cell culture, staining, and hybridization",
+                "Ensures reproducible results in molecular biology"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Digital LCD interface for accurate control",
+                "Compact yet high-capacity platform",
+                "Quiet and stable operation for continuous use",
+                "Durable construction for routine and advanced labs"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection for reliable performance",
+                "Certified to international safety standards",
+                "Stable during extended operation",
+                "Safe for biological and chemical applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Display",
+                    "value": "Digital LCD"
+                },
+                {
+                    "key": "Speed",
+                    "value": "Adjustable range"
+                },
+                {
+                    "key": "Timer",
+                    "value": "Programmable for timed/continuous use"
+                },
+                {
+                    "key": "Max Load Capacity",
+                    "value": "7.5 kg"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Motion Type",
+                    "value": "Orbital circular motion"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Cell culture, staining, hybridization"
+                },
+                {
+                    "key": "Mixing Uniformity",
+                    "value": "Consistent and precise"
+                },
+                {
+                    "key": "Weight",
+                    "value": "12 kg"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Design",
+                    "value": "Bench-top orbital shaker design"
+                },
+                {
+                    "key": "Material",
+                    "value": "Durable, laboratory-grade construction"
+                },
+                {
+                    "key": "Size",
+                    "value": "Compact, space-saving"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "370 × 420 × 100 mm"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload and overheat protection"
+                },
+                {
+                    "key": "Efficiency",
+                    "value": "Energy-efficient system"
+                },
+                {
+                    "key": "Certification",
+                    "value": "International safety certified"
+                }
+            ]
+        }
+    ],
+    "id": "sk-o330-pro",
+    "sub_category_id": "orbital-shakers"
 }

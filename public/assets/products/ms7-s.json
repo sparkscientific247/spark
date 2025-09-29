@@ -1,85 +1,133 @@
 {
-  "meta": {
-    "title": "MS7-S | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
-    "description": "Spark Scientific Pvt. Ltd. presents the MS7-S Magnetic Hotplate Stirrer, combining digital accuracy, reliable heating, and consistent stirring for professional laboratories.",
-    "keywords": "MS7-S, Magnetic Stirrers (Non-Heating), MS7-S Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS7-S, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MS7-S",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-  "The MS7-S Magnetic Stirrer is a good pick in the Magnetic Stirrers (Non-Heating) category since it mixes things up well in the lab without heating them up. The MS7-S Magnetic Stirrer is small and strong, so it stirs smoothly and steadily. This makes it great for research, education, and everyday lab use. As a Magnetic Stirrer Without Heating, it offers reliable operation and speed control for a wide range of investigations.",
-  "This high-tech Laboratory Magnetic Stirrer is built to last with a surface that resists chemicals and a strong design. The Digital Magnetic Stirrer MS7-S is a reliable piece of modern lab equipment and instruments since it is both precise and easy to use."
-],
-
-  "product_images": [
-    { "src": "MS7-S.png", "alt": "MS7-S " },
-    { "src": "Ms7-S-(2).png", "alt": "MS7-S" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Reliable non-heating magnetic stirrer",
-        "Smooth and stable stirring operation",
-        "Consistent speed for laboratory use",
-        "Suitable for research and education"
-      ]
+    "meta": {
+        "title": "MS7-S | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
+        "description": "Spark Scientific Pvt. Ltd. presents the MS7-S Magnetic Hotplate Stirrer, combining digital accuracy, reliable heating, and consistent stirring for professional laboratories.",
+        "keywords": "MS7-S, Magnetic Stirrers (Non-Heating), MS7-S Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS7-S, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Large 7-inch work plate",
-        "Compact and space-efficient structure",
-        "Durable chemical-resistant surface",
-        "Easy-to-use control system"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable operation for continuous tasks",
-        "Overload protection for reliability",
-        "Long-term safe laboratory use",
-        "Certified for compliance and quality"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "value": "Heating function: Not applicable" },
-        { "value": "Non-heating magnetic stirrer design" },
-        { "value": "Stable speed control system" },
-        { "value": "Reliable long-term performance" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "0–1500 rpm" },
-        { "key": "Max Stirring Volume", "value": "10 L" },
-        { "key": "Motor Type", "value": "Shaded Pole motor" },
-        { "value": "Excellent speed stability" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Plate Material", "value": "Glass Ceramic" },
-        { "key": "Plate Size", "value": "184 × 184 mm (7-inch)" },
-        { "key": "Dimensions", "value": "215 × 360 × 112 mm" },
-        { "key": "Weight", "value": "3.8 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–120/200–240V, 50/60Hz" },
-        { "value": "Safety: Overload protection" },
-        { "key": "Certification", "value": "CE, RoHS" },
-        { "value": "Reliable for continuous laboratory operation" }
-      ]
-    }
-  ]
+    "heading": "MS7-S",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS7-S Magnetic Stirrer is a good pick in the Magnetic Stirrers (Non-Heating) category since it mixes things up well in the lab without heating them up. The MS7-S Magnetic Stirrer is small and strong, so it stirs smoothly and steadily. This makes it great for research, education, and everyday lab use. As a Magnetic Stirrer Without Heating, it offers reliable operation and speed control for a wide range of investigations.",
+        "This high-tech Laboratory Magnetic Stirrer is built to last with a surface that resists chemicals and a strong design. The Digital Magnetic Stirrer MS7-S is a reliable piece of modern lab equipment and instruments since it is both precise and easy to use."
+    ],
+    "product_images": [
+        {
+            "src": "MS7-S.png",
+            "alt": "MS7-S "
+        },
+        {
+            "src": "Ms7-S-(2).png",
+            "alt": "MS7-S"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Reliable non-heating magnetic stirrer",
+                "Smooth and stable stirring operation",
+                "Consistent speed for laboratory use",
+                "Suitable for research and education"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Large 7-inch work plate",
+                "Compact and space-efficient structure",
+                "Durable chemical-resistant surface",
+                "Easy-to-use control system"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable operation for continuous tasks",
+                "Overload protection for reliability",
+                "Long-term safe laboratory use",
+                "Certified for compliance and quality"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "value": "Heating function: Not applicable"
+                },
+                {
+                    "value": "Non-heating magnetic stirrer design"
+                },
+                {
+                    "value": "Stable speed control system"
+                },
+                {
+                    "value": "Reliable long-term performance"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "0–1500 rpm"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "10 L"
+                },
+                {
+                    "key": "Motor Type",
+                    "value": "Shaded Pole motor"
+                },
+                {
+                    "value": "Excellent speed stability"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Plate Material",
+                    "value": "Glass Ceramic"
+                },
+                {
+                    "key": "Plate Size",
+                    "value": "184 × 184 mm (7-inch)"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "215 × 360 × 112 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.8 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–120/200–240V, 50/60Hz"
+                },
+                {
+                    "value": "Safety: Overload protection"
+                },
+                {
+                    "key": "Certification",
+                    "value": "CE, RoHS"
+                },
+                {
+                    "value": "Reliable for continuous laboratory operation"
+                }
+            ]
+        }
+    ],
+    "id": "ms7-s",
+    "sub_category_id": "magnetic-stirrers"
 }

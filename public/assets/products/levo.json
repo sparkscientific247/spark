@@ -1,88 +1,152 @@
 {
     "meta": {
-    "title": "Levo - Pipette Controller | Spark Scientific Pvt. Ltd.",
-    "description": "Levo Pipette Controller by Spark Scientific Pvt. Ltd. provides efficient and precise control for pipetting tasks.",
-    "keywords": "Levo, Levo pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
+        "title": "Levo - Pipette Controller | Spark Scientific Pvt. Ltd.",
+        "description": "Levo Pipette Controller by Spark Scientific Pvt. Ltd. provides efficient and precise control for pipetting tasks.",
+        "keywords": "Levo, Levo pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
+    },
     "heading": "Levo",
     "sub_heading": "Electronic Pipette Filler / Pipette Controller",
     "overview": [
-  "The Levo Pipette Filler is a multi-purpose pipette controller intended for precise and efficient liquid handling in modern laboratories. The Levo is suitable for use with glass or plastic pipettes and provides smooth aspiration and dispensing for more efficient laboratory workflows while minimizing user fatigue during prolonged activities. Its ergonomic design, robustness, and simple controls make the Levo suitable for research, clinical, or educational settings.",
-  "The Levo is reliable as an electronic pipette filler and ensures accurate and reproducible results in sensitive experiments as well as routine laboratory procedures. The Levo Pipette Controller remains trusted laboratory equipment and delivers productivity and precision in any professional laboratory setting."
-],
-
+        "The Levo Pipette Filler is a multi-purpose pipette controller intended for precise and efficient liquid handling in modern laboratories. The Levo is suitable for use with glass or plastic pipettes and provides smooth aspiration and dispensing for more efficient laboratory workflows while minimizing user fatigue during prolonged activities. Its ergonomic design, robustness, and simple controls make the Levo suitable for research, clinical, or educational settings.",
+        "The Levo is reliable as an electronic pipette filler and ensures accurate and reproducible results in sensitive experiments as well as routine laboratory procedures. The Levo Pipette Controller remains trusted laboratory equipment and delivers productivity and precision in any professional laboratory setting."
+    ],
     "product_images": [
-       { "src": "Levo.png", "alt": "Levo " },
-      { "src": "Levo-1.png", "alt": "Levo " },
-       { "src": "Levo-2.png", "alt": "Levo " },
-      { "src": "Levo-3.png", "alt": "Levo " },
-       { "src": "Levo-4.png", "alt": "Levo " },
-      { "src": "Levo-all.png", "alt": "Levo " }
+        {
+            "src": "Levo.png",
+            "alt": "Levo "
+        },
+        {
+            "src": "Levo-1.png",
+            "alt": "Levo "
+        },
+        {
+            "src": "Levo-2.png",
+            "alt": "Levo "
+        },
+        {
+            "src": "Levo-3.png",
+            "alt": "Levo "
+        },
+        {
+            "src": "Levo-4.png",
+            "alt": "Levo "
+        },
+        {
+            "src": "Levo-all.png",
+            "alt": "Levo "
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "Precise and efficient aspiration and dispensing",
-          "Adjustable speed control for versatile Liquid Handling",
-          "Compatible with glass and plastic pipettes",
-          "Reliable performance for research, clinical, and educational laboratories"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Reduce hands-on time",
-          "Easy-to-use control buttons for smooth pipetting",
-          "Compact and portable for bench-top convenience",
-          "Durable construction for long-term laboratory use"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Replaceable hydrophobic filter to prevent liquid contamination",
-          "Stable operation ensures accurate pipetting",
-          "Certified to international laboratory safety standards",
-          "Safe for biological and chemical samples"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "Precise and efficient aspiration and dispensing",
+                "Adjustable speed control for versatile Liquid Handling",
+                "Compatible with glass and plastic pipettes",
+                "Reliable performance for research, clinical, and educational laboratories"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Reduce hands-on time",
+                "Easy-to-use control buttons for smooth pipetting",
+                "Compact and portable for bench-top convenience",
+                "Durable construction for long-term laboratory use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Replaceable hydrophobic filter to prevent liquid contamination",
+                "Stable operation ensures accurate pipetting",
+                "Certified to international laboratory safety standards",
+                "Safe for biological and chemical samples"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Control System",
-        "value": [
-          { "key": "Operation", "value": "Electronic control with adjustable speed" },
-          { "key": "Modes", "value": "Aspiration and dispensing via fingertip control" },
-          { "key": "Pipette Compatibility", "value": "Works with glass and plastic pipettes up to 100 ml" },
-          { "key": "User Interface", "value": "User-friendly" }
-        ]
-      },
-      {
-        "name": "Temperature & Environment",
-        "value": [
-          { "key": "Operating Range", "value": "10°C–40°C" },
-          { "key": "Storage Range", "value": "0°C–50°C" },
-          { "key": "Humidity", "value": "20–80% RH, non-condensing" }
-        ]
-      },
-      {
-        "name": "Physical Specifications",
-        "value": [
-          { "key": "Suction", "value": "Fast suction, can absorb 25 mL liquid in 4 secs" },
-          { "key": "Durability", "value": "Laboratory-grade construction" },
-          { "key": "Footprint", "value": "Compact, bench-top friendly" },
-          { "key": "Filter", "value": "3 μm replaceable hydrophobic filter" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Power Supply", "value": "Rechargeable battery / direct charging (model-specific)" },
-          { "key": "Compatibility", "value": "Glass or plastic serological pipettes (0.1 - 100 mL)" },
-          { "key": "Energy", "value": "Energy-efficient performance" },
-          { "key": "Certification", "value": "Certified laboratory equipment meeting international safety standards" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Operation",
+                    "value": "Electronic control with adjustable speed"
+                },
+                {
+                    "key": "Modes",
+                    "value": "Aspiration and dispensing via fingertip control"
+                },
+                {
+                    "key": "Pipette Compatibility",
+                    "value": "Works with glass and plastic pipettes up to 100 ml"
+                },
+                {
+                    "key": "User Interface",
+                    "value": "User-friendly"
+                }
+            ]
+        },
+        {
+            "name": "Temperature & Environment",
+            "value": [
+                {
+                    "key": "Operating Range",
+                    "value": "10°C–40°C"
+                },
+                {
+                    "key": "Storage Range",
+                    "value": "0°C–50°C"
+                },
+                {
+                    "key": "Humidity",
+                    "value": "20–80% RH, non-condensing"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Suction",
+                    "value": "Fast suction, can absorb 25 mL liquid in 4 secs"
+                },
+                {
+                    "key": "Durability",
+                    "value": "Laboratory-grade construction"
+                },
+                {
+                    "key": "Footprint",
+                    "value": "Compact, bench-top friendly"
+                },
+                {
+                    "key": "Filter",
+                    "value": "3 μm replaceable hydrophobic filter"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "Rechargeable battery / direct charging (model-specific)"
+                },
+                {
+                    "key": "Compatibility",
+                    "value": "Glass or plastic serological pipettes (0.1 - 100 mL)"
+                },
+                {
+                    "key": "Energy",
+                    "value": "Energy-efficient performance"
+                },
+                {
+                    "key": "Certification",
+                    "value": "Certified laboratory equipment meeting international safety standards"
+                }
+            ]
+        }
+    ],
+    "id": "levo",
+    "sub_category_id": "pipette-controller"
+}

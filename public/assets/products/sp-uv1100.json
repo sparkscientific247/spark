@@ -1,84 +1,136 @@
 {
-  "meta": {
-    "title": "SP-UV1100 - Spectrophotometer | Spark Scientific Pvt. Ltd.",
-    "description": "SP-UV1100 Spectrophotometer from Spark Scientific Pvt. Ltd. offers dependable performance for both routine and advanced lab testing.",
-    "keywords": "SP-UV1100, SP-UV1100 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
-  },
-  "heading": "SP-UV1100",
-  "sub_heading": "Laboratory Spectrophotometer",
-  "overview": [
-"The SP-UV1100 is a Laboratory Spectrophotometer that provides high-performance and exceptional UV-Visible analytical capabilities for modern laboratories. The SP-UV1100 Spectrophotometer employs innovative optics that provide accurate wavelength measurement, stability, and dependable results for uses in molecular biology, chemistry and biochemistry. This Digital Spectrophotometer for Labs features easy operation with an obvious digital display for efficient and reliable daily laboratory workflows. The SP-UV1100 is compact, durable and is suitable for teaching, research and clinical laboratory applications. The SP-UV1100 is recognized as an essential part of laboratory equipment and laboratory instruments, it brings creativity, accuracy and consistency for the rigorous demands of today’s scientific laboratory environment."
-  ],
-  "product_images": [
-    { "src": "SP-UV1100-1.png", "alt": "SP-UV1100 " },
-    { "src": "SP-UV1100-2.png", "alt": "SP-UV1100 " },
-    { "src": "SP-UV1100-3.png", "alt": "SP-UV1100 " }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "UV-Visible range with high accuracy",
-        "Stable and reproducible results",
-        "Reliable for research and teaching",
-        "Suitable for molecular and chemical studies"
-      ]
+    "meta": {
+        "title": "SP-UV1100 - Spectrophotometer | Spark Scientific Pvt. Ltd.",
+        "description": "SP-UV1100 Spectrophotometer from Spark Scientific Pvt. Ltd. offers dependable performance for both routine and advanced lab testing.",
+        "keywords": "SP-UV1100, SP-UV1100 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital LCD for clear readings",
-        "Compact benchtop footprint",
-        "Easy-to-use controls",
-        "Durable construction for long use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection",
-        "Smooth, low-noise operation",
-        "Built with lab-grade materials",
-        "Safe for sensitive samples"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Optical System",
-      "value": [
-        { "key": "Wavelength", "value": "190-1,110 nm" },
-        { "key": "Accuracy", "value": "±2 nm" },
-        { "key": "Bandwidth", "value": "2 nm" },
-        { "key": "Photometric", "value": "-0.3-3.0 A, 0-200%T" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Cuvettes", "value": "Standard cuvette compatibility" },
-        { "value": "Ideal for UV-Vis analysis" },
-        { "value": "Flexible for routine testing" },
-        { "value": "Supports quantitative/qualitative work" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Weight", "value": "14.6 kg" },
-        { "key": "Display", "value": "Dot Matrix LCD" },
-        { "key": "Dimensions", "value": "475 × 360 × 225 mm" },
-        { "value": "Easy-to-read digital display" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power", "value": "110/220V AC, 50/60Hz, 80W" },
-        { "value": "Energy-efficient system" },
-        { "value": "Built-in safety protections" },
-        { "value": "Certified for laboratory use" }
-      ]
-    }
-  ]
+    "heading": "SP-UV1100",
+    "sub_heading": "Laboratory Spectrophotometer",
+    "overview": [
+        "The SP-UV1100 is a Laboratory Spectrophotometer that provides high-performance and exceptional UV-Visible analytical capabilities for modern laboratories. The SP-UV1100 Spectrophotometer employs innovative optics that provide accurate wavelength measurement, stability, and dependable results for uses in molecular biology, chemistry and biochemistry. This Digital Spectrophotometer for Labs features easy operation with an obvious digital display for efficient and reliable daily laboratory workflows. The SP-UV1100 is compact, durable and is suitable for teaching, research and clinical laboratory applications. The SP-UV1100 is recognized as an essential part of laboratory equipment and laboratory instruments, it brings creativity, accuracy and consistency for the rigorous demands of today’s scientific laboratory environment."
+    ],
+    "product_images": [
+        {
+            "src": "SP-UV1100-1.png",
+            "alt": "SP-UV1100 "
+        },
+        {
+            "src": "SP-UV1100-2.png",
+            "alt": "SP-UV1100 "
+        },
+        {
+            "src": "SP-UV1100-3.png",
+            "alt": "SP-UV1100 "
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "UV-Visible range with high accuracy",
+                "Stable and reproducible results",
+                "Reliable for research and teaching",
+                "Suitable for molecular and chemical studies"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Digital LCD for clear readings",
+                "Compact benchtop footprint",
+                "Easy-to-use controls",
+                "Durable construction for long use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection",
+                "Smooth, low-noise operation",
+                "Built with lab-grade materials",
+                "Safe for sensitive samples"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Optical System",
+            "value": [
+                {
+                    "key": "Wavelength",
+                    "value": "190-1,110 nm"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±2 nm"
+                },
+                {
+                    "key": "Bandwidth",
+                    "value": "2 nm"
+                },
+                {
+                    "key": "Photometric",
+                    "value": "-0.3-3.0 A, 0-200%T"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Cuvettes",
+                    "value": "Standard cuvette compatibility"
+                },
+                {
+                    "value": "Ideal for UV-Vis analysis"
+                },
+                {
+                    "value": "Flexible for routine testing"
+                },
+                {
+                    "value": "Supports quantitative/qualitative work"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Weight",
+                    "value": "14.6 kg"
+                },
+                {
+                    "key": "Display",
+                    "value": "Dot Matrix LCD"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "475 × 360 × 225 mm"
+                },
+                {
+                    "value": "Easy-to-read digital display"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power",
+                    "value": "110/220V AC, 50/60Hz, 80W"
+                },
+                {
+                    "value": "Energy-efficient system"
+                },
+                {
+                    "value": "Built-in safety protections"
+                },
+                {
+                    "value": "Certified for laboratory use"
+                }
+            ]
+        }
+    ],
+    "id": "sp-uv1100",
+    "sub_category_id": "spectrophotometer"
 }

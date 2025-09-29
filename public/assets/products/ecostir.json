@@ -1,90 +1,152 @@
 {
-  "meta": {
-    "title": "EcoStir | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
-    "description": "Discover EcoStir by Spark Scientific Pvt. Ltd.—a compact, energy-efficient magnetic stirrer with quiet operation and consistent performance for everyday lab use.",
-    "keywords": "EcoStir, Magnetic Stirrers (Non-Heating), EcoStir Magnetic Stirrer, EcoStir Lab Stirrer, Low-Cost Magnetic Stirrer, Small Magnetic Stirrer for Labs"
-  },
-  "heading": "EcoStir",
-  "sub_heading": "Digital Hotplate Stirrer",
-"overview": [
-  "The EcoStir Magnetic Stirrer is a small, inexpensive option from DLAB that is made to work well for routine lab mixing. This model from Spark is part of the Magnetic Stirrers (Non-Heating) line. It may be used for a variety of experiments and stirs smoothly and steadily. The EcoStir Lab Stirrer is a well-known low-cost magnetic stirrer that is great for schools, research and development labs, and small-scale research.",
-  "The small size and strong construction of this Small Magnetic Stirrer make it excellent for labs. The EcoStir is a great choice for labs because it is both affordable and reliable."
-],
-
-  "product_images": [
-    { "src": "EcoStir(disk).png", "alt": "EcoStir" },
-    { "src": "Ecostir(square).png", "alt": "EcoStir" },
-    { "src": "Ecostir(square)-1.png", "alt": "EcoStir" },
-    { "src": "Ecostir(square)-2.png", "alt": "EcoStir" },
-    { "src": "Ecostir(square)-3.png", "alt": "EcoStir" },
-    { "src": "Ecostir(square)-4.png", "alt": "EcoStir" },
-    { "src": "EcoStir方.png", "alt": "EcoStir" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Reliable non-heating magnetic stirrer",
-        "Smooth and stable stirring for routine tasks",
-        "Cost-effective for teaching and small labs",
-        "Consistent results for everyday use"
-      ]
+    "meta": {
+        "title": "EcoStir | Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt. Ltd.",
+        "description": "Discover EcoStir by Spark Scientific Pvt. Ltd.—a compact, energy-efficient magnetic stirrer with quiet operation and consistent performance for everyday lab use.",
+        "keywords": "EcoStir, Magnetic Stirrers (Non-Heating), EcoStir Magnetic Stirrer, EcoStir Lab Stirrer, Low-Cost Magnetic Stirrer, Small Magnetic Stirrer for Labs"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact and lightweight structure",
-        "Durable build for long-term use",
-        "Simple, user-friendly operation",
-        "Ideal for limited bench space"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable continuous operation",
-        "Chemical-resistant surface",
-        "Reliable for educational use",
-        "Safe for routine laboratory applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Display", "value": "Scale" },
-        { "value": "Designed for non-heating stirring" },
-        { "value": "Consistent mixing performance" },
-        { "value": "Reliable operation without heat" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "300–2000 rpm" },
-        { "key": "Max Stirring Volume", "value": "1.5L" },
-        { "key": "Drive", "value": "Permanent magnet motor" },
-        { "value": "Stable speed control" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "150 × 144 × 54 mm" },
-        { "key": "Weight", "value": "0.3 kg" },
-        { "key": "Work Plate", "value": "PET" },
-        { "value": "Compact and portable design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Low energy consumption" },
-        { "value": "IP21 Protection class certified" },
-        { "value": "Reliable long-term performance" }
-      ]
-    }
-  ]
+    "heading": "EcoStir",
+    "sub_heading": "Digital Hotplate Stirrer",
+    "overview": [
+        "The EcoStir Magnetic Stirrer is a small, inexpensive option from DLAB that is made to work well for routine lab mixing. This model from Spark is part of the Magnetic Stirrers (Non-Heating) line. It may be used for a variety of experiments and stirs smoothly and steadily. The EcoStir Lab Stirrer is a well-known low-cost magnetic stirrer that is great for schools, research and development labs, and small-scale research.",
+        "The small size and strong construction of this Small Magnetic Stirrer make it excellent for labs. The EcoStir is a great choice for labs because it is both affordable and reliable."
+    ],
+    "product_images": [
+        {
+            "src": "EcoStir(disk).png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "Ecostir(square).png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "Ecostir(square)-1.png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "Ecostir(square)-2.png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "Ecostir(square)-3.png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "Ecostir(square)-4.png",
+            "alt": "EcoStir"
+        },
+        {
+            "src": "EcoStir方.png",
+            "alt": "EcoStir"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Reliable non-heating magnetic stirrer",
+                "Smooth and stable stirring for routine tasks",
+                "Cost-effective for teaching and small labs",
+                "Consistent results for everyday use"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact and lightweight structure",
+                "Durable build for long-term use",
+                "Simple, user-friendly operation",
+                "Ideal for limited bench space"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable continuous operation",
+                "Chemical-resistant surface",
+                "Reliable for educational use",
+                "Safe for routine laboratory applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Display",
+                    "value": "Scale"
+                },
+                {
+                    "value": "Designed for non-heating stirring"
+                },
+                {
+                    "value": "Consistent mixing performance"
+                },
+                {
+                    "value": "Reliable operation without heat"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "300–2000 rpm"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "1.5L"
+                },
+                {
+                    "key": "Drive",
+                    "value": "Permanent magnet motor"
+                },
+                {
+                    "value": "Stable speed control"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "150 × 144 × 54 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "0.3 kg"
+                },
+                {
+                    "key": "Work Plate",
+                    "value": "PET"
+                },
+                {
+                    "value": "Compact and portable design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "value": "Low energy consumption"
+                },
+                {
+                    "value": "IP21 Protection class certified"
+                },
+                {
+                    "value": "Reliable long-term performance"
+                }
+            ]
+        }
+    ],
+    "id": "ecostir",
+    "sub_category_id": "magnetic-stirrers"
 }

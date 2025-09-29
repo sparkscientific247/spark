@@ -1,132 +1,144 @@
 {
-  "meta": {
-    "title": "MS-H280-Pro Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-    "description": "Discover the  MS-H280-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a digital LED display, 280°C heating capacity, and 3L stirring volume—ideal for accurate and efficient lab mixing. ",
-    "keywords": " MS-H280-Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, PT1000 temperature sensor, Chemical-resistant hotplate, digital control system, physical-chemical analysis, temperature humidity chamber, temperature sensor pt1000"
-  },
-  "heading": "MS-H280-Pro",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
-  "overview": [
-"For labs that need accuracy and longevity, the MS-H280-Pro LED Digital Magnetic Hotplate Stirrer is a small, powerful option. This high-tech magnetic hotplate stirrer is a reliable laboratory hotplate mixer that has a digital control system to keep it running smoothly. The lab stirrer with temperature control has a PT1000 temperature sensor that makes sure it heats up to 280°C accurately.",
-"Its hotplate is resistant to chemicals and can handle tough tasks in physical-chemical analysis. DLAB made the digital magnetic stirrer, and Spark sells it. It can be used for research in the pharmaceutical, educational, and industrial fields. It also works well with a temperature and humidity chamber, which makes it useful in many other types of labs."  ],
-  "product_images": [
-    { "src": "MS-H280-Pro-1.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" },
-  { "src": "MS-H280-Pro-2.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" },
-  { "src": "MS-H280-Pro-3.png", "alt": "MS-H280-Pro Magnetic Hotplate Stirrer" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High-precision LED digital control",
-        "Powerful brushless DC motor",
-        "Stable stirring up to 3L",
-        "Accurate heating up to 280°C"
-      ]
+    "meta": {
+        "title": "MS-H280-Pro Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+        "description": "Discover the  MS-H280-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a digital LED display, 280°C heating capacity, and 3L stirring volume—ideal for accurate and efficient lab mixing. ",
+        "keywords": " MS-H280-Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, PT1000 temperature sensor, Chemical-resistant hotplate, digital control system, physical-chemical analysis, temperature humidity chamber, temperature sensor pt1000"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Ceramic-coated work plate",
-        "Compact laboratory hotplate mixer",
-        "Chemical-resistant surface",
-        "Easy-to-read LED display"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection",
-        "PT1000 external temperature sensor",
-        "Durable, long-lasting operation",
-        "Reliable for continuous laboratory use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
+    "heading": "MS-H280-Pro",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "For labs that need accuracy and longevity, the MS-H280-Pro LED Digital Magnetic Hotplate Stirrer is a small, powerful option. This high-tech magnetic hotplate stirrer is a reliable laboratory hotplate mixer that has a digital control system to keep it running smoothly. The lab stirrer with temperature control has a PT1000 temperature sensor that makes sure it heats up to 280°C accurately.",
+        "Its hotplate is resistant to chemicals and can handle tough tasks in physical-chemical analysis. DLAB made the digital magnetic stirrer, and Spark sells it. It can be used for research in the pharmaceutical, educational, and industrial fields. It also works well with a temperature and humidity chamber, which makes it useful in many other types of labs."
+    ],
+    "product_images": [
         {
-          "key": "Range",
-          "value": "Ambient to 280°C"
+            "src": "MS-H280-Pro-1.png",
+            "alt": "MS-H280-Pro Magnetic Hotplate Stirrer"
         },
         {
-          "key": "Accuracy with Sensor",
-          "value": "±1°C (using PT1000)"
+            "src": "MS-H280-Pro-2.png",
+            "alt": "MS-H280-Pro Magnetic Hotplate Stirrer"
         },
         {
-          "key": "Display",
-          "value": "LED Digital"
-        },
-        {
-          "key": "Heating Power",
-          "value": "500W"
+            "src": "MS-H280-Pro-3.png",
+            "alt": "MS-H280-Pro Magnetic Hotplate Stirrer"
         }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
+    ],
+    "features": [
         {
-          "key": "Speed Range",
-          "value": "100 – 1500 rpm"
+            "name": "Performance",
+            "value": [
+                "High-precision LED digital control",
+                "Powerful brushless DC motor",
+                "Stable stirring up to 3L",
+                "Accurate heating up to 280°C"
+            ]
         },
         {
-          "key": "Motor Type",
-          "value": "Brushless DC motor"
+            "name": "Design",
+            "value": [
+                "Ceramic-coated work plate",
+                "Compact laboratory hotplate mixer",
+                "Chemical-resistant surface",
+                "Easy-to-read LED display"
+            ]
         },
         {
-          "key": "Max Stirring Volume",
-          "value": "3L (H₂O)"
-        },
-        {
-          "key": "Speed Accuracy",
-          "value": "±2%"
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection",
+                "PT1000 external temperature sensor",
+                "Durable, long-lasting operation",
+                "Reliable for continuous laboratory use"
+            ]
         }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
+    ],
+    "specifications": [
         {
-          "key": "Dimensions",
-          "value": "230 × 180 × 120 mm"
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient to 280°C"
+                },
+                {
+                    "key": "Accuracy with Sensor",
+                    "value": "±1°C (using PT1000)"
+                },
+                {
+                    "key": "Display",
+                    "value": "LED Digital"
+                },
+                {
+                    "key": "Heating Power",
+                    "value": "500W"
+                }
+            ]
         },
         {
-          "key": "Weight",
-          "value": "2.8 kg"
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "100 – 1500 rpm"
+                },
+                {
+                    "key": "Motor Type",
+                    "value": "Brushless DC motor"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "3L (H₂O)"
+                },
+                {
+                    "key": "Speed Accuracy",
+                    "value": "±2%"
+                }
+            ]
         },
         {
-          "key": "Plate Material",
-          "value": "Ceramic-coated stainless steel"
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "230 × 180 × 120 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "2.8 kg"
+                },
+                {
+                    "key": "Plate Material",
+                    "value": "Ceramic-coated stainless steel"
+                },
+                {
+                    "key": "Plate Size",
+                    "value": "Ø 135 mm"
+                }
+            ]
         },
         {
-          "key": "Plate Size",
-          "value": "Ø 135 mm"
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "220–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Over-temperature protection"
+                },
+                {
+                    "key": "External Sensor",
+                    "value": "PT1000 temperature probe"
+                },
+                {
+                    "key": "Certification",
+                    "value": "CE, RoHS"
+                }
+            ]
         }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "220–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety",
-          "value": "Over-temperature protection"
-        },
-        {
-          "key": "External Sensor",
-          "value": "PT1000 temperature probe"
-        },
-        {
-          "key": "Certification",
-          "value": "CE, RoHS"
-        }
-      ]
-    }
-  ]
+    ],
+    "id": "ms-h280-pro",
+    "sub_category_id": "magnetic-hotplate-stirrer"
 }

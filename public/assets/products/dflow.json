@@ -1,82 +1,136 @@
- {
+{
     "meta": {
-    "title": "dFlow - Electronic Dispenser and Titrator | Spark Scientific Pvt. Ltd.",
-    "description": "dFlow Electronic Dispenser ensures efficiency, accuracy, and control in laboratory dispensing by Spark Scientific Pvt. Ltd.",
-    "keywords": "dFlow, dFlow electronic dispenser, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
+        "title": "dFlow - Electronic Dispenser and Titrator | Spark Scientific Pvt. Ltd.",
+        "description": "dFlow Electronic Dispenser ensures efficiency, accuracy, and control in laboratory dispensing by Spark Scientific Pvt. Ltd.",
+        "keywords": "dFlow, dFlow electronic dispenser, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments "
+    },
     "heading": "dFlow",
     "sub_heading": "Electronic Dispenser and Titrator",
     "overview": [
-"dFlow is a precise electronically controlled dispenser and titrator for simplified liquid handling in a modern laboratory setting. With a digital control system and accurate values, it will produce consistent and repeatable results in both routine experiments and advanced laboratory workflows. dFlow can be used for titration, dispensing reagents, and as a general purpose liquid handler, increasing your efficiency and minimizing the chance for manual error.",
-" Its compact and durable design makes it an ideal addition to other laboratory equipment and instruments for a clean and organized workspace. dFlow will produce reliable performance in research, academic, and industrial laboratories, all while offering precision, safety, and efficient liquid handling and titration applications."    ],
+        "dFlow is a precise electronically controlled dispenser and titrator for simplified liquid handling in a modern laboratory setting. With a digital control system and accurate values, it will produce consistent and repeatable results in both routine experiments and advanced laboratory workflows. dFlow can be used for titration, dispensing reagents, and as a general purpose liquid handler, increasing your efficiency and minimizing the chance for manual error.",
+        " Its compact and durable design makes it an ideal addition to other laboratory equipment and instruments for a clean and organized workspace. dFlow will produce reliable performance in research, academic, and industrial laboratories, all while offering precision, safety, and efficient liquid handling and titration applications."
+    ],
     "product_images": [
-      { "src": "dFlow.png", "alt": "dFlow" }
+        {
+            "src": "dFlow.png",
+            "alt": "dFlow"
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "High-precision electronic dispensing and titration",
-          "Reliable for routine and advanced laboratory tasks",
-          "Ensures accurate and repeatable liquid handling",
-          "Minimizes manual errors and improves workflow efficiency"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Compact, ergonomic benchtop design",
-          "Durable for continuous laboratory use",
-          "Seamlessly integrates with other lab instruments",
-          "User-friendly digital controls"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Leak-proof dispensing and titration mechanism",
-          "Reduces chemical handling risks",
-          "Built with robust lab-grade materials",
-          "Safe for daily laboratory operations"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "High-precision electronic dispensing and titration",
+                "Reliable for routine and advanced laboratory tasks",
+                "Ensures accurate and repeatable liquid handling",
+                "Minimizes manual errors and improves workflow efficiency"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact, ergonomic benchtop design",
+                "Durable for continuous laboratory use",
+                "Seamlessly integrates with other lab instruments",
+                "User-friendly digital controls"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Leak-proof dispensing and titration mechanism",
+                "Reduces chemical handling risks",
+                "Built with robust lab-grade materials",
+                "Safe for daily laboratory operations"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Functionality",
-        "value": [
-          { "key": "Support", "value": "Electronic dispensing and titration" },
-          { "key": "Volume", "value": "Adjustable volumes for precise handling" },
-          { "key": "Applications", "value": "Suitable for reagents, buffers, and microplate applications" },
-          { "key": "Workflow", "value": "Ideal for sensitive and high-demand workflows" }
-        ]
-      },
-      {
-        "name": "Applications",
-        "value": [
-          { "key": "Usage", "value": "Perfect for titration, reagent dispensing, and liquid handling" },
-          { "key": "Lab Types", "value": "Suitable for academic, research, and industrial labs" },
-          { "key": "Speed", "value": "16 Levels" },
-          { "key": "Efficiency", "value": "Ensures efficiency in all laboratory workflows" }
-        ]
-      },
-      {
-        "name": "Physical Structure",
-        "value": [
-          { "key": "Ergonomics", "value": "Compact, lightweight, and ergonomic" },
-          { "key": "Temperature Range", "value": "15℃-40℃" },
-          { "key": "Volume Accuracy", "value": "10mL R=0.5% CV=0.3%; 5mL R=1.0% CV=0.6%; 1mL R=5.0% CV=3.0%" },
-          { "key": "Benchtop", "value": "Benchtop-friendly design" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Operation", "value": "Operates on standard laboratory voltage" },
-          { "key": "Safety", "value": "Built-in safety and leak protection" },
-          { "key": "Performance", "value": "Stable and reliable daily performance" },
-          { "key": "Continuous Use", "value": "Safe for continuous laboratory operation" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Functionality",
+            "value": [
+                {
+                    "key": "Support",
+                    "value": "Electronic dispensing and titration"
+                },
+                {
+                    "key": "Volume",
+                    "value": "Adjustable volumes for precise handling"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Suitable for reagents, buffers, and microplate applications"
+                },
+                {
+                    "key": "Workflow",
+                    "value": "Ideal for sensitive and high-demand workflows"
+                }
+            ]
+        },
+        {
+            "name": "Applications",
+            "value": [
+                {
+                    "key": "Usage",
+                    "value": "Perfect for titration, reagent dispensing, and liquid handling"
+                },
+                {
+                    "key": "Lab Types",
+                    "value": "Suitable for academic, research, and industrial labs"
+                },
+                {
+                    "key": "Speed",
+                    "value": "16 Levels"
+                },
+                {
+                    "key": "Efficiency",
+                    "value": "Ensures efficiency in all laboratory workflows"
+                }
+            ]
+        },
+        {
+            "name": "Physical Structure",
+            "value": [
+                {
+                    "key": "Ergonomics",
+                    "value": "Compact, lightweight, and ergonomic"
+                },
+                {
+                    "key": "Temperature Range",
+                    "value": "15℃-40℃"
+                },
+                {
+                    "key": "Volume Accuracy",
+                    "value": "10mL R=0.5% CV=0.3%; 5mL R=1.0% CV=0.6%; 1mL R=5.0% CV=3.0%"
+                },
+                {
+                    "key": "Benchtop",
+                    "value": "Benchtop-friendly design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Operation",
+                    "value": "Operates on standard laboratory voltage"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Built-in safety and leak protection"
+                },
+                {
+                    "key": "Performance",
+                    "value": "Stable and reliable daily performance"
+                },
+                {
+                    "key": "Continuous Use",
+                    "value": "Safe for continuous laboratory operation"
+                }
+            ]
+        }
+    ],
+    "id": "dflow",
+    "sub_category_id": "electronic-dispenser-and-titrator"
+}

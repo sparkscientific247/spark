@@ -1,84 +1,133 @@
 {
-  "meta": {
-    "title": "TC1000-S +(Standard) - Thermal Cyclers | Spark Scientific Pvt. Ltd.",
-    "description": "TC1000-S+ Standard Thermal Cycler by Spark Scientific Pvt. Ltd. offers dependable PCR performance for routine lab research.",
-    "keywords": "TC1000-S (Standard), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
-  },
-  "heading": "TC1000-S (Standard)",
-  "sub_heading": "Digital Thermal Cycler",
-  "overview": [
-"The TC1000-S (Standard) from DLAB Thermal Cycler is a high-performance digital Thermal Cycler that provides reliable and consistent thermal performance to meet routine PCR and RT-PCR applications. Precise temperature control and uniform block heating ensures that TC1000-S contributes to workflows in molecular biology, maximizing reproducible work. The TC1000-S has a modest footprint and is easy to use in research, diagnostic, and teaching laboratories." ,
-"The TC1000-S is considered one of the reputable models of the Thermal Cyclers & RT-PCR instruments in the DLAB Thermal Cycler series. It provides durability, accuracy, and user-friendliness as standard laboratory equipment and laboratory instruments, expected to perform efficiently in basic routine thermal PCR tasks in today’s laboratories."
-  ],
-  "product_images": [
-    { "src": ".png", "alt": "TC1000-S Standard" },
-    { "src": ".png", "alt": "TC1000-S Standard" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Accurate temperature control for PCR and RT-PCR",
-        "Uniform heating ensures reproducible results",
-        "Optimized for standard laboratory applications",
-        "Reliable for daily molecular biology workflows"
-      ]
+    "meta": {
+        "title": "TC1000-S +(Standard) - Thermal Cyclers | Spark Scientific Pvt. Ltd.",
+        "description": "TC1000-S+ Standard Thermal Cycler by Spark Scientific Pvt. Ltd. offers dependable PCR performance for routine lab research.",
+        "keywords": "TC1000-S (Standard), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact benchtop structure saves space",
-        "High-contrast LCD display with intuitive controls",
-        "Simple, user-friendly programming",
-        "Durable construction for consistent performance"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection for safe use",
-        "Stable operation with minimal noise",
-        "Built from high-quality laboratory materials",
-        "Suitable for sensitive biological applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        { "key": "Heating Temperature Range", "value": "4–105°C" },
-        { "key": "Temperature Display Accuracy", "value": "±0.1°C" },
-        { "key": "Temperature Uniformity @55°C", "value": "<0.3°C" },
-        { "key": "Gradient Temperature Setting Range", "value": "30–110°C" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Sample Capacity", "value": "96 x 0.2 mL PCR tubes, 8 x 12 PCR plate or 96-well plate" },
-        { "value": "Supports standard PCR consumables" },
-        { "value": "Flexible use for research and teaching labs" },
-        { "value": "Suitable for routine PCR and RT-PCR tasks" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Max. Heating/Cooling Rate", "value": "3°C/sec" },
-        { "value": "Clear LCD for monitoring parameters" },
-        { "key": "Display", "value": "7\" LCD, 800x480" },
-        { "key": "Input", "value": "Touch Panel" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Reliable heating system for long-term use" },
-        { "value": "Built-in safety and electrical protection" },
-        { "value": "Power-off protection" }
-      ]
-    }
-  ]
+    "heading": "TC1000-S (Standard)",
+    "sub_heading": "Digital Thermal Cycler",
+    "overview": [
+        "The TC1000-S (Standard) from DLAB Thermal Cycler is a high-performance digital Thermal Cycler that provides reliable and consistent thermal performance to meet routine PCR and RT-PCR applications. Precise temperature control and uniform block heating ensures that TC1000-S contributes to workflows in molecular biology, maximizing reproducible work. The TC1000-S has a modest footprint and is easy to use in research, diagnostic, and teaching laboratories.",
+        "The TC1000-S is considered one of the reputable models of the Thermal Cyclers & RT-PCR instruments in the DLAB Thermal Cycler series. It provides durability, accuracy, and user-friendliness as standard laboratory equipment and laboratory instruments, expected to perform efficiently in basic routine thermal PCR tasks in today’s laboratories."
+    ],
+    "product_images": [
+        {
+            "src": ".png",
+            "alt": "TC1000-S Standard"
+        },
+        {
+            "src": ".png",
+            "alt": "TC1000-S Standard"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Accurate temperature control for PCR and RT-PCR",
+                "Uniform heating ensures reproducible results",
+                "Optimized for standard laboratory applications",
+                "Reliable for daily molecular biology workflows"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact benchtop structure saves space",
+                "High-contrast LCD display with intuitive controls",
+                "Simple, user-friendly programming",
+                "Durable construction for consistent performance"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection for safe use",
+                "Stable operation with minimal noise",
+                "Built from high-quality laboratory materials",
+                "Suitable for sensitive biological applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature",
+            "value": [
+                {
+                    "key": "Heating Temperature Range",
+                    "value": "4–105°C"
+                },
+                {
+                    "key": "Temperature Display Accuracy",
+                    "value": "±0.1°C"
+                },
+                {
+                    "key": "Temperature Uniformity @55°C",
+                    "value": "<0.3°C"
+                },
+                {
+                    "key": "Gradient Temperature Setting Range",
+                    "value": "30–110°C"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Sample Capacity",
+                    "value": "96 x 0.2 mL PCR tubes, 8 x 12 PCR plate or 96-well plate"
+                },
+                {
+                    "value": "Supports standard PCR consumables"
+                },
+                {
+                    "value": "Flexible use for research and teaching labs"
+                },
+                {
+                    "value": "Suitable for routine PCR and RT-PCR tasks"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Max. Heating/Cooling Rate",
+                    "value": "3°C/sec"
+                },
+                {
+                    "value": "Clear LCD for monitoring parameters"
+                },
+                {
+                    "key": "Display",
+                    "value": "7\" LCD, 800x480"
+                },
+                {
+                    "key": "Input",
+                    "value": "Touch Panel"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240 V, 50/60 Hz"
+                },
+                {
+                    "value": "Reliable heating system for long-term use"
+                },
+                {
+                    "value": "Built-in safety and electrical protection"
+                },
+                {
+                    "value": "Power-off protection"
+                }
+            ]
+        }
+    ],
+    "id": "tc1000-s",
+    "sub_category_id": "thermal-cyclers"
 }

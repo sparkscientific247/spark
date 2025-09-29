@@ -1,85 +1,139 @@
 {
-  "meta": {
-    "title": "OS70-Pro | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
-    "description": "OS70-Pro Overhead Stirrer from Spark Scientific Pvt. Ltd. supports up to 70L capacity with digital control, high torque, and advanced features for demanding labs.",
-    "keywords": "OS70-Pro, OS70-Pro overhead stirrer, Overhead Stirrers, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments"
-  },
-  "heading": "OS70-Pro",
-  "sub_heading": "Digital Overhead Stirrer",
-  "overview": [
-"The OS70-Pro is a powerful overhead stirrer made for tough lab tasks. The OS70-Pro overhead stirrer can mix up to 70 L of liquid with strong torque and fine control. This makes it great for samples with a lot of viscosity. It has a digital LCD overhead stirrer display that lets you see the speed and torque in real time, which makes sure that the readings are accurate and dependable."  ,
-"The strong motor makes it last a long time, and the LED overhead stirrer option lets you use it in a variety of ways. The OS70-Pro is innovative laboratory equipment and a trusted laboratory instrument. It guarantees safe, efficient, and consistent stirring performance for both research and industrial uses."
-  ],
-  "product_images": [
-    { "src": "OS70-Pro.png", "alt": "OS70-Pro" },
-    { "src": "OS70-Pro-(1).png", "alt": "OS70-Pro" },
-    { "src": "OS70-Pro-(2).png", "alt": "OS70-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High torque for mixing large volumes up to 70 L",
-        "Smooth speed control with precise adjustments",
-        "Reliable for high-viscosity samples",
-        "Consistent performance for industrial and research labs"
-      ]
+    "meta": {
+        "title": "OS70-Pro | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
+        "description": "OS70-Pro Overhead Stirrer from Spark Scientific Pvt. Ltd. supports up to 70L capacity with digital control, high torque, and advanced features for demanding labs.",
+        "keywords": "OS70-Pro, OS70-Pro overhead stirrer, Overhead Stirrers, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital LCD overhead stirrer for accurate monitoring",
-        "Power : 70W",
-        "Sturdy and ergonomic construction",
-        "Compact design for easy lab integration"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection system",
-        "Auto-stop during abnormal operation",
-        "Certified for laboratory safety standards",
-        "Reliable for continuous long-term use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Stirring Control",
-      "value": [
-        { "key": "Speed Range", "value": "50 – 1100 rpm" },
-        { "key": "Max Torque", "value": "300 Ncm" },
-        { "key": "Max Viscosity", "value": "100,000 mPa·s" },
-        { "key": "Display", "value": "LCD" }
-      ]
-    },
-    {
-      "name": "Stirring Capacity",
-      "value": [
-        { "key": "Max Stirring Volume", "value": "70 L (H₂O)" },
-        { "key": "Speed Accuracy", "value": "±10 rpm" },
-        { "value": "Overload detection system" },
-        { "value": "Stable and quiet operation" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "key": "Chuck Range", "value": "0.5 – 10 mm" },
-        { "value": "Heavy-duty yet space-efficient design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Safety: Overload and overheating protection" },
-        { "key": "Certification", "value": "IP21 Protection Class" },
-        { "value": "Designed for continuous safe use" }
-      ]
-    }
-  ]
+    "heading": "OS70-Pro",
+    "sub_heading": "Digital Overhead Stirrer",
+    "overview": [
+        "The OS70-Pro is a powerful overhead stirrer made for tough lab tasks. The OS70-Pro overhead stirrer can mix up to 70 L of liquid with strong torque and fine control. This makes it great for samples with a lot of viscosity. It has a digital LCD overhead stirrer display that lets you see the speed and torque in real time, which makes sure that the readings are accurate and dependable.",
+        "The strong motor makes it last a long time, and the LED overhead stirrer option lets you use it in a variety of ways. The OS70-Pro is innovative laboratory equipment and a trusted laboratory instrument. It guarantees safe, efficient, and consistent stirring performance for both research and industrial uses."
+    ],
+    "product_images": [
+        {
+            "src": "OS70-Pro.png",
+            "alt": "OS70-Pro"
+        },
+        {
+            "src": "OS70-Pro-(1).png",
+            "alt": "OS70-Pro"
+        },
+        {
+            "src": "OS70-Pro-(2).png",
+            "alt": "OS70-Pro"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High torque for mixing large volumes up to 70 L",
+                "Smooth speed control with precise adjustments",
+                "Reliable for high-viscosity samples",
+                "Consistent performance for industrial and research labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Digital LCD overhead stirrer for accurate monitoring",
+                "Power : 70W",
+                "Sturdy and ergonomic construction",
+                "Compact design for easy lab integration"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection system",
+                "Auto-stop during abnormal operation",
+                "Certified for laboratory safety standards",
+                "Reliable for continuous long-term use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Stirring Control",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "50 – 1100 rpm"
+                },
+                {
+                    "key": "Max Torque",
+                    "value": "300 Ncm"
+                },
+                {
+                    "key": "Max Viscosity",
+                    "value": "100,000 mPa·s"
+                },
+                {
+                    "key": "Display",
+                    "value": "LCD"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Capacity",
+            "value": [
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "70 L (H₂O)"
+                },
+                {
+                    "key": "Speed Accuracy",
+                    "value": "±10 rpm"
+                },
+                {
+                    "value": "Overload detection system"
+                },
+                {
+                    "value": "Stable and quiet operation"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "83 × 220 × 186 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.2 kg"
+                },
+                {
+                    "key": "Chuck Range",
+                    "value": "0.5 – 10 mm"
+                },
+                {
+                    "value": "Heavy-duty yet space-efficient design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "value": "Safety: Overload and overheating protection"
+                },
+                {
+                    "key": "Certification",
+                    "value": "IP21 Protection Class"
+                },
+                {
+                    "value": "Designed for continuous safe use"
+                }
+            ]
+        }
+    ],
+    "id": "os70-pro",
+    "sub_category_id": "overhead-stirrers-20-40-70l"
 }

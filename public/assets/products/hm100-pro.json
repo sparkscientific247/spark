@@ -1,98 +1,144 @@
 {
-  "meta": {
-    "title": "HM100-Pro - Thermo Mix | Spark Scientific Pvt. Ltd.",
-    "description": "Shop the HM100-Pro Thermo Mix from Spark Scientific Pvt. Ltd. High-performance equipment for efficient heating and mixing.",
-    "keywords": "HM100-Pro , HM100-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
-  },
-  "heading": "HM100-Pro",
-  "sub_heading": "Thermo Mix with Heating & Mixing",
-"overview": [
-"The DLAB Thermo Mix HM100-Pro is a compact and efficient device that maintains temperature with great precision, heats samples very quickly, and mixes exceptionally well. This apparatus is commonly employed for biochemical, clinical, and molecular biology applications, such as for processes involving the synthesis of DNA and RNA, the study of proteins, and enzyme research, among other applications. Furthermore, use of HM100-Pro is simple, the heated block is programmable, makes for easy inter-operability in writing and publications, and is equipped with easy assembly blocks that can easily be shared with other individuals or in research climate."  ,
-"The HM100-Pro Thermo Mix is the optimal mixing / cooling device because it is safer, constructed so that it uses less energy. It is efficient at warming, and mixing."
-],
-
-  "product_images": [
-    { "src": "HM100-Pro(1).png", "alt": "HM100-Pro " },
-    { "src": "HM100-Pro(2).png", "alt": "HM100-Pro " },
-    { "src": "HM100-Pro(3).png", "alt": "HM100-Pro" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Integrated heating and mixing in one system",
-        "Precise thermal control with uniform distribution",
-        "Variable mixing speeds for multiple laboratory applications",
-        "Reliable for DNA, RNA, enzyme, and protein reactions"
-      ]
+    "meta": {
+        "title": "HM100-Pro - Thermo Mix | Spark Scientific Pvt. Ltd.",
+        "description": "Shop the HM100-Pro Thermo Mix from Spark Scientific Pvt. Ltd. High-performance equipment for efficient heating and mixing.",
+        "keywords": "HM100-Pro , HM100-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "TFT digital display for clear and accurate monitoring",
-        "Compact and space-saving DLAB Thermo Mix construction",
-        "Interchangeable blocks for various tube sizes",
-        "Programmable functions for advanced laboratory workflows"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection system",
-        "Certified to international safety standards",
-        "Stable performance during continuous operation",
-        "Safe for both biological and chemical applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Range", "value": "Ambient up to 100°C" },
-        { "key": "Accuracy", "value": "±0.5°C" },
-        { "key": "Display", "value": "TFT Digital" },
-        { "key": "Stability", "value": "±0.5°C" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Heating Time", "value": "(20°C–150°C)" },
+    "heading": "HM100-Pro",
+    "sub_heading": "Thermo Mix with Heating & Mixing",
+    "overview": [
+        "The DLAB Thermo Mix HM100-Pro is a compact and efficient device that maintains temperature with great precision, heats samples very quickly, and mixes exceptionally well. This apparatus is commonly employed for biochemical, clinical, and molecular biology applications, such as for processes involving the synthesis of DNA and RNA, the study of proteins, and enzyme research, among other applications. Furthermore, use of HM100-Pro is simple, the heated block is programmable, makes for easy inter-operability in writing and publications, and is equipped with easy assembly blocks that can easily be shared with other individuals or in research climate.",
+        "The HM100-Pro Thermo Mix is the optimal mixing / cooling device because it is safer, constructed so that it uses less energy. It is efficient at warming, and mixing."
+    ],
+    "product_images": [
         {
-          "key": "Mixing Function",
-          "value": "Variable speed with uniform sample processing"
+            "src": "HM100-Pro(1).png",
+            "alt": "HM100-Pro "
         },
         {
-          "key": "Block Capacity",
-          "value": "Supports multiple interchangeable blocks"
+            "src": "HM100-Pro(2).png",
+            "alt": "HM100-Pro "
         },
         {
-          "key": "Applications",
-          "value": "DNA/RNA preparation, enzyme reactions, protein studies"
+            "src": "HM100-Pro(3).png",
+            "alt": "HM100-Pro"
         }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Design", "value": "Compact bench-top construction" },
-        { "key": "Material", "value": "Durable, laboratory-grade build" },
+    ],
+    "features": [
         {
-          "key": "Compatibility",
-          "value": "Wide range of tube sizes and sample formats"
+            "name": "Performance",
+            "value": [
+                "Integrated heating and mixing in one system",
+                "Precise thermal control with uniform distribution",
+                "Variable mixing speeds for multiple laboratory applications",
+                "Reliable for DNA, RNA, enzyme, and protein reactions"
+            ]
         },
-        { "key": "Dimensions", "value": "200 × 235 × 120 mm" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Safety", "value": "Over-temperature protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
-      ]
-    }
-  ]
+        {
+            "name": "Design",
+            "value": [
+                "TFT digital display for clear and accurate monitoring",
+                "Compact and space-saving DLAB Thermo Mix construction",
+                "Interchangeable blocks for various tube sizes",
+                "Programmable functions for advanced laboratory workflows"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection system",
+                "Certified to international safety standards",
+                "Stable performance during continuous operation",
+                "Safe for both biological and chemical applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient up to 100°C"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±0.5°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "TFT Digital"
+                },
+                {
+                    "key": "Stability",
+                    "value": "±0.5°C"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Heating Time",
+                    "value": "(20°C–150°C)"
+                },
+                {
+                    "key": "Mixing Function",
+                    "value": "Variable speed with uniform sample processing"
+                },
+                {
+                    "key": "Block Capacity",
+                    "value": "Supports multiple interchangeable blocks"
+                },
+                {
+                    "key": "Applications",
+                    "value": "DNA/RNA preparation, enzyme reactions, protein studies"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Design",
+                    "value": "Compact bench-top construction"
+                },
+                {
+                    "key": "Material",
+                    "value": "Durable, laboratory-grade build"
+                },
+                {
+                    "key": "Compatibility",
+                    "value": "Wide range of tube sizes and sample formats"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "200 × 235 × 120 mm"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "110/220V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Over-temperature protection"
+                },
+                {
+                    "key": "Efficiency",
+                    "value": "Energy-efficient system"
+                },
+                {
+                    "key": "Certification",
+                    "value": "International safety certified"
+                }
+            ]
+        }
+    ],
+    "id": "hm100-pro",
+    "sub_category_id": "thermo-mix"
 }

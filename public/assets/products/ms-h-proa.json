@@ -7,20 +7,51 @@
     "heading": "MS-H-ProA",
     "sub_heading": "Digital Magnetic Hotplate Stirrer",
     "overview": [
-"The DLAB MS-H-ProA Magnetic Hotplate Stirrer is a strong digital magnetic stirrer that is perfect for rigorous scientific tasks. It features a hotplate that can hold up to 20 liters of chemicals and won't rust, so it will last. It can evenly adjust the heat since it features a very accurate PT1000 temperature sensor.",
-"The brushless direct current motor stirs via power and does not require to be cleaned. The clear LCD screen makes it easy to operate and accurate by showing the temperature of the hot plate and the speed of the stirring. The MS-H-ProA is a very significant instrument and piece of scientific equipment for keeping the temperature and stirring steady."    ],
-  "product_images": [
-  { "src": "MS-H-ProA-1.png", "alt": "MS-H-ProA Magnetic Hotplate Stirrer" },
-  { "src": "MS-H-ProA-2.png", "alt": "ms-h-proa magnetic hotplate stirrer"},
-  { "src": "MS-H-ProA-3.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-4 (1).png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-5.png", "alt": "ms-h-proa magnetic hotplate stirrer"},
-  { "src": "MS-H-ProA-6 (2).png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-8.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-9.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-10.png", "alt": "ms-h-proa magnetic hotplate stirrer" },
-  { "src": "MS-H-ProA-11.png", "alt": "ms-h-proa magnetic hotplate stirrer" }
-],
+        "The DLAB MS-H-ProA Magnetic Hotplate Stirrer is a strong digital magnetic stirrer that is perfect for rigorous scientific tasks. It features a hotplate that can hold up to 20 liters of chemicals and won't rust, so it will last. It can evenly adjust the heat since it features a very accurate PT1000 temperature sensor.",
+        "The brushless direct current motor stirs via power and does not require to be cleaned. The clear LCD screen makes it easy to operate and accurate by showing the temperature of the hot plate and the speed of the stirring. The MS-H-ProA is a very significant instrument and piece of scientific equipment for keeping the temperature and stirring steady."
+    ],
+    "product_images": [
+        {
+            "src": "MS-H-ProA-1.png",
+            "alt": "MS-H-ProA Magnetic Hotplate Stirrer"
+        },
+        {
+            "src": "MS-H-ProA-2.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-3.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-4 (1).png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-5.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-6 (2).png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-8.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-9.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-10.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        },
+        {
+            "src": "MS-H-ProA-11.png",
+            "alt": "ms-h-proa magnetic hotplate stirrer"
+        }
+    ],
     "features": [
         {
             "name": "Performance",
@@ -135,5 +166,7 @@
                 }
             ]
         }
-    ]
+    ],
+    "id": "ms-h-proa",
+    "sub_category_id": "magnetic-hotplate-stirrer"
 }

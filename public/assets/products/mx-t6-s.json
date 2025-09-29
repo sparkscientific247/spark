@@ -1,86 +1,145 @@
 {
-  "meta": {
-    "title": "MX-T6-S - Tube Rollers | Spark Scientific Pvt. Ltd.",
-    "description": "MX-T6-S Tube Roller by Spark Scientific Pvt. Ltd. ensures reliable, uniform mixing for test tubes and sample containers. ",
-    "keywords": "MX-T6-S, MX-T6-S Tube Roller, Tube Rollers, digital Tube Rollers, Tube Roller for Laboratory, Mixers & Rotators, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MX-T6-S",
-  "sub_heading": "Tube Roller",
-  "overview": [
-"The MX-T6-S Tube Roller is a versatile instrument designed for gentle and effective mixing of blood samples, viscous solutions, and biological suspensions. As part of DLAB’s trusted Tube Rollers series, it provides smooth rolling and rocking motion, ensuring uniform sample preparation without damaging sensitive materials. Compact and easy to use, the MX-T6-S Tube Roller supports multiple tubes simultaneously, making it ideal for clinical, research, and teaching environments. Built for durability and consistent performance, this model is an essential digital Tube Rollers for Laboratory workflow, delivering practical efficiency in daily operations with reliable Mixers & Rotators laboratory equipment."
-  ],
-  "product_images": [
-    { "src": "MX-T6-S.png", "alt": "MX-T6-S" },
-    { "src": "MX-T6-S（2）.png", "alt": "MX-T6-S" },
-    { "src": "MX-T6-S+(2).png", "alt": "MX-T6-S" },
-    { "src": "MX-T6-S+.png", "alt": "MX-T6-S" },
-    { "src": "MX-T6-S-P2.png", "alt": "MX-T6-S" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Provides gentle rolling and rocking motion",
-        "Ensures uniform mixing of blood samples and suspensions",
-        "Supports simultaneous mixing of multiple tubes",
-        "Reliable for clinical, teaching, and research labs"
-      ]
+    "meta": {
+        "title": "MX-T6-S - Tube Rollers | Spark Scientific Pvt. Ltd.",
+        "description": "MX-T6-S Tube Roller by Spark Scientific Pvt. Ltd. ensures reliable, uniform mixing for test tubes and sample containers. ",
+        "keywords": "MX-T6-S, MX-T6-S Tube Roller, Tube Rollers, digital Tube Rollers, Tube Roller for Laboratory, Mixers & Rotators, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Six-roller design for flexible tube capacity",
-        "Compact benchtop structure saves laboratory space",
-        "Simple, easy-to-use operation",
-        "Durable build for long-term performance"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable and quiet operation for continuous use",
-        "Reliable performance with minimal vibration",
-        "Built with quality materials for laboratory environments",
-        "Suitable for sensitive biological samples"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        { "key": "Operating Temperature", "value": "5°C – 40°C" },
-        { "key": "Display", "value": "Scale" },
-        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
-        { "value": "Designed for safe, continuous operation" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Number of Rollers", "value": "6" },
-        { "key": "Max. Load Capacity", "value": "4 kg" },
-        { "key": "Roller Size [Length]", "value": "280 mm" },
-        { "value": "Flexible mixing for clinical and biochemical needs" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "value": "Compact benchtop footprint" },
-        { "key": "Weight", "value": "4.5 kg" },
-        { "key": "Dimensions", "value": "485 × 250 × 100 mm" },
-        { "value": "Reliable daily use in laboratories" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Stable motor system for consistent performance" },
-        { "value": "Certified safe for laboratory use" },
-        { "key": "Power", "value": "30 W" }
-      ]
-    }
-  ]
+    "heading": "MX-T6-S",
+    "sub_heading": "Tube Roller",
+    "overview": [
+        "The MX-T6-S Tube Roller is a versatile instrument designed for gentle and effective mixing of blood samples, viscous solutions, and biological suspensions. As part of DLAB’s trusted Tube Rollers series, it provides smooth rolling and rocking motion, ensuring uniform sample preparation without damaging sensitive materials. Compact and easy to use, the MX-T6-S Tube Roller supports multiple tubes simultaneously, making it ideal for clinical, research, and teaching environments. Built for durability and consistent performance, this model is an essential digital Tube Rollers for Laboratory workflow, delivering practical efficiency in daily operations with reliable Mixers & Rotators laboratory equipment."
+    ],
+    "product_images": [
+        {
+            "src": "MX-T6-S.png",
+            "alt": "MX-T6-S"
+        },
+        {
+            "src": "MX-T6-S（2）.png",
+            "alt": "MX-T6-S"
+        },
+        {
+            "src": "MX-T6-S+(2).png",
+            "alt": "MX-T6-S"
+        },
+        {
+            "src": "MX-T6-S+.png",
+            "alt": "MX-T6-S"
+        },
+        {
+            "src": "MX-T6-S-P2.png",
+            "alt": "MX-T6-S"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Provides gentle rolling and rocking motion",
+                "Ensures uniform mixing of blood samples and suspensions",
+                "Supports simultaneous mixing of multiple tubes",
+                "Reliable for clinical, teaching, and research labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Six-roller design for flexible tube capacity",
+                "Compact benchtop structure saves laboratory space",
+                "Simple, easy-to-use operation",
+                "Durable build for long-term performance"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable and quiet operation for continuous use",
+                "Reliable performance with minimal vibration",
+                "Built with quality materials for laboratory environments",
+                "Suitable for sensitive biological samples"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature",
+            "value": [
+                {
+                    "key": "Operating Temperature",
+                    "value": "5°C – 40°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "Scale"
+                },
+                {
+                    "key": "Ambient Humidity",
+                    "value": "≤80% RH, non-condensing"
+                },
+                {
+                    "value": "Designed for safe, continuous operation"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Number of Rollers",
+                    "value": "6"
+                },
+                {
+                    "key": "Max. Load Capacity",
+                    "value": "4 kg"
+                },
+                {
+                    "key": "Roller Size [Length]",
+                    "value": "280 mm"
+                },
+                {
+                    "value": "Flexible mixing for clinical and biochemical needs"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "value": "Compact benchtop footprint"
+                },
+                {
+                    "key": "Weight",
+                    "value": "4.5 kg"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "485 × 250 × 100 mm"
+                },
+                {
+                    "value": "Reliable daily use in laboratories"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240 V, 50/60 Hz"
+                },
+                {
+                    "value": "Stable motor system for consistent performance"
+                },
+                {
+                    "value": "Certified safe for laboratory use"
+                },
+                {
+                    "key": "Power",
+                    "value": "30 W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-t6-s",
+    "sub_category_id": "tube-rollers"
 }

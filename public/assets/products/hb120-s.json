@@ -1,85 +1,139 @@
 {
-  "meta": {
-    "title": "HB120-S - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
-    "description": "Buy the HB120-S Digital Dry Bath from Spark Scientific Pvt. Ltd. Compact, accurate, and designed for consistent sample heating.",
-    "keywords": "HB120-S, HB120‑S dry bath, digital dry bath HB120‑S, Digital Dry Baths,LED dry bath incubator, Thermal Control laboratory equipment, laboratory instruments"
-  },
-  "heading": "HB120-S",
-  "sub_heading": "Digital Dry Bath",
-"overview": [
-"The HB120-S dry bath is a tiny, effective technique to heat samples in labs. The HB120-S is a digital dry bath that enables consistent and accurate thermal control for a wide range of tasks, including incubation, enzyme reactions, and sample preparation."  ,
-"It's easy to keep an eye on things with the LED dry bath incubator display, and you can use it with tubes of different sizes because the heating blocks can be switched out. Many research, clinical, and industrial establishments use the HB120-S, which is a strong and dependable piece of equipment. Digital Dry Baths are a trusted choice for lab equipment and instruments since they are reliable and always work well."
-],
-
-  "product_images": [
-    { "src": "HB120-S-2.png", "alt": "HB120-S " },
-    { "src": "HB120-S-3.png", "alt": "HB120-S" },
-    { "src": "HB120-S-4.jpg", "alt": "HB120-S" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Precise temperature control up to 120°C",
-        "Fast heating with reliable stability",
-        "Uniform heat distribution across samples",
-        "Suitable for DNA denaturation & enzyme reactions"
-      ]
+    "meta": {
+        "title": "HB120-S - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
+        "description": "Buy the HB120-S Digital Dry Bath from Spark Scientific Pvt. Ltd. Compact, accurate, and designed for consistent sample heating.",
+        "keywords": "HB120-S, HB120‑S dry bath, digital dry bath HB120‑S, Digital Dry Baths,LED dry bath incubator, Thermal Control laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact and space-saving construction",
-        "LED dry bath incubator display for easy monitoring",
-        "Interchangeable heating blocks for versatility",
-        "Durable build for long-term use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection system",
-        "Stable performance for sensitive samples",
-        "Reliable operation for clinical and research labs",
-        "CE certified quality assurance"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Range", "value": "Ambient +15°C to 120°C" },
-        { "key": "Accuracy", "value": "±0.5°C" },
-        { "key": "Display", "value": "LED Digital" },
-        { "key": "Stability", "value": "±0.5°C" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Power", "value": "170W" },
-        { "key": "Block type", "value": "Interchangeable" },
-        { "key": "Operating Humidity", "value": "<80% RH" },
-        { "key": "Application", "value": "DNA, enzyme reactions, incubation" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "175 × 290 × 85 mm" },
-        { "key": "Weight", "value": "3 kg" },
-        { "key": "Material", "value": "Durable, chemical-resistant body" },
-        { "key": "Block capacity", "value": "Supports multiple tube formats" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Protection", "value": "Over-temperature safeguard" },
-        { "value": "Reliable for continuous operation" }
-      ]
-    }
-  ]
+    "heading": "HB120-S",
+    "sub_heading": "Digital Dry Bath",
+    "overview": [
+        "The HB120-S dry bath is a tiny, effective technique to heat samples in labs. The HB120-S is a digital dry bath that enables consistent and accurate thermal control for a wide range of tasks, including incubation, enzyme reactions, and sample preparation.",
+        "It's easy to keep an eye on things with the LED dry bath incubator display, and you can use it with tubes of different sizes because the heating blocks can be switched out. Many research, clinical, and industrial establishments use the HB120-S, which is a strong and dependable piece of equipment. Digital Dry Baths are a trusted choice for lab equipment and instruments since they are reliable and always work well."
+    ],
+    "product_images": [
+        {
+            "src": "HB120-S-2.png",
+            "alt": "HB120-S "
+        },
+        {
+            "src": "HB120-S-3.png",
+            "alt": "HB120-S"
+        },
+        {
+            "src": "HB120-S-4.jpg",
+            "alt": "HB120-S"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Precise temperature control up to 120°C",
+                "Fast heating with reliable stability",
+                "Uniform heat distribution across samples",
+                "Suitable for DNA denaturation & enzyme reactions"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact and space-saving construction",
+                "LED dry bath incubator display for easy monitoring",
+                "Interchangeable heating blocks for versatility",
+                "Durable build for long-term use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection system",
+                "Stable performance for sensitive samples",
+                "Reliable operation for clinical and research labs",
+                "CE certified quality assurance"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient +15°C to 120°C"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±0.5°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "LED Digital"
+                },
+                {
+                    "key": "Stability",
+                    "value": "±0.5°C"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Power",
+                    "value": "170W"
+                },
+                {
+                    "key": "Block type",
+                    "value": "Interchangeable"
+                },
+                {
+                    "key": "Operating Humidity",
+                    "value": "<80% RH"
+                },
+                {
+                    "key": "Application",
+                    "value": "DNA, enzyme reactions, incubation"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "175 × 290 × 85 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3 kg"
+                },
+                {
+                    "key": "Material",
+                    "value": "Durable, chemical-resistant body"
+                },
+                {
+                    "key": "Block capacity",
+                    "value": "Supports multiple tube formats"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "110/220V, 50/60Hz"
+                },
+                {
+                    "key": "Protection",
+                    "value": "Over-temperature safeguard"
+                },
+                {
+                    "value": "Reliable for continuous operation"
+                }
+            ]
+        }
+    ],
+    "id": "hb120-s",
+    "sub_category_id": "digital-dry-baths"
 }

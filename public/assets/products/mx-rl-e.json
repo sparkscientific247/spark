@@ -1,83 +1,127 @@
 {
-  "meta": {
-    "title": "MX-RL-E - Tube Rotators | Spark Scientific Pvt. Ltd.",
-    "description": "MX-RL-E Tube Rotator from Spark Scientific Pvt. Ltd. is engineered for reliable, quiet, and efficient laboratory sample rotation.",
-    "keywords": "MX-RL-E , MX-RL-E Tube Rotator, Laboratory Tube Rotator MX-RL-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MX-RL-E",
-  "sub_heading": "Digital Tube Rotator",
-  "overview": [
-"The MX-RL-E Tube Rotator is a cost-effective and dependable product for routine mixing applications in the laboratory. Built for daily use, the Laboratory Tube Rotator MX-RL-E provides gentle yet efficient rotation for biological sample mixing, reagent comprises, and suspensions. The small design provides smooth performance and stable operation to achieve the same results from day to day and from application to application.",
-"The DLAB Tube Rotator's MX-RL-E offers easy functionality and robust construction that is applicable in educational, clinical and research settings. It is a durable Lab Tube Rotator for reliability in essential Mixers & Rotators laboratory equipment, with quality, value for the laboratory budget, and ease of use."],
-
-  "product_images": [
-    { "src": "MX-RL-E.png", "alt": "MX-RL-E" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Provides gentle and reliable tube rotation",
-        "Suitable for mixing biological samples and suspensions",
-        "Economical design for routine laboratory applications",
-        "Stable operation for consistent results"
-      ]
+    "meta": {
+        "title": "MX-RL-E - Tube Rotators | Spark Scientific Pvt. Ltd.",
+        "description": "MX-RL-E Tube Rotator from Spark Scientific Pvt. Ltd. is engineered for reliable, quiet, and efficient laboratory sample rotation.",
+        "keywords": "MX-RL-E , MX-RL-E Tube Rotator, Laboratory Tube Rotator MX-RL-E, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Horizontal tube rotation for effective mixing",
-        "Compact and lightweight benchtop structure",
-        "Simple, easy-to-use interface",
-        "Durable construction for daily laboratory use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Quiet and vibration-free performance",
-        "Reliable for continuous operation",
-        "Built with high-quality, long-lasting materials",
-        "Suitable for teaching, clinical, and research labs"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        { "key": "Operating Temperature", "value": "5°C – 40°C" },
-        { "key": "Speed Display", "value": "Scale" },
-        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
-        { "value": "Designed for continuous laboratory operation" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "value": "Holds multiple tubes in horizontal rotation" },
-        { "value": "Compatible with different tube sizes" },
-        { "value": "Flexible for a variety of sample applications" },
-        { "value": "Ideal for standard laboratory workflows" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Speed", "value": "0-80 rpm" },
-        { "value": "Lightweight and portable design" },
-        { "value": "Quiet motorized operation" },
-        { "key": "Dimensions", "value": "150 x 530 x 190 mm" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Stable and efficient performance" },
-        { "value": "Certified safe for laboratory environments" },
-        { "key": "Power", "value": "20 W" }
-      ]
-    }
-  ]
+    "heading": "MX-RL-E",
+    "sub_heading": "Digital Tube Rotator",
+    "overview": [
+        "The MX-RL-E Tube Rotator is a cost-effective and dependable product for routine mixing applications in the laboratory. Built for daily use, the Laboratory Tube Rotator MX-RL-E provides gentle yet efficient rotation for biological sample mixing, reagent comprises, and suspensions. The small design provides smooth performance and stable operation to achieve the same results from day to day and from application to application.",
+        "The DLAB Tube Rotator's MX-RL-E offers easy functionality and robust construction that is applicable in educational, clinical and research settings. It is a durable Lab Tube Rotator for reliability in essential Mixers & Rotators laboratory equipment, with quality, value for the laboratory budget, and ease of use."
+    ],
+    "product_images": [
+        {
+            "src": "MX-RL-E.png",
+            "alt": "MX-RL-E"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Provides gentle and reliable tube rotation",
+                "Suitable for mixing biological samples and suspensions",
+                "Economical design for routine laboratory applications",
+                "Stable operation for consistent results"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Horizontal tube rotation for effective mixing",
+                "Compact and lightweight benchtop structure",
+                "Simple, easy-to-use interface",
+                "Durable construction for daily laboratory use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Quiet and vibration-free performance",
+                "Reliable for continuous operation",
+                "Built with high-quality, long-lasting materials",
+                "Suitable for teaching, clinical, and research labs"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature",
+            "value": [
+                {
+                    "key": "Operating Temperature",
+                    "value": "5°C – 40°C"
+                },
+                {
+                    "key": "Speed Display",
+                    "value": "Scale"
+                },
+                {
+                    "key": "Ambient Humidity",
+                    "value": "≤80% RH, non-condensing"
+                },
+                {
+                    "value": "Designed for continuous laboratory operation"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "value": "Holds multiple tubes in horizontal rotation"
+                },
+                {
+                    "value": "Compatible with different tube sizes"
+                },
+                {
+                    "value": "Flexible for a variety of sample applications"
+                },
+                {
+                    "value": "Ideal for standard laboratory workflows"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Speed",
+                    "value": "0-80 rpm"
+                },
+                {
+                    "value": "Lightweight and portable design"
+                },
+                {
+                    "value": "Quiet motorized operation"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "150 x 530 x 190 mm"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240 V, 50/60 Hz"
+                },
+                {
+                    "value": "Stable and efficient performance"
+                },
+                {
+                    "value": "Certified safe for laboratory environments"
+                },
+                {
+                    "key": "Power",
+                    "value": "20 W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-rl-e",
+    "sub_category_id": "tube-rotators"
 }

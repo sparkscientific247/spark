@@ -6,17 +6,27 @@
     },
     "heading": "MS-H-S",
     "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-  "The MS-H-S LED Digital Magnetic Hotplate Stirrer from DLAB, available through Spark, is a high-capacity laboratory hotplate mixer designed for precision and durability. This advanced magnetic hotplate stirrer features a reliable brushless DC motor capable of supporting up to 20L of magnetic stirring with stable performance. The lab stirrer with temperature control ensures accurate heating, while its ceramic-coated hotplate provides fast heat conduction and long-lasting use. Built with a robust chemical-resistant hotplate, the MS-H-S is ideal for research, pharmaceuticals, education, and industrial laboratories. It delivers efficiency, safety, and consistent results in every application where precision is essential."
-],
-
-   "product_images": [
-  { "src": "ms-h-s-1.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-2.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-3.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-4.png", "alt": "ms-h-s magnetic hotplate stirrer " }
-]
-,
+    "overview": [
+        "The MS-H-S LED Digital Magnetic Hotplate Stirrer from DLAB, available through Spark, is a high-capacity laboratory hotplate mixer designed for precision and durability. This advanced magnetic hotplate stirrer features a reliable brushless DC motor capable of supporting up to 20L of magnetic stirring with stable performance. The lab stirrer with temperature control ensures accurate heating, while its ceramic-coated hotplate provides fast heat conduction and long-lasting use. Built with a robust chemical-resistant hotplate, the MS-H-S is ideal for research, pharmaceuticals, education, and industrial laboratories. It delivers efficiency, safety, and consistent results in every application where precision is essential."
+    ],
+    "product_images": [
+        {
+            "src": "ms-h-s-1.png",
+            "alt": "ms-h-s magnetic hotplate stirrer "
+        },
+        {
+            "src": "ms-h-s-2.png",
+            "alt": "ms-h-s magnetic hotplate stirrer "
+        },
+        {
+            "src": "ms-h-s-3.png",
+            "alt": "ms-h-s magnetic hotplate stirrer "
+        },
+        {
+            "src": "ms-h-s-4.png",
+            "alt": "ms-h-s magnetic hotplate stirrer "
+        }
+    ],
     "features": [
         {
             "name": "Performance",
@@ -131,5 +141,7 @@
                 }
             ]
         }
-    ]
+    ],
+    "id": "ms-h-s",
+    "sub_category_id": "magnetic-hotplate-stirrer"
 }

@@ -1,92 +1,155 @@
 {
-  "meta": {
-    "title": "SK-O180-S - Orbital Shakers | Spark Scientific Pvt. Ltd.",
-    "description": "Buy the SK-O180-S Orbital Shaker at Spark Scientific Pvt. Ltd. Durable, efficient, and perfect for routine laboratory shaking.",
-    "keywords": "SK-O180-S, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
-  },
-  "heading": "SK-O180-S",
-  "sub_heading": "Orbital Laboratory Shaker",
-  "overview": [
-"The SK-O180-Pro is a flexible model from the Orbital Shakers line that moves in a precise way to make sure that mixing is even and efficient. The SK-O180-Pro orbital lab shaker is different from a digital 3D shaker or 3D-Shakers since it moves in a continuous circle. This makes it great for processes in molecular biology, cell culture, hybridization, and staining and de-staining." ,
-"It is part of the acclaimed DLAB shakers line and has adjustable speed and programmable timing to ensure constant performance. The SK-O180-Pro laboratory shaker is small, silent, and long-lasting. It is extensively used as vital laboratory equipment and trustworthy laboratory instruments for both simple and complex mixing jobs."
-  ],
-  "product_images": [
-    { "src": "SK-O180-S（1）.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(2) .png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(2).png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S（3） .png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S（Multifunctional models） 拷贝.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(Multifunctional models)-1.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S-2(Multifunctional models) .png", "alt": "SK-O180-S " }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Smooth orbital motion for uniform sample mixing",
-        "Adjustable speed settings for flexible use",
-        "Suitable for staining, washing, and hybridization",
-        "Reliable results in molecular biology workflows"
-      ]
+    "meta": {
+        "title": "SK-O180-S - Orbital Shakers | Spark Scientific Pvt. Ltd.",
+        "description": "Buy the SK-O180-S Orbital Shaker at Spark Scientific Pvt. Ltd. Durable, efficient, and perfect for routine laboratory shaking.",
+        "keywords": "SK-O180-S, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Simple and user-friendly interface",
-        "Compact and lightweight orbital shaker",
-        "Quiet operation for continuous use",
-        "Durable construction for routine laboratory tasks"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection for stable operation",
-        "Certified to international safety standards",
-        "Safe for biological and chemical samples",
-        "Consistent performance during extended use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Speed Control", "value": "40–200 rpm" },
-        { "key": "Timer", "value": "1 min–99 h 59 min" },
-        { "key": "Display", "value": "LED" },
-        { "value": "Easy-to-use settings" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Motion Type", "value": "Orbital circular motion" },
+    "heading": "SK-O180-S",
+    "sub_heading": "Orbital Laboratory Shaker",
+    "overview": [
+        "The SK-O180-Pro is a flexible model from the Orbital Shakers line that moves in a precise way to make sure that mixing is even and efficient. The SK-O180-Pro orbital lab shaker is different from a digital 3D shaker or 3D-Shakers since it moves in a continuous circle. This makes it great for processes in molecular biology, cell culture, hybridization, and staining and de-staining.",
+        "It is part of the acclaimed DLAB shakers line and has adjustable speed and programmable timing to ensure constant performance. The SK-O180-Pro laboratory shaker is small, silent, and long-lasting. It is extensively used as vital laboratory equipment and trustworthy laboratory instruments for both simple and complex mixing jobs."
+    ],
+    "product_images": [
         {
-          "key": "Applications",
-          "value": "Staining, de-staining, washing, hybridization"
+            "src": "SK-O180-S（1）.png",
+            "alt": "SK-O180-S "
         },
-        { "key": "Mixing Uniformity", "value": "Gentle yet consistent" },
-        { "key": "Dimensions", "value": "294 × 348 × 123 mm" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Max Load Capacity", "value": "2 kg" },
-        { "value": "Durable, laboratory-grade construction" },
-        { "value": "Lightweight and portable" },
-        { "key": "Weight", "value": "3.1 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload protection system" },
-        { "value": "Energy-efficient performance" },
-        { "value": "International safety certified" }
-      ]
-    }
-  ]
+        {
+            "src": "SK-O180-S(2) .png",
+            "alt": "SK-O180-S "
+        },
+        {
+            "src": "SK-O180-S(2).png",
+            "alt": "SK-O180-S "
+        },
+        {
+            "src": "SK-O180-S（3） .png",
+            "alt": "SK-O180-S "
+        },
+        {
+            "src": "SK-O180-S（Multifunctional models） 拷贝.png",
+            "alt": "SK-O180-S "
+        },
+        {
+            "src": "SK-O180-S(Multifunctional models)-1.png",
+            "alt": "SK-O180-S "
+        },
+        {
+            "src": "SK-O180-S-2(Multifunctional models) .png",
+            "alt": "SK-O180-S "
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Smooth orbital motion for uniform sample mixing",
+                "Adjustable speed settings for flexible use",
+                "Suitable for staining, washing, and hybridization",
+                "Reliable results in molecular biology workflows"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Simple and user-friendly interface",
+                "Compact and lightweight orbital shaker",
+                "Quiet operation for continuous use",
+                "Durable construction for routine laboratory tasks"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection for stable operation",
+                "Certified to international safety standards",
+                "Safe for biological and chemical samples",
+                "Consistent performance during extended use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Speed Control",
+                    "value": "40–200 rpm"
+                },
+                {
+                    "key": "Timer",
+                    "value": "1 min–99 h 59 min"
+                },
+                {
+                    "key": "Display",
+                    "value": "LED"
+                },
+                {
+                    "value": "Easy-to-use settings"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Motion Type",
+                    "value": "Orbital circular motion"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Staining, de-staining, washing, hybridization"
+                },
+                {
+                    "key": "Mixing Uniformity",
+                    "value": "Gentle yet consistent"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "294 × 348 × 123 mm"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Max Load Capacity",
+                    "value": "2 kg"
+                },
+                {
+                    "value": "Durable, laboratory-grade construction"
+                },
+                {
+                    "value": "Lightweight and portable"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.1 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload protection system"
+                },
+                {
+                    "value": "Energy-efficient performance"
+                },
+                {
+                    "value": "International safety certified"
+                }
+            ]
+        }
+    ],
+    "id": "sk-o180-s",
+    "sub_category_id": "orbital-shakers"
 }

@@ -1,85 +1,139 @@
 {
-  "meta": {
-    "title": "HB105-S2 - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
-    "description": "Shop the HB105-S2 Digital Dry Bath from Spark Scientific Pvt. Ltd. High performance and stability for efficient sample heating.",
-    "keywords": "HB105-S2, HB105-S2 dry bath, digital dry bath HB105-S2, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
-  },
-  "heading": "HB105-S2",
-  "sub_heading": "Digital Dry Bath",
- "overview": [
-"The HB105-S2 dry bath is a flexible and effective way to heat and incubate samples with great accuracy. As a digital dry bath HB105-S2, it has steady and accurate Thermal Control, which makes it great for DNA investigations, enzyme reactions, and everyday lab work. With an LED dry bath incubator display, it's easy to keep an eye on and works well across a wide variety of temperatures."  ,
-"The HB105-S2 has a dual-block capacity, which lets you use different tube forms while still heating evenly. It is a reliable choice for laboratory equipment and instruments since it is strong, safe, and easy to use."
-],
-
-  "product_images": [
-    { "src": "HB105-S2.png", "alt": "HB105-S2" },
-    { "src": "HB105-S2-1", "alt": "HB105-S2" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Precise Thermal Control up to 105°C",
-        "Uniform heating across dual blocks",
-        "Reliable for DNA, enzyme reactions & incubation",
-        "Consistent stability for sensitive applications"
-      ]
+    "meta": {
+        "title": "HB105-S2 - Digital Dry Baths | Spark Scientific Pvt. Ltd.",
+        "description": "Shop the HB105-S2 Digital Dry Bath from Spark Scientific Pvt. Ltd. High performance and stability for efficient sample heating.",
+        "keywords": "HB105-S2, HB105-S2 dry bath, digital dry bath HB105-S2, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Dual-block capacity for higher efficiency",
-        "LED dry bath incubator display for clear readings",
-        "Interchangeable heating blocks for flexibility",
-        "Durable, compact, and user-friendly build"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection system",
-        "Safe handling of biological and chemical samples",
-        "Certified for laboratory safety standards",
-        "Stable operation for long-term reliability"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "key": "Range", "value": "Ambient +5°C to 105°C" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "key": "Display", "value": "LED Digital" },
-        { "key": "Power", "value": "200W" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Heating Time", "value": "25–105°C" },
-        { "key": "System", "value": "Dual-block for higher throughput" },
-        { "key": "Operating Temperature", "value": "10–40°C" },
-        { "key": "Applications", "value": "DNA denaturation, enzyme reactions, incubation" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "290 × 210 × 120 mm" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "key": "Block Capacity", "value": "Dual-block, multiple tube formats" },
-        { "key": "Material", "value": "Heat & chemical-resistant body" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Safety", "value": "Over-temperature protection" },
-        { "key": "Time Setting Range", "value": "0 min – 99 h 59 min" },
-        { "value": "Reliable for continuous operation" }
-      ]
-    }
-  ]
+    "heading": "HB105-S2",
+    "sub_heading": "Digital Dry Bath",
+    "overview": [
+        "The HB105-S2 dry bath is a flexible and effective way to heat and incubate samples with great accuracy. As a digital dry bath HB105-S2, it has steady and accurate Thermal Control, which makes it great for DNA investigations, enzyme reactions, and everyday lab work. With an LED dry bath incubator display, it's easy to keep an eye on and works well across a wide variety of temperatures.",
+        "The HB105-S2 has a dual-block capacity, which lets you use different tube forms while still heating evenly. It is a reliable choice for laboratory equipment and instruments since it is strong, safe, and easy to use."
+    ],
+    "product_images": [
+        {
+            "src": "HB105-S2.png",
+            "alt": "HB105-S2"
+        },
+        {
+            "src": "HB105-S2-1",
+            "alt": "HB105-S2"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Precise Thermal Control up to 105°C",
+                "Uniform heating across dual blocks",
+                "Reliable for DNA, enzyme reactions & incubation",
+                "Consistent stability for sensitive applications"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Dual-block capacity for higher efficiency",
+                "LED dry bath incubator display for clear readings",
+                "Interchangeable heating blocks for flexibility",
+                "Durable, compact, and user-friendly build"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection system",
+                "Safe handling of biological and chemical samples",
+                "Certified for laboratory safety standards",
+                "Stable operation for long-term reliability"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient +5°C to 105°C"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±0.2°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "LED Digital"
+                },
+                {
+                    "key": "Power",
+                    "value": "200W"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Heating Time",
+                    "value": "25–105°C"
+                },
+                {
+                    "key": "System",
+                    "value": "Dual-block for higher throughput"
+                },
+                {
+                    "key": "Operating Temperature",
+                    "value": "10–40°C"
+                },
+                {
+                    "key": "Applications",
+                    "value": "DNA denaturation, enzyme reactions, incubation"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "290 × 210 × 120 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.2 kg"
+                },
+                {
+                    "key": "Block Capacity",
+                    "value": "Dual-block, multiple tube formats"
+                },
+                {
+                    "key": "Material",
+                    "value": "Heat & chemical-resistant body"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "110/220V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Over-temperature protection"
+                },
+                {
+                    "key": "Time Setting Range",
+                    "value": "0 min – 99 h 59 min"
+                },
+                {
+                    "value": "Reliable for continuous operation"
+                }
+            ]
+        }
+    ],
+    "id": "hb105-s2",
+    "sub_category_id": "digital-dry-baths"
 }

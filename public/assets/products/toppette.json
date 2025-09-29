@@ -1,83 +1,123 @@
 {
     "meta": {
-    "title": "TopPette - Mechanical Pipettes | Spark Scientific Pvt. Ltd.",
-    "description": "TopPette Mechanical Pipette delivers accuracy and ease of use, exclusively from Spark Scientific Pvt. Ltd.",
-    "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
-  },
+        "title": "TopPette - Mechanical Pipettes | Spark Scientific Pvt. Ltd.",
+        "description": "TopPette Mechanical Pipette delivers accuracy and ease of use, exclusively from Spark Scientific Pvt. Ltd.",
+        "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
+    },
     "heading": "TopPette",
     "sub_heading": "Manual Pipette",
     "overview": [
-"The TopPette is a high-end pipette from DLAB that is made for accurately and efficiently handling liquids in a variety of scientific settings. As a proven Micropette pipettor in the Mechanical Pipettes series, it guarantees great precision, comfort for the user, and long-lasting dependability. The Digital TopPette has a comfortable shape, a smooth piston mechanism, and an easy way to change the volume for accurate operation." ,
-"The TopPette pipette is widely used in academic labs, clinical diagnostics, and molecular biology. It delivers repeatable and reliable results. This pipette is known as one of the most dependable lab tools and is a vital piece of lab equipment for professionals who need accuracy and performance in their everyday pipetting operations."
+        "The TopPette is a high-end pipette from DLAB that is made for accurately and efficiently handling liquids in a variety of scientific settings. As a proven Micropette pipettor in the Mechanical Pipettes series, it guarantees great precision, comfort for the user, and long-lasting dependability. The Digital TopPette has a comfortable shape, a smooth piston mechanism, and an easy way to change the volume for accurate operation.",
+        "The TopPette pipette is widely used in academic labs, clinical diagnostics, and molecular biology. It delivers repeatable and reliable results. This pipette is known as one of the most dependable lab tools and is a vital piece of lab equipment for professionals who need accuracy and performance in their everyday pipetting operations."
     ],
     "product_images": [
-      { "src": "TopPette.png", "alt": "TopPette Pipette" }
+        {
+            "src": "TopPette.png",
+            "alt": "TopPette Pipette"
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "High accuracy and precision for all lab applications",
-          "Smooth piston mechanism for effortless pipetting",
-          "Wide volume range with adjustable settings",
-          "Volume range of 0.1 μL to 10 mL"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Ergonomic lightweight body reduces fatigue",
-          "Digital volume display for clear readability",
-          "Single and multi-channel models available",
-          "Durable construction for daily laboratory use"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Fully autoclavable for contamination-free work",
-          "Chemical and heat-resistant materials",
-          "Secure volume lock prevents accidental changes",
-          "Certified safe for professional lab environments"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "High accuracy and precision for all lab applications",
+                "Smooth piston mechanism for effortless pipetting",
+                "Wide volume range with adjustable settings",
+                "Volume range of 0.1 μL to 10 mL"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Ergonomic lightweight body reduces fatigue",
+                "Digital volume display for clear readability",
+                "Single and multi-channel models available",
+                "Durable construction for daily laboratory use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Fully autoclavable for contamination-free work",
+                "Chemical and heat-resistant materials",
+                "Secure volume lock prevents accidental changes",
+                "Certified safe for professional lab environments"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Temperature Control",
-        "value": [
-          { "key": "Autoclavable", "value": "Fully autoclavable at 121°C for 20 min" },
-          { "value": "Resistant to chemical corrosion" },
-          { "value": "Sterilization ensures safe reuse" },
-          { "value": "Maintains durability after repeated cycles" }
-        ]
-      },
-      {
-        "name": "Pipetting Performance",
-        "value": [
-          { "key": "Volume Range", "value": "0.1 µL to 10 mL" },
-          { "value": "Digital display clearly reads volume setting" },
-          { "key": "Precision", "value": "CV ≤ 0.2% – 0.6%" },
-          { "value": "ISO8655-2 compliant" }
-        ]
-      },
-      {
-        "name": "Physical Specifications",
-        "value": [
-          { "value": "Lightweight ergonomic design" },
-          { "value": "Clear digital volume display" },
-          { "value": "Easy to calibrate and maintain with supplied tool" },
-          { "value": "Built for long-term laboratory use" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "value": "Manual operation, no external power required" },
-          { "value": "Secure volume locking mechanism" },
-          { "value": "Safe for clinical and research labs" },
-          { "value": "Manufactured under international standards" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Autoclavable",
+                    "value": "Fully autoclavable at 121°C for 20 min"
+                },
+                {
+                    "value": "Resistant to chemical corrosion"
+                },
+                {
+                    "value": "Sterilization ensures safe reuse"
+                },
+                {
+                    "value": "Maintains durability after repeated cycles"
+                }
+            ]
+        },
+        {
+            "name": "Pipetting Performance",
+            "value": [
+                {
+                    "key": "Volume Range",
+                    "value": "0.1 µL to 10 mL"
+                },
+                {
+                    "value": "Digital display clearly reads volume setting"
+                },
+                {
+                    "key": "Precision",
+                    "value": "CV ≤ 0.2% – 0.6%"
+                },
+                {
+                    "value": "ISO8655-2 compliant"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "value": "Lightweight ergonomic design"
+                },
+                {
+                    "value": "Clear digital volume display"
+                },
+                {
+                    "value": "Easy to calibrate and maintain with supplied tool"
+                },
+                {
+                    "value": "Built for long-term laboratory use"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "value": "Manual operation, no external power required"
+                },
+                {
+                    "value": "Secure volume locking mechanism"
+                },
+                {
+                    "value": "Safe for clinical and research labs"
+                },
+                {
+                    "value": "Manufactured under international standards"
+                }
+            ]
+        }
+    ],
+    "id": "toppette",
+    "sub_category_id": "mechanical-pipettes"
+}

@@ -1,87 +1,142 @@
 {
-  "meta": {
-    "title": "MX-M - Microplate Mixer | Spark Scientific Pvt. Ltd.",
-    "description": "The MX-M Microplate Mixer by Spark Scientific Pvt. Ltd. ensures fast, stable, and consistent mixing performance for microplate samples.",
-    "keywords": "MX-M , MX-M Microplate Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
-  },
-  "heading": "MX-M",
-  "sub_heading": "Microplate Mixer",
- "overview": [
-"The MX-M is a small and powerful MX-M Microplate Mixer that works well in modern labs.  It is a reliable Microplate Mixer for labs that mixes 96-well plates and other microplate sizes quickly and evenly.  This high-tech Lab Microplate Shaker makes sure that assays, enzyme reactions, and molecular biology procedures get the same results every time.",
-" The MX-M's Digital Microplate Mixer architecture lets you change the speed and time settings for fine control.  The MX-M Microplate Mixer is a must-have piece of Mixers & Rotators lab equipment. It is small, quiet, and long-lasting, making it a reliable tool for both everyday and more difficult microplate mixing tasks."
-],
-
-  "product_images": [
-    { "src": "MX-M.png", "alt": "MX-M" },
-    { "src": "MX-M(2).png", "alt": "MX-M" },
-    { "src": "MX-M(3).png", "alt": "MX-M" },
-    { "src": "MX-M(4).png", "alt": "MX-M" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Fast, uniform mixing for 96-well plates",
-        "Adjustable speed and time for precise control",
-        "Reliable for assays, enzyme reactions, and molecular biology",
-        "Ensures reproducible and efficient sample preparation"
-      ]
+    "meta": {
+        "title": "MX-M - Microplate Mixer | Spark Scientific Pvt. Ltd.",
+        "description": "The MX-M Microplate Mixer by Spark Scientific Pvt. Ltd. ensures fast, stable, and consistent mixing performance for microplate samples.",
+        "keywords": "MX-M , MX-M Microplate Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Ambient temperature : 5-40℃",
-        "Compact and lightweight for bench-top use",
-        "Quiet performance for continuous workflows",
-        "Durable construction for routine laboratory tasks"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overload protection for reliable performance",
-        "Certified to international safety standards",
-        "Stable during extended operation",
-        "Safe for sensitive biological applications"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Weight", "value": "3 kg" },
-        { "key": "Speed Range", "value": "Adjustable" },
-        { "key": "Timer", "value": "Continuous or timed use" },
-        { "value": "User-friendly interface" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Max. load capacity", "value": "0.5 kg" },
-        { "key": "Applications", "value": "Assays, enzyme reactions, molecular biology" },
-        { "key": "Mixing uniformity", "value": "Consistent and reproducible results" },
-        { "value": "Optimized for 96-well plates and similar formats" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Speed display", "value": "Scale" },
-        { "value": "Lightweight and portable" },
-        { "key": "Dimensions", "value": "260×150×80mm" },
-        { "value": "Space-efficient for small labs" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Overload/overheat protection" },
-        { "value": "Energy-efficient performance" },
-        { "key": "Power", "value": "20W" }
-      ]
-    }
-  ]
+    "heading": "MX-M",
+    "sub_heading": "Microplate Mixer",
+    "overview": [
+        "The MX-M is a small and powerful MX-M Microplate Mixer that works well in modern labs.  It is a reliable Microplate Mixer for labs that mixes 96-well plates and other microplate sizes quickly and evenly.  This high-tech Lab Microplate Shaker makes sure that assays, enzyme reactions, and molecular biology procedures get the same results every time.",
+        " The MX-M's Digital Microplate Mixer architecture lets you change the speed and time settings for fine control.  The MX-M Microplate Mixer is a must-have piece of Mixers & Rotators lab equipment. It is small, quiet, and long-lasting, making it a reliable tool for both everyday and more difficult microplate mixing tasks."
+    ],
+    "product_images": [
+        {
+            "src": "MX-M.png",
+            "alt": "MX-M"
+        },
+        {
+            "src": "MX-M(2).png",
+            "alt": "MX-M"
+        },
+        {
+            "src": "MX-M(3).png",
+            "alt": "MX-M"
+        },
+        {
+            "src": "MX-M(4).png",
+            "alt": "MX-M"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Fast, uniform mixing for 96-well plates",
+                "Adjustable speed and time for precise control",
+                "Reliable for assays, enzyme reactions, and molecular biology",
+                "Ensures reproducible and efficient sample preparation"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Ambient temperature : 5-40℃",
+                "Compact and lightweight for bench-top use",
+                "Quiet performance for continuous workflows",
+                "Durable construction for routine laboratory tasks"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Overload protection for reliable performance",
+                "Certified to international safety standards",
+                "Stable during extended operation",
+                "Safe for sensitive biological applications"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Weight",
+                    "value": "3 kg"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "Adjustable"
+                },
+                {
+                    "key": "Timer",
+                    "value": "Continuous or timed use"
+                },
+                {
+                    "value": "User-friendly interface"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Max. load capacity",
+                    "value": "0.5 kg"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Assays, enzyme reactions, molecular biology"
+                },
+                {
+                    "key": "Mixing uniformity",
+                    "value": "Consistent and reproducible results"
+                },
+                {
+                    "value": "Optimized for 96-well plates and similar formats"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Speed display",
+                    "value": "Scale"
+                },
+                {
+                    "value": "Lightweight and portable"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "260×150×80mm"
+                },
+                {
+                    "value": "Space-efficient for small labs"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "value": "Overload/overheat protection"
+                },
+                {
+                    "value": "Energy-efficient performance"
+                },
+                {
+                    "key": "Power",
+                    "value": "20W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-m",
+    "sub_category_id": "microplate-mixer"
 }
