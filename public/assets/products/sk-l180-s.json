@@ -7,11 +7,14 @@
   "heading": "SK-L180-S",
   "sub_heading": "Digital Linear Shaker",
   "overview": [
-"The SK-L180-S linear shaker is a dependable and effective digital linear shaker from the Linear Shakers collection. It is made for smooth back-and-forth motion in laboratory processes.  The SK-L180-S is better for staining, de-staining, hybridization, and washing since it mixes things up in a straight line instead of rocking like a digital 3D shaker or 3D-Shakers. ",
-" This modern laboratory shaker is small and easy to use. It has adjustable speed and timing options that make sure the findings are always the same.  The SK-L180-S is trusted all over the world as necessary laboratory equipment and dependable laboratory instruments for both ordinary and sophisticated molecular biology applications. It is built to last and runs quietly. "
+    "The SK-L180-S linear shaker is a dependable and effective digital linear shaker from the Linear Shakers collection. It is made for smooth back-and-forth motion in laboratory processes.  The SK-L180-S is better for staining, de-staining, hybridization, and washing since it mixes things up in a straight line instead of rocking like a digital 3D shaker or 3D-Shakers. ",
+    " This modern laboratory shaker is small and easy to use. It has adjustable speed and timing options that make sure the findings are always the same.  The SK-L180-S is trusted all over the world as necessary laboratory equipment and dependable laboratory instruments for both ordinary and sophisticated molecular biology applications. It is built to last and runs quietly. "
   ],
   "product_images": [
-    { "src": "SK-L180-S-（1）.png", "alt": "SK-L180-S" }
+    {
+      "src": "SK-L180-S-（1）.png",
+      "alt": "SK-L180-S"
+    }
   ],
   "features": [
     {
@@ -46,38 +49,88 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Display", "value": "Digital LED" },
-        { "key": "Speed", "value": "Adjustable range" },
-        { "key": "Timer", "value": "Continuous or timed modes" },
-        { "key": "Operation", "value": "Easy operation with reliable control" }
+        {
+          "key": "Display",
+          "value": "Digital LED"
+        },
+        {
+          "key": "Speed",
+          "value": "Adjustable range"
+        },
+        {
+          "key": "Timer",
+          "value": "Continuous or timed modes"
+        },
+        {
+          "key": "Operation",
+          "value": "Easy operation with reliable control"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Linear back-and-forth" },
-        { "key": "Applications", "value": "Staining, washing, hybridization" },
-        { "key": "Dimensions", "value": "294 × 348 × 123 mm" },
-        { "key": "Max Load Capacity", "value": "2 kg" }
+        {
+          "key": "Motion Type",
+          "value": "Linear back-and-forth"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, washing, hybridization"
+        },
+        {
+          "key": "Dimensions",
+          "value": "294 × 348 × 123 mm"
+        },
+        {
+          "key": "Max Load Capacity",
+          "value": "2 kg"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Design", "value": "Compact bench-top shaker" },
-        { "key": "Material", "value": "Durable laboratory-grade material" },
-        { "key": "Space Efficiency", "value": "Space-efficient design" },
-        { "key": "Weight", "value": "3.4 kg" }
+        {
+          "key": "Design",
+          "value": "Compact bench-top shaker"
+        },
+        {
+          "key": "Material",
+          "value": "Durable laboratory-grade material"
+        },
+        {
+          "key": "Space Efficiency",
+          "value": "Space-efficient design"
+        },
+        {
+          "key": "Weight",
+          "value": "3.4 kg"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload and overheat protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload and overheat protection"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Energy-efficient system"
+        },
+        {
+          "key": "Certification",
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-l180-s",
+  "sub_category_id": "linear-shakers"
 }

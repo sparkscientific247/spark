@@ -1,133 +1,143 @@
 {
-  "meta": {
-    "title": "MS7-H550 Pro Magnetic Hotplate Stirrer  | Spark Scientific Pvt Ltd",
-    "description": "Explore the MS7-H550 Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 550°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating.",
-    "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, chemical analysis"
-  },
-  "heading": "MS–H–550-Pro",
-  "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-"The MS7-H550 Pro Magnetic Hotplate Stirrer is a powerful and reliable laboratory hotplate mixer designed for precision and durability. This digital magnetic stirrer is equipped with a high-performance brushless DC motor stirrer, supporting up to 20L magnetic stirring for demanding laboratory tasks. Featuring an advanced lab stirrer with temperature control, the PT1000 temperature sensor ensures precise and consistent heating. Its LCD hotplate stirrer interface allows easy operation and monitoring, while the chemical-resistant hotplate guarantees long-lasting use in harsh environments. Compact yet robust, the MS7-H550 Pro is ideal for research, education, industry, and chemical analysis applications requiring reliable performance"
-],
-
-"product_images": [
-  { "src": "ms-h550-1.png", "alt": "ms7-h550 pro magnetic hotplate stirrer " },
-  { "src": "ms-h550-2.png", "alt": "ms7-h550 pro magnetic hotplate stirrer " },
-  { "src": "ms-h550-3.png", "alt": "ms7-h550 pro magnetic hotplate stirrer " }
-],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Brushless DC motor stirrer",
-        "20L magnetic stirring capacity",
-        "Speed range: 100–1500 rpm",
-        "Heating up to 550°C"
-      ]
+    "meta": {
+        "title": "MS7-H550 Pro Magnetic Hotplate Stirrer  | Spark Scientific Pvt Ltd",
+        "description": "Explore the MS7-H550 Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 550°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating.",
+        "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, chemical analysis"
     },
-    {
-      "name": "Design",
-      "value": [
-        "LCD digital display",
-        "PT1000 temperature sensor compatibility",
-        "7-inch ceramic-coated hotplate",
-        "Chemical-resistant construction"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection",
-        "Stable long-term operation",
-        "Accurate heating and mixing",
-        "Suitable for chemical analysis"
-      ]
-    }
-  ],
- "specifications": [
-    {
-        "name": "Temperature Control",
-        "value": [
-            {
-                "key": "Range",
-                "value": "Ambient to 550°C"
-            },
-            {
-                "key": "Accuracy with Sensor",
-                "value": "±1°C (PT1000)"
-            },
-            {
-                "key": "Display",
-                "value": "LCD Digital"
-            },
-            {
-                "key": "Heating Power",
-                "value": "1000W"
-            }
-        ]
-    },
-    {
-        "name": "Stirring Performance",
-        "value": [
-            {
-                "key": "Speed Range",
-                "value": "100 – 1500 rpm"
-            },
-            {
-                "key": "Motor Type",
-                "value": "Brushless DC motor"
-            },
-            {
-                "key": "Max Stirring Volume",
-                "value": "20L (H₂O)"
-            },
-            {
-                "key": "Speed Accuracy",
-                "value": "±2%"
-            }
-        ]
-    },
-    {
-        "name": "Physical Specifications",
-        "value": [
-            {
-                "key": "Dimensions",
-                "value": "360 × 220 × 112 mm"
-            },
-            {
-                "key": "Weight",
-                "value": "5.3 kg"
-            },
-            {
-                "key": "Plate Material",
-                "value": "Ceramic-coated stainless steel"
-            },
-            {
-                "key": "Plate Size",
-                "value": "184 × 184 mm (7-inch)"
-            }
-        ]
-    },
-    {
-        "name": "Power & Safety",
-        "value": [
-            {
-                "key": "Power Supply",
-                "value": "220–240V, 50/60Hz"
-            },
-            {
-                "key": "Safety",
-                "value": "Over-temperature protection"
-            },
-            {
-                "key": "External Sensor",
-                "value": "PT1000 probe"
-            },
-            {
-                "key": "Certification",
-                "value": "CE, RoHS"
-            }
-        ]
-    }
-]
+    "heading": "MS–H–550-Pro",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS7-H550 Pro Magnetic Hotplate Stirrer is a powerful and reliable laboratory hotplate mixer designed for precision and durability. This digital magnetic stirrer is equipped with a high-performance brushless DC motor stirrer, supporting up to 20L magnetic stirring for demanding laboratory tasks. Featuring an advanced lab stirrer with temperature control, the PT1000 temperature sensor ensures precise and consistent heating. Its LCD hotplate stirrer interface allows easy operation and monitoring, while the chemical-resistant hotplate guarantees long-lasting use in harsh environments. Compact yet robust, the MS7-H550 Pro is ideal for research, education, industry, and chemical analysis applications requiring reliable performance"
+    ],
+    "product_images": [
+        {
+            "src": "ms-h550-1.png",
+            "alt": "ms7-h550 pro magnetic hotplate stirrer "
+        },
+        {
+            "src": "ms-h550-2.png",
+            "alt": "ms7-h550 pro magnetic hotplate stirrer "
+        },
+        {
+            "src": "ms-h550-3.png",
+            "alt": "ms7-h550 pro magnetic hotplate stirrer "
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Brushless DC motor stirrer",
+                "20L magnetic stirring capacity",
+                "Speed range: 100–1500 rpm",
+                "Heating up to 550°C"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "LCD digital display",
+                "PT1000 temperature sensor compatibility",
+                "7-inch ceramic-coated hotplate",
+                "Chemical-resistant construction"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection",
+                "Stable long-term operation",
+                "Accurate heating and mixing",
+                "Suitable for chemical analysis"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient to 550°C"
+                },
+                {
+                    "key": "Accuracy with Sensor",
+                    "value": "±1°C (PT1000)"
+                },
+                {
+                    "key": "Display",
+                    "value": "LCD Digital"
+                },
+                {
+                    "key": "Heating Power",
+                    "value": "1000W"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "100 – 1500 rpm"
+                },
+                {
+                    "key": "Motor Type",
+                    "value": "Brushless DC motor"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "20L (H₂O)"
+                },
+                {
+                    "key": "Speed Accuracy",
+                    "value": "±2%"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "360 × 220 × 112 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "5.3 kg"
+                },
+                {
+                    "key": "Plate Material",
+                    "value": "Ceramic-coated stainless steel"
+                },
+                {
+                    "key": "Plate Size",
+                    "value": "184 × 184 mm (7-inch)"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "220–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Over-temperature protection"
+                },
+                {
+                    "key": "External Sensor",
+                    "value": "PT1000 probe"
+                },
+                {
+                    "key": "Certification",
+                    "value": "CE, RoHS"
+                }
+            ]
+        }
+    ],
+    "id": "ms7-h550-pro",
+    "sub_category_id": "magnetic-hotplate-stirrer"
 }

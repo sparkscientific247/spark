@@ -1,85 +1,134 @@
 {
-  "meta": {
-    "title": "MX-RL-PRO - Tube Rotators | Spark Scientific Pvt. Ltd.",
-    "description": "MX-RL-PRO Tube Rotator by Spark Scientific Pvt. Ltd. ensures smooth and precise mixing, suitable for sensitive laboratory samples.",
-    "keywords": "MX-RL-PRO , MX-RL-PRO Tube Rotator, Laboratory Tube Rotator MX-RL-PRO, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MX-RL-Pro",
-  "sub_heading": "Digital Tube Rotator",
- "overview": [
-"The MX-RL-Pro Tube Rotator is a versatile and precise instrument designed for advanced laboratory applications. This Laboratory Tube Rotator MX-RL-Pro features a digital LCD display with adjustable speed and time settings, ensuring consistent and reproducible results. With horizontal rotation, it provides gentle yet effective mixing of biological samples, cell suspensions, and reagents. As part of DLAB’s Tube Rotators range, the MX-RL-Pro combines flexibility, reliability, and user-friendly operation. Compact in design and built for long-term use, this Digital Tube Rotator is an essential tool in modern laboratories. Trusted Mixers & Rotators laboratory equipment, it ensures accuracy and efficiency in daily workflows."
-],
-
-  "product_images": [
-    { "src": "MX-RL-Pro.png", "alt": "MX-RL-PRO" },
-    { "src": "MX-RL-Pro（2）.png", "alt": "MX-RL-PRO" },
-    { "src": "MX-RL-Pro（3）.png", "alt": "MX-RL-PRO" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "LCD digital display for speed and time control",
-        "Horizontal rotation for uniform and gentle mixing",
-        "Adjustable speed for versatile applications",
-        "Reliable for biological samples, reagents, and suspensions"
-      ]
+    "meta": {
+        "title": "MX-RL-PRO - Tube Rotators | Spark Scientific Pvt. Ltd.",
+        "description": "MX-RL-PRO Tube Rotator by Spark Scientific Pvt. Ltd. ensures smooth and precise mixing, suitable for sensitive laboratory samples.",
+        "keywords": "MX-RL-PRO , MX-RL-PRO Tube Rotator, Laboratory Tube Rotator MX-RL-PRO, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact benchtop structure with modern interface",
-        "Adjustable tilt for flexible mixing angles",
-        "Multiple tube holders for varied capacities",
-        "Lightweight and easy to operate"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable, vibration-free operation",
-        "Overload protection for reliable performance",
-        "Built with durable materials for continuous use",
-        "Suitable for clinical, research, and teaching labs"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        { "key": "Operating Temperature", "value": "5°C – 40°C" },
-        { "key": "Speed Range", "value": "10–70 rpm" },
-        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
-        { "value": "Safe for continuous laboratory operation" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "value": "Holds multiple tubes with interchangeable holders" },
-        { "value": "Compatible with different tube sizes" },
-        { "value": "Flexible for a wide range of applications" },
-        { "value": "Ideal for biological and chemical labs" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "220 × 510 × 260 mm" },
-        { "key": "Timer", "value": "1–1199 min" },
-        { "value": "Quiet, smooth motor operation" },
-        { "value": "Compact benchtop design" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Stable digital control system" },
-        { "value": "Certified safe for laboratory environments" },
-        { "key": "Power", "value": "40 W" }
-      ]
-    }
-  ]
+    "heading": "MX-RL-Pro",
+    "sub_heading": "Digital Tube Rotator",
+    "overview": [
+        "The MX-RL-Pro Tube Rotator is a versatile and precise instrument designed for advanced laboratory applications. This Laboratory Tube Rotator MX-RL-Pro features a digital LCD display with adjustable speed and time settings, ensuring consistent and reproducible results. With horizontal rotation, it provides gentle yet effective mixing of biological samples, cell suspensions, and reagents. As part of DLAB’s Tube Rotators range, the MX-RL-Pro combines flexibility, reliability, and user-friendly operation. Compact in design and built for long-term use, this Digital Tube Rotator is an essential tool in modern laboratories. Trusted Mixers & Rotators laboratory equipment, it ensures accuracy and efficiency in daily workflows."
+    ],
+    "product_images": [
+        {
+            "src": "MX-RL-Pro.png",
+            "alt": "MX-RL-PRO"
+        },
+        {
+            "src": "MX-RL-Pro（2）.png",
+            "alt": "MX-RL-PRO"
+        },
+        {
+            "src": "MX-RL-Pro（3）.png",
+            "alt": "MX-RL-PRO"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "LCD digital display for speed and time control",
+                "Horizontal rotation for uniform and gentle mixing",
+                "Adjustable speed for versatile applications",
+                "Reliable for biological samples, reagents, and suspensions"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact benchtop structure with modern interface",
+                "Adjustable tilt for flexible mixing angles",
+                "Multiple tube holders for varied capacities",
+                "Lightweight and easy to operate"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable, vibration-free operation",
+                "Overload protection for reliable performance",
+                "Built with durable materials for continuous use",
+                "Suitable for clinical, research, and teaching labs"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature",
+            "value": [
+                {
+                    "key": "Operating Temperature",
+                    "value": "5°C – 40°C"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "10–70 rpm"
+                },
+                {
+                    "key": "Ambient Humidity",
+                    "value": "≤80% RH, non-condensing"
+                },
+                {
+                    "value": "Safe for continuous laboratory operation"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "value": "Holds multiple tubes with interchangeable holders"
+                },
+                {
+                    "value": "Compatible with different tube sizes"
+                },
+                {
+                    "value": "Flexible for a wide range of applications"
+                },
+                {
+                    "value": "Ideal for biological and chemical labs"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "220 × 510 × 260 mm"
+                },
+                {
+                    "key": "Timer",
+                    "value": "1–1199 min"
+                },
+                {
+                    "value": "Quiet, smooth motor operation"
+                },
+                {
+                    "value": "Compact benchtop design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240 V, 50/60 Hz"
+                },
+                {
+                    "value": "Stable digital control system"
+                },
+                {
+                    "value": "Certified safe for laboratory environments"
+                },
+                {
+                    "key": "Power",
+                    "value": "40 W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-rl-pro",
+    "sub_category_id": "tube-rotators"
 }

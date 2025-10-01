@@ -6,13 +6,15 @@
   },
   "heading": "Mini HC100",
   "sub_heading": "Compact Digital Dry Bath Incubator",
-"overview": [
-"The Mini HC100 is a small, effective dry bath that can be used in molecular biology, clinical diagnostics, and regular lab work to heat things up exactly.  This Mini HC100 dry bath has an LCD display and sophisticated Thermal Control, so you can regulate the temperature accurately and keep an eye on it easily.  It works well as a Mini-Dry Bath and a small dry bath incubator, providing even heating that is perfect for DNA, RNA, and enzyme reactions.",
-"This type is made of strong materials and is easy to use, portable, and very useful for modern labs.  The Mini HC100 is a must-have piece of lab equipment and tools for processing samples consistently."
-],
-
+  "overview": [
+    "The Mini HC100 is a small, effective dry bath that can be used in molecular biology, clinical diagnostics, and regular lab work to heat things up exactly.  This Mini HC100 dry bath has an LCD display and sophisticated Thermal Control, so you can regulate the temperature accurately and keep an eye on it easily.  It works well as a Mini-Dry Bath and a small dry bath incubator, providing even heating that is perfect for DNA, RNA, and enzyme reactions.",
+    "This type is made of strong materials and is easy to use, portable, and very useful for modern labs.  The Mini HC100 is a must-have piece of lab equipment and tools for processing samples consistently."
+  ],
   "product_images": [
-    { "src": "MiniHC100.png", "alt": "Mini HC100" }
+    {
+      "src": "MiniHC100.png",
+      "alt": "Mini HC100"
+    }
   ],
   "features": [
     {
@@ -121,5 +123,7 @@
         }
       ]
     }
-  ]
+  ],
+  "id": "mini-hc100",
+  "sub_category_id": "mini-dry-bath"
 }

@@ -7,14 +7,26 @@
   "heading": "Smart Vac",
   "sub_heading": "Vacuum Aspiration System",
   "overview": [
-"Smart Vac is an efficient Vacuum Aspiration System developed to facilitate ocean fluid handling and laboratory waste recovery. The Smart Vac allows slurry removal through an adjustable vacuum strength for careful, controlled removal. Ideal for cell culture, DNA extraction, microplate waste, and routine waste disposal. ",
-"The vacuum is designed and engineered to integrate ergonomically and compactly with other laboratory equipment and instruments while promote a clean and collapsed working space. Smart Vac is heavily utilized in academic, biotech, and pharmaceutical labs, providing performance, safety and enough accuracy and ergonomic performance to create efficiency for routine and advanced labs workflows. "
+    "Smart Vac is an efficient Vacuum Aspiration System developed to facilitate ocean fluid handling and laboratory waste recovery. The Smart Vac allows slurry removal through an adjustable vacuum strength for careful, controlled removal. Ideal for cell culture, DNA extraction, microplate waste, and routine waste disposal. ",
+    "The vacuum is designed and engineered to integrate ergonomically and compactly with other laboratory equipment and instruments while promote a clean and collapsed working space. Smart Vac is heavily utilized in academic, biotech, and pharmaceutical labs, providing performance, safety and enough accuracy and ergonomic performance to create efficiency for routine and advanced labs workflows. "
   ],
   "product_images": [
-    { "src": "SmartVac.png", "alt": "Smart Vac" },
-    { "src": "SmartVac-Acc1.png", "alt": "Smart Vac" },
-    { "src": "SmartVac-2.png", "alt": "Smart Vac" },
-    { "src": "SmartVac-2.png", "alt": "Smart Vac" }
+    {
+      "src": "SmartVac.png",
+      "alt": "Smart Vac"
+    },
+    {
+      "src": "SmartVac-Acc1.png",
+      "alt": "Smart Vac"
+    },
+    {
+      "src": "SmartVac-2.png",
+      "alt": "Smart Vac"
+    },
+    {
+      "src": "SmartVac-2.png",
+      "alt": "Smart Vac"
+    }
   ],
   "features": [
     {
@@ -53,8 +65,14 @@
           "key": "Suction",
           "value": "Adjustable suction for precise aspiration"
         },
-        { "key": "Performance", "value": "Consistent, reliable performance" },
-        { "key": "Volume", "value": "Suitable for various liquid volumes" },
+        {
+          "key": "Performance",
+          "value": "Consistent, reliable performance"
+        },
+        {
+          "key": "Volume",
+          "value": "Suitable for various liquid volumes"
+        },
         {
           "key": "Workflow",
           "value": "Ideal for sensitive laboratory workflows"
@@ -64,38 +82,67 @@
     {
       "name": "Applications",
       "value": [
-        { "key": "Usage", "value": "Supports cell culture and DNA extraction" },
-        { "key": "Waste", "value": "Handles microplate and general lab waste" },
+        {
+          "key": "Usage",
+          "value": "Supports cell culture and DNA extraction"
+        },
+        {
+          "key": "Waste",
+          "value": "Handles microplate and general lab waste"
+        },
         {
           "key": "Lab Types",
           "value": "Fits academic, biotech, and pharmaceutical labs"
         },
-        { "key": "Dimensions", "value": "127 x 144 x 244mm" }
+        {
+          "key": "Dimensions",
+          "value": "127 x 144 x 244mm"
+        }
       ]
     },
     {
       "name": "Physical Specs",
       "value": [
-        { "key": "Ergonomics", "value": "Compact, lightweight, and ergonomic" },
+        {
+          "key": "Ergonomics",
+          "value": "Compact, lightweight, and ergonomic"
+        },
         {
           "key": "Durability",
           "value": "Durable construction for long-term use"
         },
-        { "key": "Maintenance", "value": "Easy to clean and maintain" },
-        { "key": "Weight", "value": "0.5kg" }
+        {
+          "key": "Maintenance",
+          "value": "Easy to clean and maintain"
+        },
+        {
+          "key": "Weight",
+          "value": "0.5kg"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Operation", "value": "Operates on standard lab voltage" },
-        { "key": "Safety", "value": "Built-in safety and leak protection" },
+        {
+          "key": "Operation",
+          "value": "Operates on standard lab voltage"
+        },
+        {
+          "key": "Safety",
+          "value": "Built-in safety and leak protection"
+        },
         {
           "key": "Performance",
           "value": "Stable and reliable daily performance"
         },
-        { "key": "Usage", "value": "Safe for continuous laboratory operation" }
+        {
+          "key": "Usage",
+          "value": "Safe for continuous laboratory operation"
+        }
       ]
     }
-  ]
+  ],
+  "id": "smart-vac",
+  "sub_category_id": "vacuum-aspiration-system"
 }

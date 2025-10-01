@@ -1,5 +1,5 @@
 {
-   "meta": {
+  "meta": {
     "title": "SK-R30L-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
     "description": "Buy the SK-R30L-E Deck Rocking Shaker at Spark Scientific Pvt. Ltd. Reliable and built for consistent lab performance.",
     "keywords": "SK-R30L-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments"
@@ -7,13 +7,22 @@
   "heading": "SK-R30L-E",
   "sub_heading": "High-Capacity Deck Rocking Laboratory Shaker",
   "overview": [
-"The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers line. It is made to mix things smoothly and reliably for Diagnostic Labs and research institutions.  This sophisticated Digital Rocking Shaker Machine has a moderate see-saw action that makes it great for gel treatments, staining, de-staining, and hybridization. ",
-"The SK-R30L-E has a broad deck platform that can handle higher sample quantities more efficiently than smaller Rocking Shakers or a digital 3D shaker.  This robust laboratory shaker is part of the well-known DLAB shakers family. It has adjustable speed and timing and runs quietly and steadily, making it a vital piece of laboratory equipment and a reliable tool for precise and repeatable operations. "
+    "The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers line. It is made to mix things smoothly and reliably for Diagnostic Labs and research institutions.  This sophisticated Digital Rocking Shaker Machine has a moderate see-saw action that makes it great for gel treatments, staining, de-staining, and hybridization. ",
+    "The SK-R30L-E has a broad deck platform that can handle higher sample quantities more efficiently than smaller Rocking Shakers or a digital 3D shaker.  This robust laboratory shaker is part of the well-known DLAB shakers family. It has adjustable speed and timing and runs quietly and steadily, making it a vital piece of laboratory equipment and a reliable tool for precise and repeatable operations. "
   ],
   "product_images": [
-    { "src": ".png", "alt": "SK-R30L-E" },
-    { "src": ".png", "alt": "SK-R30L-E" },
-    { "src": ".png", "alt": "SK-R30L-E" }
+    {
+      "src": ".png",
+      "alt": "SK-R30L-E"
+    },
+    {
+      "src": ".png",
+      "alt": "SK-R30L-E"
+    },
+    {
+      "src": ".png",
+      "alt": "SK-R30L-E"
+    }
   ],
   "features": [
     {
@@ -48,38 +57,83 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Weight", "value": "2 kg" },
-        { "key": "Speed Range", "value": "Adjustable settings" },
-        { "key": "Timer", "value": "Continuous or timed modes" },
-        { "value": "Easy-to-use control interface" }
+        {
+          "key": "Weight",
+          "value": "2 kg"
+        },
+        {
+          "key": "Speed Range",
+          "value": "Adjustable settings"
+        },
+        {
+          "key": "Timer",
+          "value": "Continuous or timed modes"
+        },
+        {
+          "value": "Easy-to-use control interface"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Rocking/see-saw motion" },
-        { "key": "Applications", "value": "Staining, gel treatments, hybridization, diagnostic workflows" },
-        { "key": "Mixing Uniformity", "value": "Gentle yet consistent results" },
-        { "value": "Optimized for large-volume laboratory tasks" }
+        {
+          "key": "Motion Type",
+          "value": "Rocking/see-saw motion"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, gel treatments, hybridization, diagnostic workflows"
+        },
+        {
+          "key": "Mixing Uniformity",
+          "value": "Gentle yet consistent results"
+        },
+        {
+          "value": "Optimized for large-volume laboratory tasks"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "value": "Large deck platform for higher sample capacity" },
-        { "key": "Dimensions", "value": "405×160×120 mm" },
-        { "value": "Bench-top design with space efficiency" },
-        { "key": "Max. Load Capacity", "value": "1 kg" }
+        {
+          "value": "Large deck platform for higher sample capacity"
+        },
+        {
+          "key": "Dimensions",
+          "value": "405×160×120 mm"
+        },
+        {
+          "value": "Bench-top design with space efficiency"
+        },
+        {
+          "key": "Max. Load Capacity",
+          "value": "1 kg"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload/overheat protection" },
-        { "value": "Energy-efficient performance" },
-        { "key": "Power", "value": "15W" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload/overheat protection"
+        },
+        {
+          "value": "Energy-efficient performance"
+        },
+        {
+          "key": "Power",
+          "value": "15W"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-r30l-e",
+  "sub_category_id": "deck-rocking-shakers"
 }

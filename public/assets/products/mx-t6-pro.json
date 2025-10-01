@@ -6,14 +6,22 @@
   },
   "heading": "MX-T6-Pro",
   "sub_heading": "Digital Tube Roller",
-"overview": [
-"The MX-T6-Pro Tube Roller is a digital mixing solution designed to deliver precise and consistent performance for laboratory applications. As part of DLAB’s Tube Rollers range, this model features adjustable speed and time settings through a clear digital display, ensuring uniform mixing of blood samples, viscous liquids, and biological suspensions. Compact and efficient, the MX-T6-Pro saves valuable bench space while providing quiet and stable operation. Trusted worldwide as an essential Tube Roller for Laboratory workflows, it combines reliability, durability, and ease of use. This digital Tube Roller is a vital addition to modern Mixers & Rotators laboratory equipment."
-],
-
+  "overview": [
+    "The MX-T6-Pro Tube Roller is a digital mixing solution designed to deliver precise and consistent performance for laboratory applications. As part of DLAB’s Tube Rollers range, this model features adjustable speed and time settings through a clear digital display, ensuring uniform mixing of blood samples, viscous liquids, and biological suspensions. Compact and efficient, the MX-T6-Pro saves valuable bench space while providing quiet and stable operation. Trusted worldwide as an essential Tube Roller for Laboratory workflows, it combines reliability, durability, and ease of use. This digital Tube Roller is a vital addition to modern Mixers & Rotators laboratory equipment."
+  ],
   "product_images": [
-    { "src": "MX-T6-Pro.png", "alt": "MX-T6-Pro" },
-    { "src": "MX-T6-Pro-P1.png", "alt": "MX-T6-Pro" },
-        { "src": "MX-T6-Pro（2）.png", "alt": "MX-T6-Pro" }
+    {
+      "src": "MX-T6-Pro.png",
+      "alt": "MX-T6-Pro"
+    },
+    {
+      "src": "MX-T6-Pro-P1.png",
+      "alt": "MX-T6-Pro"
+    },
+    {
+      "src": "MX-T6-Pro（2）.png",
+      "alt": "MX-T6-Pro"
+    }
   ],
   "features": [
     {
@@ -48,38 +56,82 @@
     {
       "name": "Temperature",
       "value": [
-        { "key": "Operating Temperature", "value": "5°C – 40°C" },
-        { "key": "Operation Mode", "value": "Continuous / Timer" },
-        { "key": "Ambient Humidity", "value": "≤80% RH, non-condensing" },
-        { "value": "Safe for continuous laboratory operation" }
+        {
+          "key": "Operating Temperature",
+          "value": "5°C – 40°C"
+        },
+        {
+          "key": "Operation Mode",
+          "value": "Continuous / Timer"
+        },
+        {
+          "key": "Ambient Humidity",
+          "value": "≤80% RH, non-condensing"
+        },
+        {
+          "value": "Safe for continuous laboratory operation"
+        }
       ]
     },
     {
       "name": "Capacity",
       "value": [
-        { "key": "Max. Load Capacity", "value": "4 kg" },
-        { "value": "Compatible with blood collection tubes and centrifuge tubes" },
-        { "key": "Weight", "value": "5.1 kg" },
-        { "key": "Number of Rollers", "value": "6" }
+        {
+          "key": "Max. Load Capacity",
+          "value": "4 kg"
+        },
+        {
+          "value": "Compatible with blood collection tubes and centrifuge tubes"
+        },
+        {
+          "key": "Weight",
+          "value": "5.1 kg"
+        },
+        {
+          "key": "Number of Rollers",
+          "value": "6"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Time Setting Range", "value": "1–1199 min" },
-        { "key": "Dimensions", "value": "485 × 250 × 100 mm" },
-        { "value": "Compact benchtop design" },
-        { "value": "Built for reliable daily use" }
+        {
+          "key": "Time Setting Range",
+          "value": "1–1199 min"
+        },
+        {
+          "key": "Dimensions",
+          "value": "485 × 250 × 100 mm"
+        },
+        {
+          "value": "Compact benchtop design"
+        },
+        {
+          "value": "Built for reliable daily use"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Stable digital motor system" },
-        { "value": "Certified safe for laboratory use" },
-        { "key": "Power", "value": "30 W" }
+        {
+          "key": "Power Supply",
+          "value": "100–240 V, 50/60 Hz"
+        },
+        {
+          "value": "Stable digital motor system"
+        },
+        {
+          "value": "Certified safe for laboratory use"
+        },
+        {
+          "key": "Power",
+          "value": "30 W"
+        }
       ]
     }
-  ]
+  ],
+  "id": "mx-t6-pro",
+  "sub_category_id": "tube-rollers"
 }

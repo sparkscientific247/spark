@@ -6,18 +6,28 @@
   },
   "heading": "MS-H-S10",
   "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-"The MS-H-S10 Magnetic Stirrer is a digital magnetic stirrer with a lot of power that can mix many samples accurately and quickly.  The MS-H-S10 Lab Stirrer has ten stirring settings that make sure all samples are mixed evenly. This makes it perfect for labs that work with a lot of samples.  A reliable motor powers each location, making sure that the speed and accuracy are the same for all parallel experiments.",
-"The sturdy stainless steel work plate is great for labs that need to be able to handle chemicals and last a long time.  The MS-H-S10 is small, powerful, and easy to use. It's great for education, research, and industrial uses that need reliable, simultaneous mixing with better control and efficiency."
-],
-
-  "product_images": [
-    { "src": "MS-H-S10.png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10（2）.png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10 (2).png", "alt": "MS-H-S10" },
-    { "src": "MS-H-S10 (3).png", "alt": "MS-H-S10" }
+  "overview": [
+    "The MS-H-S10 Magnetic Stirrer is a digital magnetic stirrer with a lot of power that can mix many samples accurately and quickly.  The MS-H-S10 Lab Stirrer has ten stirring settings that make sure all samples are mixed evenly. This makes it perfect for labs that work with a lot of samples.  A reliable motor powers each location, making sure that the speed and accuracy are the same for all parallel experiments.",
+    "The sturdy stainless steel work plate is great for labs that need to be able to handle chemicals and last a long time.  The MS-H-S10 is small, powerful, and easy to use. It's great for education, research, and industrial uses that need reliable, simultaneous mixing with better control and efficiency."
   ],
-
+  "product_images": [
+    {
+      "src": "MS-H-S10.png",
+      "alt": "MS-H-S10"
+    },
+    {
+      "src": "MS-H-S10（2）.png",
+      "alt": "MS-H-S10"
+    },
+    {
+      "src": "MS-H-S10 (2).png",
+      "alt": "MS-H-S10"
+    },
+    {
+      "src": "MS-H-S10 (3).png",
+      "alt": "MS-H-S10"
+    }
+  ],
   "features": [
     {
       "name": "Performance",
@@ -51,38 +61,83 @@
     {
       "name": "Temperature Control",
       "value": [
-        { "key": "Heating function", "value": " Not applicable" },
-        { "value": "Digital speed control system" },
-        { "value": "Stable stirring performance" },
-        { "value": "Long-term reliability" }
+        {
+          "key": "Heating function",
+          "value": " Not applicable"
+        },
+        {
+          "value": "Digital speed control system"
+        },
+        {
+          "value": "Stable stirring performance"
+        },
+        {
+          "value": "Long-term reliability"
+        }
       ]
     },
     {
       "name": "Stirring Performance",
       "value": [
-        { "key": "Speed Range", "value": "0–1100 rpm" },
-        { "key": "Number of Positions", "value": "10" },
-        { "key": "Max Stirring Volume", "value": "0.4 L x 10" },
-        { "key": "Drive", "value": "Independent stirring for each position" }
+        {
+          "key": "Speed Range",
+          "value": "0–1100 rpm"
+        },
+        {
+          "key": "Number of Positions",
+          "value": "10"
+        },
+        {
+          "key": "Max Stirring Volume",
+          "value": "0.4 L x 10"
+        },
+        {
+          "key": "Drive",
+          "value": "Independent stirring for each position"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Work Plate Material", "value": "Stainless steel" },
-        { "key": "Dimensions", "value": "182 × 622 × 65 mm" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "value": "Compact benchtop design" }
+        {
+          "key": "Work Plate Material",
+          "value": "Stainless steel"
+        },
+        {
+          "key": "Dimensions",
+          "value": "182 × 622 × 65 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "3.2 kg"
+        },
+        {
+          "value": "Compact benchtop design"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–120/200–240V, 50/60Hz" },
-        { "key": "Safety", "value": "Overload protection" },
-        { "key": "Certificat", "value": "IP20 Protection class" },
-        { "value": "Reliable for continuous laboratory use" }
+        {
+          "key": "Power Supply",
+          "value": "100–120/200–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety",
+          "value": "Overload protection"
+        },
+        {
+          "key": "Certificat",
+          "value": "IP20 Protection class"
+        },
+        {
+          "value": "Reliable for continuous laboratory use"
+        }
       ]
     }
-  ]
+  ],
+  "id": "ms-h-s10",
+  "sub_category_id": "multi-channel-stirrers"
 }

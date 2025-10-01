@@ -1,5 +1,5 @@
 {
-   "meta": {
+  "meta": {
     "title": "SK-L180-Pro - Linear Shakers | Spark Scientific Pvt. Ltd.",
     "description": "Get the SK-L180-Pro Linear Shaker at Spark Scientific Pvt. Ltd. Designed for flexibility, accuracy, and long-term performance.",
     "keywords": "SK-L180-Pro, SK-L180-Pro linear shaker, digital linear shaker Linear Shakers,Linear laboratory shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
@@ -7,11 +7,14 @@
   "heading": "SK-L180-Pro",
   "sub_heading": "Digital Linear Shaker",
   "overview": [
-"The SK-L180-Pro linear shaker is a high-quality digital linear shaker from the Linear Shakers family. It is made to move back and forth very precisely so that results can be repeated.  The SK-L180-Pro is better for staining, de-staining, hybridization, and molecular biology since it mixes things smoothly in a straight line instead of swaying like a digital 3D shaker or 3D-Shakers. ",
-"This sophisticated laboratory shaker is small, strong, and easy to use. It has a digital display for better precision and lets you change the speed and time.  The SK-L180-Pro is a trusted piece of laboratory equipment and an essential laboratory tool. It is excellent for both routine and complex mixing tasks. "
+    "The SK-L180-Pro linear shaker is a high-quality digital linear shaker from the Linear Shakers family. It is made to move back and forth very precisely so that results can be repeated.  The SK-L180-Pro is better for staining, de-staining, hybridization, and molecular biology since it mixes things smoothly in a straight line instead of swaying like a digital 3D shaker or 3D-Shakers. ",
+    "This sophisticated laboratory shaker is small, strong, and easy to use. It has a digital display for better precision and lets you change the speed and time.  The SK-L180-Pro is a trusted piece of laboratory equipment and an essential laboratory tool. It is excellent for both routine and complex mixing tasks. "
   ],
   "product_images": [
-    { "src": "SK-L180-Pro.png", "alt": "SK-L180-Pro" }
+    {
+      "src": "SK-L180-Pro.png",
+      "alt": "SK-L180-Pro"
+    }
   ],
   "features": [
     {
@@ -46,38 +49,88 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Display", "value": "Digital LCD" },
-        { "key": "Speed Range", "value": "Adjustable depending on application needs" },
-        { "key": "Timer", "value": "Programmable for timed or continuous shaking" },
-        { "key": "Max Load Capacity", "value": "2.5 kg" }
+        {
+          "key": "Display",
+          "value": "Digital LCD"
+        },
+        {
+          "key": "Speed Range",
+          "value": "Adjustable depending on application needs"
+        },
+        {
+          "key": "Timer",
+          "value": "Programmable for timed or continuous shaking"
+        },
+        {
+          "key": "Max Load Capacity",
+          "value": "2.5 kg"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Linear back-and-forth movement" },
-        { "key": "Applications", "value": "Staining, de-staining, washing, hybridization, molecular biology" },
-        { "key": "Mixing Uniformity", "value": "Consistent and gentle sample processing" },
-        { "key": "Weight", "value": "8.1 kg" }
+        {
+          "key": "Motion Type",
+          "value": "Linear back-and-forth movement"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, de-staining, washing, hybridization, molecular biology"
+        },
+        {
+          "key": "Mixing Uniformity",
+          "value": "Consistent and gentle sample processing"
+        },
+        {
+          "key": "Weight",
+          "value": "8.1 kg"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Design", "value": "Compact bench-top unit" },
-        { "key": "Material", "value": "Durable, laboratory-grade construction" },
-        { "key": "Dimensions", "value": "300 × 340 × 100 mm" },
-        { "key": "Speed Range", "value": "100–350 rpm" }
+        {
+          "key": "Design",
+          "value": "Compact bench-top unit"
+        },
+        {
+          "key": "Material",
+          "value": "Durable, laboratory-grade construction"
+        },
+        {
+          "key": "Dimensions",
+          "value": "300 × 340 × 100 mm"
+        },
+        {
+          "key": "Speed Range",
+          "value": "100–350 rpm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload and overheat protection" },
-        { "key": "Efficiency", "value": "Energy-efficient operation" },
-        { "key": "Certification", "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload and overheat protection"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Energy-efficient operation"
+        },
+        {
+          "key": "Certification",
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-l180-pro",
+  "sub_category_id": "linear-shakers"
 }

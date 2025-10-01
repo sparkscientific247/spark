@@ -1,83 +1,133 @@
- {
-     "meta": {
+{
+  "meta": {
     "title": "Levo Plus - Pipette Fillers | Spark Scientific Pvt. Ltd.",
     "description": "Levo Plus Pipette Filler by Spark Scientific Pvt. Ltd. ensures comfortable and reliable liquid handling in laboratories.",
     "keywords": "Levo Plus, Levo Plus pipette filler, Pipette Fillers,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
   },
-    "heading": "Levo Plus",
-    "sub_heading": "Electronic Pipette Filler",
-   "overview": [
-"The Levo Plus Pipette Filler represents a state-of-the-art option for accurate transfer and easier Liquid Handling in today’s laboratories. Levo Plus is designed for use with both glass and plastic pipettes while giving you smooth precision in aspirating and dispensing liquids, making it ideal for normal and research applications. Being an Electronic Pipette Filler of high quality, it incorporates variable speed, ergonomic considerations, and ever-lasting instruments to support reduction of fatigue.",
-"Designed for safety and user-regarding consideration; the Levo Plus supports productivity while ensuring accuracy. A dependable laboratory pipette filler, the Levo Plus is an essential member of professional laboratory equipment, additionally referenced as laboratory instruments, worldwide."
-],
+  "heading": "Levo Plus",
+  "sub_heading": "Electronic Pipette Filler",
+  "overview": [
+    "The Levo Plus Pipette Filler represents a state-of-the-art option for accurate transfer and easier Liquid Handling in today’s laboratories. Levo Plus is designed for use with both glass and plastic pipettes while giving you smooth precision in aspirating and dispensing liquids, making it ideal for normal and research applications. Being an Electronic Pipette Filler of high quality, it incorporates variable speed, ergonomic considerations, and ever-lasting instruments to support reduction of fatigue.",
+    "Designed for safety and user-regarding consideration; the Levo Plus supports productivity while ensuring accuracy. A dependable laboratory pipette filler, the Levo Plus is an essential member of professional laboratory equipment, additionally referenced as laboratory instruments, worldwide."
+  ],
 
-    "product_images": [
-      { "src": "levoplus.png", "alt": "Levo Plus Pipette Filler" }
-    ],
-    "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "Precise and efficient aspiration and dispensing",
-          "Adjustable speed control for versatile Liquid Handling",
-          "Compatible with both glass and plastic pipettes",
-          "Reliable performance for research, clinical, and educational laboratories"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Ergonomic lightweight design for comfortable operation",
-          "Easy-to-use control buttons for smooth pipetting",
-          "Compact, portable, and convenient for daily use",
-          "Durable construction for long-term laboratory applications"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Replaceable hydrophobic filter to prevent liquid contamination",
-          "Stable and secure pipetting with minimal error",
-          "Certified to international laboratory safety standards",
-          "Safe for handling biological and chemical samples"
-        ]
-      }
-    ],
-    "specifications": [
-      {
-        "name": "Control System",
-        "value": [
-          { "key": "Operation", "value": "Electronic control with adjustable speed" },
-          { "key": "Modes", "value": "Aspiration and dispensing via fingertip control" },
-          { "key": "Pipette Compatibility", "value": "Works with glass and plastic pipettes up to 100 ml" },
-          { "key": "Interface", "value": "User-friendly" }
-        ]
-      },
-      {
-        "name": "Temperature & Environment",
-        "value": [
-          { "key": "Speed Settings", "value": "6-speed adjustable" },
-          { "key": "LCD Display", "value": "Large screen showing speed and battery info" },
-          { "key": "Humidity", "value": "20–80% RH, non-condensing" }
-        ]
-      },
-      {
-        "name": "Physical Specifications",
-        "value": [
-          { "key": "Design", "value": "Lightweight and ergonomic" },
-          { "key": "Durability", "value": "Laboratory-grade construction" },
-          { "key": "Footprint", "value": "Compact, bench-top friendly" },
-          { "key": "Maintenance", "value": "Easy filter replacement" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Power Supply", "value": "Rechargeable battery / direct charging (model-specific)" },
-          { "key": "Safety Features", "value": "Hydrophobic filter, overload protection" },
-          { "key": "Energy", "value": "Energy-efficient operation" },
-          { "key": "Battery", "value": "Long-lasting lithium battery" }
-        ]
-      }
-    ]
-  }
+  "product_images": [
+    {
+      "src": "levoplus.png",
+      "alt": "Levo Plus Pipette Filler"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise and efficient aspiration and dispensing",
+        "Adjustable speed control for versatile Liquid Handling",
+        "Compatible with both glass and plastic pipettes",
+        "Reliable performance for research, clinical, and educational laboratories"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ergonomic lightweight design for comfortable operation",
+        "Easy-to-use control buttons for smooth pipetting",
+        "Compact, portable, and convenient for daily use",
+        "Durable construction for long-term laboratory applications"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Replaceable hydrophobic filter to prevent liquid contamination",
+        "Stable and secure pipetting with minimal error",
+        "Certified to international laboratory safety standards",
+        "Safe for handling biological and chemical samples"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        {
+          "key": "Operation",
+          "value": "Electronic control with adjustable speed"
+        },
+        {
+          "key": "Modes",
+          "value": "Aspiration and dispensing via fingertip control"
+        },
+        {
+          "key": "Pipette Compatibility",
+          "value": "Works with glass and plastic pipettes up to 100 ml"
+        },
+        {
+          "key": "Interface",
+          "value": "User-friendly"
+        }
+      ]
+    },
+    {
+      "name": "Temperature & Environment",
+      "value": [
+        {
+          "key": "Speed Settings",
+          "value": "6-speed adjustable"
+        },
+        {
+          "key": "LCD Display",
+          "value": "Large screen showing speed and battery info"
+        },
+        {
+          "key": "Humidity",
+          "value": "20–80% RH, non-condensing"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        {
+          "key": "Design",
+          "value": "Lightweight and ergonomic"
+        },
+        {
+          "key": "Durability",
+          "value": "Laboratory-grade construction"
+        },
+        {
+          "key": "Footprint",
+          "value": "Compact, bench-top friendly"
+        },
+        {
+          "key": "Maintenance",
+          "value": "Easy filter replacement"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "Rechargeable battery / direct charging (model-specific)"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Hydrophobic filter, overload protection"
+        },
+        {
+          "key": "Energy",
+          "value": "Energy-efficient operation"
+        },
+        {
+          "key": "Battery",
+          "value": "Long-lasting lithium battery"
+        }
+      ]
+    }
+  ],
+  "id": "levo-plus",
+  "sub_category_id": "pipette-fillers"
+}

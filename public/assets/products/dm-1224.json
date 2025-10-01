@@ -1,84 +1,135 @@
 {
-  "meta": {
-    "title": "DM-1224 - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
-    "description": "Find the DM-1224 High-Speed Centrifuge at Spark Scientific Pvt. Ltd., delivering accuracy, durability, and ease of use for routine laboratory operations.",
-    "keywords": "DM-1224, DM-1224 centrifuge, DM-1224 high‑speed centrifuge,refrigerated DM-1224, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
-  },
-  "heading": "DM-1224",
-  "sub_heading": "High-Speed Centrifuge",
-  "overview": [
-"For research and clinical use, the DM-1224 centrifuge provides a dependable and effective way to separate small amounts of material. The DM-1224 high-speed centrifuge is very useful because it can quickly process biological and chemical materials. This makes it great for molecular biology, clinical diagnostics, and everyday lab work. The DM-1224 is easy to use and works perfectly because of its small size and simple controls. This centrifuge is a very vital piece of scientific equipment that is also very strong. Scientists all around the world trust it.",
-"The digital display centrifuge interface lets you keep an eye on speed and time accurately, and the optional chilled DM-1224 version keeps samples safe. This centrifuge is trusted all over the world and is an important piece of scientific equipment that is also quite sturdy."
-  ],
-  "product_images": [
-    { "src": "DM1224.png", "alt": "DM-1224" },
-    { "src": "DM1224-P1.png", "alt": "DM-1224" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Max speed up to 12,000 rpm for rapid separations",
-        "Reliable processing for DNA, RNA, and protein samples",
-        "Stable performance for routine and research labs",
-        "Consistent results with minimal noise"
-      ]
+    "meta": {
+        "title": "DM-1224 - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
+        "description": "Find the DM-1224 High-Speed Centrifuge at Spark Scientific Pvt. Ltd., delivering accuracy, durability, and ease of use for routine laboratory operations.",
+        "keywords": "DM-1224, DM-1224 centrifuge, DM-1224 high‑speed centrifuge,refrigerated DM-1224, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact benchtop centrifuge",
-        "Clear digital display centrifuge interface",
-        "Easy rotor installation and removal",
-        "Durable construction for long service life"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Automatic lid lock during runs",
-        "Imbalance detection system",
-        "Over-speed and overheating protection",
-        "Certified safety compliance"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Speed Control",
-      "value": [
-        { "key": "Max Speed", "value": "500 - 15,000 rpm" },
-        { "key": "Max RCF", "value": "13,680 × g" },
-        { "key": "Speed Accuracy", "value": "±100 rpm" },
-        { "key": "Display", "value": "Digital LCD" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Acceleration/Braking Time", "value": "40s ↑ 40s↓" },
-        { "key": "Rotor Type", "value": "Fixed angle rotor" },
-        { "value": "Suitable for molecular and clinical applications" },
-        { "value": "Designed for small-volume separations" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "280 × 364 × 213 mm" },
-        { "key": "Weight", "value": "8.5 kg" },
-        { "value": "Compact, space-saving footprint" },
-        { "value": "Low-noise operation" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "Single-phase, 200V-240V, 50Hz/60Hz, 380W" },
-        { "key": "Safety Features", "value": "Door interlock" },
-        { "key": "Motor", "value": "Brushless DC motor" },
-        { "value": "Built for continuous, safe lab use" }
-      ]
-    }
-  ]
+    "heading": "DM-1224",
+    "sub_heading": "High-Speed Centrifuge",
+    "overview": [
+        "For research and clinical use, the DM-1224 centrifuge provides a dependable and effective way to separate small amounts of material. The DM-1224 high-speed centrifuge is very useful because it can quickly process biological and chemical materials. This makes it great for molecular biology, clinical diagnostics, and everyday lab work. The DM-1224 is easy to use and works perfectly because of its small size and simple controls. This centrifuge is a very vital piece of scientific equipment that is also very strong. Scientists all around the world trust it.",
+        "The digital display centrifuge interface lets you keep an eye on speed and time accurately, and the optional chilled DM-1224 version keeps samples safe. This centrifuge is trusted all over the world and is an important piece of scientific equipment that is also quite sturdy."
+    ],
+    "product_images": [
+        {
+            "src": "DM1224.png",
+            "alt": "DM-1224"
+        },
+        {
+            "src": "DM1224-P1.png",
+            "alt": "DM-1224"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Max speed up to 12,000 rpm for rapid separations",
+                "Reliable processing for DNA, RNA, and protein samples",
+                "Stable performance for routine and research labs",
+                "Consistent results with minimal noise"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact benchtop centrifuge",
+                "Clear digital display centrifuge interface",
+                "Easy rotor installation and removal",
+                "Durable construction for long service life"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Automatic lid lock during runs",
+                "Imbalance detection system",
+                "Over-speed and overheating protection",
+                "Certified safety compliance"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Speed Control",
+            "value": [
+                {
+                    "key": "Max Speed",
+                    "value": "500 - 15,000 rpm"
+                },
+                {
+                    "key": "Max RCF",
+                    "value": "13,680 × g"
+                },
+                {
+                    "key": "Speed Accuracy",
+                    "value": "±100 rpm"
+                },
+                {
+                    "key": "Display",
+                    "value": "Digital LCD"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Acceleration/Braking Time",
+                    "value": "40s ↑ 40s↓"
+                },
+                {
+                    "key": "Rotor Type",
+                    "value": "Fixed angle rotor"
+                },
+                {
+                    "value": "Suitable for molecular and clinical applications"
+                },
+                {
+                    "value": "Designed for small-volume separations"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "280 × 364 × 213 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "8.5 kg"
+                },
+                {
+                    "value": "Compact, space-saving footprint"
+                },
+                {
+                    "value": "Low-noise operation"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "Single-phase, 200V-240V, 50Hz/60Hz, 380W"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Door interlock"
+                },
+                {
+                    "key": "Motor",
+                    "value": "Brushless DC motor"
+                },
+                {
+                    "value": "Built for continuous, safe lab use"
+                }
+            ]
+        }
+    ],
+    "id": "dm-1224",
+    "sub_category_id": "high-speed-centrifuges"
 }

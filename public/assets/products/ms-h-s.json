@@ -1,135 +1,147 @@
 {
-    "meta": {
-        "title": "MS-H-S Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-        "description": "Discover the MS-H-S Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, 340°C max temperature, and 20L stirring capacity. Ideal for consistent laboratory mixing and heating.",
-        "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate "
+  "meta": {
+    "title": "MS-H-S Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Discover the MS-H-S Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, 340°C max temperature, and 20L stirring capacity. Ideal for consistent laboratory mixing and heating.",
+    "keywords": "MS-H-S10, MS-H-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-H-S10 Lab Stirrer, Stainless steel work plate "
+  },
+  "heading": "MS-H-S",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H-S LED Digital Magnetic Hotplate Stirrer from DLAB, available through Spark, is a high-capacity laboratory hotplate mixer designed for precision and durability. This advanced magnetic hotplate stirrer uses a reliable brushless DC motor stirrer to support up to 20L magnetic stirring with stable performance. The lab stirrer with temperature control ensures accurate heating, while its ceramic-coated hotplate provides fast heat conduction and long-lasting use. Built with a robust chemical-resistant hotplate, the MS-H-S is ideal for research, pharmaceuticals, education, and industrial laboratories. It delivers efficiency, safety, and consistent results in every application where precision is essential."
+  ],
+  "product_images": [
+    {
+      "src": "ms-h-s-1.png",
+      "alt": "ms-h-s magnetic hotplate stirrer "
     },
-    "heading": "MS-H-S",
-    "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-"The MS-H-S LED Digital Magnetic Hotplate Stirrer from DLAB, available through Spark, is a high-capacity laboratory hotplate mixer designed for precision and durability. This advanced magnetic hotplate stirrer uses a reliable brushless DC motor stirrer to support up to 20L magnetic stirring with stable performance. The lab stirrer with temperature control ensures accurate heating, while its ceramic-coated hotplate provides fast heat conduction and long-lasting use. Built with a robust chemical-resistant hotplate, the MS-H-S is ideal for research, pharmaceuticals, education, and industrial laboratories. It delivers efficiency, safety, and consistent results in every application where precision is essential."
-],
-
-   "product_images": [
-  { "src": "ms-h-s-1.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-2.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-3.png", "alt": "ms-h-s magnetic hotplate stirrer " },
-  { "src": "ms-h-s-4.png", "alt": "ms-h-s magnetic hotplate stirrer " }
-]
-,
-    "features": [
+    {
+      "src": "ms-h-s-2.png",
+      "alt": "ms-h-s magnetic hotplate stirrer "
+    },
+    {
+      "src": "ms-h-s-3.png",
+      "alt": "ms-h-s magnetic hotplate stirrer "
+    },
+    {
+      "src": "ms-h-s-4.png",
+      "alt": "ms-h-s magnetic hotplate stirrer "
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High-precision temperature control",
+        "Powerful brushless DC motor",
+        "Consistent stirring performance",
+        "±1°C temperature accuracy"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated heating surface",
+        "Digital LED display",
+        "Compact laboratory design",
+        "Chemical resistant materials"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection",
+        "Dry heating protection",
+        "Timer with auto shut-off",
+        "Fume hood compatible"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Control",
+      "value": [
         {
-            "name": "Performance",
-            "value": [
-                "High-precision temperature control",
-                "Powerful brushless DC motor",
-                "Consistent stirring performance",
-                "±1°C temperature accuracy"
-            ]
+          "key": "Range",
+          "value": "Ambient to 380°C"
         },
         {
-            "name": "Design",
-            "value": [
-                "Ceramic-coated heating surface",
-                "Digital LED display",
-                "Compact laboratory design",
-                "Chemical resistant materials"
-            ]
+          "key": "Accuracy",
+          "value": "±1°C"
         },
         {
-            "name": "Safety",
-            "value": [
-                "Over-temperature protection",
-                "Dry heating protection",
-                "Timer with auto shut-off",
-                "Fume hood compatible"
-            ]
+          "key": "Display",
+          "value": "Digital LED"
+        },
+        {
+          "key": "Heating Power",
+          "value": "750W"
         }
-    ],
-    "specifications": [
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
         {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "key": "Range",
-                    "value": "Ambient to 380°C"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "±1°C"
-                },
-                {
-                    "key": "Display",
-                    "value": "Digital LED"
-                },
-                {
-                    "key": "Heating Power",
-                    "value": "750W"
-                }
-            ]
+          "key": "Speed Range",
+          "value": "50-1500 rpm"
         },
         {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "50-1500 rpm"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "Brushless DC"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "5L"
-                },
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±1%"
-                }
-            ]
+          "key": "Motor Type",
+          "value": "Brushless DC"
         },
         {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "280 × 280 × 85mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "3.2kg"
-                },
-                {
-                    "key": "Plate Material",
-                    "value": "Ceramic-coated aluminum"
-                },
-                {
-                    "key": "Plate Size",
-                    "value": "135 × 135mm"
-                }
-            ]
+          "key": "Max Stirring Volume",
+          "value": "5L"
         },
         {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "220-240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Over-temp protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "CE, RoHS"
-                },
-                {
-                    "key": "Timer",
-                    "value": "1min - 999min"
-                }
-            ]
+          "key": "Speed Accuracy",
+          "value": "±1%"
         }
-    ]
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        {
+          "key": "Dimensions",
+          "value": "280 × 280 × 85mm"
+        },
+        {
+          "key": "Weight",
+          "value": "3.2kg"
+        },
+        {
+          "key": "Plate Material",
+          "value": "Ceramic-coated aluminum"
+        },
+        {
+          "key": "Plate Size",
+          "value": "135 × 135mm"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "220-240V, 50/60Hz"
+        },
+        {
+          "key": "Safety",
+          "value": "Over-temp protection"
+        },
+        {
+          "key": "Certification",
+          "value": "CE, RoHS"
+        },
+        {
+          "key": "Timer",
+          "value": "1min - 999min"
+        }
+      ]
+    }
+  ],
+  "id": "ms-h-s",
+  "sub_category_id": "magnetic-hotplate-stirrer"
 }

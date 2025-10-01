@@ -7,15 +7,26 @@
   "heading": "RE100-PRO",
   "sub_heading": "Digital Rotary Evaporator",
   "overview": [
-" The Standard Lab Models RE100-Pro is a dependable and effective model that meets the everyday evaporation needs of modern labs.  The RE100-Pro rotary evaporator is small but powerful. It works well for recovering, concentrating, and purifying solvents.  The DLAB RE100-Pro rotary evaporator has powerful digital controls that let you change the speed and temperature accurately, making sure that it works safely and efficiently. ",
-" This digital rotary evaporator is well-known and reliable. It is used a lot in schools, chemicals, and pharmaceuticals.  The RE100-Pro is built to last and be safe, making it a must-have piece of lab equipment. "
-
+    " The Standard Lab Models RE100-Pro is a dependable and effective model that meets the everyday evaporation needs of modern labs.  The RE100-Pro rotary evaporator is small but powerful. It works well for recovering, concentrating, and purifying solvents.  The DLAB RE100-Pro rotary evaporator has powerful digital controls that let you change the speed and temperature accurately, making sure that it works safely and efficiently. ",
+    " This digital rotary evaporator is well-known and reliable. It is used a lot in schools, chemicals, and pharmaceuticals.  The RE100-Pro is built to last and be safe, making it a must-have piece of lab equipment. "
   ],
   "product_images": [
-    { "src": "RE100-Pro(1).png", "alt": "RE100-Pro" },
-    { "src": "RE100-Pro(2).png", "alt": "RE100-Pro" },
-    { "src": "RE-100-Pro-P1.png", "alt": "RE100-Pro" },
-    { "src": "RE-100-Pro-P2.png", "alt": "RE100-Pro" }
+    {
+      "src": "RE100-Pro(1).png",
+      "alt": "RE100-Pro"
+    },
+    {
+      "src": "RE100-Pro(2).png",
+      "alt": "RE100-Pro"
+    },
+    {
+      "src": "RE-100-Pro-P1.png",
+      "alt": "RE100-Pro"
+    },
+    {
+      "src": "RE-100-Pro-P2.png",
+      "alt": "RE100-Pro"
+    }
   ],
   "features": [
     {
@@ -50,38 +61,83 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Rotation Speed", "value": "20 – 280 rpm" },
-        { "key": "Motor Type", "value": "Brushless DC motor" },
-        { "key": "Heating Bath", "value": "Digital temperature control" },
-        { "key": "Display", "value": "LCD digital" }
+        {
+          "key": "Rotation Speed",
+          "value": "20 – 280 rpm"
+        },
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC motor"
+        },
+        {
+          "key": "Heating Bath",
+          "value": "Digital temperature control"
+        },
+        {
+          "key": "Display",
+          "value": "LCD digital"
+        }
       ]
     },
     {
       "name": "Capacity",
       "value": [
-        { "key": "Permissible Ambient Temperature", "value": "5 – 40°C" },
-        { "key": "Lift Stroke", "value": "Motorized 150 mm" },
-        { "key": "Condenser", "value": "Vertical type" },
-        { "value": "Reliable for small to medium volumes" }
+        {
+          "key": "Permissible Ambient Temperature",
+          "value": "5 – 40°C"
+        },
+        {
+          "key": "Lift Stroke",
+          "value": "Motorized 150 mm"
+        },
+        {
+          "key": "Condenser",
+          "value": "Vertical type"
+        },
+        {
+          "value": "Reliable for small to medium volumes"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Dimensions", "value": "465 × 457 × 583 mm" },
-        { "key": "Weight", "value": "15 kg" },
-        { "value": "Compact footprint for labs" },
-        { "value": "Robust, stable structure" }
+        {
+          "key": "Dimensions",
+          "value": "465 × 457 × 583 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "15 kg"
+        },
+        {
+          "value": "Compact footprint for labs"
+        },
+        {
+          "value": "Robust, stable structure"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "200–240V, 50/60Hz" },
-        { "value": "Safety: Over-temperature and overload protection" },
-        { "key": "Certification", "value": "IP20 Protection class" },
-        { "value": "Built for safe continuous operation" }
+        {
+          "key": "Power Supply",
+          "value": "200–240V, 50/60Hz"
+        },
+        {
+          "value": "Safety: Over-temperature and overload protection"
+        },
+        {
+          "key": "Certification",
+          "value": "IP20 Protection class"
+        },
+        {
+          "value": "Built for safe continuous operation"
+        }
       ]
     }
-  ]
+  ],
+  "id": "re100-pro",
+  "sub_category_id": "standard-lab-models"
 }

@@ -1,85 +1,140 @@
 {
-  "meta": {
-    "title": "D-1524R (Refrigerated) - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
-    "description": "Explore the D-1524R Refrigerated High-Speed Centrifuge from Spark Scientific Pvt. Ltd., offering temperature control, accuracy, and efficiency for sensitive samples.",
-    "keywords": "D‑1524R, D‑1524R centrifuge, D‑1524R high‑speed centrifuge,refrigerated D‑1524R, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
-  },
-  "heading": "D-1524R (Refrigerated)",
-  "sub_heading": "High-Speed Refrigerated Centrifuge",
-  "overview": [
-"The D-1524R centrifuge is a strong and dependable tool that can quickly separate things in both research and therapeutic settings.  This D-1524R high-speed centrifuge has increased performance and cooling to keep samples safe, making it perfect for delicate biological and chemical samples.  This refrigerated D-1524R gives consistent and efficient results because to its ergonomic design and easy-to-use controls.",
-"The D-1524R has a digital display centrifuge interface and extensive safety features. It lets you manage speed and temperature with great accuracy.  This centrifuge is a reliable piece of lab equipment that is often used for DNA, RNA, and protein research. It is also a popular choice among high-performance lab instruments."
-  ],
-  "product_images": [
-    { "src": "D1524R.png", "alt": "D-1524R (Refrigerated)" },
-     { "src": "D1524R-part1 .png", "alt": "D-1524R (Refrigerated)" },
-      { "src": "D1524R-part2.png", "alt": "D-1524R (Refrigerated)" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Max speed up to 15,000 rpm",
-        "Refrigerated system ensures sample integrity",
-        "Precise control for DNA, RNA, and protein analysis",
-        "Quiet and stable operation"
-      ]
+    "meta": {
+        "title": "D-1524R (Refrigerated) - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
+        "description": "Explore the D-1524R Refrigerated High-Speed Centrifuge from Spark Scientific Pvt. Ltd., offering temperature control, accuracy, and efficiency for sensitive samples.",
+        "keywords": "D‑1524R, D‑1524R centrifuge, D‑1524R high‑speed centrifuge,refrigerated D‑1524R, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact refrigerated benchtop design",
-        "Intuitive digital display centrifuge interface",
-        "Easy rotor installation and removal",
-        "Durable construction for long-term use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Automatic lid lock during operation",
-        "Imbalance detection system",
-        "Overheating and over-speed protection",
-        "Certified compliance for lab safety"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Speed Control",
-      "value": [
-        { "key": "Max Speed", "value": "15,000 rpm" },
-        { "key": "Max RCF", "value": "21,380 × g, step: 10 x g" },
-        { "key": "Control Type", "value": "Digital" },
-        { "key": "Temperature Range", "value": "-20°C to 40°C" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Run Time", "value": "30s-99 min" },
-        { "key": "Rotor Type", "value": "Fixed angle rotor" },
-        { "value": "Suitable for molecular biology and clinical samples" },
-        { "value": "Consistent performance in high-speed separation" }
-      ]
-    },
-    {
-      "name": "Refrigeration & Physical Specs",
-      "value": [
-        { "key": "Motor Type", "value": "Brushless DC Motor" },
-        { "key": "Dimensions", "value": "332 × 553 × 283 mm" },
-        { "key": "Weight", "value": "30 kg" },
-        { "value": "Compact refrigerated footprint" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Acceleration/Deceleration Time", "value": "25s ↑ / 25s ↓" },
-        { "key": "Safety Features", "value": "Dual door lock, over-speed detection, over-temperature detection with internal diagnosis system" },
-        { "key": "Noise Level", "value": "<=56 dB" },
-        { "value": "Built for reliable long-term operation" }
-      ]
-    }
-  ]
+    "heading": "D-1524R (Refrigerated)",
+    "sub_heading": "High-Speed Refrigerated Centrifuge",
+    "overview": [
+        "The D-1524R centrifuge is a strong and dependable tool that can quickly separate things in both research and therapeutic settings.  This D-1524R high-speed centrifuge has increased performance and cooling to keep samples safe, making it perfect for delicate biological and chemical samples.  This refrigerated D-1524R gives consistent and efficient results because to its ergonomic design and easy-to-use controls.",
+        "The D-1524R has a digital display centrifuge interface and extensive safety features. It lets you manage speed and temperature with great accuracy.  This centrifuge is a reliable piece of lab equipment that is often used for DNA, RNA, and protein research. It is also a popular choice among high-performance lab instruments."
+    ],
+    "product_images": [
+        {
+            "src": "D1524R.png",
+            "alt": "D-1524R (Refrigerated)"
+        },
+        {
+            "src": "D1524R-part1 .png",
+            "alt": "D-1524R (Refrigerated)"
+        },
+        {
+            "src": "D1524R-part2.png",
+            "alt": "D-1524R (Refrigerated)"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Max speed up to 15,000 rpm",
+                "Refrigerated system ensures sample integrity",
+                "Precise control for DNA, RNA, and protein analysis",
+                "Quiet and stable operation"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact refrigerated benchtop design",
+                "Intuitive digital display centrifuge interface",
+                "Easy rotor installation and removal",
+                "Durable construction for long-term use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Automatic lid lock during operation",
+                "Imbalance detection system",
+                "Overheating and over-speed protection",
+                "Certified compliance for lab safety"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Speed Control",
+            "value": [
+                {
+                    "key": "Max Speed",
+                    "value": "15,000 rpm"
+                },
+                {
+                    "key": "Max RCF",
+                    "value": "21,380 × g, step: 10 x g"
+                },
+                {
+                    "key": "Control Type",
+                    "value": "Digital"
+                },
+                {
+                    "key": "Temperature Range",
+                    "value": "-20°C to 40°C"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Run Time",
+                    "value": "30s-99 min"
+                },
+                {
+                    "key": "Rotor Type",
+                    "value": "Fixed angle rotor"
+                },
+                {
+                    "value": "Suitable for molecular biology and clinical samples"
+                },
+                {
+                    "value": "Consistent performance in high-speed separation"
+                }
+            ]
+        },
+        {
+            "name": "Refrigeration & Physical Specs",
+            "value": [
+                {
+                    "key": "Motor Type",
+                    "value": "Brushless DC Motor"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "332 × 553 × 283 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "30 kg"
+                },
+                {
+                    "value": "Compact refrigerated footprint"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Acceleration/Deceleration Time",
+                    "value": "25s ↑ / 25s ↓"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Dual door lock, over-speed detection, over-temperature detection with internal diagnosis system"
+                },
+                {
+                    "key": "Noise Level",
+                    "value": "<=56 dB"
+                },
+                {
+                    "value": "Built for reliable long-term operation"
+                }
+            ]
+        }
+    ],
+    "id": "d-1524r",
+    "sub_category_id": "high-speed-centrifuges"
 }

@@ -6,14 +6,19 @@
   },
   "heading": "HB150-S2",
   "sub_heading": "Digital Dry Bath",
-"overview": [
-"The HB150-S2 dry bath has excellent thermal control and can hold two blocks, making it perfect for research and clinical applications that need to process a lot of samples quickly.  As a digital dry bath HB150-S2, it heats up very accurately to 150°C and stays stable and even.  The LED display on the dry bath incubator makes it easy to see the temperature and use it. ",
-" The dual-block design lets you employ more than one tube type at the same time, which makes DNA research, enzyme reactions, and sample preparation more efficient.  The HB150-S2 is a trusted solution for modern labs that need high-performance lab equipment and instruments. It is built to last, be safe, and be easy to use."
-],
-
+  "overview": [
+    "The HB150-S2 dry bath has excellent thermal control and can hold two blocks, making it perfect for research and clinical applications that need to process a lot of samples quickly.  As a digital dry bath HB150-S2, it heats up very accurately to 150°C and stays stable and even.  The LED display on the dry bath incubator makes it easy to see the temperature and use it. ",
+    "The dual-block design lets you employ more than one tube type at the same time, which makes DNA research, enzyme reactions, and sample preparation more efficient.  The HB150-S2 is a trusted solution for modern labs that need high-performance lab equipment and instruments. It is built to last, be safe, and be easy to use."
+  ],
   "product_images": [
-    { "src": "HB150-S2.png", "alt": "HB150-S2" },
-    { "src": "HB150-S2-1.png", "alt": "HB150-S2" }
+    {
+      "src": "HB150-S2.png",
+      "alt": "HB150-S2"
+    },
+    {
+      "src": "HB150-S2-1.png",
+      "alt": "HB150-S2"
+    }
   ],
   "features": [
     {
@@ -48,38 +53,87 @@
     {
       "name": "Temperature Control",
       "value": [
-        { "key": "Range", "value": "Ambient +5°C to 150°C" },
-        { "key": "Accuracy", "value": "±0.6°C" },
-        { "key": "Display", "value": "LED Digital" },
-        { "key": "Stability", "value": "±0.2°C" }
+        {
+          "key": "Range",
+          "value": "Ambient +5°C to 150°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.6°C"
+        },
+        {
+          "key": "Display",
+          "value": "LED Digital"
+        },
+        {
+          "key": "Stability",
+          "value": "±0.2°C"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Heating Time", "value": "25–150°C" },
-        { "key": "Block Type", "value": "Dual interchangeable blocks" },
-        { "key": "Uniformity", "value": "±0.2°C" },
-        { "key": "Applications", "value": "DNA denaturation, enzyme reactions, incubation" }
+        {
+          "key": "Heating Time",
+          "value": "25–150°C"
+        },
+        {
+          "key": "Block Type",
+          "value": "Dual interchangeable blocks"
+        },
+        {
+          "key": "Uniformity",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Applications",
+          "value": "DNA denaturation, enzyme reactions, incubation"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Dimensions", "value": "290 × 210 × 120 mm" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "key": "Block Capacity", "value": "Dual blocks for higher throughput" },
-        { "key": "Material", "value": "Chemical and heat-resistant body" }
+        {
+          "key": "Dimensions",
+          "value": "290 × 210 × 120 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "3.2 kg"
+        },
+        {
+          "key": "Block Capacity",
+          "value": "Dual blocks for higher throughput"
+        },
+        {
+          "key": "Material",
+          "value": "Chemical and heat-resistant body"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Protection", "value": "Over-temperature safeguard" },
-        { "key": "Power", "value": "200W" },
-        { "value": "Built for continuous safe operation" }
+        {
+          "key": "Power Supply",
+          "value": "110/220V, 50/60Hz"
+        },
+        {
+          "key": "Protection",
+          "value": "Over-temperature safeguard"
+        },
+        {
+          "key": "Power",
+          "value": "200W"
+        },
+        {
+          "value": "Built for continuous safe operation"
+        }
       ]
     }
-  ]
+  ],
+  "id": "hb150-s2",
+  "sub_category_id": "digital-dry-baths"
 }

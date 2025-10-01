@@ -3,19 +3,18 @@
     "title": "Mini HCL100 - Mini-Dry Bath | Spark Scientific Pvt. Ltd.",
     "description": "Get the Mini HCL100 Dry Bath at Spark Scientific Pvt. Ltd. Lightweight, precise, and efficient for quick sample heating.",
     "keywords": "Mini HCL100, Mini HCL100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
-
-
   },
   "heading": "Mini HCL100",
   "sub_heading": "Compact LCD Digital Dry Bath Incubator",
- "overview": [
-"The Mini HCL100 dry bath is a tiny, dependable solution to keep the temperature in a lab that needs precise heating.   It includes a high-tech LCD display that makes it easy to use and lets you keep track of the temperature correctly. This makes it great for jobs that involve DNA, RNA, and enzymes.   This mini-dry bath incubator may use different blocks, which means it can function with tubes of varying sizes.",
-
-"The Mini HCL100 is made to last and operates all the time, so it can heat samples uniformly and correctly, even when they are very sensitive.   For modern research labs that need thermal incubation that is accurate, easy to use, and dependable, this is a must-have.  It is light, easy to carry, and uses little energy."],
-
-
+  "overview": [
+    "The Mini HCL100 dry bath is a tiny, dependable solution to keep the temperature in a lab that needs precise heating.   It includes a high-tech LCD display that makes it easy to use and lets you keep track of the temperature correctly. This makes it great for jobs that involve DNA, RNA, and enzymes.   This mini-dry bath incubator may use different blocks, which means it can function with tubes of varying sizes.",
+    "The Mini HCL100 is made to last and operates all the time, so it can heat samples uniformly and correctly, even when they are very sensitive.   For modern research labs that need thermal incubation that is accurate, easy to use, and dependable, this is a must-have.  It is light, easy to carry, and uses little energy."
+  ],
   "product_images": [
-    { "src": "MiniHCL100.png", "alt": "Mini HCL100" }
+    {
+      "src": "MiniHCL100.png",
+      "alt": "Mini HCL100"
+    }
   ],
   "features": [
     {
@@ -121,5 +120,7 @@
         }
       ]
     }
-  ]
+  ],
+  "id": "mini-hcl100",
+  "sub_category_id": "mini-dry-bath"
 }

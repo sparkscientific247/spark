@@ -1,5 +1,5 @@
 {
-   "meta": {
+  "meta": {
     "title": "SK-O180-Pro - Orbital Shakers | Spark Scientific Pvt. Ltd.",
     "description": "Get the SK-O180-Pro Orbital Shaker from Spark Scientific Pvt. Ltd. Compact, accurate, and designed for smooth sample mixing.",
     "keywords": "SK-O180-Pro, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
@@ -7,12 +7,18 @@
   "heading": "SK-O180-Pro",
   "sub_heading": "Orbital Laboratory Shaker",
   "overview": [
-"The SK-O180-Pro is a flexible model from the Orbital Shakers line that moves in a precise way to make sure that mixing is even and efficient.  The SK-O180-Pro orbital lab shaker is different from a digital 3D shaker or 3D-Shakers since it moves in a continuous circle. This makes it great for processes in molecular biology, cell culture, hybridization, and staining and de-staining.  ",
-"It is part of the acclaimed DLAB shakers line and has adjustable speed and programmable timing to ensure constant performance.  The SK-O180-Pro laboratory shaker is small, silent, and long-lasting. It is extensively used as vital laboratory equipment and trustworthy laboratory instruments for both simple and complex mixing jobs. "
+    "The SK-O180-Pro is a flexible model from the Orbital Shakers line that moves in a precise way to make sure that mixing is even and efficient.  The SK-O180-Pro orbital lab shaker is different from a digital 3D shaker or 3D-Shakers since it moves in a continuous circle. This makes it great for processes in molecular biology, cell culture, hybridization, and staining and de-staining.  ",
+    "It is part of the acclaimed DLAB shakers line and has adjustable speed and programmable timing to ensure constant performance.  The SK-O180-Pro laboratory shaker is small, silent, and long-lasting. It is extensively used as vital laboratory equipment and trustworthy laboratory instruments for both simple and complex mixing jobs. "
   ],
   "product_images": [
-    { "src": "SK-O180-Pro-1.png", "alt": "SK-O180-Pro" },
-     { "src": "SK-O180-Pro-2.png", "alt": "SK-O180-Pro" }
+    {
+      "src": "SK-O180-Pro-1.png",
+      "alt": "SK-O180-Pro"
+    },
+    {
+      "src": "SK-O180-Pro-2.png",
+      "alt": "SK-O180-Pro"
+    }
   ],
   "features": [
     {
@@ -47,38 +53,83 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Display", "value": "Digital LCD" },
-        { "key": "Speed", "value": "100–800 rpm" },
-        { "key": "Timer", "value": "1 min–19 h 59 min" },
-        { "value": "Simple, user-friendly controls" }
+        {
+          "key": "Display",
+          "value": "Digital LCD"
+        },
+        {
+          "key": "Speed",
+          "value": "100–800 rpm"
+        },
+        {
+          "key": "Timer",
+          "value": "1 min–19 h 59 min"
+        },
+        {
+          "value": "Simple, user-friendly controls"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Orbital circular motion" },
-        { "key": "Applications", "value": "Staining, cell culture, hybridization, molecular biology" },
-        { "key": "Mixing Uniformity", "value": "Consistent and reproducible results" },
-        { "key": "Max Load Capacity", "value": "2.5 kg" }
+        {
+          "key": "Motion Type",
+          "value": "Orbital circular motion"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, cell culture, hybridization, molecular biology"
+        },
+        {
+          "key": "Mixing Uniformity",
+          "value": "Consistent and reproducible results"
+        },
+        {
+          "key": "Max Load Capacity",
+          "value": "2.5 kg"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "value": "Compact bench-top shaker" },
-        { "value": "Durable, lab-grade construction" },
-        { "value": "Space-efficient design" },
-        { "key": "Weight", "value": "8.1 kg" },
-        { "key": "Dimensions", "value": "300 × 340 × 100 mm" }
+        {
+          "value": "Compact bench-top shaker"
+        },
+        {
+          "value": "Durable, lab-grade construction"
+        },
+        {
+          "value": "Space-efficient design"
+        },
+        {
+          "key": "Weight",
+          "value": "8.1 kg"
+        },
+        {
+          "key": "Dimensions",
+          "value": "300 × 340 × 100 mm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload/overheat protection" },
-        { "value": "Energy-efficient system" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload/overheat protection"
+        },
+        {
+          "value": "Energy-efficient system"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-o180-pro",
+  "sub_category_id": "orbital-shakers"
 }

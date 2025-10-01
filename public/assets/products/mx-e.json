@@ -1,91 +1,135 @@
 {
-  "meta": {
-    "title": "MX-E - Vortex Mixers | Spark Scientific Pvt. Ltd.",
-    "description": "Compact and efficient, the MX-E Vortex Mixer by Spark Scientific Pvt. Ltd. is ideal for everyday lab mixing needs.",
-    "keywords": "MX-E, MX-E Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
-  },
-  "heading": "MX-E",
-  "sub_heading": "Vortex Mixer",
-"overview": [
-"The MX-E Vortex Mixer is a dependable and effective Vortex Mixer for Laboratory applications, designed for fast and uniform mixing of samples in test tubes and small containers. Compact with minimal setup, the MX-E provides consistent performance throughout molecular biology, microbiology, and biochemistry for everyday laboratory tasks. Strongly built and easy to operate, this Digital Vortex Mixer gives you precision, durability, and operation with limited noise.",
-"Ideal for day to day workflows, the MX-E Vortex Mixer improves laboratory efficiency while giving you accuracy. Have a look at our premium range of Mixers & Rotators laboratory equipment for a reliable dependable laboratory instrument that gives consistent laboratory results."
-],
-
-  "product_images": [
-    { "src": "MX-E.png", "alt": "MX-E" },
-    { "src": "MX-E(2).png", "alt": "MX-E" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Quick mixing for test tubes and small containers",
-        "Fixed speed for consistent and reproducible results",
-        "Ideal for molecular biology, microbiology, and biochemistry applications",
-        "Reliable performance for routine laboratory workflows"
-      ]
+    "meta": {
+        "title": "MX-E - Vortex Mixers | Spark Scientific Pvt. Ltd.",
+        "description": "Compact and efficient, the MX-E Vortex Mixer by Spark Scientific Pvt. Ltd. is ideal for everyday lab mixing needs.",
+        "keywords": "MX-E, MX-E Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Simple and user-friendly operation",
-        "Compact, lightweight bench-top design",
-        "Quiet performance for continuous laboratory use",
-        "Durable construction for daily, long-term applications"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable base prevents vibration during mixing",
-        "Safe for biological and chemical sample handling",
-        "Certified to international safety standards",
-        "Overload protection for secure performance"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Operation", "value": "Fixed speed control" },
-        { "key": "Speed Range", "value": "Fixed speed: 3000 RPM" },
-        { "key": "Mode", "value": "Touch operation" },
-        { "value": "Simple, user-friendly interface" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Motion Type", "value": "Orbital mixing" },
+    "heading": "MX-E",
+    "sub_heading": "Vortex Mixer",
+    "overview": [
+        "The MX-E Vortex Mixer is a dependable and effective Vortex Mixer for Laboratory applications, designed for fast and uniform mixing of samples in test tubes and small containers. Compact with minimal setup, the MX-E provides consistent performance throughout molecular biology, microbiology, and biochemistry for everyday laboratory tasks. Strongly built and easy to operate, this Digital Vortex Mixer gives you precision, durability, and operation with limited noise.",
+        "Ideal for day to day workflows, the MX-E Vortex Mixer improves laboratory efficiency while giving you accuracy. Have a look at our premium range of Mixers & Rotators laboratory equipment for a reliable dependable laboratory instrument that gives consistent laboratory results."
+    ],
+    "product_images": [
         {
-          "key": "Applications",
-          "value": "General sample mixing and reagent preparation"
+            "src": "MX-E.png",
+            "alt": "MX-E"
         },
-        { "key": "Mixing uniformity", "value": "Reliable and consistent" },
-        { "value": "Optimized for routine laboratory applications" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "value": "Compact, lightweight bench-top design" },
-        { "key": "Orbital Diameter", "value": "4.8 mm" },
-        { "value": "Space-saving and portable" },
-        { "key": "Weight", "value": "0.6 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
         {
-          "key": "Safety Features",
-          "value": "Overload protection, stable operation"
+            "src": "MX-E(2).png",
+            "alt": "MX-E"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Quick mixing for test tubes and small containers",
+                "Fixed speed for consistent and reproducible results",
+                "Ideal for molecular biology, microbiology, and biochemistry applications",
+                "Reliable performance for routine laboratory workflows"
+            ]
         },
-        { "value": "Energy-efficient performance" },
-        { "key": "Power", "value": "12 W" }
-      ]
-    }
-  ]
+        {
+            "name": "Design",
+            "value": [
+                "Simple and user-friendly operation",
+                "Compact, lightweight bench-top design",
+                "Quiet performance for continuous laboratory use",
+                "Durable construction for daily, long-term applications"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable base prevents vibration during mixing",
+                "Safe for biological and chemical sample handling",
+                "Certified to international safety standards",
+                "Overload protection for secure performance"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Operation",
+                    "value": "Fixed speed control"
+                },
+                {
+                    "key": "Speed Range",
+                    "value": "Fixed speed: 3000 RPM"
+                },
+                {
+                    "key": "Mode",
+                    "value": "Touch operation"
+                },
+                {
+                    "value": "Simple, user-friendly interface"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Motion Type",
+                    "value": "Orbital mixing"
+                },
+                {
+                    "key": "Applications",
+                    "value": "General sample mixing and reagent preparation"
+                },
+                {
+                    "key": "Mixing uniformity",
+                    "value": "Reliable and consistent"
+                },
+                {
+                    "value": "Optimized for routine laboratory applications"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "value": "Compact, lightweight bench-top design"
+                },
+                {
+                    "key": "Orbital Diameter",
+                    "value": "4.8 mm"
+                },
+                {
+                    "value": "Space-saving and portable"
+                },
+                {
+                    "key": "Weight",
+                    "value": "0.6 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload protection, stable operation"
+                },
+                {
+                    "value": "Energy-efficient performance"
+                },
+                {
+                    "key": "Power",
+                    "value": "12 W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-e",
+    "sub_category_id": "vortex-mixers"
 }

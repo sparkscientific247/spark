@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "brand": "LI-COR",
+      "items": [
+        {
+          "id": "OdysseyXF",
+          "name": "Odyssey XF",
+          "image": "images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-xf-2.png",
+          "description": "Advanced imaging system for western blots.",
+          "link": "odyssey-xf"
+        },
+        {
+          "id": "OdysseyDLx",
+          "name": "Odyssey DLx",
+          "image": "images/Life-Sciences-PRECISION/Life Sciences Licor/Odyssey-dlx-imaging-system.png",
+          "description": "Enhanced performance in protein analysis."
+        },
+        {
+          "id": "CDiGitBlotScanner",
+          "name": "C-DiGit Blot Scanner",
+          "image": "images/Life-Sciences-PRECISION/Life Sciences Licor/c-digit.png",
+          "description": "Compact digital imaging system."
+        }
+      ]
+    },
+    {
+      "brand": "PRECISION",
+      "items": [
+        {
+          "id": "XRad320",
+          "name": "X-Rad320",
+          "image": "images/Life-Sciences-PRECISION/x-rad-225xl.png",
+          "description": "High-dose X-ray irradiation system.",
+          "link": "x-rad320"
+        },
+        {
+          "id": "MultiRad",
+          "name": "MultiRad",
+          "image": "images/Life-Sciences-PRECISION/picture-13.png",
+          "description": "Compact radiation delivery platform."
+        }
+      ]
+    }
+  ]
+}

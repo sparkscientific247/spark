@@ -1,83 +1,139 @@
 {
-  "meta": {
-    "title": "SAFEVAC - Vacuum Aspiration System | Spark Scientific Pvt. Ltd.",
-    "description": "SAFEVAC Vacuum Aspiration System by Spark Scientific Pvt. Ltd. ensures safe, user-friendly, and efficient laboratory aspiration.",
-    "keywords": " SAFEVAC, Vacuum power, Vacuum Aspiration System, Liquid Handling, laboratory waste recovery,cell culture, DNA extraction, microplate waste, laboratory equipment, laboratory instruments"
-  },
+    "meta": {
+        "title": "SAFEVAC - Vacuum Aspiration System | Spark Scientific Pvt. Ltd.",
+        "description": "SAFEVAC Vacuum Aspiration System by Spark Scientific Pvt. Ltd. ensures safe, user-friendly, and efficient laboratory aspiration.",
+        "keywords": " SAFEVAC, Vacuum power, Vacuum Aspiration System, Liquid Handling, laboratory waste recovery,cell culture, DNA extraction, microplate waste, laboratory equipment, laboratory instruments"
+    },
     "heading": "SAFEVAC",
     "sub_heading": "Vacuum Aspiration System",
     "overview": [
-"SAFEVAC is a highly efficient Vacuum Aspirator that was specifically designed with removing liquids and recovering parts from daily laboratory waste, a hassle-free experience. With robust, customizable vacuum power, SAFEVAC makes quick work of supernatants, buffers, and waste from plate formats and samples. The SAFEVAC device is great for cell cultures, for reducing contamination when extracting DNA, and generally improving laboratory waste management. The rugged design and comfortable grip handle provides reliable and effortless performance and a seamless integration with any laboratory tool, while keeping your bench clean and free from contamination. SAFEVAC is relied on by research, biotech, and pharmaceutical facilities for efficiency and accuracy while handling liquid changes and waste management efforts."
+        "SAFEVAC is a highly efficient Vacuum Aspirator that was specifically designed with removing liquids and recovering parts from daily laboratory waste, a hassle-free experience. With robust, customizable vacuum power, SAFEVAC makes quick work of supernatants, buffers, and waste from plate formats and samples. The SAFEVAC device is great for cell cultures, for reducing contamination when extracting DNA, and generally improving laboratory waste management. The rugged design and comfortable grip handle provides reliable and effortless performance and a seamless integration with any laboratory tool, while keeping your bench clean and free from contamination. SAFEVAC is relied on by research, biotech, and pharmaceutical facilities for efficiency and accuracy while handling liquid changes and waste management efforts."
     ],
     "product_images": [
-      { "src": "SAFEVAC.png", "alt": "SAFEVAC" },
-      { "src": "SafeVac（2）.png", "alt": "SAFEVAC" },
-        { "src": "SafeVac（3）.png", "alt": "SAFEVAC" }
+        {
+            "src": "SAFEVAC.png",
+            "alt": "SAFEVAC"
+        },
+        {
+            "src": "SafeVac（2）.png",
+            "alt": "SAFEVAC"
+        },
+        {
+            "src": "SafeVac（3）.png",
+            "alt": "SAFEVAC"
+        }
     ],
     "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "Adjustable vacuum for precise liquid handling",
-          "Reliable for routine and advanced lab tasks",
-          "Handles cell culture, DNA extraction, microplate, and general waste",
-          "Maintains a clean, contamination-free workspace"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Compact, ergonomic benchtop design",
-          "Durable for continuous use",
-          "Integrates with other lab instruments",
-          "Bottle: 4L"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Leak-proof mechanism",
-          "Reduces chemical and biohazard risks",
-          "Flow rate [liquid]: 17mL/s",
-          "Safe for daily lab operations"
-        ]
-      }
+        {
+            "name": "Performance",
+            "value": [
+                "Adjustable vacuum for precise liquid handling",
+                "Reliable for routine and advanced lab tasks",
+                "Handles cell culture, DNA extraction, microplate, and general waste",
+                "Maintains a clean, contamination-free workspace"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact, ergonomic benchtop design",
+                "Durable for continuous use",
+                "Integrates with other lab instruments",
+                "Bottle: 4L"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Leak-proof mechanism",
+                "Reduces chemical and biohazard risks",
+                "Flow rate [liquid]: 17mL/s",
+                "Safe for daily lab operations"
+            ]
+        }
     ],
     "specifications": [
-      {
-        "name": "Vacuum Power",
-        "value": [
-          { "key": "Suction", "value": "Adjustable suction for precise aspiration" },
-          { "key": "Performance", "value": "Consistent, reliable performance" },
-          { "key": "Aspirating Speed", "value": "15L/min (air)" },
-          { "key": "Workflow", "value": "Ideal for sensitive laboratory workflows" }
-        ]
-      },
-      {
-        "name": "Applications",
-        "value": [
-          { "key": "Usage", "value": "Supports cell culture and DNA extraction" },
-          { "key": "Waste", "value": "Handles microplate and general lab waste" },
-          { "key": "Lab Types", "value": "Fits academic, biotech, and pharmaceutical labs" },
-          { "key": "Noise Level", "value": "≤55dB" }
-        ]
-      },
-      {
-        "name": "Physical Specs",
-        "value": [
-          { "key": "Dimensions", "value": "180 x 240 x 450mm" },
-          { "key": "Weight", "value": "3 kg" },
-          { "key": "Ergonomics", "value": "Compact, lightweight, and ergonomic" },
-          { "key": "Maintenance", "value": "Easy to clean and maintain" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Vacuum Range", "value": "0-600mbar" },
-          { "key": "Operation", "value": "Stable and reliable daily performance" },
-          { "key": "Safety", "value": "Safe for continuous laboratory operation" }
-        ]
-      }
-    ]
-  }
+        {
+            "name": "Vacuum Power",
+            "value": [
+                {
+                    "key": "Suction",
+                    "value": "Adjustable suction for precise aspiration"
+                },
+                {
+                    "key": "Performance",
+                    "value": "Consistent, reliable performance"
+                },
+                {
+                    "key": "Aspirating Speed",
+                    "value": "15L/min (air)"
+                },
+                {
+                    "key": "Workflow",
+                    "value": "Ideal for sensitive laboratory workflows"
+                }
+            ]
+        },
+        {
+            "name": "Applications",
+            "value": [
+                {
+                    "key": "Usage",
+                    "value": "Supports cell culture and DNA extraction"
+                },
+                {
+                    "key": "Waste",
+                    "value": "Handles microplate and general lab waste"
+                },
+                {
+                    "key": "Lab Types",
+                    "value": "Fits academic, biotech, and pharmaceutical labs"
+                },
+                {
+                    "key": "Noise Level",
+                    "value": "≤55dB"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specs",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "180 x 240 x 450mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3 kg"
+                },
+                {
+                    "key": "Ergonomics",
+                    "value": "Compact, lightweight, and ergonomic"
+                },
+                {
+                    "key": "Maintenance",
+                    "value": "Easy to clean and maintain"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Vacuum Range",
+                    "value": "0-600mbar"
+                },
+                {
+                    "key": "Operation",
+                    "value": "Stable and reliable daily performance"
+                },
+                {
+                    "key": "Safety",
+                    "value": "Safe for continuous laboratory operation"
+                }
+            ]
+        }
+    ],
+    "id": "safevac",
+    "sub_category_id": "vacuum-aspiration-system"
+}

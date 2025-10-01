@@ -1,82 +1,135 @@
 {
-   "meta": {
-    "title": "DispensMate-Pro - Bottle Top Dispensers | Spark Scientific Pvt. Ltd.",
-    "description": "DispensMate-Pro Bottle Top Dispenser by Spark Scientific Pvt. Ltd. offers advanced precision for routine liquid dispensing.",
-    "keywords": "DispensMate-Pro / S, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
-  "heading": "DispensMate-Pro / S",
-  "sub_heading": "Premium Bottle Top Dispenser",
-  "overview": [
-"The DispensMate-Pro / S is a high-performance solution in Bottle Top Dispensers, engineered for precise and reliable dispensing of liquids across laboratory applications. Part of the trusted Scilogex bottle dispensers range, it combines superior accuracy, chemical resistance, and ease of operation. Fully compatible with Scilogex bottles, the DispensMate-Pro / S offers enhanced durability and smooth performance for routine and advanced workflows. For high-throughput needs, it pairs perfectly with the Electronic Motorized bottletop dispenser to maximize efficiency. As essential Liquid Handling laboratory equipment and laboratory instruments, the DispensMate-Pro / S ensures safety, precision, and long-lasting reliability in modern research and industrial labs."
-  ],
-  "product_images": [
-    { "src": "DispensMate-Pro.png", "alt": "DispensMate-Pro / S" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High-precision dispensing of laboratory liquids",
-        "Reliable results for routine and advanced use",
-        "Excellent chemical resistance for compatibility",
-        "Trusted in teaching, research, and industrial labs"
-      ]
+    "meta": {
+        "title": "DispensMate-Pro - Bottle Top Dispensers | Spark Scientific Pvt. Ltd.",
+        "description": "DispensMate-Pro Bottle Top Dispenser by Spark Scientific Pvt. Ltd. offers advanced precision for routine liquid dispensing.",
+        "keywords": "DispensMate-Pro / S, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments "
     },
-    {
-      "name": "Design",
-      "value": [
-        "Premium Bottle Top Dispenser design",
-        "Compatible with Scilogex bottles",
-        "Smooth, easy volume adjustment",
-        "Durable for continuous laboratory use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Leak-proof dispensing mechanism",
-        "Reduces chemical handling risks",
-        "Built with robust lab-grade materials",
-        "Safe for daily Liquid Handling tasks"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Dispensing Range",
-      "value": [
-        { "key": "Autoclavable", "value": "Fully autoclavable at 121ºC" },
-        { "key": "Accuracy", "value": "Accurate, repeatable delivery" },
-        { "key": "Temperature", "value": "Maximum 40ºC" },
-        { "key": "Application", "value": "Suitable for high-precision dosing" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Bottle Compatibility", "value": "Fits standard laboratory bottles" },
-        { "key": "Applications", "value": "Ideal for teaching and industrial labs" },
-        { "key": "Flexibility", "value": "Handles different sample volumes" },
-        { "key": "Tasks", "value": "Supports routine and high-demand tasks" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Vapor Pressure", "value": "Maximum 500 mbar" },
-        { "key": "Viscosity", "value": "Maximum 500 mm²/s" },
-        { "key": "Operation", "value": "Smooth, reliable operation" },
-        { "key": "Maintenance", "value": "Easy to maintain and clean" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "Manual operation, no power required" },
-        { "key": "Durability", "value": "Long-lasting performance and stability" },
-        { "key": "Density", "value": "Maximum 2.2 g/cm³" },
-        { "key": "Certification", "value": "Certified as dependable laboratory equipment" }
-      ]
-    }
-  ]
+    "heading": "DispensMate-Pro / S",
+    "sub_heading": "Premium Bottle Top Dispenser",
+    "overview": [
+        "The DispensMate-Pro / S is a high-performance solution in Bottle Top Dispensers, engineered for precise and reliable dispensing of liquids across laboratory applications. Part of the trusted Scilogex bottle dispensers range, it combines superior accuracy, chemical resistance, and ease of operation. Fully compatible with Scilogex bottles, the DispensMate-Pro / S offers enhanced durability and smooth performance for routine and advanced workflows. For high-throughput needs, it pairs perfectly with the Electronic Motorized bottletop dispenser to maximize efficiency. As essential Liquid Handling laboratory equipment and laboratory instruments, the DispensMate-Pro / S ensures safety, precision, and long-lasting reliability in modern research and industrial labs."
+    ],
+    "product_images": [
+        {
+            "src": "DispensMate-Pro.png",
+            "alt": "DispensMate-Pro / S"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High-precision dispensing of laboratory liquids",
+                "Reliable results for routine and advanced use",
+                "Excellent chemical resistance for compatibility",
+                "Trusted in teaching, research, and industrial labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Premium Bottle Top Dispenser design",
+                "Compatible with Scilogex bottles",
+                "Smooth, easy volume adjustment",
+                "Durable for continuous laboratory use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Leak-proof dispensing mechanism",
+                "Reduces chemical handling risks",
+                "Built with robust lab-grade materials",
+                "Safe for daily Liquid Handling tasks"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Dispensing Range",
+            "value": [
+                {
+                    "key": "Autoclavable",
+                    "value": "Fully autoclavable at 121ºC"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "Accurate, repeatable delivery"
+                },
+                {
+                    "key": "Temperature",
+                    "value": "Maximum 40ºC"
+                },
+                {
+                    "key": "Application",
+                    "value": "Suitable for high-precision dosing"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Bottle Compatibility",
+                    "value": "Fits standard laboratory bottles"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Ideal for teaching and industrial labs"
+                },
+                {
+                    "key": "Flexibility",
+                    "value": "Handles different sample volumes"
+                },
+                {
+                    "key": "Tasks",
+                    "value": "Supports routine and high-demand tasks"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Vapor Pressure",
+                    "value": "Maximum 500 mbar"
+                },
+                {
+                    "key": "Viscosity",
+                    "value": "Maximum 500 mm²/s"
+                },
+                {
+                    "key": "Operation",
+                    "value": "Smooth, reliable operation"
+                },
+                {
+                    "key": "Maintenance",
+                    "value": "Easy to maintain and clean"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "Manual operation, no power required"
+                },
+                {
+                    "key": "Durability",
+                    "value": "Long-lasting performance and stability"
+                },
+                {
+                    "key": "Density",
+                    "value": "Maximum 2.2 g/cm³"
+                },
+                {
+                    "key": "Certification",
+                    "value": "Certified as dependable laboratory equipment"
+                }
+            ]
+        }
+    ],
+    "id": "dispensmate-pro-s",
+    "sub_category_id": "bottle-top-dispensers"
 }

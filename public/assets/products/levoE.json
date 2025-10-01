@@ -1,84 +1,137 @@
 {
-    "meta": {
+  "meta": {
     "title": "Levo E - Pipette Controller | Spark Scientific Pvt. Ltd.",
     "description": "Levo E, Levo E pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments",
     "keywords": " Levo E Pipette Controller ensures advanced control and reliability for professional laboratory use."
   },
-    "heading": "Levo E",
-    "sub_heading": "Electronic Pipette Filler / Pipette Controller",
-   "overview": [
-"The Levo E Pipette Filler is an Electronic Pipette Controller with accuracy and ease combined for Liquid Handling applications in the lab. The Levo E is compatible with both glass and plastic pipettes which create ease of aspiration and dispensing, while also minimizing user fatigue over prolonged use in the lab. Its ergonomic design and size, along with its durable construction make it great for research, clinical, or education applications. ",
-"The Levo E Pipette Filler, as an electronic Pipette Filler, provides consistent, reproducible results for sensitive experiments or regular workflows. Necessary lab equipment, the Levo E Pipette Controller improves efficiency, accuracy, and safety, thus it is a trusted instrument in professional laboratory instruments."
-],
+  "heading": "Levo E",
+  "sub_heading": "Electronic Pipette Filler / Pipette Controller",
+  "overview": [
+    "The Levo E Pipette Filler is an Electronic Pipette Controller with accuracy and ease combined for Liquid Handling applications in the lab. The Levo E is compatible with both glass and plastic pipettes which create ease of aspiration and dispensing, while also minimizing user fatigue over prolonged use in the lab. Its ergonomic design and size, along with its durable construction make it great for research, clinical, or education applications. ",
+    "The Levo E Pipette Filler, as an electronic Pipette Filler, provides consistent, reproducible results for sensitive experiments or regular workflows. Necessary lab equipment, the Levo E Pipette Controller improves efficiency, accuracy, and safety, thus it is a trusted instrument in professional laboratory instruments."
+  ],
 
-    "product_images": [
-      { "src": "Levo E.png", "alt": "Levo E" },
-      { "src": "Levo E (1).png", "alt": "Levo E" }
-    ],
-    "features": [
-      {
-        "name": "Performance",
-        "value": [
-          "Precise and efficient aspiration and dispensing",
-          "Adjustable speed control for versatile Liquid Handling",
-          "Compatible with glass and plastic pipettes",
-          "Reliable performance for research, clinical, and educational laboratories"
-        ]
-      },
-      {
-        "name": "Design",
-        "value": [
-          "Ergonomic, lightweight design for comfortable operation",
-          "Easy-to-use control buttons for smooth pipetting",
-          "Compact and portable for bench-top convenience",
-          "Durable construction for long-term laboratory use"
-        ]
-      },
-      {
-        "name": "Safety",
-        "value": [
-          "Replaceable hydrophobic filter to prevent liquid contamination",
-          "Stable operation ensures accurate pipetting",
-          "Certified to international laboratory safety standards",
-          "Safe for biological and chemical samples"
-        ]
-      }
-    ],
-    "specifications": [
-      {
-        "name": "Control System",
-        "value": [
-          { "key": "Operation", "value": "Electronic control with adjustable speed" },
-          { "key": "Modes", "value": "Aspiration and dispensing via fingertip control" },
-          { "key": "Pipette Compatibility", "value": "Works with glass and plastic pipettes up to 100 ml" },
-          { "key": "Volume Capacity", "value": "2 mL, 5 mL, 10 mL, 25 mL" }
-        ]
-      },
-      {
-        "name": "Temperature & Environment",
-        "value": [
-          { "key": "Operating Range", "value": "10°C–40°C" },
-          { "key": "Resistance", "value": "Resistant to acids and alkalis" },
-          { "key": "Humidity", "value": "20–80% RH, non-condensing" }
-        ]
-      },
-      {
-        "name": "Physical Specifications",
-        "value": [
-          { "key": "Design", "value": "Lightweight and ergonomic" },
-          { "key": "Durability", "value": "Laboratory-grade construction" },
-          { "key": "Footprint", "value": "Compact, bench-top friendly" },
-          { "key": "Filter Maintenance", "value": "Easy filter replacement and maintenance" }
-        ]
-      },
-      {
-        "name": "Power & Safety",
-        "value": [
-          { "key": "Power Supply", "value": "Rechargeable battery / direct charging (model-specific)" },
-          { "key": "Safety Features", "value": "Hydrophobic filter, overload protection" },
-          { "key": "Energy", "value": "Energy-efficient performance" },
-          { "key": "Operation Control", "value": "Thumb wheel guarantees precise operation" }
-        ]
-      }
-    ]
-  }
+  "product_images": [
+    {
+      "src": "Levo E.png",
+      "alt": "Levo E"
+    },
+    {
+      "src": "Levo E (1).png",
+      "alt": "Levo E"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise and efficient aspiration and dispensing",
+        "Adjustable speed control for versatile Liquid Handling",
+        "Compatible with glass and plastic pipettes",
+        "Reliable performance for research, clinical, and educational laboratories"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ergonomic, lightweight design for comfortable operation",
+        "Easy-to-use control buttons for smooth pipetting",
+        "Compact and portable for bench-top convenience",
+        "Durable construction for long-term laboratory use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Replaceable hydrophobic filter to prevent liquid contamination",
+        "Stable operation ensures accurate pipetting",
+        "Certified to international laboratory safety standards",
+        "Safe for biological and chemical samples"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Control System",
+      "value": [
+        {
+          "key": "Operation",
+          "value": "Electronic control with adjustable speed"
+        },
+        {
+          "key": "Modes",
+          "value": "Aspiration and dispensing via fingertip control"
+        },
+        {
+          "key": "Pipette Compatibility",
+          "value": "Works with glass and plastic pipettes up to 100 ml"
+        },
+        {
+          "key": "Volume Capacity",
+          "value": "2 mL, 5 mL, 10 mL, 25 mL"
+        }
+      ]
+    },
+    {
+      "name": "Temperature & Environment",
+      "value": [
+        {
+          "key": "Operating Range",
+          "value": "10°C–40°C"
+        },
+        {
+          "key": "Resistance",
+          "value": "Resistant to acids and alkalis"
+        },
+        {
+          "key": "Humidity",
+          "value": "20–80% RH, non-condensing"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        {
+          "key": "Design",
+          "value": "Lightweight and ergonomic"
+        },
+        {
+          "key": "Durability",
+          "value": "Laboratory-grade construction"
+        },
+        {
+          "key": "Footprint",
+          "value": "Compact, bench-top friendly"
+        },
+        {
+          "key": "Filter Maintenance",
+          "value": "Easy filter replacement and maintenance"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "Rechargeable battery / direct charging (model-specific)"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Hydrophobic filter, overload protection"
+        },
+        {
+          "key": "Energy",
+          "value": "Energy-efficient performance"
+        },
+        {
+          "key": "Operation Control",
+          "value": "Thumb wheel guarantees precise operation"
+        }
+      ]
+    }
+  ],
+  "id": "levoE",
+  "sub_category_id": "pipette-controller"
+}

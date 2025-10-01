@@ -1,82 +1,135 @@
 {
-   "meta": {
-    "title": "DispensMate - Bottle Top Dispensers | Spark Scientific Pvt. Ltd.",
-    "description": "DispensMate Bottle Top Dispenser delivers accuracy and chemical resistance by Spark Scientific Pvt. Ltd.",
-    "keywords": "DispensMate, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments "
-  },
-  "heading": "DispensMate",
-  "sub_heading": "Bottle Top Dispenser",
-  "overview": [
-"The DispensMate is a premium solution in Bottle Top Dispensers, designed for precise and safe dispensing of liquids in laboratory workflows. Built for accuracy and chemical compatibility, it ensures reliable performance for routine and advanced applications. As part of the trusted Scilogex bottle dispensers range, the DispensMate offers durability, ease of use, and long-term reliability. It is fully compatible with Scilogex bottles, making it a versatile tool for various lab settings. For added efficiency, it complements the Electronic Motorized bottletop dispenser where higher throughput is required. As essential Liquid Handling laboratory equipment and laboratory instruments, DispensMate ensures accuracy, safety, and consistent results."
-  ],
-  "product_images": [
-    { "src": "DispensMate.png", "alt": "DispensMate" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Accurate dispensing of various liquids",
-        "Consistent results for routine applications",
-        "Chemically resistant for wide compatibility",
-        "Reliable for teaching, research, and industrial use"
-      ]
+    "meta": {
+        "title": "DispensMate - Bottle Top Dispensers | Spark Scientific Pvt. Ltd.",
+        "description": "DispensMate Bottle Top Dispenser delivers accuracy and chemical resistance by Spark Scientific Pvt. Ltd.",
+        "keywords": "DispensMate, Bottle Top Dispensers, liquids, Scilogex bottle dispensers, Scilogex bottle, Electronic Motorized bottletop dispenser, Liquid Handling, laboratory equipment, laboratory instruments "
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact Bottle Top Dispenser design",
-        "Fully compatible with Scilogex bottles",
-        "Smooth operation with easy volume setting",
-        "Durable construction for long-term use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Leak-proof and secure dispensing system",
-        "Built with high-quality lab materials",
-        "Reduces user exposure to chemicals",
-        "Safe for daily laboratory workflows"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Dispensing Range",
-      "value": [
-        { "key": "Settings", "value": "Adjustable volume settings" },
-        { "key": "Compatibility", "value": "Works with multiple reagent types" },
-        { "key": "Application", "value": "Suitable for routine and advanced dispensing" },
-        { "key": "Accuracy", "value": "Supports accurate aliquot delivery" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Bottle Sizes", "value": "Works with standard bottle sizes" },
-        { "key": "Applications", "value": "Ideal for research and industrial labs" },
-        { "key": "Graduation", "value": "1.0 mL" },
-        { "key": "Versatility", "value": "Designed for versatile lab needs" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Design", "value": "Lightweight and ergonomic" },
-        { "key": "Volume Range", "value": "5.0 – 50 mL" },
-        { "key": "Operation", "value": "Smooth, precise operation" },
-        { "key": "Random Error", "value": "±100 μL | ±0.2%" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "Manual operation, no power required" },
-        { "key": "Durability", "value": "Long-lasting performance" },
-        { "key": "Safety Features", "value": "Built-in safety features" },
-        { "key": "Certification", "value": "Certified as reliable laboratory equipment" }
-      ]
-    }
-  ]
+    "heading": "DispensMate",
+    "sub_heading": "Bottle Top Dispenser",
+    "overview": [
+        "The DispensMate is a premium solution in Bottle Top Dispensers, designed for precise and safe dispensing of liquids in laboratory workflows. Built for accuracy and chemical compatibility, it ensures reliable performance for routine and advanced applications. As part of the trusted Scilogex bottle dispensers range, the DispensMate offers durability, ease of use, and long-term reliability. It is fully compatible with Scilogex bottles, making it a versatile tool for various lab settings. For added efficiency, it complements the Electronic Motorized bottletop dispenser where higher throughput is required. As essential Liquid Handling laboratory equipment and laboratory instruments, DispensMate ensures accuracy, safety, and consistent results."
+    ],
+    "product_images": [
+        {
+            "src": "DispensMate.png",
+            "alt": "DispensMate"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Accurate dispensing of various liquids",
+                "Consistent results for routine applications",
+                "Chemically resistant for wide compatibility",
+                "Reliable for teaching, research, and industrial use"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact Bottle Top Dispenser design",
+                "Fully compatible with Scilogex bottles",
+                "Smooth operation with easy volume setting",
+                "Durable construction for long-term use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Leak-proof and secure dispensing system",
+                "Built with high-quality lab materials",
+                "Reduces user exposure to chemicals",
+                "Safe for daily laboratory workflows"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Dispensing Range",
+            "value": [
+                {
+                    "key": "Settings",
+                    "value": "Adjustable volume settings"
+                },
+                {
+                    "key": "Compatibility",
+                    "value": "Works with multiple reagent types"
+                },
+                {
+                    "key": "Application",
+                    "value": "Suitable for routine and advanced dispensing"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "Supports accurate aliquot delivery"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Bottle Sizes",
+                    "value": "Works with standard bottle sizes"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Ideal for research and industrial labs"
+                },
+                {
+                    "key": "Graduation",
+                    "value": "1.0 mL"
+                },
+                {
+                    "key": "Versatility",
+                    "value": "Designed for versatile lab needs"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Design",
+                    "value": "Lightweight and ergonomic"
+                },
+                {
+                    "key": "Volume Range",
+                    "value": "5.0 – 50 mL"
+                },
+                {
+                    "key": "Operation",
+                    "value": "Smooth, precise operation"
+                },
+                {
+                    "key": "Random Error",
+                    "value": "±100 μL | ±0.2%"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "Manual operation, no power required"
+                },
+                {
+                    "key": "Durability",
+                    "value": "Long-lasting performance"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Built-in safety features"
+                },
+                {
+                    "key": "Certification",
+                    "value": "Certified as reliable laboratory equipment"
+                }
+            ]
+        }
+    ],
+    "id": "dispensMate",
+    "sub_category_id": "bottle-top-dispensers"
 }

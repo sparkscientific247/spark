@@ -7,14 +7,26 @@
   "heading": "RE100-S",
   "sub_heading": "Digital Rotary Evaporator",
   "overview": [
-"The RE100-S is the first model in the Standard Lab Models line. It is a good choice for ordinary lab work because it reliably evaporates.  The RE100-S rotary evaporator is small and efficient, making it easy to use for solvent recovery and concentration procedures.  The DLAB RE100-S rotary evaporator has a digital interface that is easy to use and lets you change the speed and temperature settings to make sure it works safely and accurately. ",
-"It is a reliable digital rotary evaporator that is great for use in schools, chemistry, and pharmaceuticals.  The RE100-S is made to be high-quality laboratory equipment and reliable laboratory instruments. It is durable, precise, and gives consistent results in everyday evaporation operations. "
+    "The RE100-S is the first model in the Standard Lab Models line. It is a good choice for ordinary lab work because it reliably evaporates.  The RE100-S rotary evaporator is small and efficient, making it easy to use for solvent recovery and concentration procedures.  The DLAB RE100-S rotary evaporator has a digital interface that is easy to use and lets you change the speed and temperature settings to make sure it works safely and accurately. ",
+    "It is a reliable digital rotary evaporator that is great for use in schools, chemistry, and pharmaceuticals.  The RE100-S is made to be high-quality laboratory equipment and reliable laboratory instruments. It is durable, precise, and gives consistent results in everyday evaporation operations. "
   ],
   "product_images": [
-    { "src": "RE100-S(1).png", "alt": "RE100-S" },
-    { "src": "RE100-S-P11.jpg", "alt": "RE100-S" },
-    { "src": "RE100-S(2).png", "alt": "RE100-S" },
-    { "src": "RE100-S-P2.jpg", "alt": "RE100-S" }
+    {
+      "src": "RE100-S(1).png",
+      "alt": "RE100-S"
+    },
+    {
+      "src": "RE100-S-P11.jpg",
+      "alt": "RE100-S"
+    },
+    {
+      "src": "RE100-S(2).png",
+      "alt": "RE100-S"
+    },
+    {
+      "src": "RE100-S-P2.jpg",
+      "alt": "RE100-S"
+    }
   ],
   "features": [
     {
@@ -49,19 +61,42 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Rotation Speed", "value": "20 – 200 rpm" },
-        { "key": "Motor Type", "value": "Brushless DC motor" },
-        { "key": "Heating Bath", "value": "Digital temperature control" },
-        { "key": "Display", "value": "LED" }
+        {
+          "key": "Rotation Speed",
+          "value": "20 – 200 rpm"
+        },
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC motor"
+        },
+        {
+          "key": "Heating Bath",
+          "value": "Digital temperature control"
+        },
+        {
+          "key": "Display",
+          "value": "LED"
+        }
       ]
     },
     {
       "name": "Capacity",
       "value": [
-        { "key": "Evaporating Flask", "value": "50 – 3000 mL" },
-        { "key": "Heating Power", "value": "1200 W" },
-        { "key": "Condenser", "value": "Vertical type" },
-        { "value": "Suitable for small-scale evaporation tasks" }
+        {
+          "key": "Evaporating Flask",
+          "value": "50 – 3000 mL"
+        },
+        {
+          "key": "Heating Power",
+          "value": "1200 W"
+        },
+        {
+          "key": "Condenser",
+          "value": "Vertical type"
+        },
+        {
+          "value": "Suitable for small-scale evaporation tasks"
+        }
       ]
     },
     {
@@ -71,19 +106,38 @@
           "key": "Dimensions",
           "value": "Main Unit: 440 × 320 × 450 mm; Heating Bath: 300 × 300 × 240 mm"
         },
-        { "key": "Weight", "value": "Main Unit: 7 kg; Heating Bath: 3 kg" },
-        { "value": "Compact benchtop design" },
-        { "value": "Stable frame for routine use" }
+        {
+          "key": "Weight",
+          "value": "Main Unit: 7 kg; Heating Bath: 3 kg"
+        },
+        {
+          "value": "Compact benchtop design"
+        },
+        {
+          "value": "Stable frame for routine use"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "200–240V, 50/60Hz" },
-        { "value": "Safety: Over-temperature protection" },
-        { "key": "Certification", "value": "IP20 Protection class" },
-        { "value": "Designed for safe and reliable operation" }
+        {
+          "key": "Power Supply",
+          "value": "200–240V, 50/60Hz"
+        },
+        {
+          "value": "Safety: Over-temperature protection"
+        },
+        {
+          "key": "Certification",
+          "value": "IP20 Protection class"
+        },
+        {
+          "value": "Designed for safe and reliable operation"
+        }
       ]
     }
-  ]
+  ],
+  "id": "re100-s",
+  "sub_category_id": "standard-lab-models"
 }

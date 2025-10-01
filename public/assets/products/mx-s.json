@@ -1,100 +1,162 @@
 {
-  "meta": {
-    "title": "MX-S - Vortex Mixers | Spark Scientific Pvt. Ltd.",
-    "keywords": "MX-S, MX-S Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
-    "description": "MX-S Vortex Mixer by Spark Scientific Pvt. Ltd. delivers smooth and efficient mixing for small volumes with advanced durability."
-  },
-  "heading": "MX-S",
-  "sub_heading": "Vortex Mixer",
-"overview": [
-"The MX-S Vortex Mixer is a laboratory-oriented Vortex Mixer designed for fast and consistent mixing for test tubes, microplates, and vials. The MX-S has digital controls that provide fast and easy speed setting, while producing consistent results for routine tests in a laboratory setting or for specialized applications in laboratory settings. The MX-S Vortex Mixer offers a compact, sturdy design that is easy to use, has a minimal noise operation, and maximizes user efficiencies.",
-"For molecular biology, microbiology, and biochemical workflows, the MX-S represents an instrument dedicated to productivity and reliability. As part of Mixers & Rotators lab equipment, the MX-S is the laboratory instrument that every scientist demands of a mixer, mixing durability, precision, and convenience in one useful, versatile mixer."
-],
-
-  "product_images": [
-    { "src": "MX-S（1）.png", "alt": "MX-S" },
-    { "src": "MX-S（2）.png", "alt": "MX-S" },
-    { "src": "MX-S（3）.png", "alt": "MX-S" },
-    { "src": "MX-S(4).png", "alt": "MX-S" },
-    { "src": "MX-S(5).png", "alt": "MX-S" },
-    { "src": "MX-S（6）.png", "alt": "MX-S" },
-    { "src": "MX-S（7）.png", "alt": "MX-S" },
-    { "src": "MX-S（8）.png", "alt": "MX-S" },
-    { "src": "MX-S（9）.png", "alt": "MX-S" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Rapid mixing for test tubes, microplates, and vials",
-        "Adjustable speed for precise and reproducible results",
-        "Suitable for molecular biology, microbiology, and biochemical workflows",
-        "Consistent and reliable performance for laboratory applications"
-      ]
+    "meta": {
+        "title": "MX-S - Vortex Mixers | Spark Scientific Pvt. Ltd.",
+        "keywords": "MX-S, MX-S Vortex Mixer, Vortex Mixers, Vortex Mixer for Laboratory, Digital Vortex Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+        "description": "MX-S Vortex Mixer by Spark Scientific Pvt. Ltd. delivers smooth and efficient mixing for small volumes with advanced durability."
     },
-    {
-      "name": "Design",
-      "value": [
-        "Digital interface for easy operation",
-        "Compact and durable design for bench-top use",
-        "Quiet operation for uninterrupted laboratory work",
-        "Robust construction for routine and long-term use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Stable base prevents vibration during operation",
-        "Certified to international safety standards",
-        "Safe for handling biological and chemical samples",
-        "Reliable performance during extended use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        { "key": "Display", "value": "Scale" },
-        { "key": "Mixing motion", "value": "Orbital" },
-        { "key": "Operation Modes", "value": "Touch and continuous modes" },
-        { "value": "User-friendly control panel" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Speed Range", "value": "0-2800 rpm" },
+    "heading": "MX-S",
+    "sub_heading": "Vortex Mixer",
+    "overview": [
+        "The MX-S Vortex Mixer is a laboratory-oriented Vortex Mixer designed for fast and consistent mixing for test tubes, microplates, and vials. The MX-S has digital controls that provide fast and easy speed setting, while producing consistent results for routine tests in a laboratory setting or for specialized applications in laboratory settings. The MX-S Vortex Mixer offers a compact, sturdy design that is easy to use, has a minimal noise operation, and maximizes user efficiencies.",
+        "For molecular biology, microbiology, and biochemical workflows, the MX-S represents an instrument dedicated to productivity and reliability. As part of Mixers & Rotators lab equipment, the MX-S is the laboratory instrument that every scientist demands of a mixer, mixing durability, precision, and convenience in one useful, versatile mixer."
+    ],
+    "product_images": [
         {
-          "key": "Applications",
-          "value": "Sample mixing, homogenization, reagent preparation"
+            "src": "MX-S（1）.png",
+            "alt": "MX-S"
         },
-        { "key": "Mixing uniformity", "value": "Rapid and reproducible" },
         {
-          "value": "Optimized for laboratory workflows in molecular biology and biochemistry"
+            "src": "MX-S（2）.png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S（3）.png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S(4).png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S(5).png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S（6）.png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S（7）.png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S（8）.png",
+            "alt": "MX-S"
+        },
+        {
+            "src": "MX-S（9）.png",
+            "alt": "MX-S"
         }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "value": "Compact bench-top design" },
-        { "value": "Durable, laboratory-grade construction" },
-        { "value": "Space-saving and portable" },
-        { "key": "Weight", "value": "3.5 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+    ],
+    "features": [
         {
-          "key": "Safety Features",
-          "value": "Overload protection, stable operation"
+            "name": "Performance",
+            "value": [
+                "Rapid mixing for test tubes, microplates, and vials",
+                "Adjustable speed for precise and reproducible results",
+                "Suitable for molecular biology, microbiology, and biochemical workflows",
+                "Consistent and reliable performance for laboratory applications"
+            ]
         },
-        { "value": "Energy-efficient operation" },
-        { "key": "Power", "value": "60 W" }
-      ]
-    }
-  ]
+        {
+            "name": "Design",
+            "value": [
+                "Digital interface for easy operation",
+                "Compact and durable design for bench-top use",
+                "Quiet operation for uninterrupted laboratory work",
+                "Robust construction for routine and long-term use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable base prevents vibration during operation",
+                "Certified to international safety standards",
+                "Safe for handling biological and chemical samples",
+                "Reliable performance during extended use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Control System",
+            "value": [
+                {
+                    "key": "Display",
+                    "value": "Scale"
+                },
+                {
+                    "key": "Mixing motion",
+                    "value": "Orbital"
+                },
+                {
+                    "key": "Operation Modes",
+                    "value": "Touch and continuous modes"
+                },
+                {
+                    "value": "User-friendly control panel"
+                }
+            ]
+        },
+        {
+            "name": "Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "0-2800 rpm"
+                },
+                {
+                    "key": "Applications",
+                    "value": "Sample mixing, homogenization, reagent preparation"
+                },
+                {
+                    "key": "Mixing uniformity",
+                    "value": "Rapid and reproducible"
+                },
+                {
+                    "value": "Optimized for laboratory workflows in molecular biology and biochemistry"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "value": "Compact bench-top design"
+                },
+                {
+                    "value": "Durable, laboratory-grade construction"
+                },
+                {
+                    "value": "Space-saving and portable"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.5 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Overload protection, stable operation"
+                },
+                {
+                    "value": "Energy-efficient operation"
+                },
+                {
+                    "key": "Power",
+                    "value": "60 W"
+                }
+            ]
+        }
+    ],
+    "id": "mx-s",
+    "sub_category_id": "vortex-mixers"
 }

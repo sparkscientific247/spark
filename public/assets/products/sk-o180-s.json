@@ -11,13 +11,34 @@
     " It is part of the acclaimed DLAB shakers line and has adjustable speed and programmable timing to ensure constant performance.  The SK-O180-Pro laboratory shaker is small, silent, and long-lasting. It is extensively used as vital laboratory equipment and trustworthy laboratory instruments for both simple and complex mixing jobs. "
   ],
   "product_images": [
-    { "src": "SK-O180-S（1）.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(2) .png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(2).png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S（3） .png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S（Multifunctional models） 拷贝.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S(Multifunctional models)-1.png", "alt": "SK-O180-S " },
-    { "src": "SK-O180-S-2(Multifunctional models) .png", "alt": "SK-O180-S " }
+    {
+      "src": "SK-O180-S（1）.png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S(2) .png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S(2).png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S（3） .png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S（Multifunctional models） 拷贝.png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S(Multifunctional models)-1.png",
+      "alt": "SK-O180-S "
+    },
+    {
+      "src": "SK-O180-S-2(Multifunctional models) .png",
+      "alt": "SK-O180-S "
+    }
   ],
   "features": [
     {
@@ -52,41 +73,83 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Speed Control", "value": "40–200 rpm" },
-        { "key": "Timer", "value": "1 min–99 h 59 min" },
-        { "key": "Display", "value": "LED" },
-        { "value": "Easy-to-use settings" }
+        {
+          "key": "Speed Control",
+          "value": "40–200 rpm"
+        },
+        {
+          "key": "Timer",
+          "value": "1 min–99 h 59 min"
+        },
+        {
+          "key": "Display",
+          "value": "LED"
+        },
+        {
+          "value": "Easy-to-use settings"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Orbital circular motion" },
+        {
+          "key": "Motion Type",
+          "value": "Orbital circular motion"
+        },
         {
           "key": "Applications",
           "value": "Staining, de-staining, washing, hybridization"
         },
-        { "key": "Mixing Uniformity", "value": "Gentle yet consistent" },
-        { "key": "Dimensions", "value": "294 × 348 × 123 mm" }
+        {
+          "key": "Mixing Uniformity",
+          "value": "Gentle yet consistent"
+        },
+        {
+          "key": "Dimensions",
+          "value": "294 × 348 × 123 mm"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Max Load Capacity", "value": "2 kg" },
-        { "value": "Durable, laboratory-grade construction" },
-        { "value": "Lightweight and portable" },
-        { "key": "Weight", "value": "3.1 kg" }
+        {
+          "key": "Max Load Capacity",
+          "value": "2 kg"
+        },
+        {
+          "value": "Durable, laboratory-grade construction"
+        },
+        {
+          "value": "Lightweight and portable"
+        },
+        {
+          "key": "Weight",
+          "value": "3.1 kg"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload protection system" },
-        { "value": "Energy-efficient performance" },
-        { "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload protection system"
+        },
+        {
+          "value": "Energy-efficient performance"
+        },
+        {
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-o180-s",
+  "sub_category_id": "orbital-shakers"
 }

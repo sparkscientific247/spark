@@ -1,87 +1,128 @@
 {
-  "meta": {
-    "title": "D2012+ - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
-    "description": "Get the D2012+ High-Speed Centrifuge at Spark Scientific Pvt. Ltd. Built for speed, stability, and consistent sample separation in modern laboratories.",
-    "keywords": "D2012 Plus centrifuge, high speed mini centrifuge best micro centrifuge for laboratory use, compact centrifuge machine for labs centrifuge with LCD display, mini centrifuge for molecular biology, high performance centrifuge for DNA and RNA, portable centrifuge for research labs, reliable micro centrifuge equipment"
-  },
-  "heading": "D2012+",
-  "sub_heading": "High-Speed Mini Centrifuge",
-  "overview": [
-"The D2012+ centrifuge is a tiny, quick centrifuge that is built to be accurate and reliable in today's labs.   This is one of the best microcentrifuges for labs since it works perfectly for DNA, RNA, and molecular biology every time.   It is a portable centrifuge for research labs because it is tiny.  It's easy to use and watch because of the LCD screen.",
-"  The D2012+ is perfect for a lot of different lab jobs that need quick and accurate sample separation because it was made to be efficient.   People trust this micro centrifuge equipment because it performs well, lasts a long time, and is easy to use.  It is a must-have for labs in academia, biotechnology, and medicine."
-  ],
-  "product_images": [
-    { "src": "D2012plus-1.png", "alt": "D2012+" },
-    { "src": "D2012plus-2.png", "alt": "D2012+" },
-    { "src": "D2012plus-3.png", "alt": "D2012+" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "High-speed mini centrifuge for precise sample separation",
-        "Ideal for DNA, RNA, and molecular biology applications",
-        "Delivers consistent and reliable results",
-        "Quick processing for routine and advanced laboratory workflows"
-      ]
+    "meta": {
+        "title": "D2012+ - High-Speed Centrifuges | Spark Scientific Pvt. Ltd.",
+        "description": "Get the D2012+ High-Speed Centrifuge at Spark Scientific Pvt. Ltd. Built for speed, stability, and consistent sample separation in modern laboratories.",
+        "keywords": "D2012 Plus centrifuge, high speed mini centrifuge best micro centrifuge for laboratory use, compact centrifuge machine for labs centrifuge with LCD display, mini centrifuge for molecular biology, high performance centrifuge for DNA and RNA, portable centrifuge for research labs, reliable micro centrifuge equipment"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact, portable design for bench-top use",
-        "LCD display for easy operation and monitoring",
-        "User-friendly controls for effortless handling",
-        "Durable construction for long-term laboratory use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Secure lid locking for safe operation",
-        "Built with robust lab-grade materials",
-        "Stable operation to prevent vibrations and spills",
-        "Safe for daily laboratory use"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Functionality",
-      "value": [
-        { "value": "High-speed operation with adjustable RPM" },
-        { "value": "Temperature control: adjustable for sample preservation" },
-        { "value": "Supports microtubes, PCR tubes, and small-volume samples" },
-        { "value": "Adjustable speed and timer settings" }
-      ]
-    },
-    {
-      "name": "Applications",
-      "value": [
+    "heading": "D2012+",
+    "sub_heading": "High-Speed Mini Centrifuge",
+    "overview": [
+        "The D2012+ centrifuge is a tiny, quick centrifuge that is built to be accurate and reliable in today's labs.   This is one of the best microcentrifuges for labs since it works perfectly for DNA, RNA, and molecular biology every time.   It is a portable centrifuge for research labs because it is tiny.  It's easy to use and watch because of the LCD screen.",
+        "  The D2012+ is perfect for a lot of different lab jobs that need quick and accurate sample separation because it was made to be efficient.   People trust this micro centrifuge equipment because it performs well, lasts a long time, and is easy to use.  It is a must-have for labs in academia, biotechnology, and medicine."
+    ],
+    "product_images": [
         {
-          "value": "Molecular biology, DNA/RNA extraction, and sample preparation"
+            "src": "D2012plus-1.png",
+            "alt": "D2012+"
         },
-        { "value": "Clinical, research, and academic laboratory use" },
-        { "value": "Ideal for quick sample separation tasks" },
-        { "value": "Supports routine and advanced lab operations" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "value": "Operates on standard laboratory voltage" },
-        { "value": "Built-in safety and over-speed protection" },
-        { "value": "Stable and reliable daily performance" },
-        { "value": "Safe for continuous laboratory use" }
-      ]
-    },
-    {
-      "name": "Capacity & Build",
-      "value": [
-        { "value": "Compact mini centrifuge for benchtop labs" },
-        { "value": "Lightweight yet robust construction" },
-        { "value": "Easy to clean and maintain" },
-        { "value": "Portable design for flexible lab placement" }
-      ]
-    }
-  ]
+        {
+            "src": "D2012plus-2.png",
+            "alt": "D2012+"
+        },
+        {
+            "src": "D2012plus-3.png",
+            "alt": "D2012+"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "High-speed mini centrifuge for precise sample separation",
+                "Ideal for DNA, RNA, and molecular biology applications",
+                "Delivers consistent and reliable results",
+                "Quick processing for routine and advanced laboratory workflows"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact, portable design for bench-top use",
+                "LCD display for easy operation and monitoring",
+                "User-friendly controls for effortless handling",
+                "Durable construction for long-term laboratory use"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Secure lid locking for safe operation",
+                "Built with robust lab-grade materials",
+                "Stable operation to prevent vibrations and spills",
+                "Safe for daily laboratory use"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Functionality",
+            "value": [
+                {
+                    "value": "High-speed operation with adjustable RPM"
+                },
+                {
+                    "value": "Temperature control: adjustable for sample preservation"
+                },
+                {
+                    "value": "Supports microtubes, PCR tubes, and small-volume samples"
+                },
+                {
+                    "value": "Adjustable speed and timer settings"
+                }
+            ]
+        },
+        {
+            "name": "Applications",
+            "value": [
+                {
+                    "value": "Molecular biology, DNA/RNA extraction, and sample preparation"
+                },
+                {
+                    "value": "Clinical, research, and academic laboratory use"
+                },
+                {
+                    "value": "Ideal for quick sample separation tasks"
+                },
+                {
+                    "value": "Supports routine and advanced lab operations"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "value": "Operates on standard laboratory voltage"
+                },
+                {
+                    "value": "Built-in safety and over-speed protection"
+                },
+                {
+                    "value": "Stable and reliable daily performance"
+                },
+                {
+                    "value": "Safe for continuous laboratory use"
+                }
+            ]
+        },
+        {
+            "name": "Capacity & Build",
+            "value": [
+                {
+                    "value": "Compact mini centrifuge for benchtop labs"
+                },
+                {
+                    "value": "Lightweight yet robust construction"
+                },
+                {
+                    "value": "Easy to clean and maintain"
+                },
+                {
+                    "value": "Portable design for flexible lab placement"
+                }
+            ]
+        }
+    ],
+    "id": "d2012plus",
+    "sub_category_id": "high-speed-centrifuges"
 }

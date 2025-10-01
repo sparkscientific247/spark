@@ -1,5 +1,5 @@
 {
- "meta": {
+  "meta": {
     "title": "SK-R30D-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
     "description": "Discover the SK-R30D-E Deck Rocking Shaker from Spark Scientific Pvt. Ltd. Designed for precision and long-lasting reliability.",
     "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments"
@@ -7,13 +7,22 @@
   "heading": "SK-R30D-E",
   "sub_heading": "Dual-Deck Rocking Laboratory Shaker",
   "overview": [
-"The SK-R30D-E is a high-end model from the Deck Rocking Shakers line. It was made to mix things smoothly and quickly in Diagnostic Labs and research institutions.  This Digital Rocking Shaker Machine is quite useful because it has a dual-deck platform that lets you hold more samples. It's great for staining, de-staining, gel treatments, and hybridization.",
-" The SK-R30D-E is different from smaller Rocking Shakers or a digital 3D shaker since it has a steady see-saw action that can be changed in speed and timing.  This sturdy lab shaker is part of the trusted DLAB shakers line. It runs quietly and steadily, making it an essential piece of lab equipment and a reliable tool for high-throughput and reproducible operations."
+    "The SK-R30D-E is a high-end model from the Deck Rocking Shakers line. It was made to mix things smoothly and quickly in Diagnostic Labs and research institutions.  This Digital Rocking Shaker Machine is quite useful because it has a dual-deck platform that lets you hold more samples. It's great for staining, de-staining, gel treatments, and hybridization.",
+    "The SK-R30D-E is different from smaller Rocking Shakers or a digital 3D shaker since it has a steady see-saw action that can be changed in speed and timing.  This sturdy lab shaker is part of the trusted DLAB shakers line. It runs quietly and steadily, making it an essential piece of lab equipment and a reliable tool for high-throughput and reproducible operations."
   ],
   "product_images": [
-    { "src": ".png", "alt": "SK-R30D-E" },
-    { "src": ".png", "alt": "SK-R30D-E" },
-    { "src": ".png", "alt": "SK-R30D-E" }
+    {
+      "src": ".png",
+      "alt": "SK-R30D-E"
+    },
+    {
+      "src": ".png",
+      "alt": "SK-R30D-E"
+    },
+    {
+      "src": ".png",
+      "alt": "SK-R30D-E"
+    }
   ],
   "features": [
     {
@@ -48,38 +57,82 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Max. Load Capacity", "value": "1 kg" },
-        { "key": "Speed Range", "value": "Adjustable" },
-        { "key": "Timer", "value": "Timed or continuous use" },
-        { "value": "Easy-to-use controls" }
+        {
+          "key": "Max. Load Capacity",
+          "value": "1 kg"
+        },
+        {
+          "key": "Speed Range",
+          "value": "Adjustable"
+        },
+        {
+          "key": "Timer",
+          "value": "Timed or continuous use"
+        },
+        {
+          "value": "Easy-to-use controls"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Rocking/see-saw motion" },
-        { "key": "Applications", "value": "Staining, hybridization, diagnostics" },
-        { "key": "Mixing Uniformity", "value": "Gentle and consistent mixing" },
-        { "value": "Optimized for high-capacity workflows" }
+        {
+          "key": "Motion Type",
+          "value": "Rocking/see-saw motion"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, hybridization, diagnostics"
+        },
+        {
+          "key": "Mixing Uniformity",
+          "value": "Gentle and consistent mixing"
+        },
+        {
+          "value": "Optimized for high-capacity workflows"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Weight", "value": "2.2 kg" },
-        { "value": "Compact bench-top build" },
-        { "value": "Durable construction" },
-        { "value": "Space-efficient platform" }
+        {
+          "key": "Weight",
+          "value": "2.2 kg"
+        },
+        {
+          "value": "Compact bench-top build"
+        },
+        {
+          "value": "Durable construction"
+        },
+        {
+          "value": "Space-efficient platform"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload/overheat protection" },
-        { "value": "Energy-efficient system" },
-        { "key": "Power", "value": "15 W" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload/overheat protection"
+        },
+        {
+          "value": "Energy-efficient system"
+        },
+        {
+          "key": "Power",
+          "value": "15 W"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-r30d-e",
+  "sub_category_id": "deck-rocking-shakers"
 }

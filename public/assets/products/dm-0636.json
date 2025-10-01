@@ -7,13 +7,22 @@
   "heading": "DM-0636",
   "sub_heading": "Clinical Centrifuge",
   "overview": [
-"The DM-0636 centrifuge is a small, efficient model from the Clinical Centrifuges series that is made to separate clinical and biological materials very accurately.  The DM-0636 tiny microcentrifuge is a dependable tool for everyday lab tasks, such as serum, plasma, and diagnostic tests.  This centrifuge is well-known among DLAB clinical centrifuges for being strong, sturdy, and easy to use. ",
-" Users may easily check settings for better precision with a clear digital display on the centrifuge interface.  The DM-0636 is a reliable piece of lab equipment that is a must-have for both clinical and research labs today."
+    "The DM-0636 centrifuge is a small, efficient model from the Clinical Centrifuges series that is made to separate clinical and biological materials very accurately.  The DM-0636 tiny microcentrifuge is a dependable tool for everyday lab tasks, such as serum, plasma, and diagnostic tests.  This centrifuge is well-known among DLAB clinical centrifuges for being strong, sturdy, and easy to use. ",
+    " Users may easily check settings for better precision with a clear digital display on the centrifuge interface.  The DM-0636 is a reliable piece of lab equipment that is a must-have for both clinical and research labs today."
   ],
   "product_images": [
-    { "src": "DM0636.png", "alt": "DM-0412" },
-    { "src": "DM0636-part1.png", "alt": "DM-0412" },
-    { "src": "DM0636-part2.png", "alt": "DM-0412" }
+    {
+      "src": "DM0636.png",
+      "alt": "DM-0412"
+    },
+    {
+      "src": "DM0636-part1.png",
+      "alt": "DM-0412"
+    },
+    {
+      "src": "DM0636-part2.png",
+      "alt": "DM-0412"
+    }
   ],
   "features": [
     {
@@ -48,28 +57,60 @@
     {
       "name": "Speed Control",
       "value": [
-        { "key": "Max Speed", "value": "300-6000 rpm" },
-        { "key": "Max RCF", "value": "4100 × g" },
-        { "key": "Display", "value": "Digital LCD for easy monitoring" },
-        { "key": "Control", "value": "Simple start/stop operation" }
+        {
+          "key": "Max Speed",
+          "value": "300-6000 rpm"
+        },
+        {
+          "key": "Max RCF",
+          "value": "4100 × g"
+        },
+        {
+          "key": "Display",
+          "value": "Digital LCD for easy monitoring"
+        },
+        {
+          "key": "Control",
+          "value": "Simple start/stop operation"
+        }
       ]
     },
     {
       "name": "Capacity",
       "value": [
-        { "key": "Max Capacity", "value": "4 × 100 mL" },
-        { "key": "Rotor Type", "value": "Fixed angle rotor included" },
-        { "value": "Suitable for clinical, diagnostic, and research labs" },
-        { "value": "Efficient handling of small-volume samples" }
+        {
+          "key": "Max Capacity",
+          "value": "4 × 100 mL"
+        },
+        {
+          "key": "Rotor Type",
+          "value": "Fixed angle rotor included"
+        },
+        {
+          "value": "Suitable for clinical, diagnostic, and research labs"
+        },
+        {
+          "value": "Efficient handling of small-volume samples"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Dimensions", "value": "570 × 445 × 295 mm" },
-        { "key": "Weight", "value": "36 kg" },
-        { "value": "Compact and lightweight build" },
-        { "value": "Low-noise operation <=65 dB" }
+        {
+          "key": "Dimensions",
+          "value": "570 × 445 × 295 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "36 kg"
+        },
+        {
+          "value": "Compact and lightweight build"
+        },
+        {
+          "value": "Low-noise operation <=65 dB"
+        }
       ]
     },
     {
@@ -83,9 +124,16 @@
           "key": "Safety Features",
           "value": "Door imbalance protection, Over-speed & Over-temperature detection"
         },
-        { "key": "Program Memory", "value": "9" },
-        { "value": "Built for daily laboratory use" }
+        {
+          "key": "Program Memory",
+          "value": "9"
+        },
+        {
+          "value": "Built for daily laboratory use"
+        }
       ]
     }
-  ]
+  ],
+  "id": "dm-0636",
+  "sub_category_id": "clinical-centrifuges"
 }

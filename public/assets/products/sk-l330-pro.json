@@ -7,11 +7,14 @@
   "heading": "SK-L330-Pro",
   "sub_heading": "Digital Linear Shaker",
   "overview": [
-"The SK-L330-Pro linear shaker is a high-quality lab shaker that mixes things up well and gives you consistent results.  This linear laboratory shaker has complex digital controls that let you set the speed and time exactly, making it great for both everyday experiments and more difficult research tasks.  The SK-L330-Pro digital linear shaker is small but strong. It can shake flasks, bottles, and tubes consistently.  ",
-" It is one of the most popular modern lab tools since it is easy to use and well-built.  The SK-L330-Pro is the best choice for labs that need accurate and long-lasting equipment. It can handle both linear and 3D shakers, making it the most efficient option available. "
+    "The SK-L330-Pro linear shaker is a high-quality lab shaker that mixes things up well and gives you consistent results.  This linear laboratory shaker has complex digital controls that let you set the speed and time exactly, making it great for both everyday experiments and more difficult research tasks.  The SK-L330-Pro digital linear shaker is small but strong. It can shake flasks, bottles, and tubes consistently.  ",
+    " It is one of the most popular modern lab tools since it is easy to use and well-built.  The SK-L330-Pro is the best choice for labs that need accurate and long-lasting equipment. It can handle both linear and 3D shakers, making it the most efficient option available. "
   ],
   "product_images": [
-    { "src": "SK-L330-Pro.png", "alt": "SK-L330-Pro" }
+    {
+      "src": "SK-L330-Pro.png",
+      "alt": "SK-L330-Pro"
+    }
   ],
   "features": [
     {
@@ -46,38 +49,88 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Display", "value": "Digital LCD" },
-        { "key": "Speed Range", "value": "Adjustable for different mixing requirements" },
-        { "key": "Timer", "value": "Programmable for timed or continuous operation" },
-        { "key": "Max Load Capacity", "value": "7.5 kg" }
+        {
+          "key": "Display",
+          "value": "Digital LCD"
+        },
+        {
+          "key": "Speed Range",
+          "value": "Adjustable for different mixing requirements"
+        },
+        {
+          "key": "Timer",
+          "value": "Programmable for timed or continuous operation"
+        },
+        {
+          "key": "Max Load Capacity",
+          "value": "7.5 kg"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Motion Type", "value": "Linear back-and-forth movement" },
-        { "key": "Applications", "value": "Staining, de-staining, washing, hybridization, molecular biology" },
-        { "key": "Mixing Uniformity", "value": "Gentle yet reproducible sample processing" },
-        { "key": "Weight", "value": "13.5 kg" }
+        {
+          "key": "Motion Type",
+          "value": "Linear back-and-forth movement"
+        },
+        {
+          "key": "Applications",
+          "value": "Staining, de-staining, washing, hybridization, molecular biology"
+        },
+        {
+          "key": "Mixing Uniformity",
+          "value": "Gentle yet reproducible sample processing"
+        },
+        {
+          "key": "Weight",
+          "value": "13.5 kg"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Design", "value": "Compact bench-top shaker" },
-        { "key": "Material", "value": "Durable, laboratory-grade construction" },
-        { "key": "Dimensions", "value": "370 × 420 × 100 mm" },
-        { "key": "Speed Range", "value": "100–350 rpm" }
+        {
+          "key": "Design",
+          "value": "Compact bench-top shaker"
+        },
+        {
+          "key": "Material",
+          "value": "Durable, laboratory-grade construction"
+        },
+        {
+          "key": "Dimensions",
+          "value": "370 × 420 × 100 mm"
+        },
+        {
+          "key": "Speed Range",
+          "value": "100–350 rpm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "key": "Safety Features", "value": "Overload and overheat protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Overload and overheat protection"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Energy-efficient system"
+        },
+        {
+          "key": "Certification",
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-l330-pro",
+  "sub_category_id": "linear-shakers"
 }

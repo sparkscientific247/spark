@@ -11,11 +11,26 @@
     " Although compact, the TC1000-G is a must-have for today’s laboratory requirements of reliable Thermal Cyclers & RT-PCR. Built for durability and ease of use, it supports high-performance workflows within a research, clinical, and academic laboratory. As reliable laboratory equipment and laboratory instruments, the TC1000-G has accuracy, performance, and reproducibility for nucleic acid amplification. "
   ],
   "product_images": [
-    { "src": "TC1000-G-1.png", "alt": "TC1000-G Gradient" },
-    { "src": "TC1000-G-2.png", "alt": "TC1000-G Gradient" },
-    { "src": "TC1000-G-4.png", "alt": "TC1000-G Gradient" },
-    { "src": "TC1000-G-Pro-2.png", "alt": "TC1000-G Gradient" },
-    { "src": "TC1000-G-Pro-3.png", "alt": "TC1000-G Gradient" }
+    {
+      "src": "TC1000-G-1.png",
+      "alt": "TC1000-G Gradient"
+    },
+    {
+      "src": "TC1000-G-2.png",
+      "alt": "TC1000-G Gradient"
+    },
+    {
+      "src": "TC1000-G-4.png",
+      "alt": "TC1000-G Gradient"
+    },
+    {
+      "src": "TC1000-G-Pro-2.png",
+      "alt": "TC1000-G Gradient"
+    },
+    {
+      "src": "TC1000-G-Pro-3.png",
+      "alt": "TC1000-G Gradient"
+    }
   ],
   "features": [
     {
@@ -50,38 +65,79 @@
     {
       "name": "Temperature",
       "value": [
-        { "key": "Range", "value": "4°C – 105°C" },
-        { "key": "Accuracy", "value": "±0.1°C" },
-        { "key": "Gradient Range", "value": "1°C – 42°C" },
-        { "key": "Lid Temperature Range", "value": "30–110°C" }
+        {
+          "key": "Range",
+          "value": "4°C – 105°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.1°C"
+        },
+        {
+          "key": "Gradient Range",
+          "value": "1°C – 42°C"
+        },
+        {
+          "key": "Lid Temperature Range",
+          "value": "30–110°C"
+        }
       ]
     },
     {
       "name": "Capacity",
       "value": [
-        { "key": "Sample Capacity", "value": "96 × 0.2 mL wells, 8×12 strips, or 96-well plate" },
-        { "value": "Supports standard PCR tubes and strips" },
-        { "value": "Flexible setup for various applications" },
-        { "value": "Ideal for PCR and RT-PCR workflows" }
+        {
+          "key": "Sample Capacity",
+          "value": "96 × 0.2 mL wells, 8×12 strips, or 96-well plate"
+        },
+        {
+          "value": "Supports standard PCR tubes and strips"
+        },
+        {
+          "value": "Flexible setup for various applications"
+        },
+        {
+          "value": "Ideal for PCR and RT-PCR workflows"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "value": "Compact and lightweight benchtop design" },
-        { "key": "Display", "value": "7” LCD, 800x480" },
-        { "value": "Quiet operation for continuous use" },
-        { "value": "Ergonomic layout for easy handling" }
+        {
+          "value": "Compact and lightweight benchtop design"
+        },
+        {
+          "key": "Display",
+          "value": "7” LCD, 800x480"
+        },
+        {
+          "value": "Quiet operation for continuous use"
+        },
+        {
+          "value": "Ergonomic layout for easy handling"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240 V, 50/60 Hz" },
-        { "value": "Stable heating and motor system" },
-        { "value": "Built-in over-temperature protection" },
-        { "value": "Certified safe for laboratory environments" }
+        {
+          "key": "Power Supply",
+          "value": "100–240 V, 50/60 Hz"
+        },
+        {
+          "value": "Stable heating and motor system"
+        },
+        {
+          "value": "Built-in over-temperature protection"
+        },
+        {
+          "value": "Certified safe for laboratory environments"
+        }
       ]
     }
-  ]
+  ],
+  "id": "tc1000-g",
+  "sub_category_id": "thermal-cyclers"
 }

@@ -6,14 +6,19 @@
   },
   "heading": "HP380-Pro",
   "sub_heading": "Digital Hotplate Stirrer",
-"overview": [
-"Our Hotplates portfolio includes the HP380-Pro Hotplate, which is a high-performance option for heating labs accurately and quickly.  It has powerful Digital HP380-Pro Hotplate controls that let you set the temperature exactly, which makes sure that your experiments work.  The small size includes an easy-to-use LCD hotplate stirrer interface, making it simple for researchers and lab workers to utilize. ",
-"The Hotplate Magnetic Stirrer HP380-Pro has a tough, chemical-resistant surface that makes it endure longer, even under tough lab settings.  The HP380-Pro is perfect for research, education, and industrial uses that need reliable and up-to-date hotplate technology. It has safety features and consistently heats up quickly."
-],
-
+  "overview": [
+    "Our Hotplates portfolio includes the HP380-Pro Hotplate, which is a high-performance option for heating labs accurately and quickly.  It has powerful Digital HP380-Pro Hotplate controls that let you set the temperature exactly, which makes sure that your experiments work.  The small size includes an easy-to-use LCD hotplate stirrer interface, making it simple for researchers and lab workers to utilize. ",
+    "The Hotplate Magnetic Stirrer HP380-Pro has a tough, chemical-resistant surface that makes it endure longer, even under tough lab settings.  The HP380-Pro is perfect for research, education, and industrial uses that need reliable and up-to-date hotplate technology. It has safety features and consistently heats up quickly."
+  ],
   "product_images": [
-    { "src": "Hp380-pro(Heating Bath).png", "alt": "HP380-Pro Magnetic Hotplate Stirrer " },
-    { "src": "HP380-Pro.png", "alt": "HP380-Pro Magnetic Hotplate Stirrer " }
+    {
+      "src": "Hp380-pro(Heating Bath).png",
+      "alt": "HP380-Pro Magnetic Hotplate Stirrer "
+    },
+    {
+      "src": "HP380-Pro.png",
+      "alt": "HP380-Pro Magnetic Hotplate Stirrer "
+    }
   ],
   "features": [
     {
@@ -122,5 +127,7 @@
         }
       ]
     }
-  ]
+  ],
+  "id": "hp380-pro",
+  "sub_category_id": "hotplates"
 }

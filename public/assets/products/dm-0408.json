@@ -1,85 +1,139 @@
 {
-  "meta": {
-   "title": "DM-0408 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
-    "description": "Buy the DM-0408 Clinical Centrifuge at Spark Scientific Pvt. Ltd. Compact, efficient, and reliable for healthcare and laboratory testing applications.",
-    "keywords": "DM-0408, DM‑0408 centrifuge, mini centrifuge DM‑0408, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
-  },
-  "heading": "DM-0408",
-  "sub_heading": "Mini Clinical Centrifuge",
-  "overview": [
-"The DM-0408 centrifuge is a small, powerful tool that can quickly separate small samples in clinical and research facilities. It is a useful small centrifuge that works well with serum, plasma, and other biological fluids with precision and reliability. Its user-friendly interface makes operation straightforward and provides constant performance. ",
-" The DM-0408 is a well-known DLAB clinical centrifuge that is famous among clinical centrifuges. It is safe, long-lasting, and accurate. This model is a must-have for labs that need dependable centrifuges and high-quality lab "
-  ],
-  "product_images": [
-    { "src": "DM0408-part1.png", "alt": "DM-0408" },
-    { "src": "DM0408-part2.png", "alt": "DM-0408" },
-    { "src": "DM0412-part1.png", "alt": "DM-0408" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Fixed speed mini centrifuge for rapid separations",
-        "Designed for serum, plasma, and routine clinical use",
-        "Reliable processing of small-volume samples",
-        "Quiet and stable operation"
-      ]
+    "meta": {
+        "title": "DM-0408 - Clinical Centrifuges | Spark Scientific Pvt. Ltd.",
+        "description": "Buy the DM-0408 Clinical Centrifuge at Spark Scientific Pvt. Ltd. Compact, efficient, and reliable for healthcare and laboratory testing applications.",
+        "keywords": "DM-0408, DM‑0408 centrifuge, mini centrifuge DM‑0408, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact and lightweight benchtop model",
-        "Easy-to-use one-touch operation",
-        "Transparent lid for sample visibility",
-        "Durable construction for long service life"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Automatic lid lock during operation",
-        "Safety switch to prevent accidental opening",
-        "Overheating protection for extended use",
-        "CE and RoHS certified safety compliance"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Speed Control",
-      "value": [
-        { "key": "Fixed Speed", "value": "300 to 4,000 rpm" },
-        { "key": "Max RCF", "value": "1900 × g" },
-        { "key": "Control", "value": "Simple on/off operation" },
-        { "key": "Display", "value": "LED" }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        { "key": "Acceleration/Deceleration", "value": "25s ↑ / 35s ↓" },
-        { "key": "Rotor Type", "value": "Fixed angle rotor" },
-        { "value": "Suitable for clinical and educational labs" },
-        { "value": "Designed for rapid sample separation" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "286 × 367 × 227 mm" },
-        { "key": "Weight", "value": "9.2 kg" },
-        { "value": "Compact, space-saving design" },
-        { "value": "Low noise <60 dB(A)" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100-240V, 50Hz/60Hz, 85W" },
-        { "key": "Safety Features", "value": "Automatic internal diagnosis" },
-        { "key": "Run Time", "value": "1-99 min" },
-        { "value": "Built for safe routine operation" }
-      ]
-    }
-  ]
+    "heading": "DM-0408",
+    "sub_heading": "Mini Clinical Centrifuge",
+    "overview": [
+        "The DM-0408 centrifuge is a small, powerful tool that can quickly separate small samples in clinical and research facilities. It is a useful small centrifuge that works well with serum, plasma, and other biological fluids with precision and reliability. Its user-friendly interface makes operation straightforward and provides constant performance. ",
+        " The DM-0408 is a well-known DLAB clinical centrifuge that is famous among clinical centrifuges. It is safe, long-lasting, and accurate. This model is a must-have for labs that need dependable centrifuges and high-quality lab "
+    ],
+    "product_images": [
+        {
+            "src": "DM0408-part1.png",
+            "alt": "DM-0408"
+        },
+        {
+            "src": "DM0408-part2.png",
+            "alt": "DM-0408"
+        },
+        {
+            "src": "DM0412-part1.png",
+            "alt": "DM-0408"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Fixed speed mini centrifuge for rapid separations",
+                "Designed for serum, plasma, and routine clinical use",
+                "Reliable processing of small-volume samples",
+                "Quiet and stable operation"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact and lightweight benchtop model",
+                "Easy-to-use one-touch operation",
+                "Transparent lid for sample visibility",
+                "Durable construction for long service life"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Automatic lid lock during operation",
+                "Safety switch to prevent accidental opening",
+                "Overheating protection for extended use",
+                "CE and RoHS certified safety compliance"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Speed Control",
+            "value": [
+                {
+                    "key": "Fixed Speed",
+                    "value": "300 to 4,000 rpm"
+                },
+                {
+                    "key": "Max RCF",
+                    "value": "1900 × g"
+                },
+                {
+                    "key": "Control",
+                    "value": "Simple on/off operation"
+                },
+                {
+                    "key": "Display",
+                    "value": "LED"
+                }
+            ]
+        },
+        {
+            "name": "Capacity",
+            "value": [
+                {
+                    "key": "Acceleration/Deceleration",
+                    "value": "25s ↑ / 35s ↓"
+                },
+                {
+                    "key": "Rotor Type",
+                    "value": "Fixed angle rotor"
+                },
+                {
+                    "value": "Suitable for clinical and educational labs"
+                },
+                {
+                    "value": "Designed for rapid sample separation"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "286 × 367 × 227 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "9.2 kg"
+                },
+                {
+                    "value": "Compact, space-saving design"
+                },
+                {
+                    "value": "Low noise <60 dB(A)"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100-240V, 50Hz/60Hz, 85W"
+                },
+                {
+                    "key": "Safety Features",
+                    "value": "Automatic internal diagnosis"
+                },
+                {
+                    "key": "Run Time",
+                    "value": "1-99 min"
+                },
+                {
+                    "value": "Built for safe routine operation"
+                }
+            ]
+        }
+    ],
+    "id": "dm-0408",
+    "sub_category_id": "clinical-centrifuges"
 }

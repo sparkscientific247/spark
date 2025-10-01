@@ -7,13 +7,18 @@
   "heading": "HB105-S1",
   "sub_heading": "Digital Dry Bath",
   "overview": [
-"The HB105-S1 dry bath is a small, reliable tool for heating and incubating samples accurately.  The HB105-S1 is a computerized dry bath that provides precise thermal control for things like enzyme reactions, preparing samples, and studying DNA.  It has an LED dry bath incubator display that makes it easy to keep an eye on and works well across a wide variety of temperatures. ",
-"The heating block's flexible shape lets it fit tubes of different sizes, so it may be used for a wide range of scientific operations.  The HB105-S1 is trusted as vital laboratory equipment and instruments for research, clinical, and industrial application since it is built to last and be easy to use."
-],
-
+    "The HB105-S1 dry bath is a small, reliable tool for heating and incubating samples accurately.  The HB105-S1 is a computerized dry bath that provides precise thermal control for things like enzyme reactions, preparing samples, and studying DNA.  It has an LED dry bath incubator display that makes it easy to keep an eye on and works well across a wide variety of temperatures.",
+    "The heating block's flexible shape lets it fit tubes of different sizes, so it may be used for a wide range of scientific operations.  The HB105-S1 is trusted as vital laboratory equipment and instruments for research, clinical, and industrial application since it is built to last and be easy to use."
+  ],
   "product_images": [
-    { "src": "HB105-S1.png", "alt": "HB105-S1" },
-    { "src": "HB105-S1-1.png", "alt": "HB105-S1" }
+    {
+      "src": "HB105-S1.png",
+      "alt": "HB105-S1"
+    },
+    {
+      "src": "HB105-S1-1.png",
+      "alt": "HB105-S1"
+    }
   ],
   "features": [
     {
@@ -48,38 +53,87 @@
     {
       "name": "Temperature Control",
       "value": [
-        { "key": "Range", "value": "Ambient +5°C to 105°C" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "key": "Display", "value": "LED Digital" },
-        { "key": "Operating Humidity", "value": "<80% RH" }
+        {
+          "key": "Range",
+          "value": "Ambient +5°C to 105°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Display",
+          "value": "LED Digital"
+        },
+        {
+          "key": "Operating Humidity",
+          "value": "<80% RH"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Heating Time", "value": "25–105°C" },
-        { "key": "Block type", "value": "Interchangeable" },
-        { "key": "Weight", "value": "3.2 kg" },
-        { "key": "Application", "value": "DNA denaturation, enzyme reactions" }
+        {
+          "key": "Heating Time",
+          "value": "25–105°C"
+        },
+        {
+          "key": "Block type",
+          "value": "Interchangeable"
+        },
+        {
+          "key": "Weight",
+          "value": "3.2 kg"
+        },
+        {
+          "key": "Application",
+          "value": "DNA denaturation, enzyme reactions"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Dimensions", "value": "290 × 210 × 120 mm" },
-        { "key": "Power", "value": "100W" },
-        { "key": "Block capacity", "value": "Supports multiple tube formats" },
-        { "key": "Material", "value": "Chemical and heat-resistant body" }
+        {
+          "key": "Dimensions",
+          "value": "290 × 210 × 120 mm"
+        },
+        {
+          "key": "Power",
+          "value": "100W"
+        },
+        {
+          "key": "Block capacity",
+          "value": "Supports multiple tube formats"
+        },
+        {
+          "key": "Material",
+          "value": "Chemical and heat-resistant body"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Protection", "value": "Over-temperature safeguard" },
-        { "key": "Temperature Setting Range", "value": "25–150°C" },
-        { "value": "Built for continuous lab operation" }
+        {
+          "key": "Power Supply",
+          "value": "110/220V, 50/60Hz"
+        },
+        {
+          "key": "Protection",
+          "value": "Over-temperature safeguard"
+        },
+        {
+          "key": "Temperature Setting Range",
+          "value": "25–150°C"
+        },
+        {
+          "value": "Built for continuous lab operation"
+        }
       ]
     }
-  ]
+  ],
+  "id": "hb105-s1",
+  "sub_category_id": "digital-dry-baths"
 }

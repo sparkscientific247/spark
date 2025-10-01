@@ -6,18 +6,35 @@
   },
   "heading": "HCM100-Pro",
   "sub_heading": "Thermo Mix with Heating, Cooling & Mixing",
-"overview": [
-"DLAB's HCM100-Pro Thermo Mix  Thermo Mix is a terrific method that enables you manage the temperature perfectly, chill and mix effectively, and make it match your demands.     This small lab instrument is useful for molecular biology, biochemistry, and clinical research since it makes DNA and RNA, speeds up enzyme activities, and looks at proteins. ",
-"The HCM100-Pro has easy-to-use settings, blocks that can be altered, and consistent heating. This means that results are always correct and can be repeated.     This lab equipment is sturdy, flexible, and uses less energy because it is made of strong materials and has better safety features.     The HCM100-Pro Thermo Mix is the best equipment for modern labs to mix and cool things all at once."
-],
-
+  "overview": [
+    "DLAB's HCM100-Pro Thermo Mix  Thermo Mix is a terrific method that enables you manage the temperature perfectly, chill and mix effectively, and make it match your demands.     This small lab instrument is useful for molecular biology, biochemistry, and clinical research since it makes DNA and RNA, speeds up enzyme activities, and looks at proteins. ",
+    "The HCM100-Pro has easy-to-use settings, blocks that can be altered, and consistent heating. This means that results are always correct and can be repeated.     This lab equipment is sturdy, flexible, and uses less energy because it is made of strong materials and has better safety features.     The HCM100-Pro Thermo Mix is the best equipment for modern labs to mix and cool things all at once."
+  ],
   "product_images": [
-    { "src": "HCM100-Pro (1).png", "alt": "HCM100-Pro " },
-    { "src": "HCM100-Pro (2).png", "alt": "HCM100-Pro " },
-    { "src": "HCM100-Pro (3).png", "alt": "HCM100-Pro " },
-    { "src": "HCM100-Pro (4).png", "alt": "HCM100-Pro " },
-    { "src": "HCM100-Pro (5).png", "alt": "HCM100-Pro " },
-    { "src": "HCM100-Pro (6).png", "alt": "HCM100-Pro " }
+    {
+      "src": "HCM100-Pro (1).png",
+      "alt": "HCM100-Pro "
+    },
+    {
+      "src": "HCM100-Pro (2).png",
+      "alt": "HCM100-Pro "
+    },
+    {
+      "src": "HCM100-Pro (3).png",
+      "alt": "HCM100-Pro "
+    },
+    {
+      "src": "HCM100-Pro (4).png",
+      "alt": "HCM100-Pro "
+    },
+    {
+      "src": "HCM100-Pro (5).png",
+      "alt": "HCM100-Pro "
+    },
+    {
+      "src": "HCM100-Pro (6).png",
+      "alt": "HCM100-Pro "
+    }
   ],
   "features": [
     {
@@ -56,9 +73,18 @@
           "key": "Range",
           "value": "Ambient 15°C to 100°C (heating & cooling)"
         },
-        { "key": "Accuracy", "value": "±0.5°C" },
-        { "key": "Display", "value": "TFT" },
-        { "key": "Stability", "value": "±0.5°C" }
+        {
+          "key": "Accuracy",
+          "value": "±0.5°C"
+        },
+        {
+          "key": "Display",
+          "value": "TFT"
+        },
+        {
+          "key": "Stability",
+          "value": "±0.5°C"
+        }
       ]
     },
     {
@@ -85,23 +111,46 @@
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Design", "value": "Compact bench-top construction" },
-        { "key": "Weight", "value": "7.3 kg" },
+        {
+          "key": "Design",
+          "value": "Compact bench-top construction"
+        },
+        {
+          "key": "Weight",
+          "value": "7.3 kg"
+        },
         {
           "key": "Compatibility",
           "value": "Wide range of tube sizes and sample formats"
         },
-        { "key": "Dimensions", "value": "200 × 235 × 120 mm" }
+        {
+          "key": "Dimensions",
+          "value": "200 × 235 × 120 mm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Safety", "value": "Over-temperature protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "110/220V, 50/60Hz"
+        },
+        {
+          "key": "Safety",
+          "value": "Over-temperature protection"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Energy-efficient system"
+        },
+        {
+          "key": "Certification",
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "hcm100-pro",
+  "sub_category_id": "thermo-mix"
 }

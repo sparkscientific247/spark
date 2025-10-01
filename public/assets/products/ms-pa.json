@@ -1,84 +1,129 @@
 {
-  "meta": {
-    "title": "MS-PA Magnetic Stirrer | Spark Scientific Pvt. Ltd.",
-    "description": "The MS-PA Magnetic Stirrer is a high-quality, non-heating stirrer designed for smooth, stable, and precise laboratory mixing, ideal for research, education, and routine lab work.",
-    "keywords": "MS-PA, Magnetic Stirrers (Non-Heating), MS-PA Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS-PA, laboratory equipment, laboratory instruments"
-  },
-  "heading": "MS-PA",
- "sub_heading": "Digital Magnetic Hotplate Stirrer",
-"overview": [
-"The MS-PA Magnetic Stirrer is a top-of-the-line model from the Magnetic Stirrers (Non-Heating) line. It is made for precise and effective mixing in the lab.  It is a reliable Magnetic Stirrer Without Heating that works smoothly, steadily, and quietly for many different uses in research, education, and everyday lab work. ",
-" The MS-PA Magnetic Stirrer is built to last, with solid construction and reliable performance for long-term use.  This small and easy-to-use Laboratory Magnetic Stirrer gives you consistent results with exact control.  The Digital Magnetic Stirrer MS-PA is an important piece of modern lab equipment and a reliable lab tool."
-],
-
-  "product_images": [
-    { "src": "MS-PA.png", "alt": "MS-PA Magnetic Stirrer" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Smooth, stable stirring without heating",
-        "Reliable speed control for accurate mixing",
-        "Quiet operation for routine use",
-        "Suitable for research and teaching labs"
-      ]
+    "meta": {
+        "title": "MS-PA Magnetic Stirrer | Spark Scientific Pvt. Ltd.",
+        "description": "The MS-PA Magnetic Stirrer is a high-quality, non-heating stirrer designed for smooth, stable, and precise laboratory mixing, ideal for research, education, and routine lab work.",
+        "keywords": "MS-PA, Magnetic Stirrers (Non-Heating), MS-PA Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS-PA, laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact and lightweight structure",
-        "Durable stainless steel work plate",
-        "Easy-to-use digital control system",
-        "Space-efficient laboratory design"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Long-term reliable operation",
-        "Chemical-resistant plate surface",
-        "Stable continuous performance",
-        "Certified for laboratory safety"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        { "value": "Heating function: Not applicable" },
-        { "value": "Non-heating magnetic stirrer design" },
-        { "value": "Stable digital speed adjustment" },
-        { "value": "Reliable performance for daily use" }
-      ]
-    },
-    {
-      "name": "Stirring Performance",
-      "value": [
-        { "key": "Speed Range", "value": "200–1500 rpm" },
-        { "key": "Max Stirring Volume", "value": "3 L (H₂O)" },
-        { "key": "Motor Type", "value": "Brushless DC motor" },
-        { "value": "Consistent speed stability" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Work Plate Material", "value": "Stainless steel" },
-        { "key": "Plate Size", "value": "135 mm diameter (5 inch)" },
-        { "key": "Dimensions", "value": "150 × 260 × 80 mm" },
-        { "key": "Weight", "value": "1.8 kg" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Safety: Overload protection" },
-        { "key": "Certification", "value": "IP42 Protection class" },
-        { "value": "Reliable for continuous operation" }
-      ]
-    }
-  ]
+    "heading": "MS-PA",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS-PA Magnetic Stirrer is a top-of-the-line model from the Magnetic Stirrers (Non-Heating) line. It is made for precise and effective mixing in the lab.  It is a reliable Magnetic Stirrer Without Heating that works smoothly, steadily, and quietly for many different uses in research, education, and everyday lab work. ",
+        " The MS-PA Magnetic Stirrer is built to last, with solid construction and reliable performance for long-term use.  This small and easy-to-use Laboratory Magnetic Stirrer gives you consistent results with exact control.  The Digital Magnetic Stirrer MS-PA is an important piece of modern lab equipment and a reliable lab tool."
+    ],
+    "product_images": [
+        {
+            "src": "MS-PA.png",
+            "alt": "MS-PA Magnetic Stirrer"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Smooth, stable stirring without heating",
+                "Reliable speed control for accurate mixing",
+                "Quiet operation for routine use",
+                "Suitable for research and teaching labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Compact and lightweight structure",
+                "Durable stainless steel work plate",
+                "Easy-to-use digital control system",
+                "Space-efficient laboratory design"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Long-term reliable operation",
+                "Chemical-resistant plate surface",
+                "Stable continuous performance",
+                "Certified for laboratory safety"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "value": "Heating function: Not applicable"
+                },
+                {
+                    "value": "Non-heating magnetic stirrer design"
+                },
+                {
+                    "value": "Stable digital speed adjustment"
+                },
+                {
+                    "value": "Reliable performance for daily use"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "200–1500 rpm"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "3 L (H₂O)"
+                },
+                {
+                    "key": "Motor Type",
+                    "value": "Brushless DC motor"
+                },
+                {
+                    "value": "Consistent speed stability"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Work Plate Material",
+                    "value": "Stainless steel"
+                },
+                {
+                    "key": "Plate Size",
+                    "value": "135 mm diameter (5 inch)"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "150 × 260 × 80 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "1.8 kg"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz"
+                },
+                {
+                    "value": "Safety: Overload protection"
+                },
+                {
+                    "key": "Certification",
+                    "value": "IP42 Protection class"
+                },
+                {
+                    "value": "Reliable for continuous operation"
+                }
+            ]
+        }
+    ],
+    "id": "ms-pa",
+    "sub_category_id": "magnetic-stirrers"
 }

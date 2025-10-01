@@ -1,124 +1,128 @@
 {
-  "meta": {
-    "title": "Mini H100 - Mini-Dry Bath | Spark Scientific Pvt. Ltd.",
-    "description": "Buy the Mini H100 Dry Bath at Spark Scientific Pvt. Ltd. Portable, accurate, and ideal for everyday lab heating needs.",
-    "keywords": "Mini H100, Mini H100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
-  },
-  "heading": "Mini H100",
-  "sub_heading": "Compact Digital Dry Bath Incubator",
- "overview": [
- "The Mini H100 dry bath is a small incubator that dries things out and controls the temperature very well for labs.  The Mini-Dry Bath has a clear LCD display that shows the temperature, so you can be confident that the DNA/RNA operations, enzyme reactions, and sample incubation are all done correctly.  It doesn't take up much room, and the blocks may be switched out to fit different tubes.  The H100 is a reliable and safe piece of laboratory equipment and instrument that may be used for various kinds of study."
-],
-
-  "product_images": [
-    { "src": "MiniH100.png", "alt": "Mini H100" }
-  ],
-  "features": [
-    {
-      "name": "Performance",
-      "value": [
-        "Accurate thermal control up to 100°C",
-        "Fast heating with ±0.5°C stability",
-        "Consistent results for DNA/RNA work",
-        "Reliable for enzyme and molecular biology"
-      ]
+    "meta": {
+        "title": "Mini H100 - Mini-Dry Bath | Spark Scientific Pvt. Ltd.",
+        "description": "Buy the Mini H100 Dry Bath at Spark Scientific Pvt. Ltd. Portable, accurate, and ideal for everyday lab heating needs.",
+        "keywords": "Mini H100, Mini H100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments"
     },
-    {
-      "name": "Design",
-      "value": [
-        "Compact and lightweight build",
-        "Interchangeable blocks for flexibility",
-        "LCD display for easy monitoring",
-        "Durable construction for long use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Over-temperature protection system",
-        "Certified to international lab standards",
-        "Stable operation during long runs",
-        "Safe for biological and chemical samples"
-      ]
-    }
-  ],
-  "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
+    "heading": "Mini H100",
+    "sub_heading": "Compact Digital Dry Bath Incubator",
+    "overview": [
+        "The Mini H100 dry bath is a small incubator that dries things out and controls the temperature very well for labs.  The Mini-Dry Bath has a clear LCD display that shows the temperature, so you can be confident that the DNA/RNA operations, enzyme reactions, and sample incubation are all done correctly.  It doesn't take up much room, and the blocks may be switched out to fit different tubes.  The H100 is a reliable and safe piece of laboratory equipment and instrument that may be used for various kinds of study."
+    ],
+    "product_images": [
         {
-          "key": "Range",
-          "value": "Ambient +5°C to 100°C"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.5°C"
-        },
-        {
-          "key": "Display",
-          "value": "Digital LED"
-        },
-        {
-          "key": "Stability",
-          "value": "0.1°C"
+            "src": "MiniH100.png",
+            "alt": "Mini H100"
         }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
+    ],
+    "features": [
         {
-          "value": "Heating time: (25°C–100°C)"
+            "name": "Performance",
+            "value": [
+                "Accurate thermal control up to 100°C",
+                "Fast heating with ±0.5°C stability",
+                "Consistent results for DNA/RNA work",
+                "Reliable for enzyme and molecular biology"
+            ]
         },
         {
-          "value": "Block capacity: Multiple interchangeable types"
+            "name": "Design",
+            "value": [
+                "Compact and lightweight build",
+                "Interchangeable blocks for flexibility",
+                "LCD display for easy monitoring",
+                "Durable construction for long use"
+            ]
         },
         {
-          "value": "Uniform temperature distribution"
-        },
-        {
-          "value": "Reliable for DNA/RNA work"
+            "name": "Safety",
+            "value": [
+                "Over-temperature protection system",
+                "Certified to international lab standards",
+                "Stable operation during long runs",
+                "Safe for biological and chemical samples"
+            ]
         }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
+    ],
+    "specifications": [
         {
-          "key": "Dimensions",
-          "value": "110 × 162 × 140 mm"
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "key": "Range",
+                    "value": "Ambient +5°C to 100°C"
+                },
+                {
+                    "key": "Accuracy",
+                    "value": "±0.5°C"
+                },
+                {
+                    "key": "Display",
+                    "value": "Digital LED"
+                },
+                {
+                    "key": "Stability",
+                    "value": "0.1°C"
+                }
+            ]
         },
         {
-          "key": "Weight",
-          "value": "<=1 kg"
+            "name": "Performance",
+            "value": [
+                {
+                    "value": "Heating time: (25°C–100°C)"
+                },
+                {
+                    "value": "Block capacity: Multiple interchangeable types"
+                },
+                {
+                    "value": "Uniform temperature distribution"
+                },
+                {
+                    "value": "Reliable for DNA/RNA work"
+                }
+            ]
         },
         {
-          "key": "Material",
-          "value": "Durable construction"
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Dimensions",
+                    "value": "110 × 162 × 140 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "<=1 kg"
+                },
+                {
+                    "key": "Material",
+                    "value": "Durable construction"
+                },
+                {
+                    "key": "Compatibility",
+                    "value": "Multiple tube sizes"
+                }
+            ]
         },
         {
-          "key": "Compatibility",
-          "value": "Multiple tube sizes"
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–240V, 50/60Hz or DC12V"
+                },
+                {
+                    "value": "Over-temperature protection"
+                },
+                {
+                    "value": "Energy-efficient system"
+                },
+                {
+                    "value": "International safety certified"
+                }
+            ]
         }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz or DC12V"
-        },
-        {
-          "value": "Over-temperature protection"
-        },
-        {
-          "value": "Energy-efficient system"
-        },
-        {
-          "value": "International safety certified"
-        }
-      ]
-    }
-  ]
+    ],
+    "id": "mini-h100",
+    "sub_category_id": "mini-dry-bath"
 }

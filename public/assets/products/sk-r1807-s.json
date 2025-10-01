@@ -7,15 +7,30 @@
   "heading": "SK-R1807-S",
   "sub_heading": "Digital Rocking Shaker",
   "overview": [
-"The SK-R1807-S is a flexible Laboratory Rocking Shaker that mixes samples in a lab quickly and gently.  This Digital Rocking Shaker Machine from the Rocking Shakers series is a solid choice. It has a smooth see-saw motion that makes it great for staining, de-staining, gel processing, hybridization, and molecular biology tasks. ",
-" The SK-R1807-S is different from a digital 3D shaker or 3D-Shakers since it just rocks back and forth at a defined pace and time.  This sophisticated laboratory shaker is small, strong, and silent. It is trusted as vital laboratory equipment and reliable laboratory instruments for both research and teaching labs across the world. "
+    "The SK-R1807-S is a flexible Laboratory Rocking Shaker that mixes samples in a lab quickly and gently.  This Digital Rocking Shaker Machine from the Rocking Shakers series is a solid choice. It has a smooth see-saw motion that makes it great for staining, de-staining, gel processing, hybridization, and molecular biology tasks. ",
+    " The SK-R1807-S is different from a digital 3D shaker or 3D-Shakers since it just rocks back and forth at a defined pace and time.  This sophisticated laboratory shaker is small, strong, and silent. It is trusted as vital laboratory equipment and reliable laboratory instruments for both research and teaching labs across the world. "
   ],
   "product_images": [
-    { "src": "SK-R1807-S(1).png", "alt": "SK-R1807-S" },
-    { "src": "SK-R1807-S(2).png", "alt": "SK-R1807-S" },
-    { "src": "SK-R1807-S(3).png", "alt": "SK-R1807-S" },
-    { "src": "SK-R1807-S(Multifunctional models)-1.png", "alt": "SK-R1807-S" },
-    { "src": "SK-R1807-S(Multifunctional models)-2.png", "alt": "SK-R1807-S" }
+    {
+      "src": "SK-R1807-S(1).png",
+      "alt": "SK-R1807-S"
+    },
+    {
+      "src": "SK-R1807-S(2).png",
+      "alt": "SK-R1807-S"
+    },
+    {
+      "src": "SK-R1807-S(3).png",
+      "alt": "SK-R1807-S"
+    },
+    {
+      "src": "SK-R1807-S(Multifunctional models)-1.png",
+      "alt": "SK-R1807-S"
+    },
+    {
+      "src": "SK-R1807-S(Multifunctional models)-2.png",
+      "alt": "SK-R1807-S"
+    }
   ],
   "features": [
     {
@@ -50,41 +65,81 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Display", "value": "Digital LED" },
-        { "key": "Speed Range", "value": "10–80 rpm" },
-        { "key": "Timer", "value": "1 min–99 h 59 min" },
-        { "value": "User-friendly control panel" }
+        {
+          "key": "Display",
+          "value": "Digital LED"
+        },
+        {
+          "key": "Speed Range",
+          "value": "10–80 rpm"
+        },
+        {
+          "key": "Timer",
+          "value": "1 min–99 h 59 min"
+        },
+        {
+          "value": "User-friendly control panel"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Weight", "value": "3.1 kg" },
+        {
+          "key": "Weight",
+          "value": "3.1 kg"
+        },
         {
           "key": "Applications",
           "value": "Staining, de-staining, gel work, hybridization"
         },
-        { "key": "Mixing Uniformity", "value": "Gentle yet reproducible" },
-        { "value": "Optimized for molecular biology applications" }
+        {
+          "key": "Mixing Uniformity",
+          "value": "Gentle yet reproducible"
+        },
+        {
+          "value": "Optimized for molecular biology applications"
+        }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        { "value": "Compact bench-top design" },
-        { "value": "Durable, laboratory-grade construction" },
-        { "value": "Space-saving and portable" },
-        { "key": "Dimensions", "value": "294 × 348 × 123 mm" }
+        {
+          "value": "Compact bench-top design"
+        },
+        {
+          "value": "Durable, laboratory-grade construction"
+        },
+        {
+          "value": "Space-saving and portable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "294 × 348 × 123 mm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        { "value": "Overload and overheat protection" },
-        { "value": "Energy-efficient operation" },
-        { "key": "Max Load Capacity", "value": "2 kg" }
+        {
+          "key": "Power Supply",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "value": "Overload and overheat protection"
+        },
+        {
+          "value": "Energy-efficient operation"
+        },
+        {
+          "key": "Max Load Capacity",
+          "value": "2 kg"
+        }
       ]
     }
-  ]
+  ],
+  "id": "sk-r1807-s",
+  "sub_category_id": "rocking-shakers"
 }

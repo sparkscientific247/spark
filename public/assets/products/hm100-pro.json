@@ -6,15 +6,23 @@
   },
   "heading": "HM100-Pro",
   "sub_heading": "Thermo Mix with Heating & Mixing",
-"overview": [
-"The DLAB Thermo Mix HM100-Pro is a compact and efficient device that maintains temperature with great precision, heats samples very quickly, and mixes exceptionally well.  This apparatus is commonly employed for biochemical, clinical, and molecular biology applications, such as for processes involving the synthesis of DNA and RNA, the study of proteins, and enzyme research, among other applications.  Furthermore, use of HM100-Pro is simple, the heated block is programmable, makes for easy inter-operability in writing and publications, and is equipped with easy assembly blocks that can easily be shared with other individuals or in research climate. ",
-"The HM100-Pro Thermo Mix is the optimal mixing / cooling device because it is safer, constructed so that it uses less energy.  It is efficient at warming, and mixing"
-],
-
+  "overview": [
+    "The DLAB Thermo Mix HM100-Pro is a compact and efficient device that maintains temperature with great precision, heats samples very quickly, and mixes exceptionally well.  This apparatus is commonly employed for biochemical, clinical, and molecular biology applications, such as for processes involving the synthesis of DNA and RNA, the study of proteins, and enzyme research, among other applications.  Furthermore, use of HM100-Pro is simple, the heated block is programmable, makes for easy inter-operability in writing and publications, and is equipped with easy assembly blocks that can easily be shared with other individuals or in research climate. ",
+    "The HM100-Pro Thermo Mix is the optimal mixing / cooling device because it is safer, constructed so that it uses less energy.  It is efficient at warming, and mixing"
+  ],
   "product_images": [
-    { "src": "HM100-Pro(1).png", "alt": "HM100-Pro " },
-    { "src": "HM100-Pro(2).png", "alt": "HM100-Pro " },
-    { "src": "HM100-Pro(3).png", "alt": "HM100-Pro" }
+    {
+      "src": "HM100-Pro(1).png",
+      "alt": "HM100-Pro "
+    },
+    {
+      "src": "HM100-Pro(2).png",
+      "alt": "HM100-Pro "
+    },
+    {
+      "src": "HM100-Pro(3).png",
+      "alt": "HM100-Pro"
+    }
   ],
   "features": [
     {
@@ -49,16 +57,31 @@
     {
       "name": "Temperature Control",
       "value": [
-        { "key": "Range", "value": "Ambient up to 100°C" },
-        { "key": "Accuracy", "value": "±0.5°C" },
-        { "key": "Display", "value": "TFT Digital" },
-        { "key": "Stability", "value": "±0.5°C" }
+        {
+          "key": "Range",
+          "value": "Ambient up to 100°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5°C"
+        },
+        {
+          "key": "Display",
+          "value": "TFT Digital"
+        },
+        {
+          "key": "Stability",
+          "value": "±0.5°C"
+        }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        { "key": "Heating Time", "value": "(20°C–150°C)" },
+        {
+          "key": "Heating Time",
+          "value": "(20°C–150°C)"
+        },
         {
           "key": "Mixing Function",
           "value": "Variable speed with uniform sample processing"
@@ -76,23 +99,46 @@
     {
       "name": "Physical Specifications",
       "value": [
-        { "key": "Design", "value": "Compact bench-top construction" },
-        { "key": "Material", "value": "Durable, laboratory-grade build" },
+        {
+          "key": "Design",
+          "value": "Compact bench-top construction"
+        },
+        {
+          "key": "Material",
+          "value": "Durable, laboratory-grade build"
+        },
         {
           "key": "Compatibility",
           "value": "Wide range of tube sizes and sample formats"
         },
-        { "key": "Dimensions", "value": "200 × 235 × 120 mm" }
+        {
+          "key": "Dimensions",
+          "value": "200 × 235 × 120 mm"
+        }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
-        { "key": "Safety", "value": "Over-temperature protection" },
-        { "key": "Efficiency", "value": "Energy-efficient system" },
-        { "key": "Certification", "value": "International safety certified" }
+        {
+          "key": "Power Supply",
+          "value": "110/220V, 50/60Hz"
+        },
+        {
+          "key": "Safety",
+          "value": "Over-temperature protection"
+        },
+        {
+          "key": "Efficiency",
+          "value": "Energy-efficient system"
+        },
+        {
+          "key": "Certification",
+          "value": "International safety certified"
+        }
       ]
     }
-  ]
+  ],
+  "id": "hm100-pro",
+  "sub_category_id": "thermo-mix"
 }
