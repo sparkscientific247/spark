@@ -82,7 +82,11 @@
         {
           "key": "Humidity",
           "value": "20–80% RH, non-condensing"
+        },
+        {
+          "value": "Optimized for stable performance in standard laboratory conditions"
         }
+
       ]
     },
     {
@@ -93,11 +97,11 @@
           "value": "200 g"
         },
         {
-          "key": "Durability",
-          "value": "Laboratory-grade construction"
+
+          "value": "Durability Laboratory-grade construction"
         },
         {
-          "key": "Footprint",
+
           "value": "Compact, bench-top friendly"
         },
         {
@@ -118,11 +122,11 @@
           "value": "Hydrophobic filter, overload protection"
         },
         {
-          "key": "Energy",
+
           "value": "Energy-efficient operation"
         },
         {
-          "key": "Certification",
+
           "value": "Certified laboratory equipment meeting international safety standards"
         }
       ]

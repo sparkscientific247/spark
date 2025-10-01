@@ -45,6 +45,7 @@
       ]
     }
   ],
+
   "specifications": [
     {
       "name": "Motion & Performance",
@@ -60,9 +61,13 @@
         {
           "key": "Time Settings",
           "value": "1 min–19 h 59 min"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
         {
-          "key": "Applications",
           "value": "Cell culture, staining, hybridization, and general sample mixing"
         },
         {

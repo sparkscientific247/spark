@@ -63,7 +63,6 @@
           "value": "Works with glass and plastic pipettes up to 100 ml"
         },
         {
-          "key": "Interface",
           "value": "User-friendly"
         }
       ]
@@ -72,16 +71,17 @@
       "name": "Temperature & Environment",
       "value": [
         {
-          "key": "Speed Settings",
-          "value": "6-speed adjustable"
+          "value": "6-speed settings for intuitive and convenient adjustment of speed"
         },
         {
-          "key": "LCD Display",
-          "value": "Large screen showing speed and battery info"
+          "value": "Large LCD screen displays speed settings and battery information"
         },
         {
           "key": "Humidity",
           "value": "20–80% RH, non-condensing"
+        },
+        {
+          "value": "Optimized for stable performance in standard laboratory conditions"
         }
       ]
     },
@@ -89,19 +89,19 @@
       "name": "Physical Specifications",
       "value": [
         {
-          "key": "Design",
+
           "value": "Lightweight and ergonomic"
         },
         {
-          "key": "Durability",
+
           "value": "Laboratory-grade construction"
         },
         {
-          "key": "Footprint",
+
           "value": "Compact, bench-top friendly"
         },
         {
-          "key": "Maintenance",
+
           "value": "Easy filter replacement"
         }
       ]
@@ -118,11 +118,11 @@
           "value": "Hydrophobic filter, overload protection"
         },
         {
-          "key": "Energy",
+
           "value": "Energy-efficient operation"
         },
         {
-          "key": "Battery",
+
           "value": "Long-lasting lithium battery"
         }
       ]
