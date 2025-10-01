@@ -27,12 +27,15 @@
         <div class="row">
           @for(result of results; track result) {
           <div class="col-12 col-lg-12">
-            <div class="h-100" style="cursor: pointer">
+            <div class="h-100">
               <div class="body">
-                <a class="title" [routerLink]="'/' +result.sub_category_id + '/' + result.id"
-                  [innerHTML]="result.name | highlightSearch: query"></a>
-                @if(result.description) {
-                <p class="mb-2" [innerHTML]="result.description | highlightSearch:query"></p>
+                <a class="title" [routerLink]="'/' +result.item.sub_category_id + '/' + result.item.id"
+                  [innerHTML]="result.item.heading | highlightSearch: query"></a>
+                @if(result.matches) {
+                <p class="mb-2" [innerHTML]="result.matches[0].value | highlightSearch:query"></p>
+                <!-- <div *ngFor="let match of result.matches">
+                  <div [innerHTML]="highlightText(match.value, match.indices)"></div>
+                </div> -->
                 }
               </div>
             </div>

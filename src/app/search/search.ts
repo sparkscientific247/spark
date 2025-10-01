@@ -2,6 +2,7 @@ import { Component, OnInit, AfterViewInit } from '@angular/core';
 import Aos from 'aos';
 import { Router } from '@angular/router';
 import { DataService } from '../services/data-service';
+import Fuse from 'fuse.js'
 
 @Component({
   selector: 'app-search',
@@ -14,8 +15,31 @@ export class Search implements OnInit, AfterViewInit {
   isSearching: boolean = false;
   hasSearched: boolean = false;
 
-  results: { id: string; name: string; sub_category_id?: string; img_path?: string, description: string }[] = [];
   products: any;
+
+  // Fuse.js configuration
+  options = {
+    includeScore: true,
+    includeMatches: true,
+    threshold: 0.0,
+    ignoreLocation: true,
+    useExtendedSearch: true,
+    sortFn: (a: any, b: any) => (a.score === b.score ? 0 : a.score > b.score ? -1 : 1),
+    keys: [
+      "meta.title",
+      "meta.description",
+      "meta.keywords",
+      "heading",
+      "sub_heading",
+      "overview",                       // array of strings
+      "features.name",                  // feature section names
+      "features.value",                 // arrays of strings inside features
+      "specifications.name",            // specification categories
+      "specifications.value.key",       // keys inside spec (like "Range")
+      "specifications.value.value"      // values inside spec (like "380°C")
+    ]
+  };
+  results: any[] = [];
 
   constructor(private router: Router,
     private dataService: DataService
@@ -41,7 +65,7 @@ export class Search implements OnInit, AfterViewInit {
   }
 
   getProducts() {
-    this.dataService.getProducts().subscribe({
+    this.dataService.getAllProducts().subscribe({
       next: (products) => {
         this.products = products;
       }
@@ -54,12 +78,40 @@ export class Search implements OnInit, AfterViewInit {
     this.hasSearched = true;
     this.results = [];
     const searchTerm = this.query.trim().toLowerCase();
-    this.results = this.products.filter((product: any) =>
-      product.id.toLowerCase().includes(searchTerm) ||
-      product.keywords.toLowerCase().includes(searchTerm)
-    );
+    // this.results = this.products.filter((product: any) =>
+    //   product.id.toLowerCase().includes(searchTerm) ||
+    //   product.keywords.toLowerCase().includes(searchTerm)
+    // );
+    // this.results = this.products.filter((p: any) =>
+    //   (p.meta?.title?.toLowerCase().includes(searchTerm)) ||
+    //   (p.meta?.description?.toLowerCase().includes(searchTerm)) ||
+    //   (p.meta?.keywords?.toLowerCase().includes(searchTerm)) ||
+    //   (p.heading?.toLowerCase().includes(searchTerm)) ||
+    //   (p.sub_heading?.toLowerCase().includes(searchTerm)) ||
+    //   (Array.isArray(p.overview) && p.overview.some((o: string) => o.toLowerCase().includes(searchTerm)))
+    // );
+    const fuse = new Fuse(this.products, this.options);
     this.isSearching = false;
+    this.results = fuse.search(searchTerm);
+    // console.log(this.results);
   }
+
+  highlightText(text: string, indices: number[][]): string {
+    if (!indices || indices.length === 0) return text;
+
+    let result = "";
+    let lastIndex = 0;
+
+    indices.forEach(([start, end]) => {
+      result += text.substring(lastIndex, start);
+      result += `<mark>` + text.substring(start, end + 1) + `</mark>`;
+      lastIndex = end + 1;
+    });
+
+    result += text.substring(lastIndex);
+    return result;
+  }
+
 
   // goToResult(result: any) {
   //   // Navigate to the category page with query params
