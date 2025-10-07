@@ -1,0 +1,145 @@
+{
+    "meta": {
+        "title": "DM0436E - Low-Speed Centrifuge | Spark Scientific Pvt Ltd",
+        "description": "DM0436E Low-Speed Centrifuge by Spark Scientific Pvt Ltd ensures reliable results with advanced safety and balance control features for laboratory use.",
+        "keywords": "DM0436E, DM0436E Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DM0436E",
+     "sub_heading": "Low Speed Centrifuge ",
+    "overview": [
+        "The DM0436E Low Speed Centrifuge is a reliable, high-capacity laboratory technique for processing samples in a timely manner. It can accommodate a mixed load of 12×15 mL and 12×10 mL tubes, enabling a speed range of 100-3,500 rpm with a maximum max RCF of 2,260×g, so it can be used for all types of samples. Compared to a laboratory high-speed centrifuge, the DM0436E focuses on gentle separation of samples, safety of operation, and uniform processing of samples that need to be processed. The laboratory centrifuge has a user-friendly digital display centrifuge interface and a strong brushless DC motor that makes it suitable for clinical, research, and industrial laboratories that are looking for the reliability to use the centrifuge instrument every day."
+    ],
+    "product_images": [
+        {
+            "src": "DM0436E.png",
+            "alt": "DM0436E"
+        }
+    ],
+   "features": [
+    {
+      "name": "Performance & Capacity",
+      "value": [
+        "Speed Range: 100–3500 rpm (increment: 100 rpm)",
+        "Max RCF: 2260×g",
+        "High-Capacity Rotor: 12×15 mL + 12×10 mL",
+        "Flexible Run Time: 30s–99min59s or Continuous"
+      ]
+    },
+    {
+      "name": "Control & Operation",
+      "value": [
+        "Clear LCD Digital Display",
+        "Programmable Acceleration/Braking: 1s↑ / 6s↓",
+        "Brushless DC Motor for Reliable Performance",
+        "User-Friendly Interface for Easy Operation"
+      ]
+    },
+    {
+      "name": "Safety & Design",
+      "value": [
+        "Robust Construction for Stable Operation",
+        "Efficient Braking System for Quick Stop",
+        "Low Noise Design for Quiet Lab Environments",
+        "Durable Build for Long-Term Use"
+      ]
+    },
+    {
+      "name": "Convenience & Usability",
+      "value": [
+        "Ample Capacity for High-Throughput Labs",
+        "Compact Dimensions: 481.5×414×253.5mm",
+        "Moderate Weight: 15kg for Lab Mobility",
+        "Energy Efficient: 170W Power Consumption"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        {
+          "key": "Speed Range",
+          "value": "100–3500 rpm (increment: 100 rpm)"
+        },
+        {
+          "key": "Max RCF",
+          "value": "2260×g"
+        },
+        {
+          "key": "Speed Accuracy",
+          "value": "±20 rpm"
+        },
+        {
+          "key": "Run Time",
+          "value": "30s–99min59s / Continuous"
+        }
+      ]
+    },
+    {
+      "name": "Rotor & Capacity",
+      "value": [
+        {
+          "key": "Rotor Capacity",
+          "value": "12×15 mL + 12×10 mL"
+        },
+        {
+          "key": "Acceleration Time",
+          "value": "1 second"
+        },
+        {
+          "key": "Braking Time",
+          "value": "6 seconds"
+        },
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC Motor"
+        }
+      ]
+    },
+    {
+      "name": "Display & Power",
+      "value": [
+        {
+          "key": "Display Type",
+          "value": "LCD"
+        },
+        {
+          "key": "Power Consumption",
+          "value": "170W"
+        },
+        {
+          "key": "Dimensions",
+          "value": "481.5×414×253.5 mm (W×D×H)"
+        },
+        {
+          "key": "Weight",
+          "value": "15 kg"
+        }
+      ]
+    },
+    {
+      "name": "Physical & Operational",
+      "value": [
+        {
+          "key": "Construction",
+          "value": "Durable Laboratory Grade"
+        },
+        {
+          "key": "Operation Mode",
+          "value": "Continuous & Timed Runs"
+        },
+        {
+          "key": "Application",
+          "value": "Clinical, Research, Industrial"
+        },
+        {
+          "key": "Compliance",
+          "value": "Standard Laboratory Safety"
+        }
+      ]
+    }
+  ],
+
+    "id": "dm0436e",
+    "sub_category_id": "low-speed-centrifuges"
+}

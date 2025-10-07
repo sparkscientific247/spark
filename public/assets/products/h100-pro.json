@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "H100-Pro - Thermo Mix | Spark Scientific Pvt Ltd",
+    "description": "H100-Pro Thermo Mix by Spark Scientific Pvt Ltd combines heating, cooling, and mixing in one compact device for efficient lab workflows.",
+    "keywords": "H100-Pro, H100-Pro Thermo Control（Magnetic）, H100-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
+  },
+  "heading": "H100-Pro",
+  "sub_heading": "hermo Mix",
+  "overview": [
+    "The H100-Pro is a sophisticated Thermo Control (Magnetic) instrument that effectively combines focused cooling and mixing for demanding laboratory protocols. This flexible H100-Pro thermo mix has an extensive temperature range, from ambient +5°C to 100°C, making it ideal for incubations, sample thawing and chemical reactions. As an advanced DLAB Thermo Mix, the H100-Pro provides exceptional thermal control with a tolerance of ±0.5°C, making it an effective, reliable piece of laboratory equipment for the performance and programmability needed in current research and clinical laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "H100-Pro(1).png",
+      "alt": "H100-Pro"
+    },
+    {
+      "src": "H100-Pro(2).png",
+      "alt": "H100-Pro"
+    },
+    {
+      "src": "H100-Pro(3).png",
+      "alt": "H100-Pro"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Precise Thermal Control",
+      "value": [
+        "Wide temperature range from 15°C to 100°C",
+        "High temperature control accuracy of ±0.5°C",
+        "Excellent temperature uniformity of ±0.5°C",
+        "Fast heating speed of 5.5°C per minute"
+      ]
+    },
+    {
+      "name": "Programmable Operation",
+      "value": [
+        "Flexible timer from 0 minutes to 99 hours 59 minutes",
+        "Stores up to 9 programmable protocols",
+        "Intuitive TFT touchscreen for easy control",
+        "Reliable thermal control for repeatable results"
+      ]
+    },
+    {
+      "name": "Robust Safety & Design",
+      "value": [
+        "Built-in overheating protection up to 150°C",
+        "Durable construction for long-term use",
+        "Reliable DLAB Thermo Mix for daily use",
+        "Stable performance within 10–40°C ambient temperature"
+      ]
+    },
+    {
+      "name": "Versatile Performance",
+      "value": [
+        "Combines precise heating and magnetic mixing",
+        "Essential H100-Pro thermo mix for various applications",
+        "Powerful 200W performance",
+        "A core piece of laboratory equipment"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature & Control",
+      "value": [
+        { "key": "Temperature Range", "value": "Room temp +5°C to 100°C" },
+        { "key": "Setting Range", "value": "15°C to 100°C" },
+        { "key": "Control Accuracy", "value": "±0.5°C" },
+        { "key": "Temperature Uniformity", "value": "±0.5°C" }
+      ]
+    },
+    {
+      "name": "Heating & Timing",
+      "value": [
+        { "key": "Max Heating Speed", "value": "5.5°C/min" },
+        { "key": "Time Setting", "value": "0 min to 99h 59min" },
+        { "key": "Overheating Protection", "value": "150°C" },
+        { "key": "Key Functions", "value": "Heating" }
+      ]
+    },
+    {
+      "name": "System & Power",
+      "value": [
+        { "key": "Program Memory", "value": "9 programs" },
+        { "key": "Display", "value": "TFT Touchscreen" },
+        { "key": "Power", "value": "200W" },
+        { "key": "Voltage", "value": "110/220V, 50/60Hz" }
+      ]
+    },
+    {
+      "name": "Physical & Environmental",
+      "value": [
+        { "key": "Dimensions (W×D×H)", "value": "200 × 235 × 120 mm" },
+        { "key": "Weight", "value": "7.3 kg" },
+        { "key": "Ambient Temperature", "value": "10°C to 40°C" },
+        { "key": "Ambient Humidity", "value": "<80% RH" }
+      ]
+    }
+  ],
+  "id": "h100-pro",
+  "sub_category_id": "thermo-mix"
+}

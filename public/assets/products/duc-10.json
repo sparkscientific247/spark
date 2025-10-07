@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "DUC-10 - Low-Temperature Cooling Circulator | Spark Scientific Pvt Ltd",
+    "description": "Buy DUC-10 Low-Temperature Cooling Circulator from Spark Scientific Pvt Ltd. Designed for precise temperature control in laboratory and industrial applications. Reliable, efficient, and durable performance.",
+    "keywords": "DUC-10, DUC-10 High Precision Chiller, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments"
+   },
+  "heading": "DUC-10",
+  "sub_heading": "Low-Temperature Cooling Circulators",
+  "overview": [
+    "We offer the DUC-10 High Precision Chiller, an advanced Low-Temperature Cooling Circulator engineered for ultimate stability. As part of our range of DLAB scientific instruments, this unit is essential laboratory equipment for demanding applications. These precision lab instruments provide critical temperature control for sensitive life science products and analytical laboratory instruments. Trust DLAB lab devices like the DUC-10 for uncompromising reliability in your research and diagnostic processes."
+],
+  "product_images": [
+    {
+      "src": "DUC-10.png",
+      "alt": "DUC-10"
+    }
+  ],
+"features": [
+  {
+    "name": "Performance",
+    "value": [
+      "High-precision temperature control from 5-35℃",
+      "Powerful cooling capacity of 1000W @20℃",
+      "Advanced PT100 temperature sensor for accurate monitoring",
+      "Adjustable circulation flow rate from 2-20L/min"
+    ]
+  },
+  {
+    "name": "Design",
+    "value": [
+      "Floor-standing compact design",
+      "3.5-inch LCD Touch Screen interface",
+      "Corrosion-resistant construction",
+      "7L large tank capacity with continuous operation capability"
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Intelligent PID temperature control system",
+      "Automatic safety protection systems",
+      "Over-temperature protection",
+      "Motor and pump overload protection"
+    ]
+  },
+  {
+    "name": "Precision",
+    "value": [
+      "±0.1℃ temperature control accuracy",
+      "0.1℃ temperature display accuracy",
+      "Stable temperature maintenance",
+      "Real-time parameter monitoring and display"
+    ]
+  }
+],
+"specifications": [
+  {
+    "name": "Functionality",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "5-35℃"
+      },
+      {
+        "key": "Cooling Capacity",
+        "value": "1000W @20℃"
+      },
+      {
+        "key": "Refrigeration System",
+        "value": "R404a refrigerant"
+      },
+      {
+        "key": "Display",
+        "value": "3.5-inch LCD Touch Screen"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tank Volume",
+        "value": "7L"
+      },
+      {
+        "key": "Pump Flow Rate",
+        "value": "2-20 L/min (Adjustable)"
+      },
+      {
+        "key": "Maximum Pump Pressure",
+        "value": "1.3 bar"
+      },
+      {
+        "key": "Internal Pipe Diameter",
+        "value": "10mm"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "value": "Laboratory cooling systems"
+      },
+      {
+        "value": "Analytical instrument temperature control"
+      },
+      {
+        "value": "Industrial process cooling"
+      },
+      {
+        "value": "Research and development applications"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100-120V/200-240V, 50/60Hz"
+      },
+      {
+        "key": "Maximum Power Consumption",
+        "value": "650W"
+      },
+      {
+        "key": "Protection Standards",
+        "value": "Industrial compliance"
+      },
+      {
+        "key": "Dimensions",
+        "value": "310 × 650 × 530 mm (W×D×H)"
+      },
+      {
+        "key": "Operating Environment",
+        "value": "5-40℃, 80% RH"
+      }
+    ]
+  }
+],
+
+  "id": "duc-10",
+   "sub_category_id": "low-temperature-cooling-circulator"
+
+}

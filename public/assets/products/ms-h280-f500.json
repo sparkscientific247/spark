@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "MS-H280-F500 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy MS-H280-F500 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for reliable and efficient laboratory performance.",
+    "keywords": "MS-H280-F500, LCD Digital Magnetic Stirrer , Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F500 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-F500",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The LCD Digital Magnetic Stirrer MS-H280-F500 provides precise performance for labs needing reliable heating and stirring. This digital magnetic stirrer features an incorporated heating mantle that holds 500mL round bottom flasks with electrical heating up to 280°C consistently. The MS-H280-F500 also has smooth stirring from 200-1500 rpm and an LCD for visualizing and intercepting all parameters to monitor the process. With safety features like over-temperature protection and residual heat alerts, the MS-H280-F500 is the lab stirrer with heating for chemical processes, pharmaceutical processes, and educational experiments needing reliable 500mL volume measurement processes."
+
+  ],
+  "product_images": [
+   {
+      "src": "MS-H280-F500.png",
+      "alt": "MS-H280-F500"
+    },
+     {
+      "src": "MS-H280-F500+Model.png",
+      "alt": "MS-H280-F500"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Electric heating up to 280°C",
+        "Smooth stirring from 200–1500 rpm",
+        "Optimized for 500 mL round-bottom flasks",
+        "Powerful magnetic coupling system for reliable mixing"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Dedicated flask heating mantle",
+        "LCD digital display for real-time monitoring",
+        "Ceramic-coated aluminum surface for fast heat transfer",
+        "Space-saving benchtop design suitable for modern labs"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Comprehensive over-temperature protection",
+        "'HOT' warning indicator above 50°C",
+        "Brushless DC motor technology for spark-free operation",
+        "Dual independent safety circuits for each unit"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "200–1500 rpm (±20 rpm)" },
+        { "key": "Heating Range", "value": "Room temperature to 280°C" },
+        { "key": "Display Type", "value": "LCD digital" },
+        { "key": "Weight", "value": "3.7 kg" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Chemical synthesis processes" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Sample preparation in laboratories" },
+        { "value": "Educational laboratory experiments" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Compatible Flask", "value": "500 mL round-bottom flasks" },
+        { "key": "Heating Mantle Inner Diameter", "value": "118.75 mm" },
+        { "key": "Work Plate Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Dimensions", "value": "295 × 160 × 160 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Heating Power", "value": "380W" },
+        { "key": "Over-temperature Protection", "value": "420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-f500",
+    "sub_category_id": "magnetic-hotplate-stirrer"
+}

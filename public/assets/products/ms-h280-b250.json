@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "MS-H280-B250 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Reliable MS-H280-B250 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for controlled mixing and heating in laboratories.",
+    "keywords":"MS-H280-B250, LCD Digital Magnetic Stirrer , Magnetic hotplate stirrer, Digital magnetic stirrer, Electric Heating, Laboratory hotplate mixer, MS-H280-B250 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-B250",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-B250 LCD Digital Magnetic Stirrer offers a full lab solution that combines a magnetic stirrer with a heating mantle for your 250mL beaker. This digital magnetic stirrer provides consistent electrical heating capability up to 280°C and consistent stirring speeds from 200-1500 rpm. The clear LCD provides a real-time view of your speed and set temperature values to give you the control of your heating/stirring samples. The MS-H280-B250 has multiple safety features, such as over-temperature protection and residual heat warning letting you have a better and safer working experience. This lab stirrer with temperature control is well-suited for chemical synthesis, sample preparation, or if you just need to run experiments in a classroom requiring heating and mixing in the 250mL volume range."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H280-B250.png",
+      "alt": "MS-H280-B250"
+    },
+    {
+      "src": "MS-H280-B250+Model.png",
+      "alt": "MS-H280-B250"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Electric heating up to 280°C with precise control",
+        "Smooth magnetic stirring from 200–1500 rpm",
+        "Optimized for 250 mL flat-bottom beakers",
+        "Powerful stirring for viscous and routine samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Integrated heating mantle for 250 mL beakers",
+        "LCD digital display for real-time monitoring",
+        "Ceramic-coated aluminum heating surface",
+        "Compact, space-saving benchtop design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Comprehensive over-temperature protection",
+        "'HOT' warning indicator above 50°C",
+        "Brushless DC motor for safe, maintenance-free operation",
+        "Dual safety circuit protection"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "200–1500 rpm (±20 rpm)" },
+        { "key": "Heating Range", "value": "Room temperature to 280°C" },
+        { "key": "Display Type", "value": "LCD digital" },
+        { "key": "Weight", "value": "3.7 kg" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Chemical synthesis and reactions" },
+        { "value": "Sample preparation and heating" },
+        { "value": "Educational laboratory experiments" },
+        { "value": "Quality control testing" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Compatible Beaker", "value": "250 mL flat-bottom beakers" },
+        { "key": "Heating Mantle Inner Diameter", "value": "72.75 mm" },
+        { "key": "Work Plate Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Dimensions", "value": "295 × 160 × 160 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Heating Power", "value": "240W" },
+        { "key": "Over-temperature Protection", "value": "420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-b250",
+   "sub_category_id": "magnetic-hotplate-stirrer"
+
+}

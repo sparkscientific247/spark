@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "MS-H220-V5 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Upgrade your lab with MS-H220-V5 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd. Reliable, efficient, and easy to use.",
+    "keywords": "MS-H220-V5, Digital Heating Magnetic Stirring Bath, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H220-V5 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H220-V5",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H220-V5 LCD Digital Heating Magnetic Stirring Bath combines powerful mixing and precise heating in one robust system. Designed with a high borosilicate glass liner and stainless steel base, it offers excellent visibility and corrosion resistance for demanding laboratory environments. This advanced digital magnetic stirrer delivers reliable performance with a stirring range of 100–1500 rpm and heating up to 220°C. The clear LCD displays all parameters while the integrated timer (1min–99h59min) automates your workflow. With multiple safety protections and 5L capacity, it's the ideal lab stirrer with temperature control for pharmaceutical, chemical, and industrial applications."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H220-V5.png",
+      "alt": "MS-H220-V5"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide stirring range: 100–1500 rpm",
+        "Precise heating up to 220°C",
+        "Suitable for both water and oil bath applications",
+        "Handles larger volumes with a 5L maximum capacity"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Dimensions: 343 × 228 × 283 mm",
+        "Weight: 6.7 kg",
+        "LCD display for real-time monitoring of all parameters",
+        "Integrated timer function from 1 minute to 99 hours 59 minutes"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Safety lock prevents accidental parameter changes",
+        "Multiple protection systems: dry burning, overcurrent, overtemperature",
+        "Residual heat warning ('HOT') alerts users to high temperatures",
+        "Brushless DC motor ensures spark-free and maintenance-free operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "100–1500 rpm (±10 rpm)" },
+        { "key": "Heating Range", "value": "Room Temperature to 220°C" },
+        { "key": "Timer", "value": "1 minute to 99 hours 59 minutes" },
+        { "key": "Display", "value": "LCD display for speed, temperature, and time" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for chemical synthesis and reactions" },
+        { "value": "Perfect for pharmaceutical development" },
+        { "value": "Suitable for academic research and teaching laboratories" },
+        { "value": "Efficient for sample preparation and heating processes" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Bath Size", "value": "Ø240×135 mm" },
+        { "key": "Max Flask Volume", "value": "5 L" },
+        { "key": "Material", "value": "High borosilicate glass & stainless steel" },
+        { "key": "Dimensions", "value": "343×228×283 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor", "value": "Brushless DC motor, 50W" },
+        { "key": "Heating Output", "value": "1300W" },
+        { "key": "Safety Features", "value": "Over-temperature, dry burning, and ground fault protection" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h220-v5",
+"sub_category_id": "magnetic-hotplate-stirrer"
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "MS-H-ProM - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-H-ProM Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd offers advanced features for professional laboratory performance.",
+    "keywords": "MS-H-ProM, LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H-ProM LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H-ProM",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H-ProM LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer gives professional performance for the most demanding laboratory uses. This stirring model features a ceramic-coated aluminum plate for excellent heat transfer and resistance to corrosion with temperature control to 340°C.  Using a superior brushless DC motor, the speed range of 100-1500 RPM allows the MS-H-PRO to mix viscous liquids up to 20L with ease. The LCD shows current parameters on the screen and the built-in timer (1min-99h59min) can automatically change your workflow. The unit comes with several features for safety, including overtemperature error protection and a 'HOT' indicator. The MS-H-PRO is the ideal lab stirrer for researchers, pharmaceutical and industrial laboratories with temperature control."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H-ProM.png",
+      "alt": "MS-H-ProM"
+    },
+    {
+      "src": "MS-H-ProM(safety shield).png",
+      "alt": "MS-H-ProM"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range: 100–1500 rpm with smooth operation",
+        "Precise temperature control up to 340°C",
+        "Powerful stirring for viscous samples up to 20L capacity",
+        "Consistent performance for routine and complex applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plate for fast and uniform heating",
+        "LCD display for real-time monitoring of speed, temperature, and time",
+        "Integrated timer function (1 min – 99 h 59 min)",
+        "Compact and ergonomic benchtop design for efficient lab use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Residual heat warning ('HOT') activates above 50°C",
+        "Over-temperature protection with 420°C cutoff for safety",
+        "Brushless DC motor ensures spark-free, maintenance-free operation",
+        "Safety lock prevents accidental parameter changes during operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "100–1500 rpm" },
+        { "key": "Heating Range", "value": "Room temperature – 340°C" },
+        { "key": "Timer", "value": "1 min – 99 h 59 min" },
+        { "key": "Display", "value": "LCD digital display for speed, temperature, and time" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for chemical synthesis and research" },
+        { "value": "Perfect for pharmaceutical development processes" },
+        { "value": "Suitable for industrial quality control laboratories" },
+        { "value": "Designed for academic and educational laboratory use" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate", "value": "Ø135 mm ceramic-coated aluminum" },
+        { "key": "Max Capacity", "value": "20 L (H₂O)" },
+        { "key": "Dimensions", "value": "160 × 280 × 100 mm" },
+        { "key": "Weight", "value": "2.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor", "value": "Brushless DC motor, 10W" },
+        { "key": "Power", "value": "720W total" },
+        { "key": "Safety Features", "value": "Over-temperature protection and 'HOT' warning" },
+        { "key": "IP Protection Class", "value": "IP21" }
+      ]
+    }
+  ],
+  "id": "ms-h-prom",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

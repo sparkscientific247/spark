@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "MS-H280-S4 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-H280-S4 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures smooth lab operations with accurate mixing and heating.",
+    "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-S4",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency with four independent stirring and heating stations in one compact unit. This advanced digital magnetic stirrer enables simultaneous parallel experiments with individual temperature control up to 280°C and stirring speeds from 200-1500 rpm per channel. Featuring durable ceramic-coated aluminum plates and clear LED displays, this laboratory hotplate mixer provides precise monitoring and control for all four positions. With built-in safety features including over-temperature protection and 'HOT' warnings, the MS-H280-S4 is the ultimate lab stirrer with temperature control for chemical synthesis, pharmaceutical research, and quality control laboratories requiring high-throughput processing."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H280-S4(1).png",
+      "alt": "MS-H280-S4"
+    },
+    {
+      "src": "MS-H280-S4-(1).png",
+      "alt": "MS-H280-S4"
+    },
+    {
+      "src": "MS-H280-S4-(2).png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4-(3).png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4(app)-2.png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4(app)-3.png",
+      "alt": "MS-H280-S4"
+    },
+    {
+      "src": "MS-H280-S4(app)-4.png",
+      "alt": "MS-H280-S4"
+    }
+
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Four independent channels for parallel processing",
+        "Precise temperature control up to 280°C per position",
+        "Smooth stirring range from 200–1500 rpm per channel",
+        "Handles viscous liquids efficiently with strong magnetic force"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates for excellent heat transfer",
+        "Individual LCD displays for each channel’s parameters",
+        "Compact design saves valuable bench space",
+        "Easy-to-clean and corrosion-resistant surface finish"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection across all channels",
+        "'HOT' warning indicators enhance operator safety",
+        "Brushless DC motors ensure spark-free operation",
+        "Independent safety circuits for each individual position"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "4 independent stations" },
+        { "key": "Stirring Speed", "value": "200–1500 rpm per channel" },
+        { "key": "Heating Range", "value": "25–280°C per position" },
+        { "key": "Control", "value": "Individual LCD displays and controls" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput chemical synthesis" },
+        { "value": "Parallel pharmaceutical development" },
+        { "value": "Ideal for quality control testing laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134 mm per station" },
+        { "key": "Work Plate Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Quantity", "value": "3 L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "701 × 265 × 127 mm" },
+        { "key": "Weight", "value": "8.7 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motors" },
+        { "key": "Heating Power", "value": "600W per channel" },
+        { "key": "Safety Features", "value": "Over-temperature protection at 420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-s4",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

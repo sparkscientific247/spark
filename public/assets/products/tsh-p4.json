@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "TSH-P4 - Thermo Mix | Spark Scientific Pvt Ltd",
+    "description": "TSH-P4 Thermo Mix from Spark Scientific Pvt Ltd delivers superior temperature accuracy and consistent sample mixing for reliable experimental results.",
+    "keywords": "TSH-P4, TSH-P4 thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
+  },
+  "heading": "TSH-P4",
+  "sub_heading": "Thermo Mix",
+  "overview": [
+    "The TSH-P4 is a high-capacity Thermo Mix designed for simultaneous cooling and mixing of microplates and culture plates. This advanced TSH-P4 thermo mix can accommodate up to four plates at once, making it ideal for high-throughput applications in cell culture, staining, and ELISA. As a versatile DLAB Thermo Mix, it delivers precise thermal control from ambient +5°C to 70°C with excellent uniformity. Combining efficient heating film technology with an orbital shaker, the TSH-P4 is an essential piece of laboratory equipment, providing the reliability and performance required for modern research and clinical laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "TSH-P4.png",
+      "alt": "TSH-P4"
+    },
+    {
+      "src": "TSH-P4 (1).png",
+      "alt": "TSH-P4"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Holds 4 microplates or culture plates simultaneously",
+        "Ideal for high-volume cell culture and assays",
+        "Streamlines workflow for increased productivity",
+        "A powerful DLAB Thermo Mix for busy labs"
+      ]
+    },
+    {
+      "name": "Control & Operation",
+      "value": [
+        "Wide temperature range from RT+5°C to 70°C",
+        "Excellent temperature uniformity across all plates",
+        "Rapid heating, reaching set point in under 10 minutes",
+        "Reliable thermal control for sensitive samples"
+      ]
+    },
+    {
+      "name": "Design & Build",
+      "value": [
+        "Variable mixing speed from 200 to 1500 rpm",
+        "Consistent 2mm orbital rotation for optimal mixing",
+        "Flexible timer from 1 minute to 99 hours 59 minutes",
+        "Durable construction for long-term, daily use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        { "key": "Plate Capacity", "value": "4 microplates or culture plates" },
+        { "key": "Speed Range", "value": "200 - 1500 rpm" },
+        { "key": "Speed Accuracy", "value": "±5%" },
+        { "key": "Rotation Amplitude", "value": "2mm horizontal rotation" }
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": [
+        { "key": "Temperature Range", "value": "RT +5°C to 70°C" },
+        { "key": "Temperature Uniformity", "value": "±0.5%" },
+        { "key": "Display Accuracy", "value": "0.1°C" },
+        { "key": "Heating Method", "value": "Advanced heating film with efficient thermal management" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Power Consumption", "value": "250W" },
+        { "key": "Input Voltage", "value": "220V, 50Hz" },
+        { "key": "Dimensions (L×W×H)", "value": "340 × 210 × 130 mm" },
+        { "key": "Unit Weight", "value": "8 kg" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Optimized for high-throughput plate-based workflows" },
+        { "value": "Suitable for cell culture and assay mixing" },
+        { "value": "Reliable heating and mixing for sensitive samples" },
+        { "value": "Essential laboratory instrument for daily use" }
+      ]
+    }
+  ],
+
+  "id": "tsh-p4",
+  "sub_category_id": "thermo-mix"
+}

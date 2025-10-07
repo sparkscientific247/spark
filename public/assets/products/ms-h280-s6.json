@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "MS-H280-S6 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Get MS-H280-S6 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for dependable lab mixing and heating solutions.",
+    "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-S6",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with 6 independent workstations in a single compact and mobile unit. The MS-H280-S6 is an advanced digital magnetic stirrer which features simultaneous parallel processing with individual temperature control of 280°C and stirring speeds of 200-1500 rpm for each channel. The MS-H280-S6 features durable ceramic-coated aluminum plates and clear LED displays for each of the six positions will provide confidence and accuracy. The MS-H280-S6 is equipped with a series of built-in safety features including over-temperature protection and residual heat warnings. The MS-H280-S6 is the optimal lab stirrer with temperature control for high-throughput applications in chemical synthesis, pharmaceutical research and quality control laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H280-S6-(1).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6-(2).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6-(3).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-1 .png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-2.png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-3.png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-3.png",
+      "alt": "MS-H280-S6"
+    },
+    {
+      "src": "MS-H280-S6(app)-4.png",
+      "alt": "MS-H280-S6"
+    },
+    {
+      "src": "MS-H280-S6(app)-5.png",
+      "alt": "MS-H280-S6"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Six independent channels for maximum throughput",
+        "Individual temperature control up to 280°C per station",
+        "Smooth stirring from 200–1500 rpm per position",
+        "Powerful magnetic force suitable for viscous samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates for efficient heat transfer",
+        "Individual LCD displays for precise control and monitoring",
+        "Space-saving design consolidating six independent workstations",
+        "Corrosion-resistant and easy-to-clean surface construction"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Comprehensive over-temperature protection for each channel",
+        "'HOT' warning indicators enhance operator safety",
+        "Brushless DC motors provide spark-free, maintenance-free performance",
+        "Independent safety circuits for each individual station"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "6 independent stations" },
+        { "key": "Stirring Speed", "value": "200–1500 rpm per position" },
+        { "key": "Heating Range", "value": "25–280°C per channel" },
+        { "key": "Control", "value": "Individual LED displays and controls" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for high-volume chemical synthesis" },
+        { "value": "Perfect for parallel pharmaceutical development" },
+        { "value": "Suitable for quality control and testing laboratories" },
+        { "value": "Widely used in research and educational institutions" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134 mm per station" },
+        { "key": "Work Plate Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Quantity", "value": "3 L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "564 × 523 × 127 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motors" },
+        { "key": "Heating Power", "value": "600W per channel" },
+        { "key": "Safety Features", "value": "Over-temperature protection at 420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-s6",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

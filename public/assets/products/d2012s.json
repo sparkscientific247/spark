@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "title": "D2012S - Centrifuge | Spark Scientific Pvt Ltd",
+    "description": "D2012S Centrifuge by Spark Scientific Pvt Ltd offers rapid sample processing and excellent stability. Compact design ideal for modern laboratories.",
+    "keywords": "D2012S , D2012S centrifuges, D2012S high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "D2012S",
+  "sub_heading": "high-speed centrifugation",
+  "overview": [
+    "The D2012S is a state-of-the-art compact and functional high-speed centrifuge that can address a wide range of modern laboratory needs. As a centrifuge in the exceptional line of D2012S centrifuges, this model provides trusted performance, achieving a maximum speed of 15,000 rpm and a maximum RCF of 15,100 ×g with reliable separation of samples for a variety of purposes. The D2012S has user-friendly digital display centrifuge interface, as well as an angular rotor allowing for a variety of tube sizes and multiples. The D2012S has a brushless DC motor, low noise operation (≤65dB) and advanced safety features making this an essential and versatile piece of laboratory equipment for research, clinical and industrial laboratories. The D2012S is a trustworthy laboratory instrument for professionals requiring accuracy and efficiency."
+  ],
+  "product_images": [
+    {
+      "src": "2012s .png",
+      "alt": "D2012S"
+    },
+    {
+      "src": "2012s-2.png",
+      "alt": "D2012S"
+    },
+    {
+      "src": "D2012S-P1.png",
+      "alt": "D2012S"
+    },
+    {
+      "src": "D2012S-P2.png",
+      "alt": "D2012S"
+    }
+  ],
+"features": [
+  {
+    "name": "Performance",
+    "value": [
+      "Speed Range: 15000 rpm (300–15000 rpm), increment: 100 rpm",
+      "Max RCF: 15,100×g",
+      "Speed Accuracy: ±20 rpm",
+      "Rotor Type: Angular Rotor",
+      "Rotor Capacity: 0.2/0.5/1.5/2 mL ×12"
+    ]
+  },
+  {
+    "name": "Control & Operation",
+    "value": [
+      "LCD Display for clear parameter monitoring",
+      "Run Time: 30s to 99 min",
+      "Acceleration/Braking Time: 11s↑/15s↓",
+      "Speed/RCF Switch for flexible operation"
+    ]
+  },
+  {
+    "name": "Safety & Design",
+    "value": [
+      "Comprehensive Safety Features: Door interlock, over-speed, over-temperature detection, and automatic internal diagnosis",
+      "Brushless DC Motor for reliable and maintenance-free operation",
+      "Low Noise Level: ≤65 dB",
+      "Compact and Lightweight Design: 272 mm × 260 mm × 154 mm, 6.2 kg"
+    ]
+  }
+],
+ "specifications": [
+  {
+    "name": "Functionality",
+    "value": [
+      {
+        "key": "Support",
+        "value": "Speed Range: 300–15,000 rpm (increment: 100 rpm)"
+      },
+      {
+        "key": "Volume",
+        "value": "Maximum RCF: 15,100×g"
+      },
+      {
+        "key": "Applications",
+        "value": "Speed Accuracy: ±20 rpm"
+      },
+      {
+        "key": "Workflow",
+        "value": "Run Time Range: 30s–99 min"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "key": "Usage",
+        "value": "Rotor Type: Angular Rotor"
+      },
+      {
+        "key": "Lab Types",
+        "value": "Rotor Capacity: 0.2/0.5/1.5/2 mL ×12"
+      },
+      {
+        "key": "Speed",
+        "value": "Acceleration Time: 11 seconds"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Braking Time: 15 seconds"
+      }
+    ]
+  },
+  {
+    "name": "Physical Structure",
+    "value": [
+      {
+        "key": "Ergonomics",
+        "value": "Dimensions: 272 mm × 260 mm × 154 mm"
+      },
+      {
+        "key": "Temperature Range",
+        "value": ""
+      },
+      {
+        "key": "Volume Accuracy",
+        "value": "Weight: 6.2 kg"
+      },
+      {
+        "key": "Benchtop",
+        "value": "Noise Level: ≤65 dB"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Operation",
+        "value": "Power Requirement: 70 W"
+      },
+      {
+        "key": "Safety",
+        "value": "Safety Features: Door interlock, over-speed/over-temperature detection, automatic diagnosis"
+      },
+      {
+        "key": "Performance",
+        "value": "Voltage Compatibility: 100–240V, 50/60Hz"
+      },
+      {
+        "key": "Continuous Use",
+        "value": "Display Type: LCD, Motor Technology: Brushless DC Motor"
+      }
+    ]
+  }
+],
+
+  "id": "d2012s",
+"sub_category_id": "high-speed-centrifuges"
+}

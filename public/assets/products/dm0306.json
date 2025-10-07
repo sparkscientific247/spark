@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "DM0306 - Low-Speed Centrifuge | Spark Scientific Pvt Ltd",
+    "description": "DM0306 Low-Speed Centrifuge from Spark Scientific Pvt Ltd provides smooth and efficient sample separation. Suitable for clinical, biochemical, and educational labs.",
+    "keywords": "DM0306, DM0306 Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DM0306",
+  "sub_heading": "Low Speed Centrifuge ",
+  "overview": [
+    "The DM0306 Low Speed Centrifuge is a compact, dependable unit designed for laboratory separation applications. This essential model in the low-speed Centrifuge family operates at speeds up to 3,400 rpm (1,600g) and is designed for blood collection tubes and common samples. The DM0306, unlike a laboratory high-speed centrifuge, allows for gentle handling of samples and safe operation. It features an LED display with clear visibility, and the AC brushless motor ensures consistent, dependable performance. As fundamental instruments in laboratories, these Centrifuges ensure dependable operation in clinical, research, and educational labs as needed for daily performances."
+],
+  "product_images": [
+    {
+      "src": "DM0306.png",
+      "alt": "DM0306"
+    },
+    {
+      "src": "DM0306 (1).png",
+      "alt": "DM0306"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance & Capacity",
+      "value": [
+        "Maximum Speed: 3400 rpm",
+        "Max RCF: 1600×g",
+        "Rotor Capacity: 6×3-10mL Blood collection tube",
+        "Flexible Run Time: 30s–30min or Continuous operation"
+      ]
+    },
+    {
+      "name": "Control & Operation",
+      "value": [
+        "Clear LED Display",
+        "Programmable Acceleration/Braking: 1↑/3↓ steps",
+        "Robust Motor: AC fixed frequency brushless type",
+        "Universal Power: 110V–120V, 220V–240V, 50Hz/60Hz"
+      ]
+    },
+    {
+      "name": "Safety & Design",
+      "value": [
+        "Safety Certified: Explosion-proof test passed",
+        "Door Lock Protection: Manual release after stop",
+        "Low Noise Operation: ≤63dB",
+        "Compact Dimensions: 359×318×222 mm"
+      ]
+    },
+    {
+      "name": "Convenience",
+      "value": [
+        "Lightweight Design: 5.3 kg for easy mobility",
+        "Efficient Power Consumption: 80W",
+        "Versatile Rotor: SE6-10P type",
+        "Reliable Performance: Consistent operation for daily lab tasks"
+      ]
+    }
+  ],
+
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        {
+          "key": "Speed Range",
+          "value": "3400 rpm"
+        },
+        {
+          "key": "Max RCF",
+          "value": "1600×g"
+        },
+        {
+          "key": "Rotor Type",
+          "value": "SE6-10P"
+        },
+        {
+          "key": "Run Time",
+          "value": "30s–30min / Continuous"
+        }
+      ]
+    },
+    {
+      "name": "Display & Control",
+      "value": [
+        {
+          "key": "Display Type",
+          "value": "LED"
+        },
+        {
+          "key": "Acceleration/Braking",
+          "value": "1↑ / 3↓ steps"
+        },
+        {
+          "key": "Motor Type",
+          "value": "AC fixed frequency brushless motor"
+        },
+        {
+          "key": "Power Supply",
+          "value": "110V–120V, 220V–240V, 50Hz/60Hz"
+        }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        {
+          "key": "Dimensions",
+          "value": "359×318×222 mm (W×D×H)"
+        },
+        {
+          "key": "Weight",
+          "value": "5.3 kg"
+        },
+        {
+          "key": "Noise Level",
+          "value": "≤63 dB"
+        },
+        {
+          "key": "Power Consumption",
+          "value": "80W"
+        }
+      ]
+    },
+    {
+      "name": "Safety Features",
+      "value": [
+        {
+          "key": "Explosion-proof Certification",
+          "value": "Test passed"
+        },
+        {
+          "key": "Door Lock System",
+          "value": "Protection enabled"
+        },
+        {
+          "key": "Safety Release",
+          "value": "Manual door lock after stopping"
+        },
+        {
+          "key": "Motor Safety",
+          "value": "Brushless motor design"
+        }
+      ]
+    }
+  ],
+  "id": "dm0306",
+  "sub_category_id": "low-speed-centrifuges"
+}

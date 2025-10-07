@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "DCP-20 - Low-Temperature Cooling Circulator | Spark Scientific Pvt Ltd",
+    "description": "Explore the DCP-20 Low-Temperature Cooling Circulator by Spark Scientific Pvt Ltd. Ideal for accurate and stable cooling in research and laboratory settings. High performance and energy-efficient.",
+    "keywords": "DCP-20, DCP-20 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments"
+  },
+  "heading": "DCP-20",
+  "sub_heading": "Low Temperature Cooling Circulators",
+  "overview": [
+    "The DCP-20 Low Temperature Cooling Circulator Series is available as a solution for precision temperature control for lab and industrial processes. As a DLAB scientific instrument, its purpose is to maintain a stable low temperature environment for analytical lab instruments, chemical reactions and life science products. With a commitment to energy efficiency and reliability, the DCP-20 is an essential laboratory instrument that excels in performance for pharmaceuticals, biotechnology and semiconductor production. You can count on DLAB lab devices to meet your cooling requirements with their advanced features and durable construction."
+  ],
+  "product_images": [
+    {
+      "src": "DCP-20.png",
+      "alt": "DCP-20"
+    }
+  ],
+"features": [
+  {
+    "name": "Performance",
+    "value": [
+      "High-efficiency cooling capacity of 3200W @20°C",
+      "Wide temperature range: -20°C to Room Temperature",
+      "Adjustable flow rate up to 22L/min for uniform cooling",
+      "Eco-friendly R404a refrigerant for sustainable operation"
+    ]
+  },
+  {
+    "name": "Design",
+    "value": [
+      "Compact floor-standing design saves space",
+      "User-friendly LED display for easy monitoring",
+      "Top liquid filling and rear draining for convenient handling",
+      "Removable panels for easy cleaning and maintenance"
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Intelligent PID temperature control for precision",
+      "Overheat and overflow protection",
+      "Low-noise operation suitable for quiet environments",
+      "Automatic shutdown in case of system faults"
+    ]
+  },
+  {
+    "name": "Precision",
+    "value": [
+      "Temperature control accuracy of ±0.5°C",
+      "Real-time monitoring with 0.1°C display resolution",
+      "Stable performance under varying load conditions",
+      "Durable construction for extended lifespan"
+    ]
+  }
+],
+"specifications": [
+  {
+    "name": "Functionality",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "-20°C to Room Temperature"
+      },
+      {
+        "key": "Cooling Capacity",
+        "value": "3200W @20°C"
+      },
+      {
+        "key": "Refrigeration System",
+        "value": "R404a"
+      },
+      {
+        "key": "Display",
+        "value": "LED Interface"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tank Volume",
+        "value": "20L"
+      },
+      {
+        "key": "Pump Flow Rate",
+        "value": "22 L/min"
+      },
+      {
+        "key":"Maximum Pump Pressure",
+        "value": "1.0 bar"
+      },
+      {
+        "key": "Internal Pipe Diameter",
+        "value": "10mm"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "value": "Laboratory cooling for condensers and rotary evaporators"
+      },
+      {
+        "value": "Temperature control in pharmaceutical and biotech processes"
+      },
+      {
+        "value": "Semiconductor manufacturing "
+      },
+      {
+        "value": "Food and beverage processing"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100-120V/200-240V, 50/60Hz"
+      },
+      {
+        "key": "Maximum Power Consumption",
+        "value": "1500W"
+      },
+      {
+        "key": "Maximum Current",
+        "value": "7.5A"
+      },
+      {
+        "key": "Dimensions",
+        "value": "450 × 600 × 1100 mm (W×D×H)"
+      },
+       {
+        "key": "Operating Environment",
+        "value": "5-40°C, 80% RH"
+      }
+    ]
+  }
+],
+
+  "id": "dcp-20",
+  "sub_category_id": "low-temperature-cooling-circulator"
+}

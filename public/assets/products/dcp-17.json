@@ -1,0 +1,142 @@
+
+{
+  "meta": {
+    "title": "DCP-17 - Low-Temperature Cooling Circulator | Spark Scientific Pvt Ltd",
+    "description": "Purchase the DCP-5 Low-Temperature Cooling Circulator at Spark Scientific Pvt Ltd. Engineered for laboratory precision and stability in temperature-sensitive experiments.",
+    "keywords": "DCP-5, DCP-5 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments"
+  },
+  "heading": "DCP-17",
+  "sub_heading": "Low-Temperature Cooling Circulators",
+  "overview": [
+    "We offer the DCP-17 Low-Temperature Cooling Circulator Series, delivering reliable temperature control for demanding applications. As essential laboratory equipment from DLAB scientific instruments, this circulator provides stable cooling for analytical laboratory instruments and supports the development of life science products. Designed for efficiency, the DCP-17 is a vital addition to any lab, ensuring precise performance for pharmaceuticals and biotechnology. Trust DLAB lab devices to meet your needs with advanced, durable lab instruments."
+  ],
+  "product_images": [
+    {
+      "src": "DCP-17.png",
+      "alt": "DCP-17"
+    }
+  ],
+  "features": [
+  {
+    "name": "Performance",
+    "value": [
+      "High-efficiency cooling capacity of 2400W @20°C",
+      "Broad temperature range: -20°C to Room Temperature",
+      "Adjustable flow rate up to 22L/min for consistent cooling",
+      "Eco-friendly R404a refrigerant for sustainable operation"
+    ]
+  },
+  {
+    "name": "Design",
+    "value": [
+      "Space-saving floor-standing design",
+      "Clear LED display for easy monitoring",
+      "Convenient top-fill and rear-drain system",
+      "Removable panels for straightforward maintenance"
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Intelligent PID temperature control for accuracy",
+      "Comprehensive overheat and overflow protection",
+      "Quiet operation ideal for laboratory environments",
+      "Automatic safety shutdown during system anomalies"
+    ]
+  },
+  {
+    "name": "Precision",
+    "value": [
+      "Temperature control accuracy of ±0.5°C",
+      "Real-time monitoring with 0.1°C display resolution",
+      "Consistent performance under varying load conditions",
+      "Robust construction for long service life"
+    ]
+  }
+],
+"specifications": [
+  {
+    "name": "Functionality",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "-20°C to Room Temperature"
+      },
+      {
+        "key": "Cooling Capacity",
+        "value": "2400W @20°C"
+      },
+      {
+        "key": "Refrigeration System",
+        "value": "R404a"
+      },
+      {
+        "key": "Display",
+        "value": "LED Interface"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tank Volume",
+        "value": "17L"
+      },
+      {
+        "key": "Pump Flow Rate",
+        "value": "22 L/min"
+      },
+        {
+        "key": "Maximum Pump Pressure",
+        "value": "1.0 bar"
+      },
+      {
+        "key": "Internal Pipe Diameter",
+        "value": "10mm"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "value": "Laboratory cooling for condensers and rotary evaporators"
+      },
+      {
+        "value": "Temperature control in pharmaceutical and biotech processes"
+      },
+      {
+        "value": "Industrial manufacturing applications"
+      },
+      {
+        "value": "Research and development facilities"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": " 100-120V/200-240V, 50/60Hz"
+      },
+      {
+        "key":"Maximum Power Consumption",
+        "value": "1000W"
+      },
+      {
+        "key": "Maximum Current",
+        "value": "5A"
+      },
+      {
+        "key":"Dimensions",
+        "value": "400 × 560 × 705 mm (W×D×H)"
+      }
+    ]
+  }
+],
+
+  "id": "dcp-17",
+  "sub_category_id": "low-temperature-cooling-circulator"
+}

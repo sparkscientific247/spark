@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "DMS5-280/120 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Efficient and durable DMS5-280/120 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd. Ideal for precise lab mixing and heating needs.",
+    "keywords": "DMS5-280/120, Magnetic hotplate stirrer, LED Heating Magnetic Stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-280/120 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "DMS5-280/120",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The DMS5-280/120 LED Digital Magnetic Hotplate Stirrer is a dependable lab hotplate mixer that works well for heating and stirring things exactly.  It has a ceramic-coated aluminum plate that makes sure heat moves quickly, resists rust, and lasts a long time.  It works well for a wide range of laboratory applications because it can go from 200 to 1500 rpm and can handle overheat protection up to 320°C.  The LED digital display lets you see the speed and temperature in real time, and the PT1000 dual sensor design lets you accurately adjust the temperature of the lab stirrer.  The DMS5-280/120 is the best digital magnetic stirrer for research and industrial use since it is small, strong, and easy to use."
+  ],
+  "product_images": [
+    {
+      "src": "DMS5-280_120 (1).png",
+      "alt": "DMS5-280/120"
+    },
+    {
+      "src": "DMS5-280_120-2.png",
+      "alt": "DMS5-280/120"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range of 200–1500 rpm with smooth, stable stirring",
+        "Precise temperature control up to 280°C (DMS5-280) and 120°C (DMS5-120)",
+        "Dual temperature sensor bracket with PT1000 for high accuracy",
+        "Strong magnetic force suitable for routine and advanced laboratory applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum disc for fast heat transfer and corrosion resistance",
+        "Touch control panel with sound prompts and LED display for speed and temperature",
+        "Compact, ergonomic design available in Ø280 mm and Ø120 mm modules",
+        "User-friendly operation with indicator lights for heating and stirring"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Residual heat warning: 'HOT' display when plate temperature exceeds 50°C",
+        "Brushless DC motor ensures safe, long-lasting, and maintenance-free performance",
+        "Built-in safety functions protect users during daily lab operations",
+        "Safe and reliable for continuous laboratory use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "200–1500 rpm" },
+        { "key": "Overheating Protection", "value": "320°C" },
+        {
+          "key": "Temperature Control Sensor",
+          "value": "PT1000 with dual sensor bracket"
+        },
+        {
+          "key": "Display",
+          "value": "LED digital display for speed and temperature"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {
+          "value": "Suitable for chemical synthesis, academic, research, and industrial laboratories"
+        },
+        {
+          "value": "Supports both small-scale (120 mm) and large-scale (280 mm) experiments"
+        },
+        { "value": "Ideal for precise heating and magnetic stirring tasks" },
+        { "value": "Versatile for routine laboratory procedures" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Work Plate Size", "value": "Ø130 mm" },
+        { "key": "Max. Stirring Quantity (H₂O)", "value": "5 L" },
+        { "key": "Dimensions (W×D×H)", "value": "260 × 150 × 100 mm" },
+        { "key": "Weight", "value": "1.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC motor for quiet, maintenance-free operation"
+        },
+        {
+          "key": "Residual Heat Warning",
+          "value": "‘HOT’ indicator activates when >50°C"
+        },
+        {
+          "key": "Over-Temperature Protection",
+          "value": "Built-in automatic safety function"
+        },
+        { "value": "Safe for continuous daily laboratory use" }
+      ]
+    }
+  ],
+  "id": "dms5-280-120",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

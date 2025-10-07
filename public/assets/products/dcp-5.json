@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "DCP-5 - Low-Temperature Cooling Circulator | Spark Scientific Pvt Ltd",
+    "description": "Purchase the DCP-5 Low-Temperature Cooling Circulator at Spark Scientific Pvt Ltd. Engineered for laboratory precision and stability in temperature-sensitive experiments.",
+    "keywords": "DCP-5, DCP-5 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments"
+  },
+  "heading": "DCP-5",
+  "sub_heading": "Low-Temperature Cooling Circulators",
+  "overview": [
+    "The DCP-5 Low-Temperature Cooling Circulator Series provides dependable temperature management for laboratory applications. It is compact and an essential laboratory equipment part of DLAB scientific instruments line and provides dependable cooling for analytical laboratory instruments, as well as supporting life science products development. The DCP-5 can be used in a laboratory setting and can offer precise temperature regulation for research and testing activity. DLAB lab devices are trusted and efficient in the areas of performance, accuracy and durability, providing advanced laboratory instruments for use at the laboratory."
+],
+  "product_images": [
+    {
+      "src": "DCP-5.png",
+      "alt": "DCP-5"
+    }
+  ],
+"features": [
+  {
+    "name": "Performance",
+    "value": [
+      "Efficient cooling capacity of 700W @20°C",
+      "Wide temperature range: -20°C to Room Temperature",
+      "Consistent flow rate up to 22L/min",
+      "Environmentally friendly R404a refrigerant"
+    ]
+  },
+  {
+    "name": "Design",
+    "value": [
+      "Compact floor-standing design",
+      "User-friendly LED display",
+      "Easy top-fill and rear-drain system",
+      "Accessible maintenance with removable panels"
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Intelligent PID temperature control",
+      "Comprehensive protection systems",
+      "Low-noise operation",
+      "Automatic safety shutdown"
+    ]
+  },
+  {
+    "name": "Precision",
+    "value": [
+      "±0.3°C temperature control accuracy",
+      "0.1°C display resolution",
+      "Stable performance under various loads",
+      "Durable construction for longevity"
+    ]
+  }
+],
+"specifications": [
+  {
+    "name": "Functionality",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "-20°C to Room Temperature"
+      },
+      {
+        "key": "Cooling Capacity",
+        "value": "700W @20°C"
+      },
+      {
+        "key": "Refrigeration System",
+        "value": "R404a"
+      },
+      {
+        "key": "Display",
+        "value": "LED"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tank Volume",
+        "value": "4.5L"
+      },
+      {
+        "key": "Pump Flow Rate",
+        "value": "22 L/min"
+      },
+        {
+        "key": "Maximum Pump Pressure",
+        "value": "0.3 bar"
+      },
+      {
+        "key": "Internal Pipe Diameter",
+        "value": "8mm"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "value": "Laboratory cooling systems"
+      },
+      {
+        "value": "Research and development"
+      },
+      {
+        "value": "Pharmaceutical processes"
+      },
+      {
+        "value": "Biotechnology applications"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+"value": [
+  {
+    "key": "Power Supply",
+    "value": "100-120V/200-240V, 50/60Hz"
+  },
+  {
+    "key": "Maximum Power",
+    "value": "700W"
+  },
+  {
+    "key": "Maximum Current",
+    "value": "3.5A"
+  },
+  {
+    "key": "Dimensions",
+    "value": "230 × 490 × 450 mm (W×D×H)"
+  }
+]
+
+  }
+],
+  "id": "dcp-5",
+  "sub_category_id": "low-temperature-cooling-circulator"
+}

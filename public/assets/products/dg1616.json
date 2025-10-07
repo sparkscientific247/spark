@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "DG1616 - Centrifuge | Spark Scientific Pvt Ltd",
+    "description": "Buy DG1616 Centrifuge from Spark Scientific Pvt Ltd for reliable sample separation. Designed for precision, durability, and ease of use in lab environments.",
+    "keywords": "DG1616 , DG1616 centrifuges, DG1616 high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DG1616",
+  "sub_heading": "high-speed centrifugation",
+  "overview": [
+    "The DG1616 is a high-speed centrifuge that exemplifies a premium line of high-speed centrifuges in response to the demands of modern laboratories. These DG1616 centrifuges offer exceptional performance and can reach speeds of 16,000 rpm with a maximum RCF (Relative Centrifugal Force) of 28,621×g, allowing for quick and easy sample separation for a multitude of applications. As a high-tech lab equipment offering, the DG1616 provides an advanced digital display centrifuge with a 7' touchscreen interface that offers an interactive way to input and control parameters. Both a brushless DC motor and compact design make these laboratory instruments suitable for research, clinical or industrial applications. DG1616 high-speed centrifuges offer the best combination of power, precision and ease of use while being a reliable choice for professionals needing to separate their samples."
+  ],
+  "product_images": [
+    {
+      "src": "DG1616-1.png",
+      "alt": "DG1616"
+    },
+      {
+      "src": "DG1616-2.png",
+      "alt": "DG1616"
+    },
+      {
+      "src": "DG1616-3.png",
+      "alt": "DG1616"
+    },
+      {
+      "src": "DG1616-4.png",
+      "alt": "DG1616"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range: 300–16,000 rpm in 1 rpm increments",
+        "High RCF: Maximum 28,621×g with 1×g step adjustment",
+        "Speed accuracy: ±20 rpm for reliable results",
+        "Flexible operation: Run time from 30 seconds to 99 hours 59 minutes 59 seconds or continuous"
+      ]
+    },
+    {
+      "name": "Control & Display",
+      "value": [
+        "Intuitive 7-inch Touchscreen Display",
+        "Programmable acceleration and braking: 9 steps each",
+        "Digital precision control for all parameters"
+      ]
+    },
+    {
+      "name": "Design & Build",
+      "value": [
+        "Efficient brushless DC motor",
+        "Compact dimensions: 658×440×375 mm",
+        "Universal power compatibility: 100–240V, 50/60Hz",
+        "Low power consumption: 650W"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        {
+          "key": "Support",
+          "value": "Speed Range: 300–16,000 rpm (1 rpm increments)"
+        },
+        {
+          "key": "Volume",
+          "value": "Max. RCF: 28,621×g (step: 1×g)"
+        },
+        {
+          "key": "Applications",
+          "value": "Speed Accuracy: ±20 rpm"
+        },
+        {
+          "key": "Workflow",
+          "value": "Run Time: 30s–99h59min59s / Continuous operation"
+        }
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": [
+        {
+          "value": "Acceleration/Braking: 9 steps each"
+        },
+        {
+          "key": "Display",
+          "value": "7-inch Touchscreen Display"
+        },
+        {
+          "key": "Motor Type",
+          "value": " Brushless DC Motor"
+        }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        {
+          "key": "Power",
+          "value": "650W"
+        },
+        {
+          "key": "Voltage/Frequency",
+          "value": "100–240V, 50/60Hz"
+        },
+        {
+          "key": "Dimensions [W×D×H]",
+          "value": " 658×440×375 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "70 kg"
+        }
+      ]
+    }
+  ],
+  "id": "dg1616",
+  "sub_category_id": "high-speed-centrifuges"
+}

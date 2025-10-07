@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "HB60-S - Digital Dry Bath | Spark Scientific Pvt Ltd",
+    "description": "HB60-S, HB60-S dry bath, digital dry bath HB60-S, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
+    "keywords": "HB60-S Digital Dry Bath by Spark Scientific Pvt Ltd ensures accurate temperature control for sample incubation. Ideal for molecular biology and clinical applications."
+  },
+  "heading": "HB60-S",
+  "sub_heading": "Digital Dry Bath",
+  "overview": [
+    "For accurate and effective sample incubation, the HB60-S is a digital dry bath.  This LED dry bath incubator has five preset temperature sets for standard procedures, offering outstanding thermal control.  It provides constant heating for your samples with excellent precision and consistency.  An essential piece of equipment for any clinical or research facility that needs stable thermal conditions is the digital dry bath HB60-S, which is designed to be both long-lasting and user-friendly."
+  ],
+  "product_images": [
+    {
+      "src": "HB60-S .png",
+      "alt": "HB60-S "
+    }
+  ],
+"features": [
+  {
+    "name": "Precise Thermal Control",
+    "value": [
+      "Offers five pre-set temperature gears for quick selection",
+      "Excellent thermal control accuracy of ±0.5°C",
+      "High temperature uniformity of ±0.3°C at 37°C",
+      "Reliable heating for consistent sample preparation"
+    ]
+  },
+  {
+    "name": "User-Friendly Operation",
+    "value": [
+      "Simple operation of the digital dry bath HB60-S",
+      "Clear LED dry bath incubator display for easy monitoring",
+      "Intuitive interface for setting time and temperature",
+      "Easy-to-use laboratory instruments for daily tasks"
+    ]
+  },
+  {
+    "name": "Durable & Efficient Design",
+    "value": [
+      "Robust metal construction for long-term use",
+      "Compact design saves valuable bench space",
+      "A durable and essential piece of laboratory equipment",
+      "Efficient 160W heating for rapid heat-up"
+    ]
+  },
+  {
+    "name": "Programmable Flexibility",
+    "value": [
+      "Wide timer range from 0 minutes to 99 hours 59 minutes",
+      "The HB60-S dry bath supports long incubations",
+      "Covers a broad temperature range from ambient to 60°C",
+      "Flexible for various protocols in any lab"
+    ]
+  }
+],
+"specifications": [
+  {
+    "name": "Temperature Control",
+    "value": [
+      { "key": "Temperature Gears", "value": "25, 30, 37, 45, 60°C" },
+      { "key": "Control Accuracy", "value": "±0.5°C for precise thermal control" },
+      { "key": "Display Accuracy", "value": "0.1°C on the LED dry bath incubator" },
+      { "key": "Uniformity @37°C", "value": "±0.3°C" }
+    ]
+  },
+  {
+    "name": "Heating & Power",
+    "value": [
+      { "key": "Temperature Range", "value": "Room temp +5°C to 60°C" },
+      { "key": "Power", "value": "160W for efficient heating" },
+      { "key": "Voltage/Frequency", "value": "110/220V, 50/60Hz" },
+      {  "value": "Reliable performance for laboratory instruments." }
+    ]
+  },
+  {
+    "name": "Timer & Display",
+    "value": [
+      { "key": "Time Setting", "value": "0 min ~ 99h 59min" },
+      { "key": "Display Type", "value": "Bright LED digital screen" },
+      { "value": "The digital dry bath HB60-S offers flexible timing" },
+      {  "value": "Easy-to-read LED dry bath incubator display" }
+    ]
+  },
+  {
+    "name": "Physical & Environmental",
+    "value": [
+      { "key": "Dimensions", "value": "175 × 290 × 85 mm" },
+      { "key": "Weight", "value": "2.5 kg, compact laboratory equipment" },
+      { "key": "Ambient Temp", "value": "10–40°C" },
+      { "key": "Ambient Humidity", "value": "<80% RH" }
+    ]
+  }
+],
+
+  "id": "hb60-s",
+  "sub_category_id": "digital-dry-baths"
+}

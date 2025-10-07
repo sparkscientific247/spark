@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "TB-H240-V1 - Constant Temperature Bath | Spark Scientific Pvt Ltd",
+    "description": "TB-H240-V1 Constant Temperature Bath from Spark Scientific Pvt Ltd provides consistent heating for laboratory applications.",
+    "keywords": "TB-H240-V1, Constant temperature bath, Laboratory equipment, Scientific instruments, Lab analyzer, Bioscience instruments, Analytical device"
+  },
+  "heading": "TB-H240-V1",
+  "sub_heading": "Constant Temperature Bath",
+  "overview": [
+    "The TB-H240-V1 Constant Temperature Bath offers outstanding thermal stability for demanding laboratory applications. This advanced scientific instrument maintains temperature control from ambient to 240 °C, making it an ideal for chemical synthesis, clinical research, and quality control testing. The transparent glass of this laboratory equipment makes it easy to observe samples and supports remote operation. As a precision analytical instrument, it has temperature stability of ±0.5 °C and is the ideal lab analyzer for research with bioscience instruments and industrial applications requiring reliable thermal performance."
+  ],
+  "product_images": [
+    {
+      "src": "TB-H240-V1.png",
+      "alt": "TB-H240-V1"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise temperature control from ambient to 240°C",
+        "Rapid heating with 3.1°C/min heating rate",
+        "Excellent temperature uniformity ±0.5°C",
+        "Efficient heat transfer with high-quality heating elements"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Transparent glass bath for easy sample observation",
+        "Remote operation capability (up to 1m distance)",
+        "Optional magnetic stirrer for improved temperature uniformity",
+        "Safety guard design for operator protection"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Short circuit protection",
+        "Safe grounding fault protection",
+        "Automatic temperature calibration function"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Design",
+      "value": [
+        {
+          "key": "Temperature Range: ",
+          "value": "Ambient to 240°C"
+        },
+        {
+          "key": "Temperature Control Accuracy:",
+          "value": "±0.5°C"
+        },
+        {
+          "key": "Heating Rate:",
+          "value": "3.1°C/min (with 1L silicone oil at 120°C)"
+        },
+        {
+          "key": "Display:",
+          "value": "LED digital display"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {
+          "value": "Pharmaceutical research and development"
+        },
+        {
+          "value": "Chemical synthesis processes"
+        },
+        {
+          "value": "Quality control testing"
+        },
+        {
+          "value": "Environmental testing laboratories"
+        }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        {
+          "key": "Bath Tub Size: ",
+          "value": "Ø150×100mm"
+        },
+        {
+          "key": "Material:  ",
+          "value": "Transparent glass"
+        },
+        {
+          "key": "Dimensions:  ",
+          "value": "310×220×135 mm"
+        },
+        {
+          "key": "Weight: ",
+          "value": "2.2kg"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power:",
+          "value": "360W"
+        },
+        {
+          "key": "Heating Power:",
+          "value": " 350W "
+        },
+        {
+          "key": "Voltage:",
+          "value": "100-120V/200-240V, 50/60Hz"
+        },
+        {
+          "key": "Protection Class:",
+          "value": "IP21"
+        }
+      ]
+    }
+  ],
+  "id": "tb-h240-v1",
+  "sub_category_id": "constant-temperature-bath"
+}

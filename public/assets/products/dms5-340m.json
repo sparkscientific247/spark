@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "DMS5-340M - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Get reliable performance with DMS5-340M Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd. Designed for professional lab use.",
+    "keywords": "DMS5-340M, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-340M LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "",
+  "sub_heading": "",
+  "overview": [
+    "The DMS5-340M LCD Digital Magnetic Hotplate Stirrer is a powerful lab hotplate mixer built to heat and stir materials accurately.  It has a ceramic-coated aluminum plate that allows for excellent heating and corrosion resistance. The speed ranges from 50–1500 rpm and temperature control reaches up to 340°C, this digital magnetic stirrer is perfect for mixing, even for the most complex lab protocols. The LCD display makes monitoring easy. Whether you're using it in the classroom or the lab, the DMS5-340M will serve you well in any educational, research or industry application where you need a lab stirrer with temperature control."
+  ],
+  "product_images": [
+    {
+      "src": "DMS5-340M.png",
+      "alt": "DMS5-340M"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range of 50–1500 rpm with smooth and stable stirring",
+        "Precise heating with a temperature range up to 340°C",
+        "Strong magnetic force suitable for viscous and complex samples",
+        "Weight: 2.2 kg"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Aluminum with ceramic coating for durability and heat resistance",
+        "LCD digital display for accurate speed and temperature monitoring",
+        "Overheating protection up to 420°C",
+        "Dimensions (W×D×H): 270 × 175 × 98 mm"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Residual heat warning ('HOT') for operator protection",
+        "Built-in over-temperature protection with error detection",
+        "Brushless DC motor for spark-free, long-lasting use",
+        "Safety lock prevents accidental changes during operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "50–1500 rpm" },
+        { "key": "Heating Temperature Range", "value": "Room temperature – 340°C" },
+        { "key": "Temperature Sensor", "value": "PT1000 external sensor (accuracy ±0.2°C)" },
+        { "key": "Display", "value": "LCD digital display for speed and temperature" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Suitable for chemical synthesis, research, and educational laboratories" },
+        { "value": "Efficient for heating aqueous and viscous solutions" },
+        { "value": "Ideal for experiments requiring stable stirring and temperature control" },
+        { "value": "Reliable for routine and professional laboratory workflows" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø135 mm" },
+        { "key": "Work Plate Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Quantity (H₂O)", "value": "20 L" },
+        { "value": "Compact, ergonomic benchtop design" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor for quiet and maintenance-free operation" },
+        { "key": "Residual Heat Warning", "value": "‘HOT’ indicator above 50°C" },
+        { "key": "Over-Temperature Protection", "value": "Integrated system with error detection" },
+        { "value": "Safe and reliable for continuous laboratory use" }
+      ]
+    }
+  ],
+  "id": "dms5-340m",
+"sub_category_id": "magnetic-hotplate-stirrer"
+}

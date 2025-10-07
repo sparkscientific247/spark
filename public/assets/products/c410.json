@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "C410 - Vacuum Controller | Spark Scientific Pvt Ltd",
+    "description": "C410 Vacuum Controller from Spark Scientific Pvt Ltd offers high-accuracy vacuum management for laboratory and industrial applications. Reliable and user-friendly design.",
+    "keywords": "C410 , C410 Chemistry-design diapharm pump, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment"
+  },
+  "heading": "C410",
+  "sub_heading": "Vacuum Controller",
+  "overview": [
+    "The C410 is a high-performance diaphragm pump designed specifically for Chemistry, where accuracy and reliability are required in the laboratory environment. This laboratory equipment delivers a powerful maximum vacuum of 13 mbar and is suited for scientific applications. The C410 can be used continuously and is also intended to deliver optimal flow rates at different pressures to enable consistency in performance during research or analysis. As a scientific instrument, the C410 has low operation sound at 50dB, with a strong construction designed to handle chemical resistance. The C410 laboratory instrument is an ideal fit for the RE100-Pro and RE100-S distillation systems. This laboratory equipment is a reliable research-laboratory equipment, particularly for the academic or professional bereau, suitable for the work yet varying between laboratory applications that require a vacuum."
+  ],
+  "product_images": [
+    {
+      "src": "C410.png",
+      "alt": "C410"
+    }
+  ],
+"features": [
+  {
+    "name": "Performance",
+    "value": [
+      "High vacuum performance with 13 mbar maximum vacuum",
+      "Continuous operation capability",
+      "Optimized flow rates across various pressure levels",
+      "Efficient 1450 rpm motor operation"
+    ]
+  },
+  {
+    "name": "Design",
+    "value": [
+      "Chemistry-designed diaphragm pump construction",
+      "Compact 8mm nozzle size configuration",
+      "Low noise operation at 50dB",
+      "Chemical-resistant materials and components"
+    ]
+  },
+  {
+    "name": "Durability",
+    "value": [
+      "Robust motor design with 95W power rating",
+      "Continuous duty operation capability",
+      "Chemical-compatible construction",
+      "Long-lasting mechanical components"
+    ]
+  },
+  {
+    "name": "Compatibility",
+    "value": [
+      "Designed for RE100-Pro & RE100-S distillation systems",
+      "Standard 8mm connections",
+      "Comprehensive accessory compatibility",
+      "Multiple flask clip options available"
+    ]
+  }
+],
+
+  "specifications": [
+    {
+      "name": "Performance",
+      "value": [
+        {
+          "key": "Maximum Vacuum",
+          "value": "13 mbar"
+        },
+        {
+          "key": "Power",
+          "value": "95W"
+        },
+        {
+          "key": "Nozzle Size",
+          "value": "8mm"
+        },
+        {
+          "key": "Motor Speed",
+          "value": "1450 rpm"
+        },
+        {
+          "key": "Noise Level",
+          "value": "50 dB"
+        },
+        {
+          "key": "Work Mode",
+          "value": "Continuous Operation"
+        }
+      ]
+    },
+    {
+      "name": "Flow Rate Performance",
+      "value": [
+        {
+          "key": "Pressure (mbar)",
+          "value": "1000, 880, 750, 600, 480, 280"
+        },
+        {
+          "key": "Flow Rate (L/min)",
+          "value": "25, 22, 20, 12, 7.5, 5"
+        }
+      ]
+    },
+    {
+      "name": "Material Specifications",
+      "value": [
+        {
+          "key": "Construction Materials",
+          "value": "PVDF, PTFE, ABS, Borosilicate Glass, Stainless Steel"
+        },
+        {
+          "key": "Seal Materials",
+          "value": "PTFE with Viton"
+        }
+      ]
+    },
+    {
+      "name": "Accessory Compatibility",
+      "value": [
+        {
+          "value": "Vacuum seals and evaporation bottle springs"
+        },
+        {
+          "value": "Multiple evaporation flask clips (NS24/40, NS29/32, NS29/42)"
+        },
+        {
+          "value": "Cooling water silicone hose lines"
+        },
+        {
+          "value": "Secondary condenser components"
+        },
+        {
+          "value": "Rotary evaporator protective shields for RE100-Pro & RE100-S"
+        }
+      ]
+    }
+  ],
+
+  "id": "vc410",
+  "sub_category_id": "vacuum-controller"
+}

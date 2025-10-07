@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "MS10-H500-Pro - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Advanced MS10-H500-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd ensures precision and efficiency for lab work.",
+    "keywords": "MS10-H500-Pro, LCD Digital Magnetic Hotplate Stirrer , Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS10-H500-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS10-H500-Pro",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer provides superior performance for demanding applications that require high-quality heating and stirring. This digital magnetic stirrer has a 10 inch glass ceramic work plate which is easy to clean, has very high chemical resistance, and distributes heat evenly up to a temperature of 500°C. The user has the ability to select from 100-1500 rpm, utilizing a powerful brushless DC motor, enabling the stirring of products with a volume of up to 30L with no strain. The LCD provides a clear view of real-time parameters, while the built-in safety precautions offer over-temperature and 'HOT' feature warnings for a safer experience. This high temperature magnetic hotplate stirrer is an excellent choice for research, pharmaceutical, and industrial laboratories with high-volume throughput, who have demanding applications in laboratory requirements."
+  ],
+  "product_images": [
+    {
+      "src": "MS10-H500-Pro（1）.png",
+      "alt": "MS10-H500-Pro"
+    },
+    {
+      "src": "MS10-H500-Pro（2）.png",
+      "alt": "MS10-H500-Pro"
+    },
+     {
+      "src": "MS10-H500-Pro（3）.png",
+      "alt": "MS10-H500-Pro"
+    },
+     {
+      "src": "MS10-H500-Pro（4）.png",
+      "alt": "MS10-H500-Pro"
+    },
+     {
+      "src": "MS10-H500-Pro( safety shield).png",
+      "alt": "MS10-H500-Pro"
+    },
+     {
+      "src": "MS10-H500-Pro（ safety shield）.png",
+      "alt": "MS10-H500-Pro"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Large 10-inch work surface for versatile applications",
+        "Precise temperature control up to 500°C",
+        "Powerful stirring from up to 1500 rpm",
+        "Handles large volumes up to 30L"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Glass ceramic work plate for excellent chemical resistance",
+        "LCD display for speed, temperature, and time monitoring",
+        "External temperature sensor support (PT1000)",
+        "Compact yet powerful design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "'HOT' warning indicator above 50°C",
+        "Brushless DC motor for spark-free operation",
+        "Dual safety circuits for maximum protection"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "100–1500 rpm (±1 rpm)" },
+        { "key": "Heating Range", "value": "Room temperature - 500°C" },
+        { "key": "Display", "value": "LCD digital" },
+        { "key": "Timer", "value": "1min–99h59min" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Chemical synthesis and research" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Academic and research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "254 × 254 mm (10-inch)" },
+        { "key": "Work Plate Material", "value": "Glass ceramic" },
+        { "key": "Max. Stirring Quantity", "value": "30L (H₂O)" },
+        { "key": "Dimensions", "value": "328 × 424 × 138 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Power", "value": "1700W" },
+        { "key": "Heating Output", "value": "1500W" },
+        { "key": "Safety Temperature", "value": "540°C cutoff" }
+      ]
+    }
+  ],
+
+  "id": "ms10-h500-pro",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

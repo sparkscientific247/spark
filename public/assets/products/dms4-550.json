@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
+    "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
+  },
+  "heading": "DMS4-550",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
+   ],
+  "product_images": [
+    {
+      "src": "DMS4-550(MS4-H550-Pro).png",
+      "alt": "DMS4-550"
+    },
+    {
+      "src": "DMS4-550(MS4-H550-Pro)-2.png",
+      "alt": "DMS4-550"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range of 50–1500 rpm with smooth stirring performance",
+        "Precise temperature control up to 550°C for diverse applications",
+        "High efficiency mixing with strong magnetic force",
+        "Suitable for both aqueous and viscous laboratory samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Glass ceramic work plate with superior heat transfer and corrosion resistance",
+        "LCD digital display for speed and temperature monitoring",
+        "Integrated digital control system for accuracy and ease of use",
+        "Compact, ergonomic design ideal for benchtop use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overheating protection ensures operator safety during operation",
+        "‘HOT’ surface warning indicator above 50°C",
+        "Reliable brushless DC motor for spark-free, maintenance-free use",
+        "Built with robust, lab-grade materials for continuous safe operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "50–1500 rpm" },
+        { "key": "Heating Temperature Range", "value": "Room temperature – 550°C" },
+        { "key": "Control System", "value": "Digital LCD control for temperature and speed" },
+        { "key": "Timer Function", "value": "Built-in timer for enhanced lab workflow" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for chemical synthesis, academic research, and industrial labs" },
+        { "value": "Efficient for solution heating, reagent preparation, and sample mixing" },
+        { "value": "Supports experiments requiring precise temperature stability" },
+        { "value": "Designed for both routine and advanced laboratory processes" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Material", "value": "Glass ceramic" },
+        { "key": "Weight", "value": "2.2 kg" },
+        { "key": "Max. Stirring Quantity (H₂O)", "value": "10 L" },
+        { "key": "Structure", "value": "Compact benchtop design with durable housing" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor for quiet, long-lasting operation" },
+        { "key": "Over-Temperature Protection", "value": "Integrated system with error detection" },
+        { "key": "Residual Heat Warning", "value": "‘HOT’ indicator when surface exceeds 50°C" },
+        { "value": "Safe for continuous daily laboratory use" }
+      ]
+    }
+  ],
+  "id": "dms4-550",
+ "sub_category_id": "magnetic-hotplate-stirrer"
+}

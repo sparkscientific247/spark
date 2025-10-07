@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "CT4-Pro 4℃ - Thermo Mix | Spark Scientific Pvt Ltd",
+    "description": "CT4-Pro 4℃ Thermo Mix from Spark Scientific Pvt Ltd offers precise temperature control and uniform mixing. Perfect for DNA, RNA, and protein sample preparation.",
+    "keywords": "CT4-Pro 4℃ , CT4-Pro 4℃ Thermostatic Ice Box, CT4-Pro 4℃ thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments"
+   },
+  "heading": "CT4-Pro 4℃",
+  "sub_heading": "Thermo Mix",
+  "overview": [
+    "A specialist thermostatic ice box, the CT4-Pro 4°C is made for accurate cooling and mixing in lab settings. This DLAB Thermo Mix unit is perfect for delicate applications like DNA research, reagent chilling, and sample preservation since it keeps the temperature at a steady 4°C. Its Peltier technology, which is highly efficient, guarantees remarkable temperature stability and uniformity. An indispensable piece of laboratory equipment for clinical, research, and pharmaceutical settings, the CT4-Pro 4°C Thermo Mix provides dependable heat control in a small package."
+  ],
+  "product_images": [
+    {
+      "src": "CT4-Pro 4℃ (1).png",
+      "alt": "CT4-Pro 4℃"
+    },
+    {
+      "src": "CT4-Pro 4℃ (2).png",
+      "alt": "CT4-Pro 4℃"
+    },
+    {
+      "src": "CT4-Pro 4℃ (3).png",
+      "alt": "CT4-Pro 4℃"
+    },
+    {
+      "src": "CT4-Pro 4℃ (4).png",
+      "alt": "CT4-Pro 4℃"
+    },
+    {
+      "src": "CT4-Pro 4℃.png",
+      "alt": "CT4-Pro 4℃"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Precise Cooling Performance",
+      "value": [
+        "Maintains a stable 4°C temperature",
+        "Fast cooling from room temperature (~10 minutes)",
+        "High temperature stability and uniformity",
+        "Advanced Peltier thermal control"
+      ]
+    },
+    {
+      "name": "Intelligent Operation & Safety",
+      "value": [
+        "Clear multi-color LED status indicators",
+        "Built-in temperature calibration function",
+        "Overheating protection for user safety",
+        "Module alert function for added convenience"
+      ]
+    },
+    {
+      "name": "Versatile & Adaptable Design",
+      "value": [
+        "Combines reliable cooling and mixing",
+        "Magnetic adsorption for easy module swaps",
+        "Compact design saves valuable bench space",
+        "Fits a wide range of test tubes"
+      ]
+    },
+    {
+      "name": "Robust & Reliable Build",
+      "value": [
+        "Durable DLAB Thermo Mix product",
+        "Designed for continuous laboratory operation",
+        "Energy-efficient performance",
+        "Essential laboratory instrument"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature & Control",
+      "value": [
+        { "key": "Temperature Setting", "value": "Fixed at 4°C" },
+        { "key": "Display Type", "value": "Bright LED" },
+        { "key": "Cooling Speed", "value": "~10 minutes from room temperature" },
+        { "key": "Control Accuracy", "value": "High temperature stability and uniformity" }
+      ]
+    },
+    {
+      "name": "Power & Physical",
+      "value": [
+        { "key": "Power Consumption", "value": "80W" },
+        { "key": "Input Voltage", "value": "110/220V, 50/60Hz" },
+        { "key": "Dimensions (W×D×H)", "value": "200 × 235 × 120 mm" },
+        { "key": "Weight", "value": "3.3 kg" }
+      ]
+    },
+    {
+      "name": "Environmental Limits",
+      "value": [
+        { "key": "Ambient Temperature", "value": "5°C to 40°C" },
+        { "key": "Ambient Humidity", "value": "<80% RH" },
+        { "value": "For indoor laboratory use with stable thermal control performance" }
+      ]
+    },
+    {
+      "name": "Applications & Use",
+      "value": [
+        { "value": "Ideal for sample preservation" },
+        { "value": "Perfect for DNA amplification steps" },
+        { "value": "Used in serum coagulation protocols" },
+        { "value": "Versatile laboratory equipment" }
+      ]
+    }
+  ],
+
+  "id": "ct4-pro-4℃",
+  "sub_category_id": "thermo-mix"
+}

@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "D1012UA - Palm Micro Centrifuge | Spark Scientific Pvt Ltd",
+    "description": "D1012UA Palm Micro Centrifuge from Spark Scientific Pvt Ltd is a compact and powerful mini centrifuge for quick spin-downs. Perfect for molecular biology labs.",
+    "keywords": "D1012UA, D1012UA centrifuge, D1012UA palm micro centrifuge, palm microcentrifuge, mini centrifuge, Micro centrifuges, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+  },
+  "heading": "D1012UA",
+  "sub_heading": "Palm Micro Centrifuge",
+  "overview": [
+    "The D1012UA Palm Micro Centrifuge is a mini, multi-purpose laboratory tool for high-speed micro-volume centrifugation. Built specifically for efficiency, the D1012UA palm micro centrifuge reaches a maximum speed of 10,000 rpm and boasts a maximum RCF of 6,708×g, making it perfect for quick sample spins, PCR tube preparation, as well as for routine micro-centrifugation. The D1012UA palm microcentrifuge requires very little space on your lab bench compared to larger lab full size high-speed centrifuges, while still achieving the demands of today's clinical and research labs. Featuring a digital display centrifuge interface and a powerful DC motor, the D1012UA is an essential laboratory tool for every day use, providing you with power, convenience, and reliability in a space-efficient design."
+  ],
+  "product_images": [
+    {
+      "src": "D1012UA-2 (1).png",
+      "alt": "D1012UA"
+    },
+    {
+      "src": "D1012UA-2.png",
+      "alt": "D1012UA"
+    },
+    {
+      "src": "D1012UA-3.png",
+      "alt": "D1012UA"
+    },
+    {
+      "src": "D1012UA-4.png",
+      "alt": "D1012UA"
+    },
+    {
+      "src": "D1012UA-5.png",
+      "alt": "D1012UA"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance & Capacity",
+      "value": [
+        "Max speed: 10,000 rpm",
+        "RCF up to 7,490×g",
+        "Holds PCR tubes and strips",
+        "Ideal for fast micro-volume spins"
+      ]
+    },
+    {
+      "name": "Control & Operation",
+      "value": [
+        "Easy digital time/speed display",
+        "10s–20min programmable run time",
+        "Simple one-touch operation",
+        "Consistent DC motor performance"
+      ]
+    },
+    {
+      "name": "Safety & Design",
+      "value": [
+        "Quiet operation (≤58 dB)",
+        "Compact, palm-sized footprint",
+        "Lightweight: only 1.5 kg",
+        "Durable for daily lab use"
+      ]
+    },
+    {
+      "name": "Convenience & Usability",
+      "value": [
+        "Compatible with various tube sizes",
+        "Universal voltage support",
+        "Low power consumption (40W)",
+        "Perfect for clinical and research labs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        { "key": "Max Speed", "value": "10,000 rpm" },
+        { "key": "Max RCF", "value": "6,708–7,490×g" },
+        { "key": "Run Time", "value": "10 seconds to 20 minutes" },
+        { "key": "Motor", "value": "Reliable DC motor" }
+      ]
+    },
+    {
+      "name": "Rotor & Capacity",
+      "value": [
+        { "value": "0.2 mL × 44 PCR tubes" },
+        { "value": "0.5/1.5/2 mL × 12 tubes" },
+        { "value": "0.2 mL PCR 8 strips × 4" },
+        { "value": "Interchangeable rotors supported" }
+      ]
+    },
+    {
+      "name": "Display & Power",
+      "value": [
+        { "value": "Digital user interface" },
+        { "key": "Power", "value": "AC100–240V, 50/60Hz" },
+        { "key": "Power Usage", "value": "40W" },
+        { "value": "Efficient and stable control" }
+      ]
+    },
+    {
+      "name": "Dimensions & Weight",
+      "value": [
+        { "key": "Size", "value": "210×180×130 mm" },
+        { "key": "Weight", "value": "1.5 kg" },
+        { "key": "Low noise", "value": "≤58 dB" },
+        { "value": "Small bench footprint" }
+      ]
+    }
+  ],
+  "id": "d1012ua",
+  "sub_category_id": "palm-micro-centrifuge"
+}

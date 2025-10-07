@@ -1,0 +1,149 @@
+{
+    "meta": {
+        "title": "DM0506 - Low-Speed Centrifuge | Spark Scientific Pvt Ltd",
+        "description": "Purchase DM0506 Low-Speed Centrifuge at Spark Scientific Pvt Ltd. Offers safe, quiet, and stable performance for routine laboratory centrifugation.",
+        "keywords": "DM0506, DM0506 Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DM0506",
+    "sub_heading": "Low Speed Centrifuge ",
+    "overview": [
+        "The DM0506 Low Speed Centrifuge boasts flexibility and accuracy in a laboratory instrument designed to facilitate efficient sample processing in a variety of settings. The DM0506 is a premier low speed centrifuge model with a wide range of speeds at 300–5,000 rpm with a maximum RCF of 2,600×g; it can accommodate 1.5 mL to 15 mL tubes. In designing the DM0506, we focused on gentle separation rather than the higher speeds typically seen with laboratory high-speed centrifuges, its user-friendly operation, high reliability, and ongoing productivity. The digital display centrifuge interface provides intuitive options combined with its brushless DC motor and the safety systems built into the design, gives the user a reliable laboratory instrument to be used for clinical, research and education purposes. In a robust design and improved engineering, the DM0506 advances accuracy, safety, and user-friendly ease into each daily use."
+    ],
+    "product_images": [
+        {
+            "src": "DM0506（1）.png",
+            "alt": "DM0506"
+        },
+         {
+            "src": "DM0506(2).png",
+            "alt": "DM0506"
+        },
+         {
+            "src": "DM0506(3).png",
+            "alt": "DM0506"
+        }
+    ],
+
+  "features": [
+    {
+      "name": "Performance & Precision",
+      "value": [
+        "Wide Speed Range: 300–5000 rpm in 10 rpm increments",
+        "High RCF: 2600×g with 10×g adjustment steps",
+        "Accurate Control: Speed accuracy of ±20 rpm",
+        "Flexible Run Time: 30 sec to 99 min or continuous operation"
+      ]
+    },
+    {
+      "name": "Display & Control",
+      "value": [
+        "Clear LCD Digital Display",
+        "Preloaded Programs: P1 and P2 for quick setup",
+        "Speed/RCF Switch for versatile use",
+        "Sound-Alert Function for operation completion"
+      ]
+    },
+    {
+      "name": "Safety & Reliability",
+      "value": [
+        "Door Interlock and Overspeed Detection",
+        "Automatic Internal Diagnosis",
+        "Brushless DC Motor for long-lasting performance",
+        "Compact and Lightweight: 300×240×180 mm, 5.2 kg"
+      ]
+    },
+    {
+      "name": "Convenience & Usability",
+      "value": [
+        "Single-Phase Power: 100V–240V, 50Hz/60Hz",
+        "Low Power Consumption: 70W",
+        "Easy-to-Use Interface",
+        "Compatible with Multiple Tube Sizes: 1.5–15 mL"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        {
+          "key": "Speed Range",
+          "value": "300–5000 rpm (increment: 10 rpm)"
+        },
+        {
+          "key": "Max RCF",
+          "value": "2600×g (increment: 10×g)"
+        },
+        {
+          "key": "Speed Accuracy",
+          "value": "±20 rpm"
+        },
+        {
+          "key": "Run Time",
+          "value": "30 sec–99 min / Continuous"
+        }
+      ]
+    },
+    {
+      "name": "Rotor & Capacity",
+      "value": [
+        {
+          "key": "Rotor Capacity",
+          "value": "1.5–5 mL / 7 mL / 10 mL / 15 mL × 6"
+        },
+        {
+          "key": "Preloaded Programs",
+          "value": "P1, P2"
+        },
+        {
+          "value": "Acceleration/Braking Time 1↑ / 2↓ seconds"
+        }
+      ]
+    },
+    {
+      "name": "Display & Motor",
+      "value": [
+        {
+          "key": "Display Type",
+          "value": "LCD"
+        },
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC Motor"
+        },
+        {
+          "key": "Power Supply",
+          "value": "Single-phase, 100V–240V, 50Hz/60Hz"
+        },
+        {
+          "key": "Power Consumption",
+          "value": "70W"
+        }
+      ]
+    },
+    {
+      "name": "Physical & Safety",
+      "value": [
+        {
+          "key": "Dimensions",
+          "value": "300 × 240 × 180 mm (W×D×H)"
+        },
+        {
+          "key": "Weight",
+          "value": "5.2 kg"
+        },
+        {
+          "key": "Safety Features",
+          "value": "Door interlock, overspeed detection, automatic internal diagnosis"
+        },
+        {
+          "key": "Advanced Functions",
+          "value": "Speed/RCF switch, sound-alert function"
+        }
+      ]
+    }
+  ],
+
+    "id": "dm0506",
+    "sub_category_id": "low-speed-centrifuges"
+}

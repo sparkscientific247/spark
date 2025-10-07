@@ -556,7 +556,7 @@
     "id": "sk-r30s-e",
     "name": "SK-R30S-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30S-E.png",
+    "img_path": "SK-R30S-E.jpeg",
     "alt": "SK-R30S-E",
     "keywords": "SK-R30S-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30S-E is a dependable model from the Deck Rocking Shakers line."
@@ -565,7 +565,7 @@
     "id": "sk-r30l-e",
     "name": "SK-R30L-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30L-E.png",
+    "img_path": "SK-R30L-E.jpeg",
     "alt": "SK-R30L-E",
     "keywords": "SK-R30L-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers line"
@@ -574,7 +574,7 @@
     "id": "sk-r30d-e",
     "name": "SK-R30D-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30D-E.png",
+    "img_path": "SK-R30D-E.jpeg",
     "alt": "SK-R30D-E",
     "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30D-E is a high-end model from the Deck Rocking Shakers line. "
@@ -682,7 +682,7 @@
     "id": "tc1000-s",
     "name": "TC1000-S (Standard)",
     "sub_category_id": "thermal-cyclers",
-    "img_path": "TC1000-S (Standard).png",
+    "img_path": "TC1000-S (Standard).jpeg",
     "alt": "TC1000-S (Standard)",
     "keywords": "TC1000-S (Standard), Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
     "description": "The TC1000-S (Standard) from DLAB Thermal Cycler is a high-performance digital Thermal "
@@ -736,7 +736,7 @@
     "id": "toppette",
     "name": "TopPette",
     "sub_category_id": "mechanical-pipettes",
-    "img_path": "TopPette.png",
+    "img_path": "Toppette.jpeg",
     "alt": "TopPette",
     "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
     "description": ""
@@ -745,7 +745,7 @@
     "id": "multi-channel-pipettes",
     "name": "Multi Channel Pipettes",
     "sub_category_id": "mechanical-pipettes",
-    "img_path": "Multi-Channel-Pipettes.png",
+    "img_path": "Multi channel Pipettes.jpeg",
     "alt": "Multi Channel Pipettes",
     "keywords": "Multi Channel Pipettes, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
     "description": "The TopPette is a high-end pipette for lab from DLAB that is made for accurately"
@@ -754,7 +754,7 @@
     "id": "pipette-stands",
     "name": "Pipette Stands",
     "sub_category_id": "mechanical-pipettes",
-    "img_path": "Pipette-stands.png",
+    "img_path": "Pipette-Stands.jpeg",
     "alt": "Pipette Stands",
     "keywords": "Pipette Stands, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
     "description": "The Pipette Stands provide organized and safe storage capacity for multiple lab pipettes so they "
@@ -866,5 +866,339 @@
     "alt": "dTrite",
     "keywords": "dTrite, dTrite electronic dispenser,dTrite titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments",
     "description": "The dTrite mechanical dispensing and titration instrument offers reliable,"
+  },
+  {
+    "id": "tb-h240-v1",
+    "name": "TB-H240-V1",
+    "sub_category_id": "constant-temperature-bath",
+    "img_path": "TB-H240-V1.png",
+    "alt": "TB-H240-V1",
+    "keywords": "TB-H240-V1, Constant temperature bath, Laboratory equipment, Scientific instruments, Lab analyzer, Bioscience instruments, Analytical device",
+    "description": "The TB-H240-V1 Constant Temperature Bath offers outstanding thermal stability for demanding "
+  },
+  {
+    "id": "duc-10",
+    "name": "DUC-10",
+    "sub_category_id": "low-temperature-cooling-circulator",
+    "img_path": "DUC-10.png",
+    "alt": "DUC-10",
+    "keywords": "DUC-10, DUC-10 High Precision Chiller, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
+    "description": "We offer the DUC-10 High Precision Chiller, an advanced Low-Temperature"
+  },
+  {
+    "id": "dcp-20",
+    "name": "DCP-20 ",
+    "sub_category_id": "low-temperature-cooling-circulator",
+    "img_path": "DCP-20.png ",
+    "alt": "DCP-20 ",
+    "keywords": "DCP-20, DCP-20 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
+    "description": "The DCP-20 Low Temperature Cooling Circulator Series is available as a solution for precision"
+  },
+  {
+    "id": "dcp-17",
+    "name": "DCP-17 ",
+    "sub_category_id": "low-temperature-cooling-circulator",
+    "img_path": "DCP-17.png ",
+    "alt": " DCP-17",
+    "keywords": "DCP-17, DCP-17 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
+    "description": "We offer the DCP-17 Low-Temperature Cooling Circulator Series, delivering reliable temperature  "
+  },
+  {
+    "id": "dcp-5",
+    "name": "DCP-5",
+    "sub_category_id": "low-temperature-cooling-circulator",
+    "img_path": "DCP-5.png",
+    "alt": "DCP-5 ",
+    "keywords": "DCP-5, DCP-5 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
+    "description": "The DCP-5 Low-Temperature Cooling Circulator Series provides dependable temperature  "
+  },
+  {
+    "id": "vc100",
+    "name": "VC100  ",
+    "sub_category_id": "vacuum-controller",
+    "img_path": "VC100.png",
+    "alt": "VC100 ",
+    "keywords": " VC100, VC100 Vacuum Controller, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment",
+    "description": "We produce the VC100 Vacuum Controller, a scientific instrument specifically designed for modern "
+  },
+  {
+    "id": "c410",
+    "name": "C410",
+    "sub_category_id": "vacuum-controller",
+    "img_path": "C410.png",
+    "alt": "C410",
+    "keywords": "C410 , C410 Chemistry-design diapharm pump, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment ",
+    "description": "The C410 is a high-performance diaphragm pump designed specifically for Chemistry "
+  },
+
+  {
+    "id": "dm0306",
+    "name": "DM0306",
+    "sub_category_id": "low-speed-centrifuges",
+    "img_path": "DM0306.png",
+    "alt": "DM0306",
+    "keywords": "DM0306, DM0306 Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The DM0306 Low Speed Centrifuge is a compact, dependable unit designed for laboratory "
+  },
+  {
+    "id": "dm0506",
+    "name": "DM0506",
+    "sub_category_id": "low-speed-centrifuges",
+    "img_path": "DM0506（1）.png",
+    "alt": "DM0506",
+    "keywords": "DM0506, DM0506 Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The DM0506 Low Speed Centrifuge boasts flexibility and accuracy in a laboratory "
+  },
+  {
+    "id": "dm0436e",
+    "name": "DM0436E",
+    "sub_category_id": "low-speed-centrifuges",
+    "img_path": "DM0436E.png",
+    "alt": "DM0436E",
+    "keywords": "DM0436E, DM0436E Low Speed centrifuge, Low Speed centrifuge ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The DM0436E Low Speed Centrifuge is a reliable, high-capacity laboratory technique"
+  },
+  {
+    "id": "dg1616r",
+    "name": "DG1616R",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "DG1616R.png",
+    "alt": "DG1616R ",
+    "keywords": "DG1616R , DG1616R centrifuges, DG1616R high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The DG1616R is a top-tier high-speed centrifugation machine that meets the needs of today's "
+  },
+  {
+    "id": "dg1616",
+    "name": "DG1616",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "DG1616-1.png",
+    "alt": "DG1616",
+    "keywords": "DG1616 , DG1616 centrifuges, DG1616 high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The DG1616 is a high-speed centrifuge that exemplifies a premium line of high-speed centrifuges"
+  },
+  {
+    "id": "d2012s",
+    "name": "D2012S",
+    "sub_category_id": "high-speed-centrifuges",
+    "img_path": "2012s .png",
+    "alt": "D2012S",
+    "keywords": "D2012S , D2012S centrifuges, D2012S high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The D2012S is a state-of-the-art compact and functional high-speed centrifuge"
+  },
+  {
+    "id": "d1012ua",
+    "name": "D1012UA",
+    "sub_category_id": "palm-micro-centrifuge",
+    "img_path": "D1012UA-2 (1).png",
+    "alt": "D1012UA",
+    "keywords": "D1012UA, D1012UA centrifuge, D1012UA palm micro centrifuge, palm microcentrifuge, mini centrifuge, Micro centrifuges, Clinical Centrifuges, DLAB clinical Centrifuges, Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
+    "description": "The D1012UA Palm Micro Centrifuge is a mini, multi-purpose laboratory tool for high-speed "
+  },
+  {
+    "id": "hb60-s",
+    "name": "HB60-S",
+    "sub_category_id": "digital-dry-baths",
+    "img_path": "HB60-S .png",
+    "alt": "HB60-S",
+    "keywords": "HB60-S, HB60-S dry bath, digital dry bath HB60-S, LED dry bath incubator,LED dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
+    "description": "For accurate and effective sample incubation, the HB60-S is a digital dry bath.  This LED dry bath "
+  },
+  {
+    "id": "ct4-pro-4℃",
+    "name": "CT4-Pro 4℃",
+    "sub_category_id": "thermo-mix",
+    "img_path": "CT4-Pro 4℃ (1).png",
+    "alt": "CT4-Pro 4℃",
+    "keywords": "CT4-Pro 4℃ , CT4-Pro 4℃ Thermostatic Ice Box, CT4-Pro 4℃ thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "A specialist thermostatic ice box, the CT4-Pro 4°C is made for accurate cooling and mixing in lab "
+  },
+  {
+    "id": "h100-pro",
+    "name": "H100-Pro",
+    "sub_category_id": "thermo-mix",
+    "img_path": "H100-Pro(1).png",
+    "alt": "H100-Pro",
+    "keywords": "H100-Pro, H100-Pro Thermo Control（Magnetic）, H100-Pro thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "The H100-Pro is a sophisticated Thermo Control (Magnetic) instrument that effectively combines "
+  },
+  {
+    "id": "tsh-p4",
+    "name": "TSH-P4",
+    "sub_category_id": "thermo-mix",
+    "img_path": "TSH-P4.png",
+    "alt": "TSH-P4",
+    "keywords": "TSH-P4, TSH-P4 thermo mix, Thermo Mix,DLAB Thermo Mix , Thermal Control ,cooling and mixing, laboratory equipment, laboratory instruments",
+    "description": "The TSH-P4 is a high-capacity Thermo Mix designed for simultaneous cooling and mixing of "
+  },
+  {
+    "id": "dms5-280-120",
+    "name": "DMS5-280/120",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "DMS5-280_120 (1).png",
+    "alt": "DMS5-280/120",
+    "keywords": "DMS5-280/120, Magnetic hotplate stirrer, LED Heating Magnetic Stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-280/120 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The DMS5-280/120 LED Digital Magnetic Hotplate Stirrer is a dependable lab hotplate mixer that "
+  },
+  {
+    "id": "dms4-550",
+    "name": "DMS4-550",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "DMS4-550(MS4-H550-Pro).png",
+    "alt": "DMS4-550 ",
+    "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system",
+    "description": "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide "
+  },
+  {
+    "id": "dms5-340m",
+    "name": "DMS5-340M",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "DMS5-340M.png",
+    "alt": "DMS5-340M",
+    "keywords": "DMS5-340M, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-340M LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The DMS5-340M LCD Digital Magnetic Hotplate Stirrer is a powerful lab hotplate mixer "
+  },
+  {
+    "id": "dms5-340",
+    "name": "DMS5-340",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "DMS5-340(MS-H-ProA).png",
+    "alt": "DMS5-340",
+    "keywords": "DMS5-340, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate,  DMS5-340 Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, LCD Heating Magnetic Stirrer with Timer",
+    "description": "The DMS5-340 Digital Magnetic Hotplate Stirrer is a flexible and user-friendly laboratory "
+  },
+  {
+    "id": "dms7-550m",
+    "name": "DMS7-550M",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "DMS7-550M(MS7-H550-Pro).png",
+    "alt": "DMS7-550M",
+    "keywords": "DMS7-550M, LCD Glass Ceramic Heating Magnetic Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate,  DMS7-550M Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The DMS7-550M LCD Glass Ceramic Heating Magnetic Stirrer with Timer is ideal for precision "
+  },
+  {
+    "id": "ms-h220-v3",
+    "name": "MS-H220-V3",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H220-V3  (1).png",
+    "alt": "MS-H220-V3",
+    "keywords": "MS-H220-V3, Digital Heating Magnetic Stirring Bath, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H220-V3 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H220-V3 LCD digital heating magnetic stirring bath integrates a stirring hotplate with a "
+  },
+  {
+    "id": "ms-h220-v5",
+    "name": "MS-H220-V5",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H220-V5.png",
+    "alt": "MS-H220-V5",
+    "keywords": "MS-H220-V5, Digital Heating Magnetic Stirring Bath, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H220-V5 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H220-V5 LCD Digital Heating Magnetic Stirring Bath combines powerful mixing"
+  },
+  {
+    "id": "ms-h280-s4",
+    "name": "MS-H280-S4",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-S4(1).png",
+    "alt": "MS-H280-S4",
+    "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency"
+  },
+  {
+    "id": "ms-h280-s6",
+    "name": "MS-H280-S6",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-S6-(1).png",
+    "alt": "MS-H280-S6",
+    "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with"
+  },
+  {
+    "id": "ms-h-prom",
+    "name": "MS-H-ProM",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H-ProM.png",
+    "alt": "MS-H-ProM",
+    "keywords": "MS-H-ProM, LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H-ProM LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H-ProM LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer gives professional"
+  },
+  {
+    "id": "ms-h280-b100",
+    "name": "MS-H280-B100",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-B100.png",
+    "alt": "MS-H280-B100",
+    "keywords": "MS-H280-B100, LCD Digital Magnetic Stirrer , Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-B100 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-B100 LCD Digital Magnetic Stirrer is a complete solution for small-scale lab work,"
+  },
+  {
+    "id": "ms-h280-b250",
+    "name": "MS-H280-B250",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-B250.png",
+    "alt": "MS-H280-B250",
+    "keywords": "MS-H280-B250, LCD Digital Magnetic Stirrer , Magnetic hotplate stirrer, Digital magnetic stirrer, Electric Heating, Laboratory hotplate mixer, MS-H280-B250 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-B250 LCD Digital Magnetic Stirrer offers a full lab solution that combines "
+  },
+  {
+    "id": "ms-h280-b500",
+    "name": "MS-H280-B500",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-B500.png",
+    "alt": "MS-H280-B500",
+    "keywords": "MS-H280-B500, LCD Digital Magnetic Stirrer , Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-B500 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-B500 LCD Digital Magnetic Stirrer is a total lab solution providing "
+  },
+  {
+    "id": "ms-h280-b1000",
+    "name": "MS-H280-B1000",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-B1000.png",
+    "alt": "MS-H280-B1000",
+    "keywords": "MS-H280-B1000, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-B1000 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-B1000 LCD Digital Magnetic Stirrer is a complete laboratory solution that presents "
+  },
+  {
+    "id": "ms-h280-f250",
+    "name": "MS-H280-F250",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-F250.png",
+    "alt": "MS-H280-F250",
+    "keywords": "MS-H280-F100, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer,MS-H280-F100 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-F100 LCD Digital Magnetic Stirrer caters to the demands of a laboratory space"
+  },
+  {
+    "id": "ms-h280-f500",
+    "name": "MS-H280-F500",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-F500.png",
+    "alt": "MS-H280-F500",
+    "keywords": "MS-H280-F500, LCD Digital Magnetic Stirrer , Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F500 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The LCD Digital Magnetic Stirrer MS-H280-F500 provides precise performance for labs needing"
+  },
+  {
+    "id": "ms-h280-f1000",
+    "name": "MS-H280-F1000",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-F1000.png",
+    "alt": "MS-H280-F1000",
+    "keywords": "MS-H280-F1000, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F1000 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-F1000 LCD Digital Magnetic Stirrer provides high-performance heating and "
+  },
+  {
+    "id": "ms10-h500-pro",
+    "name": "MS10-H500-Pro",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS10-H500-Pro（1）.png",
+    "alt": "MS10-H500-Pro.png",
+    "keywords": "MS10-H500-Pro, LCD Digital Magnetic Hotplate Stirrer , Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS10-H500-Pro LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer provides superior performance "
+  },
+  {
+    "id": "",
+    "name": "",
+    "sub_category_id": "",
+    "img_path": "",
+    "alt": "MS-H-ProM",
+    "keywords": "",
+    "description": ""
   }
 ]

@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "VC100 - Vacuum Controller | Spark Scientific Pvt Ltd",
+    "description": "VC100 Vacuum Controller by Spark Scientific Pvt Ltd ensures precise vacuum regulation for lab and process control systems. Compact, efficient, and easy to operate.",
+    "keywords": "VC100, VC100 Vacuum Controller, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment"
+  },
+  "heading": "VC100",
+  "sub_heading": "Vacuum Controller",
+  "overview": [
+    "We produce the VC100 Vacuum Controller, a scientific instrument specifically designed for modern laboratories. This essential instrument offers superior pressure control for a variety of research and industrial applications. The VC100 vacuum controller is not only a reliable laboratory instrument, but also a precise analytical instrument. It is robust in demanding conditions for repeatable performance required in laboratories. The VC100 Vacuum Controller is essential laboratory research equipment that provides the reliability and accuracy for reproducible results in your most essential applications. The VC100 Vacuum Controller provides state of the art vacuum control technology that enhances your laboratory research capabilities."
+  ],
+  "product_images": [
+    {
+      "src": "VC100.png",
+      "alt": "VC100"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide vacuum setting range from 1-1000mbar",
+        "Dual control modes: Single-point and Programmed control",
+        "Advanced 5-step program storage capability",
+        "Precise vacuum and time control settings"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "User-friendly 5\" TFT touch screen interface",
+        "Compact dimensions (189×207×193mm)",
+        "Vapor-compatible materials (PTFE, PP, silicone, ceramics)",
+        "Standard 8mm connector diameter"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "High sensor overload pressure protection (1500mbar)",
+        "Compatible with vacuum pumps up to 400W (50Hz)/500W (60Hz)",
+        "Robust construction with certified materials",
+        "Automatic safety monitoring systems"
+      ]
+    },
+    {
+      "name": "Precision",
+      "value": [
+        "Accurate vacuum control within specified range",
+        "Programmable multi-step vacuum sequences",
+        "Real-time pressure monitoring and display",
+        "Stable performance across 10-40℃ operating range"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        {
+          "key": "Vacuum Range",
+          "value": "1-1000mbar"
+        },
+        {
+          "key": "Control Modes",
+          "value": "Single-point, Programmed"
+        },
+        {
+          "key": "Program Storage",
+          "value": "5 programs, 5 steps each"
+        },
+        {
+          "key": "Display",
+          "value": "5\" TFT Touch Screen"
+        }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        {
+          "key": "Maximum Pump Compatibility",
+          "value": "400W (50Hz)/500W (60Hz)"
+        },
+        {
+          "key": "Connector Size",
+          "value": "8mm diameter"
+        },
+        {
+          "key": "Operating Temperature",
+          "value": "10-40℃"
+        },
+        {
+          "key": "Humidity Range",
+          "value": "≤80% RH"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {
+
+          "value": "Laboratory vacuum control systems"
+        },
+        {
+
+          "value": "Chemical processing under vacuum"
+        },
+        {
+
+          "value": "Research and development applications"
+        },
+        {
+
+          "value": "Industrial vacuum processes"
+        }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Power Supply",
+          "value": "110-240V, 50/60Hz"
+        },
+        {
+          "key": "Power Consumption",
+          "value": "600W"
+        },
+        {
+          "key": "Protection Standards",
+          "value": "Industrial compliance"
+        },
+        {
+          "key": "Dimensions",
+          "value": "189 × 207 × 193 mm (W×D×H)"
+        },
+        {
+          "key": "Weight",
+          "value": "4.0 kg"
+        }
+      ]
+    }
+  ],
+  "id": "vc100",
+  "sub_category_id": "vacuum-controller"
+}
