@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DL-SUB03 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-SUB03 Electrophoresis Tank by Spark Scientific Pvt Ltd offers optimized buffer flow and clear visualization for accurate DNA electrophoresis.",
+    "keywords": "DL-SUB03, DL-SUB03 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-SUB03",
+  "sub_heading": " Electrophoresis Tank",
+  "overview": [
+    "DLAB's DL-SUB03 Multi-functional Horizontal Electrophoresis Tank is the next generation of DNA analysis tools. This high-quality electrophoresis system is designed to separate, identify, and accurately determine molecular weight of nucleic acids. The professional shielding blue light clamshell design and two optimized gel sizes have made multi-use electrophoresis technology even more convenient for normal laboratory or high-throughput molecular biology applications. Combined with 99.99% high-purity platinum electrodes and precise leveling adjustment, the DL-SUB03 Horizontal Electrophoresis Tank provides consistent, robust results. As an essential part of laboratory technology, this flexible electrophoresis cell ensures superior performance in any molecular biology workflow."
+  ],
+  "product_images": [
+    {
+      "src": "DL-SUB03.png",
+      "alt": "DL-SUB03"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Design & Safety",
+      "value": [
+        "Blue light shielding clamshell design",
+        "Professional heat dissipation system",
+        "Bottom level adjustment knob",
+        "Space-saving front/back gel box design"
+      ]
+    },
+    {
+      "name": "Precision Electrophoresis",
+      "value": [
+        "High-purity platinum electrodes (99.99%)",
+        "Optimized for nucleic acid separation",
+        "Background strip for sample visualization",
+        "Leak-proof polycarbonate construction"
+      ]
+    },
+    {
+      "name": "Flexible Configuration",
+      "value": [
+        "Two gel sizes: 130×200mm and 130×150mm",
+        "Multiple comb options: 14, 18, 26 wells",
+        "800mL buffer capacity",
+        "High-throughput capability"
+      ]
+    },
+    {
+      "name": "Complete Package",
+      "value": [
+        "Includes both gel tray sizes",
+        "Multiple thickness combs (1.0mm, 1.5mm)",
+        "Ready-to-use configuration",
+        "Comprehensive accessory set"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Gel Configuration",
+      "value": [
+        { "key": "Sizes", "value": "130×200mm and 130×150mm" },
+        { "key": "Combs", "value": "14, 18, 26 wells (1.0mm)" },
+        { "key": "Additional", "value": "18-well comb (1.5mm)" },
+        { "key": "Buffer", "value": "800mL capacity" }
+      ]
+    },
+    {
+      "name": "Construction",
+      "value": [
+        { "key": "Material", "value": "High-strength transparent polycarbonate" },
+        { "key": "Electrodes", "value": "99.99% pure platinum" },
+        { "key": "Design", "value": "Blue light shielding clamshell" },
+        { "key": "Feature", "value": "Bottom level adjustment" }
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        { "key": "Application", "value": "Nucleic acid electrophoresis" },
+        { "key": "Capacity", "value": "High-throughput capable" },
+        { "key": "Design", "value": "Space-saving configuration" },
+        { "key": "Visibility", "value": "Background strip for observation" }
+      ]
+    },
+    {
+      "name": "Included Components",
+      "value": [
+        { "value": "Main tank with electrodes and lid" },
+        { "value": "Two gel tray sizes" },
+        { "value": "Eight sample combs" },
+        { "value": "Complete gel box system" }
+      ]
+    }
+  ],
+  "id": "dl-sub03",
+  "sub_category_id": "electrophoresis-tank"
+}

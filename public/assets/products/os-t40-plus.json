@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "OS-T40-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+    "description": "Reliable OS-T40-Plus Overhead Stirrer from Spark Scientific Pvt Ltd, designed for efficient lab mixing up to 70 liters.",
+    "keywords": "OS-T40-Plus, OS-T40-Plus-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "OS-T40-Plus",
+  "sub_heading": "S-T40-Plus",
+  "overview": [
+    "The OS-T40-Plus overhead stirrer is a sleekly designed laboratory device that mixes medium to high-viscosity samples with ease and efficiency. It is a professional, advanced digital LCD overhead stirrer that provides powerful performance for users while maintaining user-friendliness. With a powerful motor, the OS-T40-Plus has a speed range of 50–2200 rpm and a maximum torque of 40N·cm. The LCD display is constructed with a crystal-clear display, allowing for real time measurement of speed, torque and process parameters. A built-in timer allows users to build precision into their processes. The OS-T40-Plus is essential laboratory equipment, reliable performance in chemical synthesis, pharmaceuticals, and processing food make it a standard in any modern laboratory that requires high performance and reproducible mixing."
+],
+  "product_images": [
+    {
+      "src": "OS-T60-Plus2.png",
+      "alt": "OS-T40-Plus"
+    }
+  ],
+ "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Speed range: 50–2200 rpm",
+        "Maximum torque: 40N·cm",
+        "Viscosity capacity: 10,000 mPa·s",
+        "Constant speed maintenance"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD display",
+        "Timer function: 0–99h59min",
+        "Forward/reverse rotation",
+        "Through-top paddle design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection",
+        "Automatic torque calibration",
+        "Safety lock function",
+        "Brushless DC motor"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Speed Range", "value": "50–2200 rpm" },
+        { "key": "Maximum Torque", "value": "40N·cm" },
+        { "key": "Timer", "value": "0–99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Chemical synthesis" },
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Food processing" },
+        { "value": "Research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Maximum Capacity", "value": "30L (H₂O)" },
+        { "key": "Chuck Range", "value": "0.5–10mm" },
+        { "key": "Weight", "value": "3.5kg" },
+        { "key": "Dimensions", "value": "90×240×227mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Input Power", "value": "60W" },
+        { "key": "Output Power", "value": "50W" },
+        { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+      ]
+    }
+  ],
+   "id": "os-t40-plus",
+  "sub_category_id": "overhead-stirrers-20-40-70l"
+}

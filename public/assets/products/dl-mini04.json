@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DL-Mini04 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-Mini04 Electrophoresis Tank by Spark Scientific Pvt Ltd ensures reliable gel separation and leak-proof performance for routine experiments.",
+    "keywords": "DL-Mini04, DL-Mini04 Vertical electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-Mini04",
+  "sub_heading": " Electrophoresis Tank",
+  "overview": [
+    "The DL-Mini04 Vertical Electrophoresis Tank is an efficient, highly functional, and fully adjustable electrophoresis system that has been put together to fit the modern molecular biology laboratory's varied and demanding standards. The tank is a reliable DLAB Electrophoresis Tank, capable of performing efficient gel electrophoresis of nucleic acids, proteins, and other biomolecules alike. The electrophoresis unit has support for four gel electrophoresis at a time; the electrophoresis equipment is ideal for high throughput. The DL-Mini04 Vertical Electrophoresis Tank was engineered for durability, safety, ease of use, and a laboratory equipment design that checks all boxes for reliability and consistency of leak- free results. This electrophoresis cell is compatible with the DL-ZY03 for blot transfer, and it satisfies a balance of possibilities between the advancement of electrophoresis science and practicality that guarantees it is distinct among the collection of scientific instruments and professional use. "
+  ],
+  "product_images": [
+    {
+      "src": "DL-Mini04.png",
+      "alt": "DL-Mini04"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Design",
+      "value": [
+        "Leak-proof permanent edge gasket",
+        "Cam-lock gel frame",
+        "Non-interference plastic combs",
+        "Uniform polymerization design"
+      ]
+    },
+    {
+      "name": "Efficient Performance",
+      "value": [
+        "45-minute SDS-PAGE at 200V",
+        "High-purity platinum electrodes",
+        "Parallel two-gel observation",
+        "Four-gel capacity"
+      ]
+    },
+    {
+      "name": "Enhanced Durability",
+      "value": [
+        "Thickened glass plates",
+        "Reinforced edge gaskets",
+        "Robust construction",
+        "Long-lasting components"
+      ]
+    },
+    {
+      "name": "Full Compatibility",
+      "value": [
+        "DL-ZY03 transfer compatible",
+        "Works with precast gels",
+        "Matches import specifications",
+        "Flexible gel options"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "System Capacity",
+      "value": [
+        { "value": "1-4 gel capacity" },
+        { "value": "0.75/1.0/1.5mm thickness" },
+        { "value": "10 & 15 tooth combs" },
+        { "value": "Short & long glass plates" }
+      ]
+    },
+    {
+      "name": "Gel Dimensions",
+      "value": [
+        { "key": "Hand-cast", "value": "8.3×7.3cm" },
+        { "key": "Precast", "value": "8.6×6.8cm" },
+        { "value": "Default 1.0mm thickness" },
+        { "value": "Multiple format support" }
+      ]
+    },
+    {
+      "name": "Electrical Specifications",
+      "value": [
+        { "value": "Platinum electrodes" },
+        { "value": "Standard voltage compatible" },
+        { "value": "Optimal conductivity" },
+        { "value": "Stable current flow" }
+      ]
+    },
+    {
+      "name": "Included Components",
+      "value": [
+        { "value": "Lid, tank, electrodes" },
+        { "value": "Glass plates (thick/thin)" },
+        { "value": "10-well combs (5 units)" },
+        { "value": "Stands, frames, tools" }
+      ]
+    }
+  ],
+  "id": "dl-mini04",
+  "sub_category_id": "electrophoresis-tank"
+}

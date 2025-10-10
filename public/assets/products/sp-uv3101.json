@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "SP-UV3101 - Spectrophotometer | Spark Scientific Pvt Ltd",
+    "description": "SP-UV3101 UV-Vis Spectrophotometer by Spark Scientific Pvt Ltd offers fast wavelength scanning and high stability for laboratory analysis.",
+    "keywords": "SP-UV3101, SP-UV3101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SP-UV3101",
+  "sub_heading": "Spectrophotometer",
+  "overview": [
+    "The SP-UV3101 UV-Vis Spectrophotometer represents a new level of accuracy enabled by its double-beam optical system, making it an outstanding Laboratory Spectrophotometer for rigorous analytical work and applications. This sophisticated Digital Spectrophotometer for Labs provides excellent performance across the entire wavelength range from 190 nm to 1100 nm with exceptional photometric accuracy and minimal stray light (≤0.02%T). The SP-UV3101 features a visually intuitive 10.1 inch color touchscreen and is housed in a rugged design making it a fundamental piece of lab equipment for research, quality control, and education laboratory environments. This dependable laboratory instrument provides the stability and precision needed for consistent reproducible results in highly challenging experimental environments."
+  ],
+  "product_images": [
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（2）.png",
+      "alt": "SP-UV3101"
+    },
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（5）.png",
+      "alt": "SP-UV3101"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Optical Performance",
+      "value": [
+        "Precision double-beam optical system",
+        "Exceptional ≤0.02%T stray light reduction",
+        "Superior photometric accuracy and repeatability",
+        "Excellent stability for long-term measurements"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "10.1-inch color touchscreen interface",
+        "Multiple scanning speed options",
+        "USB and printer connectivity",
+        "Fixed cuvette holder for consistent positioning"
+      ]
+    },
+    {
+      "name": "Reliable Laboratory Design",
+      "value": [
+        "Quality Japanese and Milaras light sources",
+        "Robust construction for daily laboratory use",
+        "Stable performance in various environments",
+        "Maintenance-friendly optical system"
+      ]
+    },
+    {
+      "name": "Professional Applications",
+      "value": [
+        "Ideal for research and quality control labs",
+        "Suitable for academic and industrial use",
+        "Essential laboratory equipment for precise analysis",
+        "Trusted laboratory instrument for accurate results"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        { "value": "Double beam optical design" },
+        { "value": "1.0 nm spectral bandwidth" },
+        { "value": "190–1100 nm wavelength range" },
+        { "value": "≤0.02% stray light at 220 nm, 360 nm" }
+      ]
+    },
+    {
+      "name": "Performance Metrics",
+      "value": [
+        { "value": "±0.3 nm wavelength accuracy" },
+        { "value": "±0.0015A photometric accuracy (0–0.5A)" },
+        { "value": "≤0.001 A/h stability" },
+        { "value": "Multiple scanning speed settings" }
+      ]
+    },
+    {
+      "name": "Display & Output",
+      "value": [
+        { "value": "10.1-inch color touchscreen (1024×600)" },
+        { "value": "USB and printer output ports" },
+        { "value": "-0.3–3A photometric range" },
+        { "value": "Fixed 1cm cuvette holder" }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        { "value": "110/220V, 50/60Hz power input" },
+        { "value": "570×440×210 mm dimensions" },
+        { "value": "20 kg weight" },
+        { "value": "120W power consumption" }
+      ]
+    }
+  ],
+  "id": "sp-uv3101",
+  "sub_category_id": "spectrophotometer"
+}

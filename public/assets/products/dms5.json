@@ -1,0 +1,86 @@
+{
+ "meta": {
+    "title": "DMS5 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "description": "Get DMS5 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd for reliable laboratory stirring with precision control.",
+    "keywords": "DMS5, LCD Magnetic Stirrer with Timer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS5 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+     },
+  "heading": "DMS5",
+  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "overview": [
+    "The DMS5 LCD Magnetic Stirrer with Timer makes current lab work easier and more accurate.  This digital magnetic stirrer has a strong 5-inch ceramic-coated aluminium plate that works well in both hot and cold temperatures and is resistant to chemicals.  It can easily manage up to 20L of volume because of its brushless DC motor, which doesn't need any maintenance, and a smooth speed range of 50 to 1500 rpm.  The built-in timer (1 minute to 99 hours and 59 minutes) lets the device run on its own, and the crisp LCD shows real-time data.  The DMS5 Design Magnetic Stirrer is a multipurpose lab magnetic stirrer that is great for research, quality control, and education. It is built to be accurate and last a long time"
+  ],
+  "product_images": [
+    {
+      "src": "DMS5.png",
+      "alt": "DMS5"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Speed range: 50–1500 rpm",
+        "Max. stirring volume: 20L (H₂O)",
+        "Brushless DC motor",
+        "Timer: 1min–99h59min"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "5-inches ceramic-coated aluminum plate",
+        "LCD digital display",
+        "Compact and ergonomic build",
+        "Chemical and temperature-resistant surface"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection",
+        "Spark-free motor",
+        "Stable, non-slip base",
+        "Low noise operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Speed Range", "value": "50–1500 rpm" },
+        { "key": "Timer", "value": "1min–99h59min" },
+        { "key": "Display", "value": "LCD" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {  "value": "Research and development" },
+        {  "value": "Quality assurance labs" },
+        {  "value": "Academic institutions" },
+        {  "value": "Biotech and pharmaceutical labs" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate", "value": "Ø135mm (5-inch)" },
+        { "key": "Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Max. Stirring Volume", "value": "20L (H₂O)" },
+        { "key": "Dimensions", "value": "270x175x108mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Power", "value": "30W" },
+        { "key": "Protection", "value": "IP21" },
+        { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "dms5",
+  "sub_category_id": "magnetic-stirrers"
+}

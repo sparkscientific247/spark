@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "TC2000-G1 - Thermal Cycler | Spark Scientific Pvt Ltd",
+    "description": "Buy TC2000-G1 Thermal Cycler from Spark Scientific Pvt Ltd for precise PCR amplification. Advanced temperature control and reliability for molecular biology labs.",
+    "keywords": "TC2000-G1, TC2000-G1 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
+  },
+  "heading": "TC2000-G1",
+  "sub_heading": "Thermal Cycler",
+  "overview": [
+    "The DLAB Thermal Cyclers TC2000-G1 Thermal Cycler Gradient is a top-of-the-line device that meets the demanding nature of modern molecular biology applications. This advanced digital Thermal Cycler provides well-defined temperature control readings, ±0.1°C stability, and rapid heating/cooling rates of 5°C/sec, with a gradient function that can be employed across all wells, providing the ability to optimize multiple annealing temperatures at once. The TC2000-G1 has a 10.1-inch intuitive touchscreen with flexible block options, making it a critical tool for reliably performing PCR, qPCR, and various other applications. This instrument is required laboratory equipment for any lab conducting research or diagnostic testing."
+  ],
+  "product_images": [
+    {
+      "src": "TC2000-G1.png",
+      "alt": "TC2000-G1"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Temperature Control",
+      "value": [
+        "±0.1°C temperature control accuracy",
+        "Rapid 5°C/sec heating and cooling rates",
+        "Excellent temperature uniformity across block",
+        "30-115°C lid temperature range"
+      ]
+    },
+    {
+      "name": "Advanced Gradient Function",
+      "value": [
+        "1-42°C gradient range across all wells",
+        "Flexible gradient temperature settings",
+        "Simultaneous multi-temperature optimization",
+        "Enhanced experimental efficiency"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "10.1-inch high-resolution touchscreen",
+        "Intuitive program setup and navigation",
+        "Stores up to 30 steps and 199 cycles",
+        "Power-off protection for sample safety"
+      ]
+    },
+    {
+      "name": "Versatile & Reliable",
+      "value": [
+        "Multiple block configurations available",
+        "Robust aluminum block construction",
+        "Energy-efficient 600W power system",
+        "Essential laboratory equipment for molecular biology"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Temperature Performance",
+      "value": [
+        { "value": "0-105°C heating temperature range" },
+        { "value": "±0.1°C temperature control accuracy" },
+        { "value": "±0.2°C temperature uniformity at 55°C" },
+        { "value": "30-115°C lid temperature range" }
+      ]
+    },
+    {
+      "name": "Block & Capacity",
+      "value": [
+        { "value": "96×0.2mL PCR tube capacity" },
+        { "value": "Compatible with PCR strips and plates" },
+        { "value": "Aluminum block material" },
+        { "value": "Flexible sample configurations" }
+      ]
+    },
+    {
+      "name": "Display & Control",
+      "value": [
+        { "value": "10.1-inch LCD touchscreen (1280×800)" },
+        { "value": "Touch panel input" },
+        { "value": "User-defined file system" },
+        { "value": "Program memory protection" }
+      ]
+    },
+    {
+      "name": "Power & Physical",
+      "value": [
+        { "value": "100-240V, 50/60Hz power input" },
+        { "value": "600W power consumption" },
+        { "value": "310×422×264mm dimensions" },
+        { "value": "11kg weight" }
+      ]
+    }
+  ],
+  "id": "tc2000-g1",
+    "sub_category_id": "thermal-cyclers"
+}

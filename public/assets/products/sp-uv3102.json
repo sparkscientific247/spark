@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "SP-UV3102 - Spectrophotometer | Spark Scientific Pvt Ltd",
+    "description": "SP-UV3102 Spectrophotometer from Spark Scientific Pvt Ltd ensures precise optical performance and reliability for chemical and biological testing.",
+    "keywords": "SP-UV3102, SP-UV3102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SP-UV3102",
+  "sub_heading": "Spectrophotometer",
+  "overview": [
+    "The SP-UV3102 UV-Vis Spectrophotometer offers remarkable analytical precision thanks to a state-of-the-art double-beam optical system that makes it the eH1· Laboratory Spectrophotometer in rigorous laboratory services. The high-performance Digital Spectrophotometer for Labs has a wide-wavelength range of 190–1100 nm with high accuracy (±0.3 nm). Minimal stray light (≤0.03%T), a 10.1-inch colour touchscreen, and tough construction complete the broad-spectrum data, making the SP-UV3102 laboratory equipment for research, quality control, and academia. As a consistent laboratory instrument, it combines advanced technology and ease of use to make assured results that are reproducible, and consistent for even the most rigorous laboratory application laboratory evaluation workflow."
+  ],
+  "product_images": [
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（3）.png",
+      "alt": "SP-UV3102"
+    },
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（4）.png",
+      "alt": "SP-UV3102"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Optical Performance",
+      "value": [
+        "Precision double-beam optical system",
+        "Minimal stray light (≤0.03%T) for clear readings",
+        "Excellent photometric accuracy and repeatability",
+        "High stability for reliable long-term use"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "10.1-inch color touchscreen for easy control",
+        "Multiple scanning speeds for flexibility",
+        "USB and printer output for data management",
+        "Fixed cuvette holder ensures measurement consistency"
+      ]
+    },
+    {
+      "name": "Reliable Laboratory Design",
+      "value": [
+        "Quality light sources for consistent performance",
+        "Robust construction withstands daily use",
+        "Stable operation in various lab environments",
+        "Durable design for long-term reliability"
+      ]
+    },
+    {
+      "name": "Versatile Applications",
+      "value": [
+        "Ideal for research and quality control labs",
+        "Suitable for academic and industrial applications",
+        "Essential laboratory equipment for precise analysis",
+        "Trusted laboratory instrument for accurate data"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        { "value": "Double beam optical design" },
+        { "value": "2.0 nm spectral bandwidth" },
+        { "value": "190–1100 nm wavelength range" },
+        { "value": "≤0.03% stray light at 220 nm, 360 nm" }
+      ]
+    },
+    {
+      "name": "Performance Metrics",
+      "value": [
+        { "value": "±0.3 nm wavelength accuracy" },
+        { "value": "±0.002A photometric accuracy (0–0.5A)" },
+        { "value": "≤0.001 A/h stability" },
+        { "value": "High, medium, and slow scanning speeds" }
+      ]
+    },
+    {
+      "name": "Display & Output",
+      "value": [
+        { "value": "10.1-inch color touchscreen (1024×600)" },
+        { "value": "USB and printer output ports" },
+        { "value": "-0.3–3A photometric range" },
+        { "value": "Fixed 1cm cuvette holder" }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        { "value": "110/220V, 50/60Hz power input" },
+        { "value": "570×440×210 mm dimensions" },
+        { "value": "20 kg weight" },
+        { "value": "120W power consumption" }
+      ]
+    }
+  ],
+  "id": "sp-uv3102",
+  "sub_category_id": "spectrophotometer"
+}

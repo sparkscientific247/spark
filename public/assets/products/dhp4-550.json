@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "DHP4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "DHP4-550 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures precise lab mixing and heating with reliable performance.",
+    "keywords": "DHP4-550, Hotplates, LCD Glass Ceramic Hotplate with Timer, Hotplate with Magnetic Stirrer, DHP4-550 LED Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
+  },
+  "heading": "DHP4-550",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer delivers superior performance for demanding applications requiring precision heating and stirring. It features a 10-inch glass ceramic work plate that's easy to clean, chemically resistant, and ensures even heat distribution up to 500°C with PID control. With digital speed control from 100–1500 rpm and a powerful brushless DC motor, it handles volumes up to 30L effortlessly. The LCD displays real-time parameters while safety systems include over-temperature protection (540°C cutoff) and residual heat 'HOT' warnings (>50°C). This high-temperature magnetic hotplate stirrer is perfect for research, pharmaceutical, and industrial laboratories with high-volume throughput, making it ideal for demanding laboratory applications."
+  ],
+  "product_images": [
+    {
+      "src": "DHP4-550.png",
+      "alt": "DHP4-550"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise temperature control up to 550°C",
+        "Uniform heat distribution across entire surface",
+        "Fast heating with excellent temperature stability",
+        "Suitable for various laboratory containers"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "4-inch glass ceramic work surface",
+        "LCD digital display with timer function",
+        "Compact and space-saving design",
+        "Easy-to-clean, chemically resistant surface"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Residual heat warning indicator",
+        "Stable and durable construction",
+        "Safety lock function"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Heating Range", "value": "Room temperature to 550°C" },
+        { "key": "Temperature Control", "value": "Digital PID control" },
+        { "key": "Timer", "value": "1min-99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {  "value": "Sample preparation and heating" },
+        {  "value": "Chemical synthesis" },
+        {  "value": "Quality control testing" },
+        {  "value": "Educational laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "100x100mm (4-inch)" },
+        { "key": "Work Plate Material", "value": "Glass ceramic" },
+        { "key": "Dimensions", "value": "270x175x108mm" },
+        { "key": "Weight", "value": "2.2kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power", "value": "430W" },
+        { "key": "Heating Output", "value": "380W" },
+        { "key": "Over-temperature Protection", "value": "580°C" },
+        { "key": "Data Connector", "value": "RS232" }
+      ]
+    }
+  ],
+  "id": "dhp4-550",
+  "sub_category_id": "hotplates"
+}

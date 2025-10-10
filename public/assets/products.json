@@ -739,7 +739,7 @@
     "img_path": "Toppette.jpeg",
     "alt": "TopPette",
     "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
-    "description": ""
+    "description": "The TopPette is a high-end pipette for lab from DLAB that is made for accurately and efficiently "
   },
   {
     "id": "multi-channel-pipettes",
@@ -880,14 +880,14 @@
     "id": "duc-10",
     "name": "DUC-10",
     "sub_category_id": "low-temperature-cooling-circulator",
-    "img_path": "DUC-10.png",
+    "img_path": "DUC-10 (1).png",
     "alt": "DUC-10",
     "keywords": "DUC-10, DUC-10 High Precision Chiller, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
     "description": "We offer the DUC-10 High Precision Chiller, an advanced Low-Temperature"
   },
   {
     "id": "dcp-20",
-    "name": "DCP-20 ",
+    "name": "DCP-20",
     "sub_category_id": "low-temperature-cooling-circulator",
     "img_path": "DCP-20.png ",
     "alt": "DCP-20 ",
@@ -896,7 +896,7 @@
   },
   {
     "id": "dcp-17",
-    "name": "DCP-17 ",
+    "name": "DCP-17",
     "sub_category_id": "low-temperature-cooling-circulator",
     "img_path": "DCP-17.png ",
     "alt": " DCP-17",
@@ -907,14 +907,14 @@
     "id": "dcp-5",
     "name": "DCP-5",
     "sub_category_id": "low-temperature-cooling-circulator",
-    "img_path": "DCP-5.png",
+    "img_path": "DCP-5 案例1.png",
     "alt": "DCP-5 ",
     "keywords": "DCP-5, DCP-5 Low-Temperature Cooling Circulator Series, Low-Temperature Cooling Circulator, DLAB scientific instruments, Laboratory equipment, Lab instruments, Life science products, DLAB lab devices, Analytical laboratory instruments ",
     "description": "The DCP-5 Low-Temperature Cooling Circulator Series provides dependable temperature  "
   },
   {
     "id": "vc100",
-    "name": "VC100  ",
+    "name": "VC100",
     "sub_category_id": "vacuum-controller",
     "img_path": "VC100.png",
     "alt": "VC100 ",
@@ -925,7 +925,7 @@
     "id": "c410",
     "name": "C410",
     "sub_category_id": "vacuum-controller",
-    "img_path": "C410.png",
+    "img_path": "Unconfirmed 96272.crdownload",
     "alt": "C410",
     "keywords": "C410 , C410 Chemistry-design diapharm pump, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment ",
     "description": "The C410 is a high-performance diaphragm pump designed specifically for Chemistry "
@@ -962,7 +962,7 @@
     "id": "dg1616r",
     "name": "DG1616R",
     "sub_category_id": "high-speed-centrifuges",
-    "img_path": "DG1616R.png",
+    "img_path": "DG1616R-1.png",
     "alt": "DG1616R ",
     "keywords": "DG1616R , DG1616R centrifuges, DG1616R high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments ",
     "description": "The DG1616R is a top-tier high-speed centrifugation machine that meets the needs of today's "
@@ -1193,12 +1193,453 @@
     "description": "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer provides superior performance "
   },
   {
-    "id": "",
-    "name": "",
-    "sub_category_id": "",
-    "img_path": "",
-    "alt": "MS-H-ProM",
+    "id": "dhp4-550",
+    "name": "DHP4-550",
+    "sub_category_id": "hotplates",
+    "img_path": "DHP4-550.png",
+    "alt": "DHP4-550",
+    "keywords": "DHP4-550, Hotplates, LCD Glass Ceramic Hotplate with Timer, Hotplate with Magnetic Stirrer, DHP4-550 LED Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate",
+    "description": "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer delivers superior performance"
+  },
+  {
+    "id": "hp500-pro",
+    "name": "HP500-Pro",
+    "sub_category_id": "hotplates",
+    "img_path": "HP500-Pro.png",
+    "alt": "HP500-Pro",
+    "keywords": "HP500-Pro, Hotplates, LCD Digital Hotplate, Hotplate with Magnetic Stirrer, HP500-Pro LCD Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate",
+    "description": "The HP500-Pro LCD Digital Hotplate works great in your lab.  This high-tech hotplate"
+  },
+  {
+    "id": "dms5",
+    "name": "DMS5",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "DMS5.png",
+    "alt": "DMS5",
+    "description": "The DMS5 LCD Magnetic Stirrer with Timer makes current lab work easier",
+    "keywords": "DMS5, LCD Magnetic Stirrer with Timer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS5 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  {
+    "id": "dms4",
+    "name": "DMS4",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "DMS5.png",
+    "alt": "DMS4",
+    "keywords": "DMS4, LCD Glass Ceramic Magnetic Stirrer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The DMS4 LCD Glass Ceramic Magnetic Stirrer provides consistent and reliable mixing"
+  },
+  {
+    "id": "ms-m-s4",
+    "name": "MS-M-S4",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "548d8ddf-d3c8-478a-bb7d-b189efa3ab16.png",
+    "alt": "MS-M-S4.webp",
+    "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need"
+  },
+  {
+    "id": "ms-m-s6",
+    "name": "MS-M-S6",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-M-S6.webp",
+    "alt": "MS-M-S6",
+    "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughpu"
+  },
+  {
+    "id": "ms-t-s15",
+    "name": "MS-T-S15",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-T-S15.png",
+    "alt": "MS-T-S15",
+    "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity"
+  },
+  {
+    "id": "ms-mm-s10",
+    "name": "MS-M-S10",
+    "sub_category_id": "magnetic-stirrers",
+    "img_path": "MS-M-S10.png",
+    "alt": "MS-M-S10",
+    "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option "
+  },
+  {
+    "id": "os-t400-plus",
+    "name": "OS-T400-Plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS-T400-Plus (1).png",
+    "alt": "OS-T400-Plus",
+    "keywords": "OS-T400-Plus, OS-T400-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "The OS-T400-Plus overhead stirrer is an advanced laboratory instrument for high-end mixing"
+  },
+  {
+    "id": "os-t40-plus",
+    "name": "OS-T40-Plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS-T60-Plus2.png",
+    "alt": "OS-T40-Plus",
+    "keywords": "OS-T40-Plus, OS-T40-Plus-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "The OS-T40-Plus overhead stirrer is a sleekly designed laboratory device that mixes medium to"
+  },
+  {
+    "id": "os-t60-plus",
+    "name": "OS-T60-Plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l",
+    "img_path": "OS-T60-Plus1.png",
+    "alt": "OS-T60-Plus",
+    "keywords": "OS-T60-Plus, OS-T60-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments",
+    "description": "The OS-T60-Plus is a heavy-duty overhead stirrer designed for high-viscosity applications"
+  },
+  {
+    "id": "re500-e",
+    "name": "RE500-E",
+    "sub_category_id": "industrial-rotary-evaporator",
+    "img_path": "RE500-E.png",
+    "alt": "RE500-E",
+    "keywords": "RE500-E, RE500-E rotary evaporator,DLAB RE500-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments",
+    "description": "We offer the RE500-E advanced rotary evaporator, a new digital rotary evaporator designed for "
+  },
+  {
+    "id": "re1000-e",
+    "name": "RE1000-E",
+    "sub_category_id": "industrial-rotary-evaporator",
+    "img_path": "RE1000-E.png",
+    "alt": "RE1000-E",
+    "keywords": "RE1000-E, RE1000-E rotary evaporator,DLAB RE1000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments",
+    "description": "The RE1000-E rotary evaporator is the premier choice for using evaporation technology in"
+  },
+  {
+    "id": "re5000-e",
+    "name": "RE5000-E",
+    "sub_category_id": "industrial-rotary-evaporator",
+    "img_path": "RE5000-E.png",
+    "alt": "RE5000-E",
+    "keywords": "RE5000-E, RE5000-E rotary evaporator,DLAB RE5000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments",
+    "description": "The RE5000-E rotary evaporator is the state-of-the-art response to what DLAB sees as an "
+  },
+  {
+    "id": "re2000-e",
+    "name": "RE2000-E",
+    "sub_category_id": "industrial-rotary-evaporator",
+    "img_path": "RE2000-E.png",
+    "alt": "RE2000-E",
+    "keywords": "RE2000-E, RE2000-E rotary evaporator,DLAB RE2000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments",
+    "description": "The RE2000-E rotary evaporator provides great functionality for evaporation on an industrial "
+  },
+  {
+    "id": "sk-d1810-s",
+    "name": "SK-D1810-S",
+    "sub_category_id": "deck-rocking-shakers",
+    "img_path": "SK-D1810-S（2） (1).png",
+    "alt": "SK-D1810-S",
+    "keywords": "SK-D1810-S, Deck Rocking Shakers,Diagnostic Labs, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-D1810-S is an innovative Digital Rocking Shaker Machine that is specifically "
+  },
+  {
+    "id": "sk-o330-m",
+    "name": "SK-O330-M",
+    "sub_category_id": "deck-rocking-shakers",
+    "img_path": "SK-O330-M (1).png",
+    "alt": "SK-O330-M",
+    "keywords": "SK-O330-M, Deck Rocking Shakers,Diagnostic Labs, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
+    "description": "The SK-O330-M is a versatile Digital Rocking Shaker Machine that brings dependable"
+  },
+  {
+    "id": "mx-s-plus",
+    "name": "MX-S+",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-S+.png",
+    "alt": "MX-S+",
+    "keywords": "X-S+ , MX-S+ Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "Introducing the MX-S+ Digital Vortex Mixer, the compact mixer designed for easy mixing of "
+  },
+  {
+    "id": "mx-pro",
+    "name": "MX-Pro",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-Pro(1).png",
+    "alt": "MX-Pro",
+    "keywords": "MX-Pro , MX-Pro Infrared Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-Pro Infrared Digital Vortex Mixer is a smart, hands-free approach to modern laboratories. "
+  },
+  {
+    "id": "mx-c",
+    "name": "MX-C",
+    "sub_category_id": "vortex-mixers",
+    "img_path": "MX-C.png",
+    "alt": "MX-C",
+    "keywords": "MX-C, MX-C Cell Disruptor, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
+    "description": "The MX-C Cell Disruptor is a flexible Digital Microplate Mixer that is an effective cell disruption "
+  },
+  {
+    "id": "sk-r30s-e-tube-rotators",
+    "name": "SK-R30S-E",
+    "sub_category_id": "tube-rotators",
+    "img_path": "SK-R30S-E.jpeg",
+    "alt": "SK-R30S-E",
+    "keywords": "SK-R30S-E , SK-R30S-E Short Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The SK-R30S-E Short Deck Rocking Rotator is a precision-engineered Tube Rotator designed for "
+  },
+  {
+    "id": "sk-R30l-e-tube-rotators",
+    "name": "SK-R30L-E",
+    "sub_category_id": "tube-rotators",
+    "img_path": "SK-R30L-E.jpeg",
+    "alt": "SK-R30L-E",
+    "keywords": "SK-R30L-E, SK-R30L-E Long Deck Rocking Rotator, Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The SK-R30L-E Long Deck Rocking Rotator is a versatile Digital Tube Rotator engineered "
+  },
+  {
+    "id": "sk-r30d-e-tube-rotators",
+    "name": "SK-R30D-E",
+    "sub_category_id": "tube-rotators",
+    "img_path": "SK-R30D-E.jpeg",
+    "alt": "SK-R30D-E ",
+    "keywords": "SK-R30D-E, SK-R30D-E Long Deck Double Layer Rocking Rotator, Long Deck Double Layer Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
+    "description": "The SK-R30D-E Long Deck Double Layer Rocking Rotator is a high-capacity Digital Tube Rotator "
+  },
+  {
+    "id": "tc2000-g1",
+    "name": "TC2000-G1",
+    "sub_category_id": "thermal-cyclers",
+    "img_path": "TC2000-G1.png",
+    "alt": "TC2000-G1",
+    "keywords": "TC2000-G1, TC2000-G1 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
+    "description": "The DLAB Thermal Cyclers TC2000-G1 Thermal Cycler Gradient is a top-of-the-line device"
+  },
+  {
+    "id": "tc2000-g2",
+    "name": "TC2000-G2",
+    "sub_category_id": "thermal-cyclers",
+    "img_path": "TC2000-G2.png",
+    "alt": "TC2000-G2",
+    "keywords": "TC2000-G2, TC2000-G2 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments",
+    "description": "The TC2000-G2 Thermal Cycler Gradient represents the next generation of precision in "
+  },
+  {
+    "id": "tc2000-g3",
+    "name": "TC2000-G3",
+    "sub_category_id": "thermal-cyclers",
+    "img_path": "TC2000-G3.png",
+    "alt": "TC2000-G3",
+    "description": "Elevate your results with the TC2000-G3 Thermal Cycler Gradient, a top-quality model from the DLAB",
+    "keyword": "TC2000-G3, TC2000-G3 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
+  },
+  {
+    "id": "sp-uv2101",
+    "name": "SP-UV2101",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（2）.png",
+    "alt": "SP-UV2101",
+    "keywords": "SP-UV2101, SP-UV2101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV2101 is a UV-Vis Spectrophotometer designed to provide precision and reliability for "
+  },
+  {
+    "id": "sp-uv2102",
+    "name": "SP-UV2102",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（1）.png",
+    "alt": "SP-UV2102",
+    "keywords": "SP-UV2102, SP-UV2102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV2102 UV-Vis Spectrophotometer is a very accurate and trustworthy Laboratory "
+  },
+  {
+    "id": "sp-uv3101",
+    "name": "SP-UV3101",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（2）.png",
+    "alt": "SP-UV3101",
+    "keywords": "SP-UV3101, SP-UV3101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV3101 UV-Vis Spectrophotometer represents a new level of accuracy enabled by it"
+  },
+  {
+    "id": "sp-uv3102",
+    "name": "SP-UV3102",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（3）.png",
+    "alt": "SP-UV3102",
+    "keywords": "SP-UV3102, SP-UV3102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-UV3102 UV-Vis Spectrophotometer offers remarkable analytical precision thanks to a "
+  },
+  {
+    "id": "sp-xuv5101",
+    "name": "SP-XUV5101",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（4） (1).png",
+    "alt": "SP-XUV5101",
+    "keywords": "SP-XUV5101, SP-XUV5101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-XUV5101 UV-Vis Spectrophotometer is the ultimate in optical accuracy"
+  },
+  {
+    "id": "sp-xuv5102",
+    "name": "SP-XUV5102",
+    "sub_category_id": "spectrophotometer",
+    "img_path": "SP-UV2101_2102_3101_3102_5101_5102（1）.png",
+    "alt": "SP-XUV5102",
+    "keywords": "SP-XUV5102, SP-XUV5102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
+    "description": "The SP-XUV5102 UV-Vis Spectrophotometer offers superior performance with "
+  },
+  {
+    "id": "hipette-lts",
+    "name": "HiPette-LTS",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "Hipette-LTS.png",
+    "alt": "HiPette-LTS",
+    "keywords": "HiPette-LTS, HiPette-LTS Light feel manual adjustable color pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The HiPette-LTS Light Feel Manual Adjustable Color Pipette transforms liquid handling "
+  },
+  {
+    "id": "hipette-colorful",
+    "name": "HiPette Colorful",
+    "sub_category_id": "mechanical-pipettes",
+    "img_path": "2.5ul.png",
+    "alt": "HiPette Colorful",
+    "keywords": "HiPette Colorful, HiPette Colorful Fully Autoclavable Mechanical Pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The HiPette Colorful Fully Autoclavable Mechanical Pipette brings together precision"
+  },
+  {
+    "id": "dPette-plus-multi-functional-8-channel",
+    "name": "dPette+ Multi-functional 8-channel",
+    "sub_category_id": "electronic-pipettes",
+    "img_path": "dPette.png",
+    "alt": "dPette+ Multi-functional 8-channel ",
+    "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette,  Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory,  Liquid Handling,  laboratory equipment, laboratory instruments",
+    "description": "The dPette+ Multi-functional 8-channel electronic pipette, changes the game for efficiency "
+  },
+  {
+    "id": "mini-pipette",
+    "name": "Mini Pipette",
+    "sub_category_id": "pipette-controller",
+    "img_path": "minipette1.png",
+    "alt": "Mini Pipette",
+    "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette, Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The Mini Pipette (Premium Model) is a fixed-volume pipette designed for quick and reliable liquid"
+  },
+  {
+    "id": "dtrite-pro",
+    "name": "dTrite-Pro",
+    "sub_category_id": "electronic-dispenser-and-titrator",
+    "img_path": "dTrite-Pro (1).png",
+    "alt": "dTrite-Pro",
+    "keywords": "dTrite-Pro, dTrite-Pro Electronic Titration, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments",
+    "description": "The dTrite-Pro Electronic Titration system provides laboratories with accuracy and connectivity."
+  },
+  {
+    "id": "ecovac",
+    "name": "EcoVac",
+    "sub_category_id": "vacuum-aspiration-system",
+    "img_path": "EcoVac.png",
+    "alt": "EcoVac",
     "keywords": "",
-    "description": ""
+    "description": "The EcoVac Economical Vacuum Aspirator 2L offers dependable vacuum power to effectively "
+  },
+  {
+    "id": "dep-600",
+    "name": "DEP-600",
+    "sub_category_id": "electrophoresis-power-supplies",
+    "img_path": "DEP-600.png",
+    "alt": "DEP-600",
+    "keywords": "DEP-600, DEP-600 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products",
+    "description": "The DLAB DEP-600 Electrophoresis Power Supply is the top-of-the-line laboratory devices, "
+  },
+  {
+    "id": "dep-300",
+    "name": "DEP-300",
+    "sub_category_id": "electrophoresis-power-supplies",
+    "img_path": "DEP-600 (2).png",
+    "alt": "DEP-300",
+    "keywords": "DEP-300, DEP-300 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products",
+    "description": "The DEP-300 Electrophoresis Power Supply is a flexible laboratory piece of equipment"
+  },
+  {
+    "id": "dep-300hc",
+    "name": "DEP-300HC",
+    "sub_category_id": "electrophoresis-power-supplies",
+    "img_path": "DEP-300HC.png",
+    "alt": "DEP-300HC",
+    "keywords": "DEP-300HC, DEP-300HC Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products",
+    "description": "The DEP-300HC Electrophoresis Power Supply from DLAB is high-capacity laboratory equipment"
+  },
+  {
+    "id": "dl-mini01",
+    "name": "DL-Mini01",
+    "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-Mini01.png",
+    "alt": "DL-Mini01",
+    "keywords": "DL-Mini01, DL-Mini01 Vertical electrophoresis tank (double plate), Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-Mini01 Vertical Electrophoresis Tank (Double Plate) is a small, high-performance "
+  },
+  {
+    "id": "dl-mini04",
+    "name": "L-Mini04",
+     "sub_category_id": "electrophoresis-tank",
+    "img_path": "L-Mini04.png",
+    "alt": "L-Mini04",
+    "keywords": "DL-Mini04, DL-Mini04 Vertical electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-Mini04 Vertical Electrophoresis Tank is an efficient, highly functional, and fully adjustable"
+  },
+  {
+    "id": "dl-zy02",
+    "name": "DL-ZY02",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-ZY02.png",
+    "alt": "DL-ZY02",
+    "keywords": "DL-ZY02, DL-ZY02 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-ZY02 Transfer Electrophoresis Tank is a specially designed electrophoresis tank "
+  },
+  {
+    "id": "dl-zy03",
+    "name": "DL-ZY03",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-ZY03.png",
+    "alt": "DL-ZY03",
+    "keywords": "DL-ZY03, DL-ZY03 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-ZY03 Transfer Electrophoresis Tank is a specialized electrophoresis system developed for"
+  },
+  {
+    "id": "dl-zy04",
+    "name": "DL-ZY04",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-ZY04.png",
+    "alt": "DL-ZY04",
+    "keywords": "DL-ZY04, DL-ZY04 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-ZY04 Transfer Electrophoresis Tank is an advanced electrophoresis system that has been"
+  },
+  {
+    "id": "dl-sub01",
+    "name": "DL-SUB01",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-SUB01.png",
+    "alt": "DL-SUB01",
+    "keywords": "DL-SUB01, DL-SUB01 Horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-SUB01 Horizontal Electrophoresis Tank, an electrophoresis system for rapid separation"
+  },
+  {
+    "id": "dl-sub02",
+    "name": "DL-SUB02",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-SUB02.png",
+    "alt": "DL-SUB02",
+    "keywords": "DL-SUB02, DL-SUB02 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-SUB02 Multi-functional Horizontal Electrophoresis Tank from DLAB provides a "
+  },
+  {
+    "id": "dl-sub03",
+    "name": "DL-SUB03",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-SUB03.png",
+    "alt": "DL-SUB03",
+    "keywords": "DL-SUB03, DL-SUB03 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "DLAB's DL-SUB03 Multi-functional Horizontal Electrophoresis Tank is the next generation of"
+  },
+  {
+    "id": "dl-sub03-plus",
+    "name": "DL-SUB03+",
+      "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-SUB03+.png",
+    "alt": "DL-SUB03+",
+    "keywords": "DL-SUB03+, DL-SUB03+ Multi-functional blue light integrated horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
+    "description": "The DL-SUB03+ Multi-functional Blue Light Integrated Horizontal Electrophoresis Tank from"
   }
 ]

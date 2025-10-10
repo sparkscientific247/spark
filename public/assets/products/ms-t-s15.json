@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "MS-T-S15 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
+    "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-T-S15",
+  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "overview": [
+    "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
+  ],
+  "product_images": [
+    {
+      "src": "MS-T-S15.png",
+      "alt": "MS-T-S15"
+    },
+     {
+      "src": "15通道（新面板）.png",
+      "alt": "MS-T-S15"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "15 independent stirring positions",
+        "Three independently controlled groups",
+        "Speed range: 100-1500 rpm",
+        "Max capacity: 0.4L per position"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Aluminum work plates with laser engraving",
+        "LCD display for speed and time monitoring",
+        "Group-based control system",
+        "Compact, space-saving design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection",
+        "Spark-free brushless motors",
+        "Stable, non-slip base",
+        "Low noise operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Positions", "value": "15 (3 groups of 5)" },
+        { "key": "Speed Range", "value": "100-1500 rpm" },
+        { "key": "Timer", "value": "1min-99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control testing" },
+        { "value": "Academic research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "460x304mm total area" },
+        { "key": "Material", "value": "Aluminum" },
+        { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+        { "key": "Dimensions", "value": "615x307x90mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Total Power", "value": "54W" },
+        { "key": "Weight", "value": "9.2 kg" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-t-s15",
+  "sub_category_id": "magnetic-stirrers"
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DEP-300HC - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+    "description": "DEP-300HC Power Supply by Spark Scientific Pvt Ltd supports high current output with precision control for electrophoresis applications.",
+    "keywords": "DEP-300HC, DEP-300HC Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+  },
+  "heading": "DEP-300HC",
+  "sub_heading": "Electrophoresis Power Supply",
+  "overview": [
+    "The DEP-300HC Electrophoresis Power Supply from DLAB is high-capacity laboratory equipment for demanding applications. This scientific equipment provides strong power up to 400W and can perform high-current methods. With a four-spindle and three operational modes, it is an indispensable analytical tool for high-throughput labs. The DEP-300HC, as a premium DLAB product, combines strong performance and user-friendly touchscreen design for reliability as a laboratory instrument for essential research and diagnostic workflows."
+  ],
+  "product_images": [
+    {
+      "src": "DEP-300HC.png",
+      "alt": "DEP-300HC"
+    }
+  ],
+  "features": [
+    {
+      "name": "High-Capacity Performance",
+      "value": [
+        "400W maximum power output",
+        "High-current capability (0-3000mA)",
+        "Stable voltage delivery (0-300V)",
+        "Precision power control"
+      ]
+    },
+    {
+      "name": "Advanced Connectivity",
+      "value": [
+        "4 independent output sockets",
+        "USB interface for data recording",
+        "Multi-protocol programming",
+        "Flexible timer (1min to 99h59min)"
+      ]
+    },
+    {
+      "name": "Intelligent Safety Systems",
+      "value": [
+        "Comprehensive overload protection",
+        "Short-circuit safety features",
+        "Configurable alarm settings",
+        "No-load detection and protection"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "LCD touchscreen interface",
+        "Triple output modes (V/C/P)",
+        "Real-time parameter monitoring",
+        "Easy-to-navigate menu system"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Power Specifications",
+      "value": [
+        { "key": "Voltage Range", "value": "0~300V" },
+        { "key": "Current Range", "value": "0~3000mA" },
+        { "key": "Power Range", "value": "0~400W" },
+        { "key": "Resolution", "value": "1V/1mA/1W" }
+      ]
+    },
+    {
+      "name": "Control & Display",
+      "value": [
+        { "key": "Display Type", "value": "LCD touchscreen" },
+        { "key": "Output Types", "value": "Constant V/C/P" },
+        { "key": "Interface", "value": "USB" },
+        { "key": "Programming", "value": "Multi-step" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "310×260×115mm" },
+        { "key": "Weight", "value": "2.05kg" },
+        { "key": "Operating Temp", "value": "0℃~40℃" },
+        { "key": "Humidity", "value": "≤95%" }
+      ]
+    },
+    {
+      "name": "System Specifications",
+      "value": [
+        { "key": "Output Sockets", "value": "4 sets" },
+        { "key": "Time Setting", "value": "1min~99h59min" },
+        { "key": "Input Voltage", "value": "100-240V, 50/60Hz" },
+        { "key": "Safety Standards", "value": "Full compliance" }
+      ]
+    }
+  ],
+  "id": "dep-300hc",
+  "sub_category_id": "electrophoresis-power-supplies"
+}

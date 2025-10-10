@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "SK-O330-M - 3D Shaker | Spark Scientific Pvt Ltd",
+    "description": "SK-O330-M 3D Shaker by Spark Scientific Pvt Ltd provides efficient orbital motion for consistent mixing. Suitable for staining, washing, and hybridization.",
+    "keywords": "Keywords:- SK-O330-M, Deck Rocking Shakers,Diagnostic Labs, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-O330-M",
+  "sub_heading": "3D Shaker",
+  "overview": [
+    "The SK-O330-M is a versatile Digital Rocking Shaker Machine that brings dependable orbital mixing to your Diagnostic Labs and research workstations. As a key member of the trusted DLAB shakers family, this laboratory shaker delivers the precise digital control and consistent performance you need for everything from delicate cell cultures to everyday mixing tasks. With a broad speed range of 70-400 rpm and a 10mm orbital throw, it ensures your samples are processed efficiently and uniformly. What truly sets the SK-O330-M apart from other Rocking Shakers is its robust build and user-friendly interface, making it a solid and valuable piece of laboratory equipment for any collection of laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "SK-O330-M (1).png",
+      "alt": " SK-O330-M"
+    }
+  ],
+ "features": [
+    {
+      "name": "Precise Orbital Motion",
+      "value": [
+        "10mm orbital amplitude for efficient mixing",
+        "Wide speed range from 70–400 rpm",
+        "Consistent motion for reproducible results",
+        "Ideal for various laboratory applications"
+      ]
+    },
+    {
+      "name": "Advanced Digital Control",
+      "value": [
+        "Clear LCD displays for speed and timing",
+        "Flexible timer from 1 minute to 19 hours 59 minutes",
+        "Precise speed adjustment capabilities",
+        "User-friendly digital interface"
+      ]
+    },
+    {
+      "name": "Robust Construction",
+      "value": [
+        "Powerful brushless DC motor for reliability",
+        "3kg maximum load capacity",
+        "Durable build for long-term use",
+        "Stable operation even at high speeds"
+      ]
+    },
+    {
+      "name": "Laboratory Optimized",
+      "value": [
+        "IP21 protection for added safety",
+        "Compact design saves bench space",
+        "Suitable for various Diagnostic Labs needs",
+        "Essential laboratory equipment for daily use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Timing",
+      "value": [
+        { "key": "Motion Type", "value": "Orbital Shaker" },
+        { "key": "Amplitude", "value": "10mm" },
+        { "key": "Speed Range", "value": "70–400 rpm" },
+        { "key": "Time Settings", "value": "1min–19h59min" }
+      ]
+    },
+    {
+      "name": "Motor & Power",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Power Input", "value": "25W" },
+        { "key": "Voltage", "value": "100–240V" },
+        { "key": "Frequency", "value": "50/60Hz" }
+      ]
+    },
+    {
+      "name": "Capacity & Display",
+      "value": [
+        { "key": "Max Load Capacity", "value": "3kg" },
+        { "key": "Speed Display", "value": "LCD" },
+        { "key": "Timer Display", "value": "LCD" },
+        { "key": "Work Plate", "value": "335×335mm" }
+      ]
+    },
+    {
+      "name": "Physical & Environmental",
+      "value": [
+        { "key": "Dimensions", "value": "420×370×100mm" },
+        { "key": "Weight", "value": "9.8kg" },
+        { "key": "Ambient Temperature", "value": "5–40°C" },
+        { "key": "Ambient Humidity", "value": "80% RH" }
+      ]
+    }
+  ],
+  "id": "sk-o330-m",
+  "sub_category_id": "deck-rocking-shakers"
+}

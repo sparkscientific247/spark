@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "RE5000-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+    "description": "RE5000-E Industrial Rotary Evaporator by Spark Scientific Pvt Ltd delivers high-capacity solvent evaporation for research labs.",
+    "keywords": "RE5000-E, RE5000-E rotary evaporator,DLAB RE5000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+  },
+  "heading": "RE5000-E",
+  "sub_heading": "Industrial Rotary Evaporator",
+  "overview": [
+    "The RE5000-E rotary evaporator is the state-of-the-art response to what DLAB sees as an increasingly more important industrial-scale evaporation need. This high-capacity rotary evaporator has a substantial 50L capacity and offers an exceptionally high level of performance in large volume solvent recovery and concentration processes, thanks to its quality design and features. The DLAB RE5000-E rotary evaporator is equipped with advanced digital controls, effective condensation systems, and sustained vacuum performance, making it an absolutely necessary laboratory instrument for pharmaceutical manufacturing and chemical processing facilities. As a top laboratory instrument, this Industrial Rotary Evaporator offers the highest level of performance and reliability for the most severe evaporation demands in both the laboratory and industrial workflows, setting new measurements of performance in the industrial evaporation platform."
+],
+  "product_images": [
+    {
+      "src": "RE5000-E.png",
+      "alt": "RE5000-E"
+    }
+  ],
+  "features": [
+    {
+      "name": "Capacity & Performance",
+      "value": [
+        "Massive 50L evaporation flask capacity",
+        "Digital LCD display with precise control",
+        "Bath temperature range up to 100°C",
+        "Industrial-grade vacuum system"
+      ]
+    },
+    {
+      "name": "Safety & Control",
+      "value": [
+        "Automatic lifting mechanism",
+        "Comprehensive over-temperature protection",
+        "Motor overload safety features",
+        "Emergency stop functionality"
+      ]
+    },
+    {
+      "name": "Construction Quality",
+      "value": [
+        "Industrial-grade stainless steel construction",
+        "High-efficiency condensation system",
+        "Leak-proof sealing technology",
+        "Corrosion-resistant components"
+      ]
+    },
+    {
+      "name": "Precision Engineering",
+      "value": [
+        "Advanced temperature monitoring",
+        "Precise digital speed control",
+        "Automatic height adjustment",
+        "Real-time parameter display"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Core Functions",
+      "value": [
+        { "key": "Maximum Rotation Speed", "value": "130 rpm" },
+        { "key": "Temperature Range", "value": "Ambient to 100°C" },
+        { "key": "Lifting Range", "value": "0-250mm adjustable" },
+        { "key": "Display", "value": "Digital LCD interface" }
+      ]
+    },
+    {
+      "name": "Capacity Specifications",
+      "value": [
+        { "key": "Evaporation Flask", "value": "50L capacity" },
+        { "key": "Temperature range", "value": "20-100℃ (Water)" },
+        { "key": "Heating Power", "value": "5000W" },
+        { "key": "Dimensions", "value": "1030x510x1370mm" }
+      ]
+    },
+    {
+      "name": "Industrial Applications",
+      "value": [
+        { "value": "Pharmaceutical manufacturing scale-up" },
+        { "value": "Chemical processing plants" },
+        { "value": "Industrial solvent recovery" },
+        { "value": "Large-volume concentration" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "380V/50Hz industrial" },
+        { "key": "Ultimate vacuum", "value": "9 m bar" },
+        { "key": "Time Setting Range", "value": "0-999 min" },
+        { "key": "Safety Certification", "value": "Industrial standards" }
+      ]
+    }
+  ],
+  "id": "re5000-e",
+ "sub_category_id": "industrial-rotary-evaporator"
+}

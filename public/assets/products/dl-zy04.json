@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "DL-ZY04 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-ZY04 Electrophoresis Tank from Spark Scientific Pvt Ltd offers advanced gel separation with durable, easy-to-clean design.",
+    "keywords": "DL-ZY04, DL-ZY04 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-ZY04",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-ZY04 Transfer Electrophoresis Tank is an advanced electrophoresis system that has been purposefully designed as part of a professional-grade transfer electrophoresis system that enhances high-throughput for protein transfers from small gels. The DLAB electrophoresis tank is a high-end molecular biology electrophoresis tank that has greater performance during gel electrophoresis, owing to the supporting 5.5cm electrode spacing and integrated cooling system. The specialized DLAB electrophoresis tank is able to process four, 83×73 mm, gels at once, making this apparatus essential for challenging protein analysis environments. The DL-ZY04 has 99.99% platinum electrodes that offer reliability in performance in polycarbonate construction, and as essential laboratory equipment, it represents the highest class of scientific instruments in typical laboratory settings in molecular biology."
+  ],
+  "product_images": [
+    {
+      "src": "DL-ZY04.png",
+      "alt": "DL-ZY04"
+    }
+  ],
+  "features": [
+    {
+      "name": "High-Capacity Transfer",
+      "value": [
+        "Transfers four gels simultaneously",
+        "Fast, high-quality protein transfer",
+        "5.5cm optimized electrode spacing",
+        "Special bubble removal roller"
+      ]
+    },
+    {
+      "name": "Premium Construction",
+      "value": [
+        "Transparent polycarbonate material",
+        "Leak-proof injection molding",
+        "99.99% platinum electrodes",
+        "Corrosion and aging resistant"
+      ]
+    },
+    {
+      "name": "Advanced Cooling",
+      "value": [
+        "Built-in blue cooling unit",
+        "Efficient heat absorption",
+        "Stable temperature control",
+        "Optimal transfer conditions"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Special open gel cassettes",
+        "Easy operation and handling",
+        "Multiple security features",
+        "Compatible with standard protocols"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Transfer Parameters",
+      "value": [
+        { "key": "Effective area", "value": "110×90mm" },
+        { "value": "Four gel capacity" },
+        { "value": "5.5cm electrode distance" },
+        { "value": "High-purity platinum electrodes" }
+      ]
+    },
+    {
+      "name": "Cooling System",
+      "value": [
+        { "value": "Blue cooling unit included" },
+        { "value": "Efficient heat management" },
+        { "value": "Prevents overheating" },
+        { "value": "Maintains efficiency" }
+      ]
+    },
+    {
+      "name": "Electrical Specifications",
+      "value": [
+        { "value": "99.99% platinum electrodes" },
+        { "value": "Strong electric field" },
+        { "value": "Optimal conductivity" },
+        { "value": "Stable current delivery" }
+      ]
+    },
+    {
+      "name": "Standard Configuration",
+      "value": [
+        { "value": "Lid with cables (1 set)" },
+        { "value": "Bottom tank (1 piece)" },
+        { "value": "Transfer core (1 set)" },
+        { "value": "Gel holder cassettes (4)" },
+        { "value": "Blue cooling unit (1)" },
+        { "value": "Transfer sponge pads (8)" }
+      ]
+    }
+  ],
+  "id": "dl-zy04",
+  "sub_category_id": "electrophoresis-tank"
+}

@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "MS-M-S6 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
+    "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-M-S6",
+  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "overview": [
+    "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
+  ],
+  "product_images": [
+    {
+      "src": "MS-M-S6.webp",
+      "alt": "MS-M-S6"
+    },
+     {
+      "src": "ed835fb2-db1e-4ec4-b1a0-b08488c765b8.webp",
+      "alt": "MS-M-S6"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Six independent stirring stations",
+        "Individual speed control: 200-1500 rpm per channel",
+        "Maximum capacity: 3L per position (H₂O)",
+        "Brushless DC motors for reliable operation"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum work plates",
+        "Individual LCD displays per station",
+        "Compact, space-saving design",
+        "Chemical and temperature-resistant surfaces"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection on all channels",
+        "Spark-free motor operation",
+        "Stable construction with non-slip base",
+        "Low noise and vibration levels"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "6 independent stations" },
+        { "key": "Speed Range", "value": "200-1500 rpm per position" },
+        { "key": "Display", "value": "LCD digital per channel" },
+        { "key": "Control", "value": "Individual parameter settings" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control laboratories" },
+        { "value": "Academic and research institutions" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134mm per station" },
+        { "key": "Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "564×523×127mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+        { "key": "Weight", "value": "12.7 kg" },
+        { "key": "Protection", "value": "IP21 rated" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-m-s6",
+  "sub_category_id": "magnetic-stirrers"
+}

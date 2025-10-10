@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "DEP-600 - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+    "description": "DEP-600 Power Supply by Spark Scientific Pvt Ltd delivers stable voltage and current for accurate electrophoresis gel runs in research labs.",
+    "keywords": "DEP-600, DEP-600 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+  },
+  "heading": "DEP-600",
+  "sub_heading": "Electrophoresis Power Supply",
+  "overview": [
+    "The DLAB DEP-600 Electrophoresis Power Supply is the top-of-the-line laboratory devices, allowing for precise and reliable performance for the most demanding laboratory environments. This innovative scientific instrument has four independent outputs and three operational modes, paving the way for professional uses for nucleic acid separations and protein analysis. As a flagship product within the DLAB devices, this robust laboratory framework ensures performant enough for high throughput laboratories, yet an easy-to-use scientific instrument with an intuitive touch screen interface."
+  ],
+  "product_images": [
+    {
+      "src": "DEP-600.png",
+      "alt": "DEP-600"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Control & Performance",
+      "value": [
+        "Advanced LCD touchscreen for intuitive programming",
+        "Triple output modes: constant voltage, current, and power",
+        "Multi-CPU control system for maximum stability",
+        "Automatic mode switching for optimal performance"
+      ]
+    },
+    {
+      "name": "Enhanced Productivity Features",
+      "value": [
+        "Four independent output sockets",
+        "Real-time data recording via USB interface",
+        "Multi-step programming with tabular entry",
+        "Power failure recovery system"
+      ]
+    },
+    {
+      "name": "Safety & Protection Systems",
+      "value": [
+        "Comprehensive short-circuit protection",
+        "Configurable no-load protection",
+        "Adjustable alarm and buzzer settings",
+        "Low current maintenance options"
+      ]
+    },
+    {
+      "name": "Space Optimization & Design",
+      "value": [
+        "Anti-slip groove stacking capability",
+        "Compact laboratory footprint",
+        "Efficient heat dissipation design",
+        "Easy-access interface layout"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Power & Performance Specifications",
+      "value": [
+        { "key": "Voltage Range", "value": "0~600V" },
+        { "key": "Current Range", "value": "0~600mA" },
+        { "key": "Power Range", "value": "0~360W" },
+        {
+          "key": "Resolution",
+          "value": "Voltage (1V), Current (1mA), Power (1W)"
+        }
+      ]
+    },
+    {
+      "name": "Display & Interface Specifications",
+      "value": [
+        { "key": "Display Type", "value": "LCD touchscreen" },
+        { "key": "Output Types", "value": "Constant Voltage, Current, Power" },
+        { "key": "Interface", "value": "USB connectivity" },
+        { "key": "Programming", "value": "Multi-step tabular entry" }
+      ]
+    },
+    {
+      "name": "Physical & Environmental Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "310×260×115mm" },
+        { "key": "Weight", "value": "1.96kg" },
+        { "key": "Operating Temperature", "value": "0℃~40℃" },
+        { "key": "Humidity Range", "value": "≤95%" }
+      ]
+    },
+    {
+      "name": "System & Connectivity Specifications",
+      "value": [
+        { "key": "Output Sockets", "value": "4 sets" },
+        { "key": "Time Setting Range", "value": "1min ~ 99h59min" },
+        { "key": "Input Voltage", "value": "100-120V/200-240V, 50/60Hz" },
+        { "key": "Safety Standards", "value": "Full laboratory compliance" }
+      ]
+    }
+  ],
+  "id": "dep-600",
+  "sub_category_id": "electrophoresis-power-supplies"
+}

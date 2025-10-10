@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "DL-ZY02 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-ZY02 Electrophoresis Tank from Spark Scientific Pvt Ltd offers precision results with safe, durable construction for DNA and protein analysis.",
+    "keywords": "DL-ZY02, DL-ZY02 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-ZY02",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-ZY02 Transfer Electrophoresis Tank is a specially designed electrophoresis tank for fast and high-quality protein transfer. It is designed to work with DL-MINI01 and DL-MINI04 Vertical Electrophoresis Tanks and guarantees high-efficiency blots due to optimized electric fields and cooling options. The electrophoresis tank has 99.99% platinum electrodes and a leak-proof polycarbonate design, ensuring dependable performance for protein gel electrophoresis. The DL-ZY02 is a necessary instrument in the molecular biology lab equipment family, standing out among scientific instruments for its ease of use and accuracy."
+  ],
+  "product_images": [
+    {
+      "src": "DL-ZY02.png",
+      "alt": "DL-ZY02"
+    }
+  ],
+  "features": [
+    {
+      "name": "Efficient Transfer Design",
+      "value": [
+        "Fast, high-quality protein transfer",
+        "Transfers two 83×73mm gels simultaneously",
+        "4cm electrode spacing for strong electric field",
+        "Special bubble roller for bubble removal"
+      ]
+    },
+    {
+      "name": "Premium Materials & Construction",
+      "value": [
+        "Highly transparent polycarbonate tank",
+        "One-time injection molding, leak-proof",
+        "99.99% high-purity platinum electrodes",
+        "Corrosion and aging resistant"
+      ]
+    },
+    {
+      "name": "Temperature Control Options",
+      "value": [
+        "Built-in ice cooling unit included",
+        "Blue cooling unit available",
+        "Efficient heat absorption",
+        "Stable transfer conditions"
+      ]
+    },
+    {
+      "name": "Safety & Usability",
+      "value": [
+        "Multiple security designs",
+        "Special open gel holder cassette",
+        "Easy to operate and handle",
+        "Compatible with DL-Mini01/04"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Transfer Parameters",
+      "value": [
+        { "key": "Transfer area", "value": "110×90mm" },
+        { "key": "Effective gel area", "value": "110×90mm" },
+        { "value": "Compatible with DL-Mini01/04" },
+        { "value": "Dual gel transfer capability" }
+      ]
+    },
+    {
+      "name": "Electrical Specifications",
+      "value": [
+        { "value": "High-purity platinum electrodes" },
+        { "value": "Optimized electrode spacing" },
+        { "value": "Efficient field generation" },
+        { "value": "Stable current delivery" }
+      ]
+    },
+    {
+      "name": "Cooling System",
+      "value": [
+        { "value": "Ice cooling unit (1 piece)" },
+        { "value": "Blue cooling unit (2 pieces)" },
+        { "value": "Effective heat management" },
+        { "value": "Maintains optimal temperature" }
+      ]
+    },
+    {
+      "name": "Standard Configuration",
+      "value": [
+        { "value": "Lid with cables (1 set)" },
+        { "value": "Bottom tank (1 piece)" },
+        { "value": "Transfer core (1 set)" },
+        { "value": "Gel holder cassettes (2 pieces)" },
+        { "value": "Transfer sponge pads (4 pieces)" }
+      ]
+    }
+  ],
+  "id": "dl-zy02",
+  "sub_category_id": "electrophoresis-tank"
+}

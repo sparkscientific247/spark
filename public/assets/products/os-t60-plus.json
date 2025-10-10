@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "OS-T60-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+    "description": "OS-T60-Plus Overhead Stirrer by Spark Scientific Pvt Ltd offers strong mixing capability for laboratory volumes up to 70L.",
+    "keywords": "OS-T60-Plus, OS-T60-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "OS-T60-Plus",
+  "sub_heading": "Overhead Stirrers 20,40,70L",
+  "overview": [
+    "The OS-T60-Plus is a heavy-duty overhead stirrer designed for high-viscosity applications. This fully-featured advanced apparatus is a digital LCD overhead stirrer with a brushless DC motor with torque of 60N·cm, speed ranges of 50-2200 rpm, and viscosity up to 50,000 mPa·s. The large LCD provides a full display of speed, torque and process parameters in a real-time view. The OS-T60-Plus also features a programmable timer (0-99h59min), as well as normal, reverse and dual mixing modes. The OS-T60-Plus provides automatic torque calibration. The OS-T60-Plus is suitable laboratory equipment for pharmaceutical manufacturing, chemical processing and other industrial applications that require a heavy-duty overhead stirrer with reliable mixing performance."
+],
+  "product_images": [
+    {
+      "src": "OS-T60-Plus1.png",
+      "alt": "OS-T60-Plus"
+    },
+      {
+      "src": "OS-T60-Plus3.png",
+      "alt": "OS-T60-Plus"
+    },
+      {
+      "src": "OS-T60-Plus4 (1).png",
+      "alt": "OS-T60-Plus"
+    },
+      {
+      "src": "OS-T60-Plus4.png",
+      "alt": "OS-T60-Plus"
+    }
+  ],
+   "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High torque output: 60N·cm",
+        "Wide speed range: 50–2200 rpm",
+        "Maximum viscosity: 50,000 mPa·s",
+        "Constant speed under load"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD display",
+        "Programmable timer: 0–99h59min",
+        "Multiple mixing modes",
+        "Brushless DC motor"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection",
+        "Automatic torque calibration",
+        "Safety lock function",
+        "Stable mounting system"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Speed Range", "value": "50–2200 rpm" },
+        { "key": "Maximum Torque", "value": "60N·cm" },
+        { "key": "Timer", "value": "0–99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Chemical processing" },
+        { "value": "Industrial applications" },
+        { "value": "Research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Maximum Capacity", "value": "50L (H₂O)" },
+        { "key": "Chuck Range", "value": "0.5–10mm" },
+        { "key": "Weight", "value": "3.5kg" },
+        { "key": "Dimensions", "value": "90×240×227mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Input Power", "value": "120W" },
+        { "key": "Output Power", "value": "100W" },
+        { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+      ]
+    }
+  ],
+
+    "id": "os-t60-plus",
+  "sub_category_id": "overhead-stirrers-20-40-70l"
+}

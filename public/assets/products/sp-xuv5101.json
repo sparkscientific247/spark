@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "SP-XUV5101 - Spectrophotometer | Spark Scientific Pvt Ltd",
+    "description": "SP-XUV5101 Advanced Spectrophotometer by Spark Scientific Pvt Ltd features extended UV range and digital accuracy for advanced research.",
+    "keywords": "SP-XUV5101, SP-XUV5101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SP-XUV5101",
+  "sub_heading": "Spectrophotometer",
+  "overview": [
+    "The SP-XUV5101 UV-Vis Spectrophotometer is the ultimate in optical accuracy, featuring a double-beam system with a high-performance Hamamatsu Xenon Lamp. This Laboratory Spectrophotometer offers exceptional accuracy from 190-1100nm wavelengths, with excellent photometric accuracy and low stray light interference. The advanced Digital Spectrophotometer for Laboratories combines research-grade optics with an intuitive experience utilizing a 10.1-inch color touchscreen interface. The SP-XUV5101 is the trusted laboratory instrument that is the foundation of laboratories, offering the accuracy and precision required in any research, quality control, or analytical laboratory, and scientifically designed for scientists who cannot accept anything less than "
+  ],
+  "product_images": [
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（4） (1).png",
+      "alt": "SP-XUV5101"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Optical Excellence",
+      "value": [
+        "High-performance Hamamatsu Xenon Lamp",
+        "Precision double-beam optical system",
+        "Superior ≤0.02%T stray light reduction",
+        "Exceptional photometric accuracy"
+      ]
+    },
+    {
+      "name": "Professional Operation",
+      "value": [
+        "10.1-inch color touchscreen interface",
+        "Multiple scanning speed selections",
+        "USB and printer connectivity",
+        "Fixed cuvette holder for consistency"
+      ]
+    },
+    {
+      "name": "Reliable Performance",
+      "value": [
+        "Japanese Hamamatsu light source",
+        "Robust construction for laboratory use",
+        "Excellent signal stability",
+        "Maintenance-efficient design"
+      ]
+    },
+    {
+      "name": "Research-Grade Applications",
+      "value": [
+        "Ideal for advanced research laboratories",
+        "Suitable for quality control applications",
+        "Essential laboratory equipment for precision",
+        "Trusted laboratory instrument for accuracy"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        { "value": "Double beam optical design" },
+        { "value": "1.0 nm spectral bandwidth" },
+        { "value": "190–1100 nm wavelength range" },
+        { "value": "≤0.02% stray light at 220 nm, 360 nm" }
+      ]
+    },
+    {
+      "name": "Performance Metrics",
+      "value": [
+        { "value": "±0.3 nm wavelength accuracy" },
+        { "value": "±0.0015A photometric accuracy (0–0.5A)" },
+        { "value": "≤0.001 A/h stability" },
+        { "value": "Multiple scanning speed options" }
+      ]
+    },
+    {
+      "name": "Display & Output",
+      "value": [
+        { "value": "10.1-inch color touchscreen (1024×600)" },
+        { "value": "USB and printer output ports" },
+        { "value": "-0.3–3A photometric range" },
+        { "value": "Fixed 1cm cuvette holder" }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        { "value": "110/220V, 50/60Hz power input" },
+        { "value": "570×440×210 mm dimensions" },
+        { "value": "20 kg weight" },
+        { "value": "120W power consumption" }
+      ]
+    }
+  ],
+  "id": "sp-xuv5101",
+  "sub_category_id": "spectrophotometer"
+}

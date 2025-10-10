@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "HP500-Pro - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy HP500-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate laboratory stirring and heating applications.",
+    "keywords": "HP500-Pro, Hotplates, LCD Digital Hotplate, Hotplate with Magnetic Stirrer, HP500-Pro LCD Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
+  },
+  "heading": "HP500-Pro",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The HP500-Pro LCD Digital Hotplate works great in your lab.  This high-tech hotplate with a magnetic stirrer lets you regulate the temperature digitally and heat up to 500°C with even distribution and great stability.  The ceramic surface is 10 inches wide, resistant to chemicals, and easy to clean.  A clear LCD screen, a flexible timer, and strong safety features like over-temperature protection are some of the most important ones.  The HP500-Pro is perfect for educational labs, chemical synthesis, and scientific research because it gives you results that you can trust.  With its small size and robust 1500W performance, this hotplate stirrer is suitable for tough jobs."
+  ],
+  "product_images": [
+    {
+      "src": "HP500-Pro.png",
+      "alt": "HP500-Pro"
+    },
+    {
+      "src": "HP500-Pro(2).png",
+      "alt": "HP500-Pro"
+    },
+     {
+      "src": "HP500-Pro(2右45度).png",
+      "alt": "HP500-Pro"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Precise temperature control up to 500°C",
+        "Uniform heat distribution across entire surface",
+        "Fast heating with excellent temperature stability",
+        "Suitable for various laboratory containers"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "10-inch glass ceramic work surface",
+        "LCD digital display with timer function",
+        "Compact and space-saving design",
+        "Easy-to-clean, chemically resistant surface"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection system",
+        "Residual heat warning indicator",
+        "Stable and durable construction",
+        "Safety lock function"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Heating Range", "value": "Room temperature to 500°C" },
+        { "key": "Permissible Ambient Temperature and Humidity", "value": "5-40°C, 80%RH" },
+        { "key": "Timer", "value": "1min - 99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "key": "", "value": "Sample preparation and heating" },
+        { "key": "", "value": "Chemical synthesis" },
+        { "key": "", "value": "Quality control testing" },
+        { "key": "", "value": "Educational laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "254x254mm (10-inch)" },
+        { "key": "Work Plate Material", "value": "Glass ceramic" },
+        { "key": "Dimensions", "value": "328x424x138mm" },
+        { "key": "Weight", "value": "7.2kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power", "value": "1700W" },
+        { "key": "Heating Output", "value": "1500W" },
+        { "key": "Over-temperature Protection", "value": "540°C" },
+        { "key": "Voltage and Frequency", "value": "100-120/200-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "hp500-pro",
+  "sub_category_id": "hotplates"
+}

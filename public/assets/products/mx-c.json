@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "MX-C - Vortex Mixer | Spark Scientific Pvt Ltd",
+    "description": "MX-C Vortex Mixer from Spark Scientific Pvt Ltd offers smooth mixing performance and adjustable speed control. Suitable for routine lab applications.",
+    "keywords": "MX-C, MX-C Cell Disruptor, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-C",
+  "sub_heading": "Vortex Mixer",
+  "overview": [
+    "The MX-C Cell Disruptor is a flexible Digital Microplate Mixer that is an effective cell disruption tool as well as a dependable Lab Microplate Shaker. This durable system utilizes high-speed circumferential vortex and oscillation to quickly and effectively disrupt samples, operating as both a powerful disruptor for cells, yeast, and bacteria while functioning as effective Microplate Mixers for Laboratory use. It can process 8 microtubes at a time, delivering consistent controlled shear rates while maintaining genomic integrity. As a necessary laboratory tool for lab supplies in the Mixers & Rotators category, the MX-C provides research laboratories with accurate and reproducible results for genomics and molecular biology workflows and is an essential lab supply in the lab supplies category."
+  ],
+  "product_images": [
+    {
+      "src": "MX-C.png",
+      "alt": "MX-C"
+    }
+  ],
+  "features": [
+    {
+      "name": "Efficient Disruption",
+      "value": [
+        "Rapid hands-free disruption of 8 microtubes",
+        "Maintains genome integrity for accurate results",
+        "Controlled shear rate for consistent processing",
+        "Ideal for cells, yeast, bacteria, and fungi"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Simple and intuitive operation",
+        "Adjustable speed from 0–3000 rpm",
+        "Easy-to-read scale display",
+        "Minimal setup required"
+      ]
+    },
+    {
+      "name": "Reliable Performance",
+      "value": [
+        "Durable and affordable design",
+        "Ensures reproducible results",
+        "Facilitates subsequent purification",
+        "Consistent performance for all samples"
+      ]
+    },
+    {
+      "name": "Versatile Applications",
+      "value": [
+        "Suitable for various biological samples",
+        "Prepares cell lysates for further processing",
+        "Ideal for research laboratories",
+        "Essential laboratory instruments for genomics"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Control",
+      "value": [
+        {
+          "value": "High-speed circumferential vortex and oscillation"
+        },
+        { "value": "4mm orbital diameter" },
+        { "value": "0-3000 rpm adjustable speed" },
+        { "value": "Scale speed display" }
+      ]
+    },
+    {
+      "name": "Power & Dimensions",
+      "value": [
+        { "value": "60W power consumption" },
+        { "value": "200-240V/100-120V voltage" },
+        { "value": "50/60 Hz frequency" },
+        { "value": "127×130×160mm compact size" }
+      ]
+    },
+    {
+      "name": "Physical & Weight",
+      "value": [
+        {
+          "value": " 2.0kg lightweight design "
+        },
+        {
+          "value": "Compact footprint "
+        },
+        {
+          "value": "Portable and space-saving "
+        },
+        {
+          "value": "Easy to store and move"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Disrupts cells, yeast, bacteria, algae, fungi" },
+        { "value": "Prepares cell lysates for processing" },
+        { "value": "Maintains sample integrity" },
+        { "value": "Ideal for research laboratories" }
+      ]
+    }
+  ],
+  "id": "mx-c",
+  "sub_category_id": "vortex-mixers"
+}

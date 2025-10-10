@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "MS-M-S4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "description": "MS-M-S4 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd delivers efficient lab mixing for research and testing needs.",
+    "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-M-S4",
+  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "overview": [
+    "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need to mix a lot of things at once. This high-tech digital magnetic stirrer has four separate stations, each with a strong ceramic-coated aluminium plate that works well at high temperatures. This laboratory magnetic stirrer can easily handle up to 3L per channel and lets you set the speed of each location from 200 to 1500 rpm. The vivid LCD screens let you see all the parameters in real time, and the brushless DC motors make sure the machine runs quietly and doesn't need any maintenance. The MS-M-S4 Design Magnetic Stirrer is great for pharmaceutical research, quality control, and academic labs that need to process multiple samples at the same time."
+  ],
+  "product_images": [
+    {
+      "src": "MS-M-S4.webp",
+      "alt": "MS-M-S4"
+    },
+     {
+      "src": "548d8ddf-d3c8-478a-bb7d-b189efa3ab16.webp",
+      "alt": "MS-M-S4"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Four independent stirring stations",
+        "Speed range: 200-1500 rpm per channel",
+        "Max. stirring volume: 3L per position (H₂O)",
+        "Brushless DC motors for each channel"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates",
+        "Individual LCD displays per channel",
+        "Compact, space-saving design",
+        "Chemical and temperature-resistant surfaces"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection on all channels",
+        "Spark-free motor operation",
+        "Stable, non-slip base",
+        "Low noise and vibration"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "4 independent stations" },
+        { "key": "Speed Range", "value": "200-1500 rpm per position" },
+        { "key": "Display", "value": "LCD digital per channel" },
+        { "key": "Control", "value": "Individual parameter settings" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control testing" },
+        { "value": "Academic research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134mm per station" },
+        { "key": "Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "701×265×127mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+        { "key": "Weight", "value": "8.7 kg" },
+        { "key": "Protection", "value": "IP21 rated" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-m-s4",
+  "sub_category_id": "magnetic-stirrers"
+}

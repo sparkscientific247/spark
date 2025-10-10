@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "DL-SUB01 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-SUB01 Electrophoresis Tank by Spark Scientific Pvt Ltd ensures smooth electrophoresis runs with high-quality components and consistent results.",
+    "keywords": "DL-SUB01, DL-SUB01 Horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-SUB01",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-SUB01 Horizontal Electrophoresis Tank, an electrophoresis system for rapid separation, identification, and preparation of DNA samples. This DLAB Electrophoresis Tank is dependable in delivering great results in gel electrophoresis, including molecular weight determination and organelle, protein, or nucleic acid analysis. This compact and easy to use electrophoresis tank has its own telescopic elastic gel maker for clean, guaranteed leak-proof operation and detachable electrodes for quick cleaning and maintenance. The DL-SUB01 Horizontal Electrophoresis Tank has good designed heat dissipation and utilizes high-purity platinum electrodes for consistent results. It is an essential piece of lab equipment in any molecular biology laboratory and a great addition for any scientist or research lab team."
+  ],
+  "product_images": [
+    {
+      "src": "DL-SUB01.png",
+      "alt": "DL-SUB01"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision DNA Analysis",
+      "value": [
+        "Rapid DNA separation and identification",
+        "Molecular weight determination",
+        "Leak-proof polycarbonate construction",
+        "Efficient heat dissipation design"
+      ]
+    },
+    {
+      "name": "Advanced Electrode System",
+      "value": [
+        "99.99% high-purity platinum electrodes",
+        "Detachable electrode design",
+        "Anti-aging and corrosion resistant",
+        "Optimal electrical conductivity"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Telescopic elastic gel maker",
+        "Clean and leak-free operation",
+        "Electrode reverse installation protection",
+        "Easy replacement and maintenance"
+      ]
+    },
+    {
+      "name": "Versatile Configuration",
+      "value": [
+        "Multiple comb options included",
+        "Compact and efficient design",
+        "Suitable for various applications",
+        "Reliable performance guarantee"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "System Parameters",
+      "value": [
+        { "key": "Gel size", "value": "60×75mm (W×L)" },
+        { "key": "Buffer volume", "value": "300mL" },
+        { "key": "Sample combs", "value": "1.0/1.5mm" },
+        { "key": "Well options", "value": "6/11 wells" }
+      ]
+    },
+    {
+      "name": "Electrical Specifications",
+      "value": [
+        { "value": "99.99% platinum electrodes" },
+        { "value": "Optimal conductivity" },
+        { "value": "Detachable design" },
+        { "value": "Anti-aging properties" }
+      ]
+    },
+    {
+      "name": "Component Details",
+      "value": [
+        { "value": "Polycarbonate construction" },
+        { "value": "Heat dissipation design" },
+        { "value": "Leak-proof manufacturing" },
+        { "value": "Durable materials" }
+      ]
+    },
+    {
+      "name": "Standard Configuration",
+      "value": [
+        { "value": "Lid with cables (1 set)" },
+        { "value": "Body tank with electrodes (1 set)" },
+        { "value": "Gel box (1 piece)" },
+        { "value": "Gel tray (1 piece)" },
+        { "value": "1.0mm 6-well combs (2 pieces)" },
+        { "value": "1.0mm 11-well combs (2 pieces)" },
+        { "value": "1.5mm 6-well combs (2 pieces)" }
+      ]
+    }
+  ],
+  "id": "dl-sub01",
+  "sub_category_id": "electrophoresis-tank"
+}

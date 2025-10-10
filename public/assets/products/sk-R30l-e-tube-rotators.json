@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "SK-R30L-E - Tube Rotator | Spark Scientific Pvt Ltd",
+    "description": "SK-R30L-E Tube Rotator from Spark Scientific Pvt Ltd provides efficient rotation for test tubes and vials. Reliable choice for biological and chemical labs.",
+    "keywords": "SK-R30L-E, SK-R30L-E Long Deck Rocking Rotator, Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-R30L-E",
+  "sub_heading": "Tube Rotator",
+  "overview": [
+    "The SK-R30L-E Long Deck Rocking Rotator is a versatile Digital Tube Rotator engineered for efficient sample processing in laboratory environments. This extended-length Deck Rocking Rotator features a precise 30° tilt angle and smooth rocking motion, making it an ideal Tube Rotator for Laboratory applications requiring gentle yet thorough mixing. With its reliable brushless DC motor and adjustable speed range of 0-30 rpm, the SK-R30L-E ensures consistent performance across various tube types and sizes. As an essential component of our Mixers & Rotators lineup, this robust Laboratory Tube Rotator represents fundamental laboratory equipment and reliable laboratory instruments for research and clinical workflows."
+  ],
+  "product_images": [
+    {
+      "src": "SK-R30L-E.jpeg",
+      "alt": "Tube Rotator"
+    },
+    {
+      "src": "SK-R30L-E.png",
+      "alt": "Tube Rotator"
+    }
+  ],
+  "features": [
+    {
+      "name": "Enhanced Mixing Capacity",
+      "value": [
+        "Extended deck design for multiple samples",
+        "30° tilt angle for optimal mixing efficiency",
+        "Gentle rocking motion preserves sample integrity",
+        "Suitable for various tube configurations"
+      ]
+    },
+    {
+      "name": "Precision Performance",
+      "value": [
+        "0–30 rpm adjustable speed range",
+        "Brushless DC motor for reliable operation",
+        "Consistent speed maintenance",
+        "Smooth and quiet performance"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Continuous operation capability",
+        "Simple speed adjustment",
+        "Easy-to-clean surfaces",
+        "Low maintenance requirements"
+      ]
+    },
+    {
+      "name": "Laboratory Optimized",
+      "value": [
+        "Essential Tube Rotator for daily use",
+        "Fits standard lab environments",
+        "Reliable laboratory equipment",
+        "Durable construction for long-term use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Capacity",
+      "value": [
+        { "value": "Rocking Rotator Mixer motion type" },
+        { "value": "30±3° tilt angle" },
+        { "value": "0-30 rpm speed range" },
+        { "value": "1kg maximum load capacity" }
+      ]
+    },
+    {
+      "name": "Power & Motor",
+      "value": [
+        { "value": "Brushless DC motor technology" },
+        { "value": "15W power consumption" },
+        { "value": "100-240V voltage range" },
+        { "value": "50/60Hz frequency compatibility" }
+      ]
+    },
+    {
+      "name": "Physical Dimensions",
+      "value": [
+        { "value": "405×160×120mm (D×W×H)" },
+        { "value": "2kg  unit weight" },
+        { "value": "Extended deck length" },
+        { "value": "Compact profile" }
+      ]
+    },
+    {
+      "name": "Operating Environment",
+      "value": [
+        { "value": "5-40℃ ambient temperature" },
+        { "value": "80% RH maximum humidity" },
+        { "value": "Continuous run capability" },
+        { "value": "Laboratory-grade construction" }
+      ]
+    }
+  ],
+  "id": "sk-R30l-e-tube-rotators",
+  "sub_category_id": "tube-rotators"
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "SP-UV2102 - Spectrophotometer | Spark Scientific Pvt Ltd",
+    "description": "Buy SP-UV2102 Spectrophotometer from Spark Scientific Pvt Ltd for accurate absorbance and transmittance measurement in analytical labs.",
+    "keywords": "SP-UV2102, SP-UV2102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SP-UV2102",
+  "sub_heading": "Spectrophotometer",
+  "overview": [
+    "The SP-UV2102 UV-Vis Spectrophotometer is a very accurate and trustworthy Laboratory Spectrophotometer built for a wide variety of analytical purposes. With a wide 190–1100 nm wavelength range and a ±0.3 nm accuracy rating, the SP-UV2102 is an advanced Digital Spectrophotometer for Labs and provides great accuracy for many settings, including educational, research, and quality control laboratories. The SP-UV2102 is designed with a 10.1-inch color touchscreen display and different connectivity methods. This works well for quick and accurate testing. A reliable piece of laboratory infrastructure, the SP-UV2102 demonstrates advanced optical performance and intuitive functionality - the SP-UV2102 is a laboratory instrument that is considered indispensable by scientists that demand consistent results from a high performance laboratory instrument."
+  ],
+  "product_images": [
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（1）.png",
+      "alt": "SP-UV2102"
+    },
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（3）.png",
+      "alt": "SP-UV2102"
+    },
+    {
+      "src": "SP-UV2101_2102_3101_3102_5101_5102（4）.png",
+      "alt": "SP-UV2102"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Optical Performance",
+      "value": [
+        "Broad 190–1100 nm wavelength range",
+        "High accuracy (±0.3 nm) and reliable measurements",
+        "Excellent photometric repeatability",
+        "Stable readings with minimal signal drift"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "10.1-inch color touchscreen for easy control",
+        "Multiple scanning speed options",
+        "USB and printer output for data handling",
+        "Four-cell compartment for efficient workflow"
+      ]
+    },
+    {
+      "name": "Reliable Design & Construction",
+      "value": [
+        "Quality light sources for consistent performance",
+        "Robust single-beam optical system",
+        "Durable housing for long-term laboratory use",
+        "Stable operation in demanding environments"
+      ]
+    },
+    {
+      "name": "Versatile Laboratory Applications",
+      "value": [
+        "Suitable for research and quality control labs",
+        "Ideal for various sample types and methods",
+        "Essential laboratory equipment for analysis",
+        "Trusted laboratory instrument for accurate data"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        { "value": "Single beam optical design" },
+        { "value": "2.0 nm spectral bandwidth" },
+        { "value": "190–1100 nm wavelength range" },
+        { "value": "≤0.05% stray light at 220 nm, 360 nm" }
+      ]
+    },
+    {
+      "name": "Performance Metrics",
+      "value": [
+        { "value": "±0.3 nm wavelength accuracy" },
+        { "value": "±0.002A photometric accuracy (0–0.5A)" },
+        { "value": "≤0.001 A/h stability" },
+        { "value": "High, medium, and slow scanning speeds" }
+      ]
+    },
+    {
+      "name": "Display & Output",
+      "value": [
+        { "value": "10.1-inch color touchscreen (1024×600)" },
+        { "value": "USB and printer output ports" },
+        { "value": "-0.3–3A photometric range" },
+        { "value": "Four-cell sample compartment (10 mm)" }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        { "value": "110/220V, 50/60Hz power input" },
+        { "value": "570×440×210 mm dimensions" },
+        { "value": "20 kg weight" },
+        { "value": "120W power consumption" }
+      ]
+    }
+  ],
+  "id": "sp-uv2102",
+  "sub_category_id": "spectrophotometer"
+}

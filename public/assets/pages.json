@@ -13458,7 +13458,6 @@
     ],
     "product_images": [
       {
-        "src": "C410.png",
         "alt": "C410"
       }
     ],
@@ -13736,7 +13735,7 @@
     ],
     "product_images": [
       {
-        "src": "DCP-5.png",
+        "src": "DCP-5 案例1.png",
         "alt": "DCP-5"
       }
     ],
@@ -14309,7 +14308,15 @@
     ],
     "product_images": [
       {
-        "src": "DUC-10.png",
+        "src": "DUC-10 (1).png",
+        "alt": "DUC-10"
+      },
+      {
+        "src": "DUC-10 (2).png",
+        "alt": "DUC-10"
+      },
+      {
+        "src": "DUC-10 (3).png",
         "alt": "DUC-10"
       }
     ],
@@ -17295,5 +17302,4098 @@
     ],
     "id": "tb-h240-v1",
     "sub_category_id": "constant-temperature-bath"
+  },
+  {
+    "meta": {
+      "title": "DEP-300 - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+      "description": "DEP-300 Electrophoresis Power Supply from Spark Scientific Pvt Ltd provides reliable performance for DNA and protein gel electrophoresis.",
+      "keywords": "DEP-300, DEP-300 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+    },
+    "heading": "DEP-300",
+    "sub_heading": "lectrophoresis Power Supply",
+    "overview": [
+      "The DEP-300 Electrophoresis Power Supply is a flexible laboratory piece of equipment manufactured by DLAB for precision and reliability in laboratory workflow routine. As a vital consumable item of DLAB, this scientific instrument is suitable for protein and nucleic acid separations, while the four output sockets, and three operational modes, provide versatility across multiple applications. The robust analytical instrument offers a steady level of performance, ease of use, and reliability as a common laboratory item in the modern research and diagnostic laboratory environment."
+    ],
+    "product_images": [
+      {
+        "src": "DEP-600 (2).png",
+        "alt": "DEP-300"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Control",
+        "value": [
+          "LCD touchscreen interface",
+          "Triple output modes (V/C/P)",
+          "High-resolution settings",
+          "Stable power delivery"
+        ]
+      },
+      {
+        "name": "Connectivity & Output",
+        "value": [
+          "4 independent output sockets",
+          "USB data recording",
+          "Flexible timing (1min-99h59min)",
+          "Multi-protocol memory"
+        ]
+      },
+      {
+        "name": "Safety Systems",
+        "value": [
+          "Overload protection",
+          "Short-circuit safety",
+          "Configurable alarms",
+          "No-load protection"
+        ]
+      },
+      {
+        "name": "Design & Build",
+        "value": [
+          "Compact footprint",
+          "Stackable design",
+          "Lightweight construction",
+          "Durable housing"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Power Output",
+        "value": [
+          { "key": "Voltage", "value": "0-300V" },
+          { "key": "Current", "value": "0-3000mA" },
+          { "key": "Power", "value": "0-400W" },
+          { "key": "Resolution", "value": "1V/1mA/1W" }
+        ]
+      },
+      {
+        "name": "Display & Control",
+        "value": [
+          { "value": " LCD touchscreen" },
+          { "value": " LCD touchscreen" },
+          { "value": " USB interface" },
+          { "value": "Digital control" }
+        ]
+      },
+      {
+        "name": "Physical Specs",
+        "value": [
+          { "key": "Size", "value": "310×260×115mm" },
+          { "key": "Weight", "value": "2.05kg" },
+          { "key": "Temp", "value": "0-40°C" },
+          { "key": "Humidity", "value": "≤95%" }
+        ]
+      },
+      {
+        "name": "System Features",
+        "value": [
+          { "value": "Output Sockets 4" },
+          { "key": "Timing", "value": "1min-99h59min" },
+          { "key": "Input", "value": "100-240V, 50/60Hz" },
+          { "value": "Safety certified" }
+        ]
+      }
+    ],
+    "id": "dep-300",
+    "sub_category_id": "electrophoresis-power-supplies"
+  },
+  {
+    "meta": {
+      "title": "DEP-300HC - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+      "description": "DEP-300HC Power Supply by Spark Scientific Pvt Ltd supports high current output with precision control for electrophoresis applications.",
+      "keywords": "DEP-300HC, DEP-300HC Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+    },
+    "heading": "DEP-300HC",
+    "sub_heading": "Electrophoresis Power Supply",
+    "overview": [
+      "The DEP-300HC Electrophoresis Power Supply from DLAB is high-capacity laboratory equipment for demanding applications. This scientific equipment provides strong power up to 400W and can perform high-current methods. With a four-spindle and three operational modes, it is an indispensable analytical tool for high-throughput labs. The DEP-300HC, as a premium DLAB product, combines strong performance and user-friendly touchscreen design for reliability as a laboratory instrument for essential research and diagnostic workflows."
+    ],
+    "product_images": [
+      {
+        "src": "DEP-300HC.png",
+        "alt": "DEP-300HC"
+      }
+    ],
+    "features": [
+      {
+        "name": "High-Capacity Performance",
+        "value": [
+          "400W maximum power output",
+          "High-current capability (0-3000mA)",
+          "Stable voltage delivery (0-300V)",
+          "Precision power control"
+        ]
+      },
+      {
+        "name": "Advanced Connectivity",
+        "value": [
+          "4 independent output sockets",
+          "USB interface for data recording",
+          "Multi-protocol programming",
+          "Flexible timer (1min to 99h59min)"
+        ]
+      },
+      {
+        "name": "Intelligent Safety Systems",
+        "value": [
+          "Comprehensive overload protection",
+          "Short-circuit safety features",
+          "Configurable alarm settings",
+          "No-load detection and protection"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "LCD touchscreen interface",
+          "Triple output modes (V/C/P)",
+          "Real-time parameter monitoring",
+          "Easy-to-navigate menu system"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Power Specifications",
+        "value": [
+          { "key": "Voltage Range", "value": "0~300V" },
+          { "key": "Current Range", "value": "0~3000mA" },
+          { "key": "Power Range", "value": "0~400W" },
+          { "key": "Resolution", "value": "1V/1mA/1W" }
+        ]
+      },
+      {
+        "name": "Control & Display",
+        "value": [
+          { "key": "Display Type", "value": "LCD touchscreen" },
+          { "key": "Output Types", "value": "Constant V/C/P" },
+          { "key": "Interface", "value": "USB" },
+          { "key": "Programming", "value": "Multi-step" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Dimensions", "value": "310×260×115mm" },
+          { "key": "Weight", "value": "2.05kg" },
+          { "key": "Operating Temp", "value": "0℃~40℃" },
+          { "key": "Humidity", "value": "≤95%" }
+        ]
+      },
+      {
+        "name": "System Specifications",
+        "value": [
+          { "key": "Output Sockets", "value": "4 sets" },
+          { "key": "Time Setting", "value": "1min~99h59min" },
+          { "key": "Input Voltage", "value": "100-240V, 50/60Hz" },
+          { "key": "Safety Standards", "value": "Full compliance" }
+        ]
+      }
+    ],
+    "id": "dep-300hc",
+    "sub_category_id": "electrophoresis-power-supplies"
+  },
+  {
+    "meta": {
+      "title": "DEP-600 - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+      "description": "DEP-600 Power Supply by Spark Scientific Pvt Ltd delivers stable voltage and current for accurate electrophoresis gel runs in research labs.",
+      "keywords": "DEP-600, DEP-600 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+    },
+    "heading": "DEP-600",
+    "sub_heading": "Electrophoresis Power Supply",
+    "overview": [
+      "The DLAB DEP-600 Electrophoresis Power Supply is the top-of-the-line laboratory devices, allowing for precise and reliable performance for the most demanding laboratory environments. This innovative scientific instrument has four independent outputs and three operational modes, paving the way for professional uses for nucleic acid separations and protein analysis. As a flagship product within the DLAB devices, this robust laboratory framework ensures performant enough for high throughput laboratories, yet an easy-to-use scientific instrument with an intuitive touch screen interface."
+    ],
+    "product_images": [
+      {
+        "src": "DEP-600.png",
+        "alt": "DEP-600"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Control & Performance",
+        "value": [
+          "Advanced LCD touchscreen for intuitive programming",
+          "Triple output modes: constant voltage, current, and power",
+          "Multi-CPU control system for maximum stability",
+          "Automatic mode switching for optimal performance"
+        ]
+      },
+      {
+        "name": "Enhanced Productivity Features",
+        "value": [
+          "Four independent output sockets",
+          "Real-time data recording via USB interface",
+          "Multi-step programming with tabular entry",
+          "Power failure recovery system"
+        ]
+      },
+      {
+        "name": "Safety & Protection Systems",
+        "value": [
+          "Comprehensive short-circuit protection",
+          "Configurable no-load protection",
+          "Adjustable alarm and buzzer settings",
+          "Low current maintenance options"
+        ]
+      },
+      {
+        "name": "Space Optimization & Design",
+        "value": [
+          "Anti-slip groove stacking capability",
+          "Compact laboratory footprint",
+          "Efficient heat dissipation design",
+          "Easy-access interface layout"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Power & Performance Specifications",
+        "value": [
+          { "key": "Voltage Range", "value": "0~600V" },
+          { "key": "Current Range", "value": "0~600mA" },
+          { "key": "Power Range", "value": "0~360W" },
+          {
+            "key": "Resolution",
+            "value": "Voltage (1V), Current (1mA), Power (1W)"
+          }
+        ]
+      },
+      {
+        "name": "Display & Interface Specifications",
+        "value": [
+          { "key": "Display Type", "value": "LCD touchscreen" },
+          {
+            "key": "Output Types",
+            "value": "Constant Voltage, Current, Power"
+          },
+          { "key": "Interface", "value": "USB connectivity" },
+          { "key": "Programming", "value": "Multi-step tabular entry" }
+        ]
+      },
+      {
+        "name": "Physical & Environmental Specifications",
+        "value": [
+          { "key": "Dimensions", "value": "310×260×115mm" },
+          { "key": "Weight", "value": "1.96kg" },
+          { "key": "Operating Temperature", "value": "0℃~40℃" },
+          { "key": "Humidity Range", "value": "≤95%" }
+        ]
+      },
+      {
+        "name": "System & Connectivity Specifications",
+        "value": [
+          { "key": "Output Sockets", "value": "4 sets" },
+          { "key": "Time Setting Range", "value": "1min ~ 99h59min" },
+          { "key": "Input Voltage", "value": "100-120V/200-240V, 50/60Hz" },
+          { "key": "Safety Standards", "value": "Full laboratory compliance" }
+        ]
+      }
+    ],
+    "id": "dep-600",
+    "sub_category_id": "electrophoresis-power-supplies"
+  },
+  {
+    "meta": {
+      "title": "DG1616R - Centrifuge | Spark Scientific Pvt Ltd",
+      "description": "DG1616R Refrigerated Centrifuge from Spark Scientific Pvt Ltd delivers powerful performance for temperature-sensitive samples. Perfect for clinical and research laboratories.",
+      "keywords": "DG1616R , DG1616R centrifuges, DG1616R high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DG1616R",
+    "sub_heading": "high-speed centrifugation",
+    "overview": [
+      "The DG1616R is a top-tier high-speed centrifugation machine that meets the needs of today's advanced laboratories. This advanced high-speed laboratory centrifuge offers high-performance with a maximum speed of 16,000 rpm and an RCF of 28,621×g. The centrifuge comprises an advanced 7-inch touchscreen and fine digital control to produce accurate and reproducible outcomes for a range of applications. As a trusted piece of laboratory equipment, the DG1616R integrates brushless DC motor capabilities and sophisticated programming, making it an essential scientific instrument for research, clinical laboratory, or industrial use with exceptional separation capability."
+    ],
+    "product_images": [
+      {
+        "src": "DG1616R-1.png",
+        "alt": "DG1616R"
+      },
+      {
+        "src": "DG1616R-2.png",
+        "alt": "DG1616R"
+      },
+      {
+        "src": "DG1616R-3.png",
+        "alt": "DG1616R"
+      },
+      {
+        "src": "DG1616R-4.png",
+        "alt": "DG1616R"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Speed Range: 16000 rpm (300–16000 rpm) in 1 rpm increments",
+          "Maximum RCF: 28621×g with 1×g step adjustment",
+          "High speed accuracy: ±20 rpm",
+          "Flexible run time: 30s–99h59min59s with continuous operation option"
+        ]
+      },
+      {
+        "name": "Control & Operation",
+        "value": [
+          "7-inch Touchscreen Display for intuitive operation",
+          "Programmable acceleration/braking with 9-step control",
+          "Digital precision setting for all parameters",
+          "Brushless DC Motor technology"
+        ]
+      },
+      {
+        "name": "Design & Build",
+        "value": [
+          "Power: 1050W",
+          "Universal Voltage: 100–240V, 50/60Hz",
+          "Robust construction: 658x623x375mm dimensions",
+          "Stable performance: 70 kg weight"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Technical Parameters",
+        "value": [
+          { "key": "Speed Range", "value": "300–16000 rpm (1 rpm increments)" },
+          { "key": "Max. RCF", "value": "28621×g (step: 1×g)" },
+          { "key": "Speed Accuracy", "value": "±20 rpm" },
+          {
+            "key": "Run Time",
+            "value": "30s–99h59min59s / Continuous operation"
+          }
+        ]
+      },
+      {
+        "name": "Control System",
+        "value": [
+          { "key": "Acceleration/Braking Time", "value": "9↑/9↓ steps" },
+          { "key": "Display", "value": "7-inch Touchscreen Display" },
+          { "key": "Motor Type", "value": "Brushless DC Motor" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Power", "value": "1050W" },
+          { "key": "Voltage/Frequency", "value": "100–240V, 50/60Hz" },
+          { "key": "Dimensions", "value": "658×623×375 mm" },
+          { "key": "Weight", "value": "70 kg" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Research and clinical laboratories" },
+          { "value": "Biomedical sample processing" },
+          { "value": "Pharmaceutical development" },
+          { "value": "Industrial separation processes" }
+        ]
+      }
+    ],
+    "id": "dg1616r",
+    "sub_category_id": "high-speed-centrifuges"
+  },
+  {
+    "meta": {
+      "title": "DHP4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+      "description": "DHP4-550 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures precise lab mixing and heating with reliable performance.",
+      "keywords": "DHP4-550, Hotplates, LCD Glass Ceramic Hotplate with Timer, Hotplate with Magnetic Stirrer, DHP4-550 LED Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
+    },
+    "heading": "DHP4-550",
+    "sub_heading": "Magnetic Hotplate Stirrer",
+    "overview": [
+      "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer delivers superior performance for demanding applications requiring precision heating and stirring. It features a 10-inch glass ceramic work plate that's easy to clean, chemically resistant, and ensures even heat distribution up to 500°C with PID control. With digital speed control from 100–1500 rpm and a powerful brushless DC motor, it handles volumes up to 30L effortlessly. The LCD displays real-time parameters while safety systems include over-temperature protection (540°C cutoff) and residual heat 'HOT' warnings (>50°C). This high-temperature magnetic hotplate stirrer is perfect for research, pharmaceutical, and industrial laboratories with high-volume throughput, making it ideal for demanding laboratory applications."
+    ],
+    "product_images": [
+      {
+        "src": "DHP4-550.png",
+        "alt": "DHP4-550"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Precise temperature control up to 550°C",
+          "Uniform heat distribution across entire surface",
+          "Fast heating with excellent temperature stability",
+          "Suitable for various laboratory containers"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "4-inch glass ceramic work surface",
+          "LCD digital display with timer function",
+          "Compact and space-saving design",
+          "Easy-to-clean, chemically resistant surface"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Over-temperature protection system",
+          "Residual heat warning indicator",
+          "Stable and durable construction",
+          "Safety lock function"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Heating Range", "value": "Room temperature to 550°C" },
+          { "key": "Temperature Control", "value": "Digital PID control" },
+          { "key": "Timer", "value": "1min-99h59min" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Sample preparation and heating" },
+          { "value": "Chemical synthesis" },
+          { "value": "Quality control testing" },
+          { "value": "Educational laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "100x100mm (4-inch)" },
+          { "key": "Work Plate Material", "value": "Glass ceramic" },
+          { "key": "Dimensions", "value": "270x175x108mm" },
+          { "key": "Weight", "value": "2.2kg" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power", "value": "430W" },
+          { "key": "Heating Output", "value": "380W" },
+          { "key": "Over-temperature Protection", "value": "580°C" },
+          { "key": "Data Connector", "value": "RS232" }
+        ]
+      }
+    ],
+    "id": "dhp4-550",
+    "sub_category_id": "hotplates"
+  },
+  {
+    "meta": {
+      "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+      "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
+      "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
+    },
+    "heading": "DMS4-550",
+    "sub_heading": "Magnetic Hotplate Stirrer",
+    "overview": [
+      "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
+    ],
+    "product_images": [
+      {
+        "src": "DHP4-550.png",
+        "alt": "DMS4-550"
+      }
+    ],
+
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Wide speed range of 50–1500 rpm with smooth stirring performance",
+          "Precise temperature control up to 550°C for diverse applications",
+          "High efficiency mixing with strong magnetic force",
+          "Suitable for both aqueous and viscous laboratory samples"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Glass ceramic work plate with superior heat transfer and corrosion resistance",
+          "LCD digital display for speed and temperature monitoring",
+          "Integrated digital control system for accuracy and ease of use",
+          "Compact, ergonomic design ideal for benchtop use"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overheating protection ensures operator safety during operation",
+          "‘HOT’ surface warning indicator above 50°C",
+          "Reliable brushless DC motor for spark-free, maintenance-free use",
+          "Built with robust, lab-grade materials for continuous safe operation"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Stirring Speed", "value": "50–1500 rpm" },
+          {
+            "key": "Heating Temperature Range",
+            "value": "Room temperature – 550°C"
+          },
+          {
+            "key": "Control System",
+            "value": "Digital LCD control for temperature and speed"
+          },
+          {
+            "key": "Timer Function",
+            "value": "Built-in timer for enhanced lab workflow"
+          }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          {
+            "value": "Ideal for chemical synthesis, academic research, and industrial labs"
+          },
+          {
+            "value": "Efficient for solution heating, reagent preparation, and sample mixing"
+          },
+          {
+            "value": "Supports experiments requiring precise temperature stability"
+          },
+          {
+            "value": "Designed for both routine and advanced laboratory processes"
+          }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Material", "value": "Glass ceramic" },
+          { "key": "Weight", "value": "2.2 kg" },
+          { "key": "Max. Stirring Quantity (H₂O)", "value": "10 L" },
+          {
+            "key": "Structure",
+            "value": "Compact benchtop design with durable housing"
+          }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          {
+            "key": "Motor Type",
+            "value": "Brushless DC motor for quiet, long-lasting operation"
+          },
+          {
+            "key": "Over-Temperature Protection",
+            "value": "Integrated system with error detection"
+          },
+          {
+            "key": "Residual Heat Warning",
+            "value": "‘HOT’ indicator when surface exceeds 50°C"
+          },
+          { "value": "Safe for continuous daily laboratory use" }
+        ]
+      }
+    ],
+    "id": "dms4-550",
+    "sub_category_id": "magnetic-hotplate-stirrer"
+  },
+  {
+    "meta": {
+      "title": "DMS4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "DMS4 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd provides smooth and efficient laboratory mixing without heating.",
+      "keywords": "DMS4, LCD Glass Ceramic Magnetic Stirrer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": " DMS4",
+    "sub_heading": "  Magnetic Stirrers (Non-Heating) ",
+    "overview": [
+      "The DMS4 LCD Glass Ceramic Magnetic Stirrer provides consistent and reliable mixing for a variety of laboratory applications. It is designed with a durable 4-inch glass ceramic plate that gives excellent chemical resistance (e.g. acid) and capable of handling temperature resistance. You can mix up to 10L smoothly at speeds between 50-1500 rpm, while a powerful brushless DC motor provides reliability. The clear LCD allows for monitoring in real time while the overload protection is a valuable feature in a laboratory environment. For life sciences, chemistry, or educational labs, the DMS4 Magnetic Stirrer is your best laboratory magnetic stirrer, providing reliable, consistent, and maintenance-free performance."
+    ],
+    "product_images": [
+      {
+        "src": "DMS5.png",
+        "alt": "DMS4"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Speed range: 50–1500 rpm",
+          "Max. stirring volume: 10L (H₂O)",
+          "Brushless DC motor for quiet, long-lasting use",
+          "Ideal for aqueous and viscous samples"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "4-inch glass ceramic plate",
+          "LCD digital speed display",
+          "Compact and ergonomic build",
+          "Easy-to-clean, chemical-resistant surface"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload and over-current protection",
+          "Spark-free motor operation",
+          "Stable and slip-resistant base",
+          "Low noise and vibration"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Speed Range", "value": "50–1500 rpm" },
+          { "key": "Display", "value": "LCD" },
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Weight", "value": "1.8 kg" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "key": "", "value": "Life science and biochemistry labs" },
+          { "key": "", "value": "Academic and teaching laboratories" },
+          { "key": "", "value": "Quality control and industrial mixing" },
+          { "key": "", "value": "Sample preparation and reagent mixing" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate", "value": "100×100mm (4-inch)" },
+          { "key": "Material", "value": "Glass ceramic" },
+          { "key": "Max. Stirring Volume", "value": "10L (H₂O)" },
+          { "key": "Dimensions", "value": "270×175×108mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Output", "value": "30W" },
+          { "key": "Protection", "value": "IP21 rated" },
+          { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+          { "key": "Data Connector", "value": "RS232" }
+        ]
+      }
+    ],
+    "id": "dms4",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "DMS5 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "Get DMS5 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd for reliable laboratory stirring with precision control.",
+      "keywords": "DMS5, LCD Magnetic Stirrer with Timer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS5 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "DMS5",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The DMS5 LCD Magnetic Stirrer with Timer makes current lab work easier and more accurate.  This digital magnetic stirrer has a strong 5-inch ceramic-coated aluminium plate that works well in both hot and cold temperatures and is resistant to chemicals.  It can easily manage up to 20L of volume because of its brushless DC motor, which doesn't need any maintenance, and a smooth speed range of 50 to 1500 rpm.  The built-in timer (1 minute to 99 hours and 59 minutes) lets the device run on its own, and the crisp LCD shows real-time data.  The DMS5 Design Magnetic Stirrer is a multipurpose lab magnetic stirrer that is great for research, quality control, and education. It is built to be accurate and last a long time"
+    ],
+    "product_images": [
+      {
+        "src": "DMS5.png",
+        "alt": "DMS5"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Speed range: 50–1500 rpm",
+          "Max. stirring volume: 20L (H₂O)",
+          "Brushless DC motor",
+          "Timer: 1min–99h59min"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "5-inches ceramic-coated aluminum plate",
+          "LCD digital display",
+          "Compact and ergonomic build",
+          "Chemical and temperature-resistant surface"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection",
+          "Spark-free motor",
+          "Stable, non-slip base",
+          "Low noise operation"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Speed Range", "value": "50–1500 rpm" },
+          { "key": "Timer", "value": "1min–99h59min" },
+          { "key": "Display", "value": "LCD" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Research and development" },
+          { "value": "Quality assurance labs" },
+          { "value": "Academic institutions" },
+          { "value": "Biotech and pharmaceutical labs" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate", "value": "Ø135mm (5-inch)" },
+          { "key": "Material", "value": "Ceramic-coated aluminum" },
+          { "key": "Max. Stirring Volume", "value": "20L (H₂O)" },
+          { "key": "Dimensions", "value": "270x175x108mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Power", "value": "30W" },
+          { "key": "Protection", "value": "IP21" },
+          { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+        ]
+      }
+    ],
+    "id": "dms5",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "dPette+ Multi-functional 8-channel - Electronic Pipette | Spark Scientific Pvt Ltd",
+      "description": "dPette+ Electronic 8-Channel Pipette by Spark Scientific Pvt Ltd ensures efficient multi-sample pipetting with high precision and digital control.",
+      "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette,  Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory,  Liquid Handling,  laboratory equipment, laboratory instruments"
+    },
+    "heading": "dPette+ Multi-functional 8-channel",
+    "sub_heading": "Electronic Pipette",
+    "overview": [
+      "The dPette+ Multi-functional 8-channel electronic pipette, changes the game for efficiency in a busy laboratory. This modern electronic pipette is the result of well-engineered design, paired with unbeatable technical performance, offering accurate liquid handling in a variety of volumes. With its 360° rotatable head and easy-to-use function wheel, it is easy to pipette liquid, dispense liquid and mix, all with one pipette. With motorized digital control and double methods of charging, the dPette+ maintains its precision and operational function. The dPette+ is a versatile digital pipette for laboratory utilization, increasing productivity and reducing fatigue, making it a vital piece of equipment, and a precise, reliable laboratory instrument, for today's research laboratories."
+    ],
+    "product_images": [
+      {
+        "src": "dPette.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+       {
+        "src": "dPette1.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette2.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette3.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette4.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Functionality",
+        "value": [
+          "Multi-mode operation: pipetting, dispensing, and mixing",
+          "360° rotatable head for convenient handling",
+          "Motor-driven digital precision control",
+          "Easy function switching with intuitive wheel"
+        ]
+      },
+      {
+        "name": "Ergonomic Design",
+        "value": [
+          "Lightweight streamlined construction",
+          "Low operation force reduces user fatigue",
+          "Comfortable grip for extended use",
+          "Smooth, leak-free tip loading"
+        ]
+      },
+      {
+        "name": "Smart Operation",
+        "value": [
+          "Dual charging modes: USB and charging stand",
+          "Parameter knob for easy settings adjustment",
+          "Automatic calibration capability",
+          "User-friendly interface and controls"
+        ]
+      },
+      {
+        "name": "Precision Performance",
+        "value": [
+          "Excellent volume accuracy and reproducibility",
+          "Multiple volume ranges available",
+          "Consistent multi-channel performance",
+          "Reliable liquid handling results"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Technical Parameters",
+        "value": [
+          "Channels: 8-channel configuration",
+          "Volume Ranges: 0.5-10μL, 10-100μL, 15-300μL, 30-300μL",
+          "Increment: 0.01μL to 1μL depending on model",
+          "Systematic Error: ±0.08μL to ±1.80μL",
+          "Random Error: ±0.05μL to ±0.90μL"
+        ]
+      },
+      {
+        "name": "Operation & Control",
+        "value": [
+          "Function wheel for mode selection",
+          "Parameter knob for settings adjustment",
+          "Digital motor-driven system",
+          "360° rotation capability"
+        ]
+      },
+      {
+        "name": "Power & Connectivity",
+        "value": [
+          "Dual charging: USB and charging stand",
+          "Computer connectivity for calibration",
+          "Free software for automatic calibration",
+          "Long-lasting battery performance"
+        ]
+      },
+      {
+        "name": "Compliance & Standards",
+        "value": [
+          "Meets ISO 8655 industrial standards",
+          "User calibration capability",
+          "Quality construction for reliable use",
+          "Professional laboratory equipment grade"
+        ]
+      }
+    ],
+    "id": "dPette-plus-multi-functional-8-channel",
+    "sub_category_id": "electronic-pipettes"
+  },
+  {
+    "meta": {
+      "title": "dTrite-Pro - Electronic Dispenser & Titrator | Spark Scientific Pvt Ltd",
+      "description": "dTrite-Pro Electronic Dispenser and Titrator from Spark Scientific Pvt Ltd offers precise liquid dispensing and titration for analytical laboratories.",
+      "keywords": "dTrite-Pro, dTrite-Pro Electronic Titration, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments"
+    },
+    "heading": "dTrite-Pro",
+    "sub_heading": "Electronic Dispenser & Titrator",
+    "overview": [
+      "The dTrite-Pro Electronic Titration system provides laboratories with accuracy and connectivity. The advanced dFlow titrator delivers precision in dispensing liquid volumes ranging from 0.01mL to 100.0mL, while also offering Bluetooth, WiFi, and remote control for complex titration workflows. With its powerful 3500mAh battery and 1000-record memory, the dTrite-Pro digital Electronic Dispenser and Titrator makes liquid handling and data management reliable. The dTrite-Pro Electronic Titration system is essential; that is, dTrite-Pro is laboratory equipment that thoroughly encapsulates intelligent design and durable performance. The dTrite-Pro Electronic Titration system is an indispensable laboratory tool for analytical chemistry and various research applications."
+    ],
+    "product_images": [
+      {
+        "src": "dTrite-Pro (1).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (2).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (3).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (4).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (5) -EN.png",
+        "alt": "dTrite-Pro"
+      },
+      {
+        "src": "dTrite-Pro (6).png",
+        "alt": "dTrite-Pro"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Performance",
+        "value": [
+          "Wide 0.01mL-100.0mL volume range",
+          "10 programmable speed levels",
+          "High accuracy dispensing",
+          "Consistent titration results"
+        ]
+      },
+      {
+        "name": "Smart Connectivity",
+        "value": [
+          "Bluetooth and WiFi enabled",
+          "Remote control capability",
+          "1000-experiment memory",
+          "Easy data management"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Long-lasting 3500mAh battery",
+          "Simple intuitive operation",
+          "5 adjustable stirring speeds",
+          "Compact and portable"
+        ]
+      },
+      {
+        "name": "Reliable Quality",
+        "value": [
+          "ISO8655 compliant",
+          "Durable construction",
+          "Stable temperature performance",
+          "Low maintenance design"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Volume & Speed",
+        "value": [
+          { "key": "Range", "value": "0.01mL-100.0mL" },
+          { "key": "Max aspiration", "value": "10mL" },
+          { "key": "Min aspiration", "value": "10μL" },
+          { "key": "Speed", "value": "0.5-5mL/s" }
+        ]
+      },
+      {
+        "name": "Connectivity",
+        "value": [
+          { "key": "Bluetooth", "value": "Yes" },
+          { "key": "WiFi", "value": "Yes" },
+          { "key": "Remote control", "value": "Supported" },
+          { "key": "Memory", "value": "1000 records" }
+        ]
+      },
+      {
+        "name": "Power & Operation",
+        "value": [
+          { "key": "Battery", "value": "3500mAh" },
+          { "key": "Temperature", "value": "10-30°C" },
+          { "key": "Stirring", "value": "5 levels" },
+          { "key": "Compliance", "value": "ISO8655" }
+        ]
+      }
+    ],
+    "id": "dtrite-pro",
+    "sub_category_id": "electronic-dispenser-and-titrator"
+  },
+  {
+    "meta": {
+      "title": "",
+      "description": "",
+      "keywords": ""
+    },
+    "heading": "EcoVac ",
+    "sub_heading": "Vacuum Aspiration System",
+    "overview": [
+      "The EcoVac Economical Vacuum Aspirator 2L offers dependable vacuum power to effectively handle liquid and recover lab waste. Compact enough to fit in practically any workspace, this multipurpose vacuum aspiration system is designed specifically for a wide variety of applications including cell culture, DNA extraction, and microplate waste removal. The brushless motor allows for quiet, long-term operation and wear-resisting, autoclave-safe components help ensure sterility. In addition, the EcoVac features adjustable vacuum power and multiple aspiration modes to aid productivity and safety. The EcoVac is a reliable piece of lab equipment that supports practical function and consistent performance. The EcoVac is an important laboratory instrument for all modern research labs and diagnostic laboratories."
+    ],
+    "product_images": [
+      {
+        "src": "EcoVac.png",
+        "alt": "EcoVac"
+      }
+    ],
+
+    "features": [
+      {
+        "name": "Compact & Versatile Design",
+        "value": [
+          "Small footprint fits anywhere in the lab",
+          "Works with various laboratory supplies",
+          "Flexible placement options",
+          "Space-saving construction"
+        ]
+      },
+      {
+        "name": "Safe & Efficient Operation",
+        "value": [
+          "Easy switch between aspiration modes",
+          "Reduces repetitive strain injury",
+          "Prevents aerosol contamination",
+          "Autoclave-safe liquid contact parts"
+        ]
+      },
+      {
+        "name": "Powerful Performance",
+        "value": [
+          "Adjustable vacuum level with indicator",
+          "Brushless motor for long life",
+          "Low noise operation",
+          "Consistent vacuum power"
+        ]
+      },
+      {
+        "name": "Practical Applications",
+        "value": [
+          "Ideal for cell culture work",
+          "Perfect for DNA extraction",
+          "Handles microplate waste",
+          "Versatile laboratory uses"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Vacuum Performance",
+        "value": [
+          { "key": "Vacuum range", "value": "0-500mbar" },
+          { "key": "Aspirating speed", "value": "15L/min (air)" },
+          { "key": "Liquid flow rate", "value": "17mL/s" },
+          { "value": "Adjustable vacuum control" }
+        ]
+      },
+      {
+        "name": "Design & Capacity",
+        "value": [
+          { "value": "Standard 2L collection bottle" },
+          { "value": "Optional 1L bottle available" },
+          { "value": "Compact dimensions: 180x240x340mm" },
+          { "value": "Lightweight at 2.8kg" }
+        ]
+      },
+      {
+        "name": "Motor & Power",
+        "value": [
+          { "value": "Brushless motor technology" },
+          { "value": "100-220VAC power input" },
+          { "value": "50/60Hz compatibility" },
+          { "value": "Energy efficient operation" }
+        ]
+      },
+      {
+        "name": "Safety & Maintenance",
+        "value": [
+          { "value": "Hydrophobic filter protection" },
+          { "value": "Autoclavable components" },
+          { "value": "Easy cleaning" },
+          { "value": "Durable construction" }
+        ]
+      }
+    ],
+    "id": "ecovac",
+    "sub_category_id": "vacuum-aspiration-system"
+  },
+  {
+    "meta": {
+      "title": "HiPette Colorful - Mechanical Pipette | Spark Scientific Pvt Ltd",
+      "description": "HiPette Colorful Mechanical Pipette from Spark Scientific Pvt Ltd combines accuracy and comfort with a vibrant design for modern laboratories.",
+      "keywords": "HiPette Colorful, HiPette Colorful Fully Autoclavable Mechanical Pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
+    },
+    "heading": "HiPette Colorful",
+    "sub_heading": "Mechanical Pipette",
+    "overview": [
+      "The HiPette Colorful Fully Autoclavable Mechanical Pipette brings together precision engineering and colorful practicality for modern laboratories. Designed with ultralight ergonomics and simple operation in mind, this mechanical pipette provides accurate liquid handling from 0.1μL to 10mL in 10 volume ranges. The fully autoclavable construction and chemical resistant materials allow for complete sterilization. The color-coded hats make identifying each model easy. The HiPette Colorful offers a smooth knob adjustment, one-key volume lock, and a 4-digit display, making it an essential laboratory instrument producing reliable pipetting without fatigue to the user. It can be used across a variety of applications and is trusted laboratory equipment for researchers looking for valuable performance from their equipment while ensuring ease of use."
+    ],
+     "product_images": [
+    {
+      "src": "2.5ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "10ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "50ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "300ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "1000ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "5000ul.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette.1-2.5uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette0.5-10uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette-0.5-10uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "hipette-1.png",
+      "alt": "HiPette Colorful"
+    }
+  ],
+    "features": [
+      {
+        "name": "Ergonomic & User-Friendly Design",
+        "value": [
+          "Ultralight weight for reduced fatigue",
+          "Smooth, low-force button operation",
+          "Color-coded hats for easy range identification",
+          "Comfortable handling during prolonged use"
+        ]
+      },
+      {
+        "name": "Precision & Accuracy",
+        "value": [
+          "Accurate pipetting with minimal operating force",
+          "Reliable performance for small volumes",
+          "Consistent results across all applications",
+          "Enhanced liquid handling precision"
+        ]
+      },
+      {
+        "name": "Durability & Safety",
+        "value": [
+          "Fully autoclavable and chemical-resistant",
+          "UV sterilizable for complete hygiene",
+          "Filter element prevents liquid back-flow",
+          "Robust construction for long-term use"
+        ]
+      },
+      {
+        "name": "Advanced Functionality",
+        "value": [
+          "Simple disassembly for easy maintenance",
+          "4-digit volume display for clear reading",
+          "One-key volume lock to prevent errors",
+          "Smooth knob adjustment for quick settings"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Technical Parameters",
+        "value": [
+          "Volume Ranges: 0.1μL to 10mL (10 models)",
+          "Increments: 0.002μL to 10μL per model",
+          "Systematic Error: ±0.04μL to ±60.00μL",
+          "Random Error: ±0.02μL to ±20.00μL"
+        ]
+      },
+      {
+        "name": "Design & Compliance",
+        "value": [
+          "Meets ISO8655-2 industrial standards",
+          "User calibration capability",
+          "Fully autoclavable materials",
+          "Chemical and UV-resistant construction"
+        ]
+      },
+      {
+        "name": "Operational Features",
+        "value": [
+          "4-digit volume display window",
+          "One-key volume lock setting",
+          "Easy disassembly for maintenance",
+          "Filter element for piston protection"
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          "Ergonomic mechanical operation",
+          "Color-coded identification system",
+          "Lightweight and user-friendly",
+          "Reliable laboratory equipment for daily use"
+        ]
+      }
+    ],
+    "id": "hipette-colorful",
+    "sub_category_id": "mechanical-pipettes"
+  },
+  {
+    "meta": {
+      "title": "HiPette-LTS - Mechanical Pipette | Spark Scientific Pvt Ltd",
+      "description": "HiPette-LTS Mechanical Pipette by Spark Scientific Pvt Ltd provides ergonomic design and precise liquid handling for accurate laboratory pipetting.",
+      "keywords": "HiPette-LTS, HiPette-LTS Light feel manual adjustable color pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
+    },
+    "heading": "HiPette-LTS",
+    "sub_heading": "Mechanical Pipette",
+    "overview": [
+      "The HiPette-LTS Light Feel Manual Adjustable Color Pipette transforms liquid handling with precise accuracy and comfort. It is designed for high-frequency, large-volume work. This fully mechanical pipette boasts an ergonomic user experience paired with exacting accuracy. The new LTS (Low Tip Ejection Force) technology ensures effortless tip ejection and a dependable seal while reducing user fatigue and maintaining consistency. As an adjustable volume pipette, HiPette-LTS is available in color with an array of volume ranges making it the right laboratory instrument for any settings where dependable liquid handling is needed. It is ideal for extreme workloads and a pillar of modern laboratory equipment that provides both performance and comfort."
+    ],
+    "product_images": [
+      {
+        "src": "Hipette-LTS.png",
+
+        "alt": "HiPette-LTS"
+      }
+    ],
+    "features": [
+      {
+        "name": "Ergonomic Design & Comfort",
+        "value": [
+          "Lightweight construction reduces wrist strain",
+          "Easy loading and ejection of LTS tips",
+          "Smooth aspiration and dispensing",
+          "Comfortable handling for long sessions"
+        ]
+      },
+      {
+        "name": "Precision Performance",
+        "value": [
+          "LTS technology ensures multi-channel uniformity",
+          "Excellent accuracy and reproducibility",
+          "Reliable results across all volume ranges",
+          "Consistent liquid handling performance"
+        ]
+      },
+      {
+        "name": "Advanced Tip System",
+        "value": [
+          "Low tip ejection force for effortless operation",
+          "Cylindrical suction head with smaller sealing area",
+          "Front bumper design prevents excessive force",
+          "Thin-walled tips with front stop design"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Ideal for high-frequency pipetting tasks",
+          "Color-coded for easy volume identification",
+          "Simple volume adjustment mechanism",
+          "Durable construction for daily lab use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Technical Parameters",
+        "value": [
+          "Volume Ranges: 0.1μL to 10mL (10 models)",
+          "Increments: From 0.002μL to 10μL depending on model",
+          "Systematic Error: ±0.04μL to ±60.00μL depending on volume",
+          "Random Error: ±0.02μL to ±20.00μL depending on volume"
+        ]
+      },
+      {
+        "name": "Compliance & Standards",
+        "value": [
+          "Meets industrial standard ISO8655-2",
+          "User calibration capability",
+          "Quality construction for reliable performance",
+          "Precision-engineered components"
+        ]
+      },
+      {
+        "name": "Physical Design",
+        "value": [
+          "Ergonomic lightweight construction",
+          "Color-coded volume identification",
+          "Smooth mechanical operation",
+          "Comfort-grip handle design"
+        ]
+      },
+      {
+        "name": "Performance Range",
+        "value": [
+          "Covers full spectrum from microliter to milliliter",
+          "High precision at lowest volumes",
+          "Consistent accuracy across all ranges",
+          "Reliable for various laboratory applications"
+        ]
+      }
+    ],
+    "id": "hipette-lts",
+    "sub_category_id": "mechanical-pipettes"
+  },
+  {
+    "meta": {
+      "title": "HP500-Pro - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+      "description": "Buy HP500-Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate laboratory stirring and heating applications.",
+      "keywords": "HP500-Pro, Hotplates, LCD Digital Hotplate, Hotplate with Magnetic Stirrer, HP500-Pro LCD Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
+    },
+    "heading": "HP500-Pro",
+    "sub_heading": "Magnetic Hotplate Stirrer",
+    "overview": [
+      "The HP500-Pro LCD Digital Hotplate works great in your lab.  This high-tech hotplate with a magnetic stirrer lets you regulate the temperature digitally and heat up to 500°C with even distribution and great stability.  The ceramic surface is 10 inches wide, resistant to chemicals, and easy to clean.  A clear LCD screen, a flexible timer, and strong safety features like over-temperature protection are some of the most important ones.  The HP500-Pro is perfect for educational labs, chemical synthesis, and scientific research because it gives you results that you can trust.  With its small size and robust 1500W performance, this hotplate stirrer is suitable for tough jobs."
+    ],
+    "product_images": [
+      {
+        "src": "HP500-Pro.png",
+        "alt": "HP500-Pro"
+      },
+      {
+        "src": "HP500-Pro(2).png",
+        "alt": "HP500-Pro"
+      },
+      {
+        "src": "HP500-Pro(2右45度).png",
+        "alt": "HP500-Pro"
+      }
+    ],
+
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Precise temperature control up to 500°C",
+          "Uniform heat distribution across entire surface",
+          "Fast heating with excellent temperature stability",
+          "Suitable for various laboratory containers"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "10-inch glass ceramic work surface",
+          "LCD digital display with timer function",
+          "Compact and space-saving design",
+          "Easy-to-clean, chemically resistant surface"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Over-temperature protection system",
+          "Residual heat warning indicator",
+          "Stable and durable construction",
+          "Safety lock function"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Heating Range", "value": "Room temperature to 500°C" },
+          {
+            "key": "Permissible Ambient Temperature and Humidity",
+            "value": "5-40°C, 80%RH"
+          },
+          { "key": "Timer", "value": "1min - 99h59min" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "key": "", "value": "Sample preparation and heating" },
+          { "key": "", "value": "Chemical synthesis" },
+          { "key": "", "value": "Quality control testing" },
+          { "key": "", "value": "Educational laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "254x254mm (10-inch)" },
+          { "key": "Work Plate Material", "value": "Glass ceramic" },
+          { "key": "Dimensions", "value": "328x424x138mm" },
+          { "key": "Weight", "value": "7.2kg" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power", "value": "1700W" },
+          { "key": "Heating Output", "value": "1500W" },
+          { "key": "Over-temperature Protection", "value": "540°C" },
+          {
+            "key": "Voltage and Frequency",
+            "value": "100-120/200-240V, 50/60Hz"
+          }
+        ]
+      }
+    ],
+    "id": "hp500-pro",
+    "sub_category_id": "hotplates"
+  },
+  {
+    "meta": {
+      "title": "Mini Pipette - Pipette Controller | Spark Scientific Pvt Ltd",
+      "description": "Mini Pipette Controller from Spark Scientific Pvt Ltd provides convenient and lightweight liquid transfer control for laboratory professionals.",
+      "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette, Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory, Liquid Handling, laboratory equipment, laboratory instruments"
+    },
+    "heading": "Mini Pipette",
+    "sub_heading": "Pipette Controller",
+    "overview": [
+      "The Mini Pipette (Premium Model) is a fixed-volume pipette designed for quick and reliable liquid handling. An indispensable laboratory pipette filler characterized by an ultra-light and ergonomic plastic design that provides aspiration and dispensing accuracy is ideal for use with kits used in IVD assays and for high-throughput workflows. The compact pipette controller offers several color-coded volume options ranging from 10μL to 300μL for ease of use and compatibility with standard tips. Constructed to provide added accuracy and durability over time, the Mini Pipette is a key piece of laboratory equipment that provides seamless pipetting day in and day out in any lab space."
+    ],
+    "product_images": [
+      {
+        "src": "minipette1.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette2.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette3.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette4.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette5.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette6.png",
+        "alt": "Mini Pipette"
+      }
+      ,
+       {
+        "src": "minipette7.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette8.png",
+        "alt": "Mini Pipette"
+      }
+    ],
+    "features": [
+      {
+        "name": "Ergonomic & User-Friendly Design",
+        "value": [
+          "Ultra-light and compact body for easy handling",
+          "Easy to press with familiar manual operation",
+          "Color-coded for quick volume identification",
+          "Comfortable grip for extended use"
+        ]
+      },
+      {
+        "name": "Precision & Reliability",
+        "value": [
+          "Accurate and consistent pipetting performance",
+          "Smooth aspiration and dispensing",
+          "Reliable quality for dependable results",
+          "Compatible with standard tips"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Ideal for IVD assay kit applications",
+          "Suitable for high-throughput workflows",
+          "Multiple fixed-volume options available",
+          "Supports customization needs"
+        ]
+      },
+      {
+        "name": "Efficient Operation",
+        "value": [
+          "Fast pipetting for improved productivity",
+          "Simplified workflow integration",
+          "Easy maintenance and cleaning",
+          "Durable laboratory-grade construction"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Volume Options",
+        "value": [
+          "Standard: 10μL to 200μL (10 color options)",
+          "New Style: 25μL to 300μL (7 color options)",
+          "Custom OEM volumes available",
+          "Color-coded identification system"
+        ]
+      },
+      {
+        "name": "Compatibility & Design",
+        "value": [
+          "Compatible with standard 200μL/300μL tips",
+          "Ergonomic compact body design",
+          "Lightweight construction",
+          "Easy operation mechanism"
+        ]
+      },
+      {
+        "name": "Performance",
+        "value": [
+          "Precise fixed-volume pipetting",
+          "Smooth liquid handling",
+          "Consistent performance",
+          "Reliable quality assurance"
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          "IVD assay kit applications",
+          "General laboratory pipetting",
+          "High-throughput workflows",
+          "Research and diagnostic use"
+        ]
+      }
+    ],
+    "id": "mini-pipette",
+    "sub_category_id": "pipette-controller"
+  },
+  {
+    "meta": {
+      "title": "MS-M-S4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "MS-M-S4 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd delivers efficient lab mixing for research and testing needs.",
+      "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "MS-M-S4",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need to mix a lot of things at once. This high-tech digital magnetic stirrer has four separate stations, each with a strong ceramic-coated aluminium plate that works well at high temperatures. This laboratory magnetic stirrer can easily handle up to 3L per channel and lets you set the speed of each location from 200 to 1500 rpm. The vivid LCD screens let you see all the parameters in real time, and the brushless DC motors make sure the machine runs quietly and doesn't need any maintenance. The MS-M-S4 Design Magnetic Stirrer is great for pharmaceutical research, quality control, and academic labs that need to process multiple samples at the same time."
+    ],
+    "product_images": [
+      {
+        "src": "MS-M-S4.webp",
+        "alt": "MS-M-S4"
+      },
+      {
+        "src": "548d8ddf-d3c8-478a-bb7d-b189efa3ab16.webp",
+        "alt": "MS-M-S4"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Four independent stirring stations",
+          "Speed range: 200-1500 rpm per channel",
+          "Max. stirring volume: 3L per position (H₂O)",
+          "Brushless DC motors for each channel"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Ceramic-coated aluminum plates",
+          "Individual LCD displays per channel",
+          "Compact, space-saving design",
+          "Chemical and temperature-resistant surfaces"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection on all channels",
+          "Spark-free motor operation",
+          "Stable, non-slip base",
+          "Low noise and vibration"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Channels", "value": "4 independent stations" },
+          { "key": "Speed Range", "value": "200-1500 rpm per position" },
+          { "key": "Display", "value": "LCD digital per channel" },
+          { "key": "Control", "value": "Individual parameter settings" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "High-throughput screening" },
+          { "value": "Pharmaceutical development" },
+          { "value": "Quality control testing" },
+          { "value": "Academic research laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "Ø134mm per station" },
+          { "key": "Material", "value": "Aluminum with ceramic coating" },
+          { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+          { "key": "Dimensions", "value": "701×265×127mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+          { "key": "Weight", "value": "8.7 kg" },
+          { "key": "Protection", "value": "IP21 rated" },
+          { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+        ]
+      }
+    ],
+    "id": "ms-m-s4",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "MS-M-S6 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
+      "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "MS-M-S6",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
+    ],
+    "product_images": [
+      {
+        "src": "MS-M-S6.webp",
+        "alt": "MS-M-S6"
+      },
+      {
+        "src": "ed835fb2-db1e-4ec4-b1a0-b08488c765b8.webp",
+        "alt": "MS-M-S6"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Six independent stirring stations",
+          "Individual speed control: 200-1500 rpm per channel",
+          "Maximum capacity: 3L per position (H₂O)",
+          "Brushless DC motors for reliable operation"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Ceramic-coated aluminum work plates",
+          "Individual LCD displays per station",
+          "Compact, space-saving design",
+          "Chemical and temperature-resistant surfaces"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection on all channels",
+          "Spark-free motor operation",
+          "Stable construction with non-slip base",
+          "Low noise and vibration levels"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Channels", "value": "6 independent stations" },
+          { "key": "Speed Range", "value": "200-1500 rpm per position" },
+          { "key": "Display", "value": "LCD digital per channel" },
+          { "key": "Control", "value": "Individual parameter settings" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "High-throughput screening" },
+          { "value": "Pharmaceutical development" },
+          { "value": "Quality control laboratories" },
+          { "value": "Academic and research institutions" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "Ø134mm per station" },
+          { "key": "Material", "value": "Aluminum with ceramic coating" },
+          { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+          { "key": "Dimensions", "value": "564×523×127mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+          { "key": "Weight", "value": "12.7 kg" },
+          { "key": "Protection", "value": "IP21 rated" },
+          { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+        ]
+      }
+    ],
+    "id": "ms-m-s6",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "MS-M-S10 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "MS-M-S10 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures precise lab mixing with long-lasting performance.",
+      "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "MS-M-S10",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option for high throughput in laboratory work. This advanced digital magnetic stirrer has 10 independent magnetic stirring stations, with a reinforced stainless steel plate coated in silicone for the reliability of temperature-resistant features. The speed, which is smooth and homogenous throughout the variable phase of 0-1100 rpm, allows each magnetic stirrer to handle 0.4L per position with consistently good results. The compact design provides an optimal working footprint to maximize limited bench space, while still offering mixing with a powerful performance. Applications for the MS-M-S10 Design Magnetic stirrer are in pharmaceutical research, quality control, academia, and other laboratories needing reliable performance for multiplex processing of samples at ambient temperatures without heating capability."
+    ],
+    "product_images": [
+      {
+        "src": "MS-M-S10.png",
+        "alt": "MS-M-S10"
+      },
+      {
+        "src": "MS-M-S102.png",
+        "alt": "MS-M-S10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Ten independent stirring positions",
+          "Speed range: 0–1100 rpm",
+          "Max capacity: 0.4L per position",
+          "Consistent mixing across all stations"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Stainless steel work plate with silicone coating",
+          "Compact, space-saving footprint",
+          "Skid-resistant surface",
+          "Easy-to-clean construction"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Maintenance-free brushless DC motor",
+          "Stable, vibration-free operation",
+          "Overload protection",
+          "Low noise output"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Positions", "value": "10 independent stations" },
+          { "key": "Speed Range", "value": "0–1100 rpm" },
+          { "key": "Display", "value": "Scale indicator" },
+          { "key": "Control", "value": "Single control for all positions" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "High-volume sample preparation" },
+          { "value": "Pharmaceutical quality control" },
+          { "value": "Educational laboratory work" },
+          { "value": "Research and development" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "180×450mm" },
+          {
+            "key": "Material",
+            "value": "Stainless steel with silicone coating"
+          },
+          { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+          { "key": "Dimensions", "value": "622×205×65mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Motor Output", "value": "4W" },
+          { "key": "Total Power", "value": "20W" },
+          { "key": "Weight", "value": "3.2 kg" }
+        ]
+      }
+    ],
+    "id": "ms-mm-s10",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "MS-M-S10 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "MS-M-S10 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures precise lab mixing with long-lasting performance.",
+      "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "MS-M-S10",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option for high throughput in laboratory work. This advanced digital magnetic stirrer has 10 independent magnetic stirring stations, with a reinforced stainless steel plate coated in silicone for the reliability of temperature-resistant features. The speed, which is smooth and homogenous throughout the variable phase of 0-1100 rpm, allows each magnetic stirrer to handle 0.4L per position with consistently good results. The compact design provides an optimal working footprint to maximize limited bench space, while still offering mixing with a powerful performance. Applications for the MS-M-S10 Design Magnetic stirrer are in pharmaceutical research, quality control, academia, and other laboratories needing reliable performance for multiplex processing of samples at ambient temperatures without heating capability."
+    ],
+    "product_images": [
+      {
+        "src": "MS-M-S10.png",
+        "alt": "MS-M-S10"
+      },
+      {
+        "src": "MS-M-S102.png",
+        "alt": "MS-M-S10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Ten independent stirring positions",
+          "Speed range: 0–1100 rpm",
+          "Max capacity: 0.4L per position",
+          "Consistent mixing across all stations"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Stainless steel work plate with silicone coating",
+          "Compact, space-saving footprint",
+          "Skid-resistant surface",
+          "Easy-to-clean construction"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Maintenance-free brushless DC motor",
+          "Stable, vibration-free operation",
+          "Overload protection",
+          "Low noise output"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Positions", "value": "10 independent stations" },
+          { "key": "Speed Range", "value": "0–1100 rpm" },
+          { "key": "Display", "value": "Scale indicator" },
+          { "key": "Control", "value": "Single control for all positions" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "High-volume sample preparation" },
+          { "value": "Pharmaceutical quality control" },
+          { "value": "Educational laboratory work" },
+          { "value": "Research and development" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "180×450mm" },
+          {
+            "key": "Material",
+            "value": "Stainless steel with silicone coating"
+          },
+          { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+          { "key": "Dimensions", "value": "622×205×65mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Motor Output", "value": "4W" },
+          { "key": "Total Power", "value": "20W" },
+          { "key": "Weight", "value": "3.2 kg" }
+        ]
+      }
+    ],
+    "id": "ms-mm-s10",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "MS-T-S15 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+      "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
+      "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    },
+    "heading": "MS-T-S15",
+    "sub_heading": "Magnetic Stirrers (Non-Heating)",
+    "overview": [
+      "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
+    ],
+    "product_images": [
+      {
+        "src": "MS-T-S15.png",
+        "alt": "MS-T-S15"
+      },
+      {
+        "src": "15通道（新面板）.png",
+        "alt": "MS-T-S15"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "15 independent stirring positions",
+          "Three independently controlled groups",
+          "Speed range: 100-1500 rpm",
+          "Max capacity: 0.4L per position"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Aluminum work plates with laser engraving",
+          "LCD display for speed and time monitoring",
+          "Group-based control system",
+          "Compact, space-saving design"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection",
+          "Spark-free brushless motors",
+          "Stable, non-slip base",
+          "Low noise operation"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Positions", "value": "15 (3 groups of 5)" },
+          { "key": "Speed Range", "value": "100-1500 rpm" },
+          { "key": "Timer", "value": "1min-99h59min" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "High-throughput screening" },
+          { "value": "Pharmaceutical development" },
+          { "value": "Quality control testing" },
+          { "value": "Academic research laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Work Plate Size", "value": "460x304mm total area" },
+          { "key": "Material", "value": "Aluminum" },
+          { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+          { "key": "Dimensions", "value": "615x307x90mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Total Power", "value": "54W" },
+          { "key": "Weight", "value": "9.2 kg" },
+          { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+        ]
+      }
+    ],
+    "id": "ms-t-s15",
+    "sub_category_id": "magnetic-stirrers"
+  },
+  {
+    "meta": {
+      "title": "MX-C - Vortex Mixer | Spark Scientific Pvt Ltd",
+      "description": "MX-C Vortex Mixer from Spark Scientific Pvt Ltd offers smooth mixing performance and adjustable speed control. Suitable for routine lab applications.",
+      "keywords": "MX-C, MX-C Cell Disruptor, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+    },
+    "heading": "MX-C",
+    "sub_heading": "Vortex Mixer",
+    "overview": [
+      "The MX-C Cell Disruptor is a flexible Digital Microplate Mixer that is an effective cell disruption tool as well as a dependable Lab Microplate Shaker. This durable system utilizes high-speed circumferential vortex and oscillation to quickly and effectively disrupt samples, operating as both a powerful disruptor for cells, yeast, and bacteria while functioning as effective Microplate Mixers for Laboratory use. It can process 8 microtubes at a time, delivering consistent controlled shear rates while maintaining genomic integrity. As a necessary laboratory tool for lab supplies in the Mixers & Rotators category, the MX-C provides research laboratories with accurate and reproducible results for genomics and molecular biology workflows and is an essential lab supply in the lab supplies category."
+    ],
+    "product_images": [
+      {
+        "src": "MX-C.png",
+        "alt": "MX-C"
+      }
+    ],
+    "features": [
+      {
+        "name": "Efficient Disruption",
+        "value": [
+          "Rapid hands-free disruption of 8 microtubes",
+          "Maintains genome integrity for accurate results",
+          "Controlled shear rate for consistent processing",
+          "Ideal for cells, yeast, bacteria, and fungi"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Simple and intuitive operation",
+          "Adjustable speed from 0–3000 rpm",
+          "Easy-to-read scale display",
+          "Minimal setup required"
+        ]
+      },
+      {
+        "name": "Reliable Performance",
+        "value": [
+          "Durable and affordable design",
+          "Ensures reproducible results",
+          "Facilitates subsequent purification",
+          "Consistent performance for all samples"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Suitable for various biological samples",
+          "Prepares cell lysates for further processing",
+          "Ideal for research laboratories",
+          "Essential laboratory instruments for genomics"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Control",
+        "value": [
+          {
+            "value": "High-speed circumferential vortex and oscillation"
+          },
+          { "value": "4mm orbital diameter" },
+          { "value": "0-3000 rpm adjustable speed" },
+          { "value": "Scale speed display" }
+        ]
+      },
+      {
+        "name": "Power & Dimensions",
+        "value": [
+          { "value": "60W power consumption" },
+          { "value": "200-240V/100-120V voltage" },
+          { "value": "50/60 Hz frequency" },
+          { "value": "127×130×160mm compact size" }
+        ]
+      },
+      {
+        "name": "Physical & Weight",
+        "value": [
+          {
+            "value": " 2.0kg lightweight design "
+          },
+          {
+            "value": "Compact footprint "
+          },
+          {
+            "value": "Portable and space-saving "
+          },
+          {
+            "value": "Easy to store and move"
+          }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Disrupts cells, yeast, bacteria, algae, fungi" },
+          { "value": "Prepares cell lysates for processing" },
+          { "value": "Maintains sample integrity" },
+          { "value": "Ideal for research laboratories" }
+        ]
+      }
+    ],
+    "id": "mx-c",
+    "sub_category_id": "vortex-mixers"
+  },
+  {
+    "meta": {
+      "title": "MX-Pro - Vortex Mixer | Spark Scientific Pvt Ltd",
+      "description": "MX-Pro Vortex Mixer by Spark Scientific Pvt Ltd ensures high-speed mixing for tubes and microplates. Reliable tool for molecular biology labs.",
+      "keywords": "MX-Pro , MX-Pro Infrared Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+    },
+    "heading": "MX-Pro",
+    "sub_heading": "Vortex Mixer",
+    "overview": [
+      "The MX-Pro Infrared Digital Vortex Mixer is a smart, hands-free approach to modern laboratories. This innovative Digital Microplate Mixer automatically starts mixing when it detects a tube using dual-sided infrared sensing. With a speed range of 100 to 3000 rpm, it is suitable for resuspending gently to vigorous mixing. The MX-Pro has a sleek design with an LCD display for real-time monitoring and a brushless motor that requires no maintenance. The MX-Pro, as a versatile Lab Microplate Shaker, is a must-have piece of laboratory equipment and a high-quality Microplate Mixer for any laboratory workflow."
+    ],
+    "product_images": [
+      {
+        "src": "MX-Pro.png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(1).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(2).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(3).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(4).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(5).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(9).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(7) .png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(8).png",
+        "alt": "MX-Pro"
+      },
+      {
+        "src": "MX-Pro(11).png",
+        "alt": "MX-Pro"
+      }
+    ],
+    "features": [
+      {
+        "name": "Smart Automation",
+        "value": [
+          "Hands-free IR tube detection",
+          "Automatic start and stop",
+          "Touch-free sterile operation",
+          "Dual-sided sensor technology"
+        ]
+      },
+      {
+        "name": "Precise Control",
+        "value": [
+          "Clear LCD speed display",
+          "100–3000 rpm speed range",
+          "Real-time timer monitoring",
+          "IR and continuous run modes"
+        ]
+      },
+      {
+        "name": "Reliable Performance",
+        "value": [
+          "Maintenance-free brushless motor",
+          "Stable 4.5mm vortex motion",
+          "Consistent mixing results",
+          "Powerful motor performance"
+        ]
+      },
+      {
+        "name": "Safe Design",
+        "value": [
+          "Non-slip accessories",
+          "Sturdy stable base",
+          "Low noise operation",
+          "Multiple tube adapters"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Control",
+        "value": [
+          { "value": "Vortex motion type" },
+          { "value": "4.5mm orbital diameter" },
+          { "value": "100-3000rpm speed range" },
+          { "value": "IR & continuous operation" }
+        ]
+      },
+      {
+        "name": "Power & Motor",
+        "value": [
+          { "value": "Brushless DC motor" },
+          { "value": "24W power input" },
+          { "value": "100-240V voltage" },
+          { "value": "50/60Hz frequency" }
+        ]
+      },
+      {
+        "name": "Physical Details",
+        "value": [
+          { "value": "160×145×145mm dimensions" },
+          { "value": "3.9kg weight" },
+          { "value": "LCD display" },
+          { "value": "IP21 protection class" }
+        ]
+      },
+      {
+        "name": "Environment",
+        "value": [
+          { "value": "5-40°C temperature range" },
+          { "value": "≤80% humidity" },
+          { "value": "Quiet operation" },
+          { "value": "Lab-safe design" }
+        ]
+      }
+    ],
+    "id": "mx-pro",
+    "sub_category_id": "vortex-mixers"
+  },
+  {
+    "meta": {
+      "title": "MX-S+ - Vortex Mixer | Spark Scientific Pvt Ltd",
+      "description": "MX-S+ Vortex Mixer from Spark Scientific Pvt Ltd delivers fast, stable, and precise sample mixing. Compact and ideal for everyday lab use.",
+      "keywords": "X-S+ , MX-S+ Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+    },
+    "heading": "MX-S+",
+    "sub_heading": "Vortex Mixer",
+    "overview": [
+      "Introducing the MX-S+ Digital Vortex Mixer, the compact mixer designed for easy mixing of microplates and tubes. The Lab Microplate Shaker is able to provide a powerful vortex motion at adjustable speeds, ranging from 100 to 3000 rpm, making its use possible for anything from gentle resuspension to vigorous mixing. The bright LCD screen of the MX-S+ will provide real-time feedback to allow precise control of the vortex. As a durable, maintenance-free Digital Microplate Mixer, the MX-S+ is key to any laboratory, giving researchers the reliability and performance that make it a preferred Microplate Mixer for Laboratory workflows, as well as valuable addition to laboratory instruments. "
+    ],
+    "product_images": [
+      {
+        "src": "MX-S+.png",
+        "alt": "MX-S+"
+      },
+      {
+        "src": "MX-S+ (2).png",
+        "alt": "MX-S+"
+      },
+      {
+        "src": "MX-S+ (4).png",
+        "alt": "MX-S+"
+      },
+      {
+        "src": "MX-S+ (5).png",
+        "alt": "MX-S+"
+      },
+      {
+        "src": "MX-S+ (7).png",
+        "alt": "MX-S+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Intelligent Control & Display",
+        "value": [
+          "Clear LCD screen shows real-time speed and time",
+          "Easy speed adjustment from gentle to vigorous mixing",
+          "Simple touch operation for instant start",
+          "User-friendly interface for effortless control"
+        ]
+      },
+      {
+        "name": "Powerful & Reliable Performance",
+        "value": [
+          "High-speed vortex motion up to 3000 rpm",
+          "Maintenance-free brushless DC motor",
+          "Consistent 4mm orbital diameter for reliability",
+          "Powerful performance for thorough mixing"
+        ]
+      },
+      {
+        "name": "Versatile & Secure Operation",
+        "value": [
+          "Stable, pressure-mounted accessories prevent slippage",
+          "Includes adapters for various tubes and plates",
+          "Sturdy base ensures safety during operation",
+          "Suitable for multiple sample types"
+        ]
+      },
+      {
+        "name": "Optimized Lab Design",
+        "value": [
+          "Compact design saves bench space",
+          "Low noise operation for quiet labs",
+          "IP21 protection for added safety",
+          "Essential laboratory equipment for daily use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Control",
+        "value": [
+          { "value": "Vortex" },
+          { "value": "4mm" },
+          { "value": "100-3000rpm" },
+          { "value": "Touch, Continuous" }
+        ]
+      },
+      {
+        "name": "Motor & Power",
+        "value": [
+          { "value": "Brushless DC" },
+          { "value": "24W" },
+          { "value": "100-240V" },
+          { "value": "50/60Hz" }
+        ]
+      },
+      {
+        "name": "Physical & Display",
+        "value": [
+          { "value": "160x146x115mm" },
+          { "value": "3.4kg" },
+          { "value": "LCD" },
+          { "value": "Compact and portable design" }
+        ]
+      },
+      {
+        "name": "Environmental",
+        "value": [
+          { "value": "5-40°C ambient temperature" },
+          { "value": "80% RH" },
+          { "value": "IP21 protection class" },
+          { "value": "Low noise operation" }
+        ]
+      }
+    ],
+    "id": "mx-s-plus",
+    "sub_category_id": "vortex-mixers"
+  },
+  {
+    "meta": {
+      "title": "OS-T40-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+      "description": "Reliable OS-T40-Plus Overhead Stirrer from Spark Scientific Pvt Ltd, designed for efficient lab mixing up to 70 liters.",
+      "keywords": "OS-T40-Plus, OS-T40-Plus-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+    },
+    "heading": "OS-T40-Plus",
+    "sub_heading": "S-T40-Plus",
+    "overview": [
+      "The OS-T40-Plus overhead stirrer is a sleekly designed laboratory device that mixes medium to high-viscosity samples with ease and efficiency. It is a professional, advanced digital LCD overhead stirrer that provides powerful performance for users while maintaining user-friendliness. With a powerful motor, the OS-T40-Plus has a speed range of 50–2200 rpm and a maximum torque of 40N·cm. The LCD display is constructed with a crystal-clear display, allowing for real time measurement of speed, torque and process parameters. A built-in timer allows users to build precision into their processes. The OS-T40-Plus is essential laboratory equipment, reliable performance in chemical synthesis, pharmaceuticals, and processing food make it a standard in any modern laboratory that requires high performance and reproducible mixing."
+    ],
+    "product_images": [
+      {
+        "src": "OS-T60-Plus2.png",
+        "alt": "OS-T40-Plus"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Speed range: 50–2200 rpm",
+          "Maximum torque: 40N·cm",
+          "Viscosity capacity: 10,000 mPa·s",
+          "Constant speed maintenance"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Digital LCD display",
+          "Timer function: 0–99h59min",
+          "Forward/reverse rotation",
+          "Through-top paddle design"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection",
+          "Automatic torque calibration",
+          "Safety lock function",
+          "Brushless DC motor"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Speed Range", "value": "50–2200 rpm" },
+          { "key": "Maximum Torque", "value": "40N·cm" },
+          { "key": "Timer", "value": "0–99h59min" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Chemical synthesis" },
+          { "value": "Pharmaceutical manufacturing" },
+          { "value": "Food processing" },
+          { "value": "Research laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Maximum Capacity", "value": "30L (H₂O)" },
+          { "key": "Chuck Range", "value": "0.5–10mm" },
+          { "key": "Weight", "value": "3.5kg" },
+          { "key": "Dimensions", "value": "90×240×227mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Input Power", "value": "60W" },
+          { "key": "Output Power", "value": "50W" },
+          { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+        ]
+      }
+    ],
+    "id": "os-t40-plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l"
+  },
+  {
+    "meta": {
+      "title": "OS-T60-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+      "description": "OS-T60-Plus Overhead Stirrer by Spark Scientific Pvt Ltd offers strong mixing capability for laboratory volumes up to 70L.",
+      "keywords": "OS-T60-Plus, OS-T60-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+    },
+    "heading": "OS-T60-Plus",
+    "sub_heading": "Overhead Stirrers 20,40,70L",
+    "overview": [
+      "The OS-T60-Plus is a heavy-duty overhead stirrer designed for high-viscosity applications. This fully-featured advanced apparatus is a digital LCD overhead stirrer with a brushless DC motor with torque of 60N·cm, speed ranges of 50-2200 rpm, and viscosity up to 50,000 mPa·s. The large LCD provides a full display of speed, torque and process parameters in a real-time view. The OS-T60-Plus also features a programmable timer (0-99h59min), as well as normal, reverse and dual mixing modes. The OS-T60-Plus provides automatic torque calibration. The OS-T60-Plus is suitable laboratory equipment for pharmaceutical manufacturing, chemical processing and other industrial applications that require a heavy-duty overhead stirrer with reliable mixing performance."
+    ],
+    "product_images": [
+      {
+        "src": "OS-T60-Plus1.png",
+        "alt": "OS-T60-Plus"
+      },
+      {
+        "src": "OS-T60-Plus3.png",
+        "alt": "OS-T60-Plus"
+      },
+      {
+        "src": "OS-T60-Plus4 (1).png",
+        "alt": "OS-T60-Plus"
+      },
+      {
+        "src": "OS-T60-Plus4.png",
+        "alt": "OS-T60-Plus"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "High torque output: 60N·cm",
+          "Wide speed range: 50–2200 rpm",
+          "Maximum viscosity: 50,000 mPa·s",
+          "Constant speed under load"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Digital LCD display",
+          "Programmable timer: 0–99h59min",
+          "Multiple mixing modes",
+          "Brushless DC motor"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection",
+          "Automatic torque calibration",
+          "Safety lock function",
+          "Stable mounting system"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Speed Range", "value": "50–2200 rpm" },
+          { "key": "Maximum Torque", "value": "60N·cm" },
+          { "key": "Timer", "value": "0–99h59min" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Pharmaceutical manufacturing" },
+          { "value": "Chemical processing" },
+          { "value": "Industrial applications" },
+          { "value": "Research laboratories" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Maximum Capacity", "value": "50L (H₂O)" },
+          { "key": "Chuck Range", "value": "0.5–10mm" },
+          { "key": "Weight", "value": "3.5kg" },
+          { "key": "Dimensions", "value": "90×240×227mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Input Power", "value": "120W" },
+          { "key": "Output Power", "value": "100W" },
+          { "key": "Voltage", "value": "100–240V, 50/60Hz" }
+        ]
+      }
+    ],
+
+    "id": "os-t60-plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l"
+  },
+  {
+    "meta": {
+      "title": "OS-T400-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+      "description": "OS-T400-Plus Overhead Stirrer by Spark Scientific Pvt Ltd supports 20–70L mixing, delivering powerful and precise performance.",
+      "keywords": "OS-T400-Plus, OS-T400-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+    },
+    "heading": "OS-T400-Plus",
+    "sub_heading": "Overhead Stirrers 20,40,70L",
+    "overview": [
+      "The OS-T400-Plus overhead stirrer is an advanced laboratory instrument for high-end mixing applications that require precision and extreme torque. This professional digital LCD overhead stirrer has a high-efficiency motor that handles high viscosity samples up to 150,000 mPa·s and a wide speed range of 50–2200 rpm and torque up to 400N·cm. The clear LCD permits comprehensive real-time monitoring of speed, torque, and temperature, while the built-in timer (0–99h59min) enables precision processing control. Requiring a unique and high-performance OS-T400-Plus overhead stirrer as part of essential laboratory equipment is perfect for difficult chemical synthesis applications or extreme applications, biopharmaceuticals, and food industrial"
+    ],
+    "product_images": [
+      {
+        "src": "OS-T400-Plus (1).png",
+        "alt": "OS-T400-Plus"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Powerful 400N·cm torque for demanding applications",
+          "Wide speed range: 50–2200 rpm",
+          "Handles viscosities up to 1,50,000 mPa·s",
+          "Constant speed maintenance despite viscosity changes"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Clear LCD display for real-time monitoring",
+          "Built-in timer function (0–99h59min)",
+          "Forward, reverse, and intermittent mixing modes",
+          "Easy container replacement with through-top design"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Overload protection system",
+          "Automatic torque calibration",
+          "Safety lock to prevent accidental operation",
+          "Stable and secure mounting system"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Speed Range", "value": "50–2200 rpm" },
+          { "key": "Maximum Torque", "value": "400N·cm" },
+          { "key": "Timer Range", "value": "0–99 hours 59 minutes" },
+          { "key": "Display", "value": "LCD digital" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Chemical synthesis and reactions" },
+          { "value": "Pharmaceutical manufacturing" },
+          { "value": "Food processing and analysis" },
+          { "value": "Biopharmaceutical research" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Maximum Capacity", "value": "100L (H₂O)" },
+          { "key": "Chuck Clamp Range", "value": "0.5–10mm diameter" },
+          { "key": "Motor Type", "value": "Brushless DC" },
+          { "key": "Weight", "value": "5.2kg" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Motor Input Power", "value": "180W" },
+          { "key": "Motor Output Power", "value": "170W" },
+          { "key": "Voltage", "value": "100–240V, 50/60Hz" },
+          { "key": "Dimensions", "value": "101x270x264 mm" }
+        ]
+      }
+    ],
+    "id": "os-t400-plus",
+    "sub_category_id": "overhead-stirrers-20-40-70l"
+  },
+  {
+    "meta": {
+      "title": "RE500-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+      "description": "RE500-E Industrial Rotary Evaporator from Spark Scientific Pvt Ltd ensures efficient solvent removal for lab and industry.",
+      "keywords": "RE500-E, RE500-E rotary evaporator,DLAB RE500-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+    },
+    "heading": "RE500-E",
+    "sub_heading": "Industrial Rotary Evaporator",
+    "overview": [
+      "We offer the RE500-E advanced rotary evaporator, a new digital rotary evaporator designed for high-performance laboratories. The DLAB RE500-E evaporator combines precision engineering with robust construction, making it a staple in laboratory processes such as solvent recovery, distillation, and concentration. This Industrial Rotary Evaporator offers intelligent digital controls, efficient condensation, and reliable vacuum performance for the best performance in pharmaceutical, chemical and research laboratories. Serving as a premier laboratory instrument, the RE500-E provides incomparable efficiency and reliability making it an amazing option for modern laboratories requiring superior evaporation options."
+    ],
+    "product_images": [
+      {
+        "src": "RE500-E.png",
+        "alt": "RE500-E"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "High-efficiency evaporation system",
+          "Precise digital temperature control",
+          "Advanced vacuum technology",
+          "Rapid solvent recovery capability"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "Digital LCD control interface",
+          "Corrosion-resistant construction",
+          "Modular design for flexibility",
+          "User-friendly operation"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Automatic safety shutdown",
+          "Over-temperature protection",
+          "Leak detection system",
+          "Emergency stop function"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functionality",
+        "value": [
+          { "key": "Rotation Speed", "value": "20–180 rpm" },
+          { "key": "Temperature Range", "value": "20–100℃" },
+          { "key": "Vacuum Performance", "value": "Advanced system" },
+          { "key": "Display", "value": "LCD" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Pharmaceutical manufacturing" },
+          { "value": "Chemical processing" },
+          { "value": "Research laboratories" },
+          { "value": "Industrial applications" }
+        ]
+      },
+      {
+        "name": "Physical Structure",
+        "value": [
+          { "key": "Construction", "value": "Industrial-grade materials" },
+          { "key": "Compatibility", "value": "Standard glassware" },
+          { "key": "Design", "value": "Modular system" },
+          { "key": "Dimensions", "value": "600×290×720mm" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Heating Power", "value": "2000W" },
+          { "key": "Safety Systems", "value": "Multiple protections" },
+          { "key": "Compliance", "value": "Industry standards" },
+          { "key": "Certification", "value": "Quality assured" }
+        ]
+      }
+    ],
+    "id": "re500-e",
+    "sub_category_id": "industrial-rotary-evaporator"
+  },
+  {
+    "meta": {
+      "title": "RE1000-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+      "description": "Get RE1000-E Industrial Rotary Evaporator from Spark Scientific Pvt Ltd for reliable evaporation and laboratory applications.",
+      "keywords": "RE1000-E, RE1000-E rotary evaporator,DLAB RE1000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+    },
+    "heading": "RE1000-E",
+    "sub_heading": "Industrial Rotary Evaporator",
+    "overview": [
+      "The RE1000-E rotary evaporator is the premier choice for using evaporation technology in industry. This digital rotary evaporator from DLAB combines rugged toughness with the latest technology to provide you with superior performance during solvent recovery and concentration. The DLAB RE1000-E rotary evaporator comes equipped with intelligent digital controls, highly efficient condensers, and trusted vacuum systems to provide a trusted appliance for Pharmaceutical Manufacturing and Chemical Processing laboratories. This Industrial Rotary Evaporator will outlast, out perform, and out class any laboratory or industrial rotary evaporator on the market today, setting a new standard of reliability and performance for large scale evaporation in the laboratory or industrial setting."
+    ],
+    "product_images": [
+      {
+        "src": "RE1000-E.png",
+        "alt": "RE1000-E"
+      }
+    ],
+    "features": [
+      {
+        "name": "Performance",
+        "value": [
+          "Large 10L evaporation flask capacity",
+          "LCD display with real-time monitoring",
+          "Bath temperature range to 100°C",
+          "Rotation speed: 20-130 rpm digital control"
+        ]
+      },
+      {
+        "name": "Safety",
+        "value": [
+          "Automatic lifting function",
+          "Over-temperature protection",
+          "Motor overload protection",
+          "Emergency stop function"
+        ]
+      },
+      {
+        "name": "Design",
+        "value": [
+          "High-efficiency condensation system",
+          "Corrosion-resistant components",
+          "Industrial-grade construction",
+          "Leak-proof sealing system"
+        ]
+      },
+      {
+        "name": "Precision",
+        "value": [
+          "PT1000 temperature sensor",
+          "±1°C temperature accuracy",
+          "200mm maximum lifting height",
+          "Advanced vacuum interface"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Functions",
+        "value": [
+          { "key": "Maximum Rotation Speed", "value": "130 rpm" },
+          { "key": "Temperature Range", "value": "Ambient - 100°C" },
+          { "key": "Lifting Range", "value": "0-200mm" },
+          { "key": "Display", "value": "LCD digital interface" }
+        ]
+      },
+      {
+        "name": "Capacity",
+        "value": [
+          { "key": "Evaporation Flask", "value": "10L" },
+          { "key": "Dimension[D×W×H]", "value": "790x480x1130mm" },
+          { "key": "Heating Power", "value": "3000W" },
+          { "key": "Ultimate vacuum", "value": "9 m bar" }
+        ]
+      },
+      {
+        "name": "Applications",
+        "value": [
+          { "value": "Pharmaceutical manufacturing" },
+          { "value": "Chemical processing" },
+          { "value": "Industrial-scale research" },
+          { "value": "Large-volume solvent recovery" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power", "value": "220V/50Hz" },
+          { "key": "Permissible ambient temperature", "value": "5-40℃" },
+          { "key": "Time Setting Range", "value": "0-999 min" },
+          { "key": "Safety System", "value": "Safety shutdown system" }
+        ]
+      }
+    ],
+    "id": "re1000-e",
+    "sub_category_id": "industrial-rotary-evaporator"
+  },
+  {
+    "meta": {
+      "title": "RE5000-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+      "description": "RE5000-E Industrial Rotary Evaporator by Spark Scientific Pvt Ltd delivers high-capacity solvent evaporation for research labs.",
+      "keywords": "RE5000-E, RE5000-E rotary evaporator,DLAB RE5000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+    },
+    "heading": "RE5000-E",
+    "sub_heading": "Industrial Rotary Evaporator",
+    "overview": [
+      "The RE5000-E rotary evaporator is the state-of-the-art response to what DLAB sees as an increasingly more important industrial-scale evaporation need. This high-capacity rotary evaporator has a substantial 50L capacity and offers an exceptionally high level of performance in large volume solvent recovery and concentration processes, thanks to its quality design and features. The DLAB RE5000-E rotary evaporator is equipped with advanced digital controls, effective condensation systems, and sustained vacuum performance, making it an absolutely necessary laboratory instrument for pharmaceutical manufacturing and chemical processing facilities. As a top laboratory instrument, this Industrial Rotary Evaporator offers the highest level of performance and reliability for the most severe evaporation demands in both the laboratory and industrial workflows, setting new measurements of performance in the industrial evaporation platform."
+    ],
+    "product_images": [
+      {
+        "src": "RE5000-E.png",
+        "alt": "RE5000-E"
+      }
+    ],
+    "features": [
+      {
+        "name": "Capacity & Performance",
+        "value": [
+          "Massive 50L evaporation flask capacity",
+          "Digital LCD display with precise control",
+          "Bath temperature range up to 100°C",
+          "Industrial-grade vacuum system"
+        ]
+      },
+      {
+        "name": "Safety & Control",
+        "value": [
+          "Automatic lifting mechanism",
+          "Comprehensive over-temperature protection",
+          "Motor overload safety features",
+          "Emergency stop functionality"
+        ]
+      },
+      {
+        "name": "Construction Quality",
+        "value": [
+          "Industrial-grade stainless steel construction",
+          "High-efficiency condensation system",
+          "Leak-proof sealing technology",
+          "Corrosion-resistant components"
+        ]
+      },
+      {
+        "name": "Precision Engineering",
+        "value": [
+          "Advanced temperature monitoring",
+          "Precise digital speed control",
+          "Automatic height adjustment",
+          "Real-time parameter display"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Core Functions",
+        "value": [
+          { "key": "Maximum Rotation Speed", "value": "130 rpm" },
+          { "key": "Temperature Range", "value": "Ambient to 100°C" },
+          { "key": "Lifting Range", "value": "0-250mm adjustable" },
+          { "key": "Display", "value": "Digital LCD interface" }
+        ]
+      },
+      {
+        "name": "Capacity Specifications",
+        "value": [
+          { "key": "Evaporation Flask", "value": "50L capacity" },
+          { "key": "Temperature range", "value": "20-100℃ (Water)" },
+          { "key": "Heating Power", "value": "5000W" },
+          { "key": "Dimensions", "value": "1030x510x1370mm" }
+        ]
+      },
+      {
+        "name": "Industrial Applications",
+        "value": [
+          { "value": "Pharmaceutical manufacturing scale-up" },
+          { "value": "Chemical processing plants" },
+          { "value": "Industrial solvent recovery" },
+          { "value": "Large-volume concentration" }
+        ]
+      },
+      {
+        "name": "Power & Safety",
+        "value": [
+          { "key": "Power Supply", "value": "380V/50Hz industrial" },
+          { "key": "Ultimate vacuum", "value": "9 m bar" },
+          { "key": "Time Setting Range", "value": "0-999 min" },
+          { "key": "Safety Certification", "value": "Industrial standards" }
+        ]
+      }
+    ],
+    "id": "re5000-e",
+    "sub_category_id": "industrial-rotary-evaporator"
+  },
+  {
+    "meta": {
+      "title": "SK-O330-M - 3D Shaker | Spark Scientific Pvt Ltd",
+      "description": "SK-O330-M 3D Shaker by Spark Scientific Pvt Ltd provides efficient orbital motion for consistent mixing. Suitable for staining, washing, and hybridization.",
+      "keywords": "Keywords:- SK-O330-M, Deck Rocking Shakers,Diagnostic Labs, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SK-O330-M",
+    "sub_heading": "3D Shaker",
+    "overview": [
+      "The SK-O330-M is a versatile Digital Rocking Shaker Machine that brings dependable orbital mixing to your Diagnostic Labs and research workstations. As a key member of the trusted DLAB shakers family, this laboratory shaker delivers the precise digital control and consistent performance you need for everything from delicate cell cultures to everyday mixing tasks. With a broad speed range of 70-400 rpm and a 10mm orbital throw, it ensures your samples are processed efficiently and uniformly. What truly sets the SK-O330-M apart from other Rocking Shakers is its robust build and user-friendly interface, making it a solid and valuable piece of laboratory equipment for any collection of laboratory instruments."
+    ],
+    "product_images": [
+      {
+        "src": "SK-O330-M (1).png",
+        "alt": " SK-O330-M"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precise Orbital Motion",
+        "value": [
+          "10mm orbital amplitude for efficient mixing",
+          "Wide speed range from 70–400 rpm",
+          "Consistent motion for reproducible results",
+          "Ideal for various laboratory applications"
+        ]
+      },
+      {
+        "name": "Advanced Digital Control",
+        "value": [
+          "Clear LCD displays for speed and timing",
+          "Flexible timer from 1 minute to 19 hours 59 minutes",
+          "Precise speed adjustment capabilities",
+          "User-friendly digital interface"
+        ]
+      },
+      {
+        "name": "Robust Construction",
+        "value": [
+          "Powerful brushless DC motor for reliability",
+          "3kg maximum load capacity",
+          "Durable build for long-term use",
+          "Stable operation even at high speeds"
+        ]
+      },
+      {
+        "name": "Laboratory Optimized",
+        "value": [
+          "IP21 protection for added safety",
+          "Compact design saves bench space",
+          "Suitable for various Diagnostic Labs needs",
+          "Essential laboratory equipment for daily use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Timing",
+        "value": [
+          { "key": "Motion Type", "value": "Orbital Shaker" },
+          { "key": "Amplitude", "value": "10mm" },
+          { "key": "Speed Range", "value": "70–400 rpm" },
+          { "key": "Time Settings", "value": "1min–19h59min" }
+        ]
+      },
+      {
+        "name": "Motor & Power",
+        "value": [
+          { "key": "Motor Type", "value": "Brushless DC motor" },
+          { "key": "Power Input", "value": "25W" },
+          { "key": "Voltage", "value": "100–240V" },
+          { "key": "Frequency", "value": "50/60Hz" }
+        ]
+      },
+      {
+        "name": "Capacity & Display",
+        "value": [
+          { "key": "Max Load Capacity", "value": "3kg" },
+          { "key": "Speed Display", "value": "LCD" },
+          { "key": "Timer Display", "value": "LCD" },
+          { "key": "Work Plate", "value": "335×335mm" }
+        ]
+      },
+      {
+        "name": "Physical & Environmental",
+        "value": [
+          { "key": "Dimensions", "value": "420×370×100mm" },
+          { "key": "Weight", "value": "9.8kg" },
+          { "key": "Ambient Temperature", "value": "5–40°C" },
+          { "key": "Ambient Humidity", "value": "80% RH" }
+        ]
+      }
+    ],
+    "id": "sk-o330-m",
+    "sub_category_id": "deck-rocking-shakers"
+  },
+  {
+    "meta": {
+      "title": "SK-R30D-E - Tube Rotator | Spark Scientific Pvt Ltd",
+      "description": "SK-R30D-E Tube Rotator by Spark Scientific Pvt Ltd delivers precise rotation for uniform sample mixing. Compact, durable, and easy to operate.",
+      "keywords": "SK-R30D-E, SK-R30D-E Long Deck Double Layer Rocking Rotator, Long Deck Double Layer Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SK-R30D-E",
+    "sub_heading": "Tube Rotators",
+    "overview": [
+      "The SK-R30D-E Long Deck Double Layer Rocking Rotator is a high-capacity Digital Tube Rotator designed for laboratories requiring efficient sample processing. This innovative Long Deck Double Layer Rocking Rotator features a 40° tilt angle and dual-platform design, doubling mixing capacity while maintaining a compact footprint. As part of the advanced Tube Rotators series, this Laboratory Tube Rotator MX-RD-Pro equivalent delivers gentle yet thorough mixing with its precise 0-30 rpm speed range and brushless DC motor. Ideal for various Tube Rotator for Laboratory applications, the SK-R30D-E stands as essential laboratory equipment in the Mixers & Rotators category, providing researchers with reliable laboratory instruments for consistent results."
+    ],
+    "product_images": [
+      {
+        "src": "SK-R30D-E.jpeg",
+        "alt": "SK-R30D-E"
+      },
+      {
+        "src": "SK-R30D-E.png",
+        "alt": "SK-R30D-E"
+      }
+    ],
+    "features": [
+      {
+        "name": "Enhanced Mixing Capacity",
+        "value": [
+          "Double-layer design for maximum throughput",
+          "40° tilt angle for optimal mixing efficiency",
+          "Gentle rocking motion for sample integrity",
+          "Handles multiple tubes simultaneously"
+        ]
+      },
+      {
+        "name": "Precision Performance",
+        "value": [
+          "0-30 rpm adjustable speed range",
+          "Brushless DC motor reliability",
+          "Consistent rocking motion",
+          "Maintenance-free operation"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Continuous operation capability",
+          "Easy-to-clean surfaces",
+          "Simple speed adjustment",
+          "Space-efficient footprint"
+        ]
+      },
+      {
+        "name": "Laboratory Optimized",
+        "value": [
+          "Essential Tube Rotator for busy labs",
+          "Reliable laboratory equipment",
+          "Versatile for various applications",
+          "Durable construction"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Capacity",
+        "value": [
+          { "value": "Rocking Rotator Mixer motion" },
+          { "value": "40±3° tilt angle" },
+          { "value": "0-30 rpm speed range" },
+          { "value": "1kg maximum load capacity" }
+        ]
+      },
+      {
+        "name": "Power & Motor",
+        "value": [
+          { "value": "Brushless DC motor" },
+          { "value": "15W power consumption" },
+          { "value": "100-240V voltage" },
+          { "value": "50/60Hz frequency" }
+        ]
+      },
+      {
+        "name": "Physical Dimensions",
+        "value": [
+          { "value": "405×160×160mm size" },
+          { "value": "2.2kg weight" },
+          { "value": "Compact design" },
+          { "value": "Double-layer platform" }
+        ]
+      },
+      {
+        "name": "Operating Environment",
+        "value": [
+          { "value": "5-40℃ temperature range" },
+          { "value": "80% RH humidity" },
+          { "value": "Continuous operation" },
+          { "value": "Laboratory-grade build" }
+        ]
+      }
+    ],
+    "id": "sk-r30d-e-tube-rotators",
+    "sub_category_id": "tube-rotators"
+  },
+  {
+    "meta": {
+      "title": "SK-R30L-E - Tube Rotator | Spark Scientific Pvt Ltd",
+      "description": "SK-R30L-E Tube Rotator from Spark Scientific Pvt Ltd provides efficient rotation for test tubes and vials. Reliable choice for biological and chemical labs.",
+      "keywords": "SK-R30L-E, SK-R30L-E Long Deck Rocking Rotator, Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SK-R30L-E",
+    "sub_heading": "Tube Rotator",
+    "overview": [
+      "The SK-R30L-E Long Deck Rocking Rotator is a versatile Digital Tube Rotator engineered for efficient sample processing in laboratory environments. This extended-length Deck Rocking Rotator features a precise 30° tilt angle and smooth rocking motion, making it an ideal Tube Rotator for Laboratory applications requiring gentle yet thorough mixing. With its reliable brushless DC motor and adjustable speed range of 0-30 rpm, the SK-R30L-E ensures consistent performance across various tube types and sizes. As an essential component of our Mixers & Rotators lineup, this robust Laboratory Tube Rotator represents fundamental laboratory equipment and reliable laboratory instruments for research and clinical workflows."
+    ],
+    "product_images": [
+      {
+        "src": "SK-R30L-E.jpeg",
+        "alt": "Tube Rotator"
+      },
+      {
+        "src": "SK-R30L-E.png",
+        "alt": "Tube Rotator"
+      }
+    ],
+    "features": [
+      {
+        "name": "Enhanced Mixing Capacity",
+        "value": [
+          "Extended deck design for multiple samples",
+          "30° tilt angle for optimal mixing efficiency",
+          "Gentle rocking motion preserves sample integrity",
+          "Suitable for various tube configurations"
+        ]
+      },
+      {
+        "name": "Precision Performance",
+        "value": [
+          "0–30 rpm adjustable speed range",
+          "Brushless DC motor for reliable operation",
+          "Consistent speed maintenance",
+          "Smooth and quiet performance"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Continuous operation capability",
+          "Simple speed adjustment",
+          "Easy-to-clean surfaces",
+          "Low maintenance requirements"
+        ]
+      },
+      {
+        "name": "Laboratory Optimized",
+        "value": [
+          "Essential Tube Rotator for daily use",
+          "Fits standard lab environments",
+          "Reliable laboratory equipment",
+          "Durable construction for long-term use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Capacity",
+        "value": [
+          { "value": "Rocking Rotator Mixer motion type" },
+          { "value": "30±3° tilt angle" },
+          { "value": "0-30 rpm speed range" },
+          { "value": "1kg maximum load capacity" }
+        ]
+      },
+      {
+        "name": "Power & Motor",
+        "value": [
+          { "value": "Brushless DC motor technology" },
+          { "value": "15W power consumption" },
+          { "value": "100-240V voltage range" },
+          { "value": "50/60Hz frequency compatibility" }
+        ]
+      },
+      {
+        "name": "Physical Dimensions",
+        "value": [
+          { "value": "405×160×120mm (D×W×H)" },
+          { "value": "2kg  unit weight" },
+          { "value": "Extended deck length" },
+          { "value": "Compact profile" }
+        ]
+      },
+      {
+        "name": "Operating Environment",
+        "value": [
+          { "value": "5-40℃ ambient temperature" },
+          { "value": "80% RH maximum humidity" },
+          { "value": "Continuous run capability" },
+          { "value": "Laboratory-grade construction" }
+        ]
+      }
+    ],
+    "id": "sk-R30l-e-tube-rotators",
+    "sub_category_id": "tube-rotators"
+  },
+  {
+    "meta": {
+      "title": "SK-R30S-E- Tube Rotator | Spark Scientific Pvt Ltd",
+      "description": "SK-R30S-E Tube Rotator by Spark Scientific Pvt Ltd ensures gentle, thorough mixing for biological samples. Ideal for immunoprecipitation and extraction.",
+      "keywords": "SK-R30S-E , SK-R30S-E Short Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SK-R30S-E",
+    "sub_heading": "Tube Rotators",
+    "overview": [
+      "The SK-R30S-E Short Deck Rocking Rotator is a precision-engineered Tube Rotator designed for gentle yet effective sample mixing in laboratory settings. This compact Digital Tube Rotator features a unique 30° tilt angle and smooth rocking motion, providing optimal mixing for various tube types and applications. With its brushless DC motor and adjustable speed range of 0-30 rpm, the SK-R30S-E ensures consistent performance while maintaining sample integrity. As part of our comprehensive Mixers & Rotators collection, this reliable Tube Rotator for Laboratory use represents essential laboratory equipment for any research facility seeking dependable laboratory instruments for their daily workflows."
+    ],
+    "product_images": [
+      {
+        "src": "SK-R30S-E.jpeg",
+        "alt": "SK-R30S-E"
+      },
+      {
+        "src": "SK-R30S-E.png",
+        "alt": "SK-R30S-E"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Motion Control",
+        "value": [
+          "30° tilt angle for optimal mixing efficiency",
+          "Smooth rocking motion for gentle sample handling",
+          "0–30 rpm adjustable speed range",
+          "Brushless DC motor for consistent performance"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Simple speed adjustment for various applications",
+          "Continuous run mode for extended operations",
+          "Compact design saves bench space",
+          "Easy-to-clean surface maintenance"
+        ]
+      },
+      {
+        "name": "Reliable Performance",
+        "value": [
+          "1kg maximum load capacity",
+          "Stable operation at all speeds",
+          "Low power consumption (15W)",
+          "Maintenance-free motor design"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Ideal for various tube types and sizes",
+          "Suitable for clinical and research applications",
+          "Essential laboratory equipment for sample preparation",
+          "Perfect Tube Rotator for mixing and blending"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Motion & Capacity",
+        "value": [
+          { "value": "Rocking Rotator Mixer motion type" },
+          { "value": "30±3° tilt angle" },
+          { "value": "0-30 rpm speed range" },
+          { "value": "1kg maximum load capacity" }
+        ]
+      },
+      {
+        "name": "Power & Motor",
+        "value": [
+          { "value": "Brushless DC motor technology" },
+          { "value": "15W power consumption" },
+          { "value": "100-240V voltage range" },
+          { "value": "50/60Hz frequency compatibility" }
+        ]
+      },
+      {
+        "name": "Physical Dimensions",
+        "value": [
+          { "value": "295×160×120mm compact size" },
+          { "value": "1.8kg lightweight design" },
+          { "value": "Space-saving footprint" },
+          { "value": "Portable and easy to position" }
+        ]
+      },
+      {
+        "name": "Environmental Specifications",
+        "value": [
+          { "value": "5-40℃ operating temperature" },
+          { "value": "80% RH maximum humidity" },
+          { "value": "Continuous operation capability" },
+          { "value": "Laboratory-grade construction" }
+        ]
+      }
+    ],
+    "id": "sk-r30s-e-tube-rotators",
+    "sub_category_id": "tube-rotators"
+  },
+  {
+    "meta": {
+      "title": "SP-UV2101 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "SP-UV2101 Spectrophotometer from Spark Scientific Pvt Ltd provides precise UV-Vis analysis for research and quality control applications.",
+      "keywords": "SP-UV2101, SP-UV2101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-UV2101",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-UV2101 is a UV-Vis Spectrophotometer designed to provide precision and reliability for various analytical needs. This modern Laboratory Spectrophotometer is able to operate within a wavelength range of 190-1100 nm in high accuracy (±0.3 nm) supporting high levels of photometry, as applicable to many laboratory experiments. The SP-UV2101 can be used for research, quality control lab work, or in educational labs. The Digital Spectrophotometer for the Lab has a 10.1 inch color multi touch screen and both simple- and advanced functionality that allows ease of use and accuracy in measurement. As a primary laboratory tool, the SP-UV2101 with its rugged design and capable optical laboratory experimentation is the scientist's lab instrument of choice when quality and reliability are valuable."
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（2）.png",
+        "alt": "SP-UV2101"
+      },
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（5）.png",
+        "alt": "SP-UV2101"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Optics & Performance",
+        "value": [
+          "Broad 190–1100 nm wavelength range",
+          "High accuracy (±0.3 nm) and low stray light",
+          "Excellent photometric accuracy and repeatability",
+          "Stable readings with minimal drift"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch color touchscreen for easy navigation",
+          "Intuitive software with multiple measurement modes",
+          "USB and printer output for data handling",
+          "Four-cell compartment for high throughput"
+        ]
+      },
+      {
+        "name": "Reliable Design & Construction",
+        "value": [
+          "Robust optical system with quality light sources",
+          "Stable performance for demanding environments",
+          "Durable housing ensures long-term use",
+          "Consistent results for daily lab workflows"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Suitable for research, QC, and teaching labs",
+          "Flexible for various sample types and methods",
+          "Essential laboratory equipment for analysis",
+          "Trusted laboratory instrument for accurate data"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Single beam optical design" },
+          { "value": "1.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.03% stray light at 220 nm, 360 nm" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.001A photometric accuracy (0–0.5A)" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "High, medium, and slow scanning speeds" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen (1024×600)" },
+          { "value": "USB and printer output ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Four-cell sample compartment (10 mm)" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power input" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-uv2101",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "SP-UV2102 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "Buy SP-UV2102 Spectrophotometer from Spark Scientific Pvt Ltd for accurate absorbance and transmittance measurement in analytical labs.",
+      "keywords": "SP-UV2102, SP-UV2102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-UV2102",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-UV2102 UV-Vis Spectrophotometer is a very accurate and trustworthy Laboratory Spectrophotometer built for a wide variety of analytical purposes. With a wide 190–1100 nm wavelength range and a ±0.3 nm accuracy rating, the SP-UV2102 is an advanced Digital Spectrophotometer for Labs and provides great accuracy for many settings, including educational, research, and quality control laboratories. The SP-UV2102 is designed with a 10.1-inch color touchscreen display and different connectivity methods. This works well for quick and accurate testing. A reliable piece of laboratory infrastructure, the SP-UV2102 demonstrates advanced optical performance and intuitive functionality - the SP-UV2102 is a laboratory instrument that is considered indispensable by scientists that demand consistent results from a high performance laboratory instrument."
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（1）.png",
+        "alt": "SP-UV2102"
+      },
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（3）.png",
+        "alt": "SP-UV2102"
+      },
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（4）.png",
+        "alt": "SP-UV2102"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Optical Performance",
+        "value": [
+          "Broad 190–1100 nm wavelength range",
+          "High accuracy (±0.3 nm) and reliable measurements",
+          "Excellent photometric repeatability",
+          "Stable readings with minimal signal drift"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch color touchscreen for easy control",
+          "Multiple scanning speed options",
+          "USB and printer output for data handling",
+          "Four-cell compartment for efficient workflow"
+        ]
+      },
+      {
+        "name": "Reliable Design & Construction",
+        "value": [
+          "Quality light sources for consistent performance",
+          "Robust single-beam optical system",
+          "Durable housing for long-term laboratory use",
+          "Stable operation in demanding environments"
+        ]
+      },
+      {
+        "name": "Versatile Laboratory Applications",
+        "value": [
+          "Suitable for research and quality control labs",
+          "Ideal for various sample types and methods",
+          "Essential laboratory equipment for analysis",
+          "Trusted laboratory instrument for accurate data"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Single beam optical design" },
+          { "value": "2.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.05% stray light at 220 nm, 360 nm" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.002A photometric accuracy (0–0.5A)" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "High, medium, and slow scanning speeds" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen (1024×600)" },
+          { "value": "USB and printer output ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Four-cell sample compartment (10 mm)" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power input" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-uv2102",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "SP-UV3101 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "SP-UV3101 UV-Vis Spectrophotometer by Spark Scientific Pvt Ltd offers fast wavelength scanning and high stability for laboratory analysis.",
+      "keywords": "SP-UV3101, SP-UV3101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-UV3101",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-UV3101 UV-Vis Spectrophotometer represents a new level of accuracy enabled by its double-beam optical system, making it an outstanding Laboratory Spectrophotometer for rigorous analytical work and applications. This sophisticated Digital Spectrophotometer for Labs provides excellent performance across the entire wavelength range from 190 nm to 1100 nm with exceptional photometric accuracy and minimal stray light (≤0.02%T). The SP-UV3101 features a visually intuitive 10.1 inch color touchscreen and is housed in a rugged design making it a fundamental piece of lab equipment for research, quality control, and education laboratory environments. This dependable laboratory instrument provides the stability and precision needed for consistent reproducible results in highly challenging experimental environments."
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（2）.png",
+        "alt": "SP-UV3101"
+      },
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（5）.png",
+        "alt": "SP-UV3101"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Optical Performance",
+        "value": [
+          "Precision double-beam optical system",
+          "Exceptional ≤0.02%T stray light reduction",
+          "Superior photometric accuracy and repeatability",
+          "Excellent stability for long-term measurements"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch color touchscreen interface",
+          "Multiple scanning speed options",
+          "USB and printer connectivity",
+          "Fixed cuvette holder for consistent positioning"
+        ]
+      },
+      {
+        "name": "Reliable Laboratory Design",
+        "value": [
+          "Quality Japanese and Milaras light sources",
+          "Robust construction for daily laboratory use",
+          "Stable performance in various environments",
+          "Maintenance-friendly optical system"
+        ]
+      },
+      {
+        "name": "Professional Applications",
+        "value": [
+          "Ideal for research and quality control labs",
+          "Suitable for academic and industrial use",
+          "Essential laboratory equipment for precise analysis",
+          "Trusted laboratory instrument for accurate results"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Double beam optical design" },
+          { "value": "1.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.02% stray light at 220 nm, 360 nm" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.0015A photometric accuracy (0–0.5A)" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "Multiple scanning speed settings" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen (1024×600)" },
+          { "value": "USB and printer output ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Fixed 1cm cuvette holder" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power input" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-uv3101",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "SP-UV3102 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "SP-UV3102 Spectrophotometer from Spark Scientific Pvt Ltd ensures precise optical performance and reliability for chemical and biological testing.",
+      "keywords": "SP-UV3102, SP-UV3102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-UV3102",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-UV3102 UV-Vis Spectrophotometer offers remarkable analytical precision thanks to a state-of-the-art double-beam optical system that makes it the eH1· Laboratory Spectrophotometer in rigorous laboratory services. The high-performance Digital Spectrophotometer for Labs has a wide-wavelength range of 190–1100 nm with high accuracy (±0.3 nm). Minimal stray light (≤0.03%T), a 10.1-inch colour touchscreen, and tough construction complete the broad-spectrum data, making the SP-UV3102 laboratory equipment for research, quality control, and academia. As a consistent laboratory instrument, it combines advanced technology and ease of use to make assured results that are reproducible, and consistent for even the most rigorous laboratory application laboratory evaluation workflow."
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（3）.png",
+        "alt": "SP-UV3102"
+      },
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（4）.png",
+        "alt": "SP-UV3102"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Optical Performance",
+        "value": [
+          "Precision double-beam optical system",
+          "Minimal stray light (≤0.03%T) for clear readings",
+          "Excellent photometric accuracy and repeatability",
+          "High stability for reliable long-term use"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch color touchscreen for easy control",
+          "Multiple scanning speeds for flexibility",
+          "USB and printer output for data management",
+          "Fixed cuvette holder ensures measurement consistency"
+        ]
+      },
+      {
+        "name": "Reliable Laboratory Design",
+        "value": [
+          "Quality light sources for consistent performance",
+          "Robust construction withstands daily use",
+          "Stable operation in various lab environments",
+          "Durable design for long-term reliability"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Ideal for research and quality control labs",
+          "Suitable for academic and industrial applications",
+          "Essential laboratory equipment for precise analysis",
+          "Trusted laboratory instrument for accurate data"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Double beam optical design" },
+          { "value": "2.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.03% stray light at 220 nm, 360 nm" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.002A photometric accuracy (0–0.5A)" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "High, medium, and slow scanning speeds" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen (1024×600)" },
+          { "value": "USB and printer output ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Fixed 1cm cuvette holder" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power input" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-uv3102",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "SP-XUV5101 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "SP-XUV5101 Advanced Spectrophotometer by Spark Scientific Pvt Ltd features extended UV range and digital accuracy for advanced research.",
+      "keywords": "SP-XUV5101, SP-XUV5101 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-XUV5101",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-XUV5101 UV-Vis Spectrophotometer is the ultimate in optical accuracy, featuring a double-beam system with a high-performance Hamamatsu Xenon Lamp. This Laboratory Spectrophotometer offers exceptional accuracy from 190-1100nm wavelengths, with excellent photometric accuracy and low stray light interference. The advanced Digital Spectrophotometer for Laboratories combines research-grade optics with an intuitive experience utilizing a 10.1-inch color touchscreen interface. The SP-XUV5101 is the trusted laboratory instrument that is the foundation of laboratories, offering the accuracy and precision required in any research, quality control, or analytical laboratory, and scientifically designed for scientists who cannot accept anything less than "
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（4） (1).png",
+        "alt": "SP-XUV5101"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Optical Excellence",
+        "value": [
+          "High-performance Hamamatsu Xenon Lamp",
+          "Precision double-beam optical system",
+          "Superior ≤0.02%T stray light reduction",
+          "Exceptional photometric accuracy"
+        ]
+      },
+      {
+        "name": "Professional Operation",
+        "value": [
+          "10.1-inch color touchscreen interface",
+          "Multiple scanning speed selections",
+          "USB and printer connectivity",
+          "Fixed cuvette holder for consistency"
+        ]
+      },
+      {
+        "name": "Reliable Performance",
+        "value": [
+          "Japanese Hamamatsu light source",
+          "Robust construction for laboratory use",
+          "Excellent signal stability",
+          "Maintenance-efficient design"
+        ]
+      },
+      {
+        "name": "Research-Grade Applications",
+        "value": [
+          "Ideal for advanced research laboratories",
+          "Suitable for quality control applications",
+          "Essential laboratory equipment for precision",
+          "Trusted laboratory instrument for accuracy"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Double beam optical design" },
+          { "value": "1.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.02% stray light at 220 nm, 360 nm" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.0015A photometric accuracy (0–0.5A)" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "Multiple scanning speed options" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen (1024×600)" },
+          { "value": "USB and printer output ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Fixed 1cm cuvette holder" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power input" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-xuv5101",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "SP-XUV5102 - Spectrophotometer | Spark Scientific Pvt Ltd",
+      "description": "SP-XUV5102 Spectrophotometer from Spark Scientific Pvt Ltd delivers high-resolution optical data and superior performance for professional laboratories.",
+      "keywords": "SP-XUV5102, SP-XUV5102 UV-Vis Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+    },
+    "heading": "SP-XUV5102",
+    "sub_heading": "Spectrophotometer",
+    "overview": [
+      "The SP-XUV5102 UV-Vis Spectrophotometer offers superior performance with its premium double-beam optical system and high-intensity Hamamatsu Xenon Lamp. This accurate Laboratory Spectrophotometer provides precise measurements of samples covering the entire 190-1100 nm wavelength range with excellent photometric accuracy and low stray light. The advanced Digital Spectrophotometer for laboratories combines excellent optics with a simple user interface using the UL standard 10.1-inch color touchscreen. As part of the essential lab equipment, the SP-XUV5102 makes it possible for researchers, quality control, and analytical laboratory professionals to accurately measure reliably, making the SP-XUV5102 a fundamental laboratory instrument for scientists who require analysis that is consistently high performance. "
+    ],
+    "product_images": [
+      {
+        "src": "SP-UV2101_2102_3101_3102_5101_5102（1）.png",
+        "alt": "SP-XUV5102"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Optical Performance",
+        "value": [
+          "High-intensity Hamamatsu Xenon Lamp",
+          "Precision double-beam optical system",
+          "Minimal stray light (≤0.03%T)",
+          "Excellent photometric accuracy"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch color touchscreen interface",
+          "Multiple scanning speed options",
+          "USB and printer connectivity",
+          "Fixed cuvette holder for consistency"
+        ]
+      },
+      {
+        "name": "Reliable Design",
+        "value": [
+          "Japanese Hamamatsu light source",
+          "Robust construction for laboratory use",
+          "Stable performance across measurements",
+          "Durable design for long-term use"
+        ]
+      },
+      {
+        "name": "Versatile Applications",
+        "value": [
+          "Ideal for research and quality control",
+          "Suitable for various analytical methods",
+          "Essential laboratory equipment",
+          "Trusted laboratory instrument"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Optical System",
+        "value": [
+          { "value": "Double beam optical design" },
+          { "value": "2.0 nm spectral bandwidth" },
+          { "value": "190–1100 nm wavelength range" },
+          { "value": "≤0.03% stray light" }
+        ]
+      },
+      {
+        "name": "Performance Metrics",
+        "value": [
+          { "value": "±0.3 nm wavelength accuracy" },
+          { "value": "±0.002A photometric accuracy" },
+          { "value": "≤0.001 A/h stability" },
+          { "value": "Multiple scanning speeds" }
+        ]
+      },
+      {
+        "name": "Display & Output",
+        "value": [
+          { "value": "10.1-inch color touchscreen" },
+          { "value": "USB and printer ports" },
+          { "value": "-0.3–3A photometric range" },
+          { "value": "Fixed 1cm cuvette holder" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "value": "110/220V, 50/60Hz power" },
+          { "value": "570×440×210 mm dimensions" },
+          { "value": "20 kg weight" },
+          { "value": "120W power consumption" }
+        ]
+      }
+    ],
+    "id": "sp-xuv5102",
+    "sub_category_id": "spectrophotometer"
+  },
+  {
+    "meta": {
+      "title": "TC2000-G2 - Thermal Cycler | Spark Scientific Pvt Ltd",
+      "description": "TC2000-G2 Thermal Cycler by Spark Scientific Pvt Ltd delivers consistent PCR results with rapid heating and cooling cycles for DNA amplification.",
+      "keywords": "TC2000-G2, TC2000-G2 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
+    },
+    "heading": "TC2000-G2",
+    "sub_heading": "Thermal Cycler",
+    "overview": [
+      "The TC2000-G2 Thermal Cycler Gradient represents the next generation of precision in the DLAB Thermal Cyclers series. This advanced digital Thermal Cycler delivers exceptional performance with ±0.1°C temperature control accuracy and rapid 5°C/sec thermal cycling. Featuring an optimized gradient function with a 1-25°C range, the TC2000-G2 enables efficient annealing temperature optimization across all 96 wells. The intuitive 10.1-inch touchscreen interface and versatile sample capacity make this instrument essential laboratory equipment for PCR, qPCR, and various molecular biology applications. As part of the comprehensive Thermal Cyclers & RT-PCR solutions, the TC2000-G2 stands as a reliable laboratory instrument for both research and diagnostic laboratories."
+    ],
+    "product_images": [
+      {
+        "src": "TC2000-G2.png",
+        "alt": "TC2000-G2"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Temperature Control",
+        "value": [
+          "±0.1°C temperature control accuracy",
+          "Rapid 5°C/sec heating and cooling rates",
+          "Excellent ±0.2°C temperature uniformity",
+          "30-115°C lid temperature range"
+        ]
+      },
+      {
+        "name": "Advanced Gradient Function",
+        "value": [
+          "1-25°C optimized gradient range",
+          "Flexible gradient temperature settings",
+          "Efficient annealing optimization",
+          "Enhanced experimental flexibility"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "10.1-inch high-resolution touchscreen",
+          "Intuitive program setup interface",
+          "User-defined file system",
+          "Power-off protection feature"
+        ]
+      },
+      {
+        "name": "High-Performance Design",
+        "value": [
+          "96-well sample capacity",
+          "Robust aluminum block construction",
+          "Efficient 1000W power system",
+          "Reliable laboratory equipment for molecular applications"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Temperature Performance",
+        "value": [
+          { "value": "0-105°C heating temperature range" },
+          { "value": "±0.1°C temperature control accuracy" },
+          { "value": "±0.2°C temperature uniformity at 55°C" },
+          { "value": "30-115°C lid temperature range" }
+        ]
+      },
+      {
+        "name": "Block & Capacity",
+        "value": [
+          { "value": "96×0.2mL PCR tube capacity" },
+          { "value": "Compatible with PCR-8 strips" },
+          { "value": "Aluminum block material" },
+          { "value": "Versatile sample configurations" }
+        ]
+      },
+      {
+        "name": "Display & Control",
+        "value": [
+          { "value": "10.1-inch LCD touchscreen" },
+          { "value": "1280×800 high resolution" },
+          { "value": "Touch panel input" },
+          { "value": "User-defined programming" }
+        ]
+      },
+      {
+        "name": "Power & Physical",
+        "value": [
+          { "value": "100-240V, 50/60Hz power input" },
+          { "value": "1000W power consumption" },
+          { "value": "310×422×264mm dimensions" },
+          { "value": "11kg unit weight" }
+        ]
+      }
+    ],
+    "id": "tc2000-g2",
+    "sub_category_id": "thermal-cyclers"
+  },
+  {
+    "meta": {
+      "title": "TC2000-G3 - Thermal Cycler | Spark Scientific Pvt Ltd",
+      "description": "TC2000-G3 Thermal Cycler from Spark Scientific Pvt Ltd ensures efficient PCR reactions with user-friendly interface and high accuracy temperature control.",
+      "keyword": "TC2000-G3, TC2000-G3 Thermal Cyeler Gradient, Thermal Cyclers, DLAB Thermal Cyclers, Thermal Cyclers & RT-PCR, digital Thermal Cycler ,laboratory equipment, laboratory instruments"
+    },
+    "heading": "TC2000-G3",
+    "sub_heading": "Thermal Cycler",
+    "overview": [
+      "Elevate your results with the TC2000-G3 Thermal Cycler Gradient, a top-quality model from the DLAB Thermal Cyclers. The TC2000-G3 provides excellent temperature accuracy (±0.1°C). In combination with its rapid thermal cycling of 5°C/sec, you will obtain improved results. The TC2000-G3 has a well defined thermal gradient of 1-25°C, allowing higher temperature optimization for all 96 wells for each PCR run. The TC2000-G3 controls and monitors the thermal cycling with a large 10.1' touchscreen, intuitive programming, and is a vital piece of laboratory equipment for researchers working in the demanding fields of PCR, qPCR, and Molecular Biology. The TC2000-G3 is a critical part of the Thermal Cyclers & RT-PCR technology product solution and state-of-the-art design components. The purpose of the TC2000-G3 is to obtain optimal performance for a highly reliable and precision based instrument for diagnostic and modern research laboratory instruments."
+    ],
+    "product_images": [
+      {
+        "src": "TC2000-G3.png",
+        "alt": "TC2000-G3"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Temperature Control",
+        "value": [
+          "±0.1°C temperature control accuracy",
+          "Rapid 5°C/sec heating and cooling",
+          "Excellent temperature uniformity",
+          "30-115°C lid temperature range"
+        ]
+      },
+      {
+        "name": "Advanced Gradient Function",
+        "value": [
+          "1-25°C optimized gradient range",
+          "Flexible temperature settings",
+          "Efficient protocol optimization",
+          "Enhanced experimental flexibility"
+        ]
+      },
+      {
+        "name": "User-Friendly Interface",
+        "value": [
+          "10.1-inch high-resolution touchscreen",
+          "Intuitive program setup",
+          "30 steps and 199 cycles per program",
+          "Power-off protection"
+        ]
+      },
+      {
+        "name": "High-Performance Design",
+        "value": [
+          "96-well sample capacity",
+          "Durable aluminum construction",
+          "1500W efficient power system",
+          "Reliable laboratory equipment"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Temperature Performance",
+        "value": [
+          { "value": "0-105°C heating range" },
+          { "value": "±0.1°C control accuracy" },
+          { "value": "±0.2°C uniformity at 55°C" },
+          { "value": "30-115°C lid temperature" }
+        ]
+      },
+      {
+        "name": "Block & Capacity",
+        "value": [
+          { "value": "96×0.2mL PCR tubes" },
+          { "value": "12×PCR-8 strips compatible" },
+          { "value": "Aluminum block material" },
+          { "value": "Versatile sample formats" }
+        ]
+      },
+      {
+        "name": "Display & Control",
+        "value": [
+          { "value": "10.1-inch LCD touchscreen" },
+          { "value": "1280×800 resolution" },
+          { "value": "Touch panel operation" },
+          { "value": "Advanced programming" }
+        ]
+      },
+      {
+        "name": "Power & Physical",
+        "value": [
+          { "value": "100-240V, 50/60Hz input" },
+          { "value": "1500W power consumption" },
+          { "value": "310×422×264mm dimensions" },
+          { "value": "11kg weight" }
+        ]
+      }
+    ],
+    "id": "tc2000-g3",
+    "sub_category_id": "thermal-cyclers"
   }
 ]

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "HiPette-LTS - Mechanical Pipette | Spark Scientific Pvt Ltd",
+    "description": "HiPette-LTS Mechanical Pipette by Spark Scientific Pvt Ltd provides ergonomic design and precise liquid handling for accurate laboratory pipetting.",
+    "keywords": "HiPette-LTS, HiPette-LTS Light feel manual adjustable color pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "HiPette-LTS",
+  "sub_heading": "Mechanical Pipette",
+  "overview": [
+    "The HiPette-LTS Light Feel Manual Adjustable Color Pipette transforms liquid handling with precise accuracy and comfort. It is designed for high-frequency, large-volume work. This fully mechanical pipette boasts an ergonomic user experience paired with exacting accuracy. The new LTS (Low Tip Ejection Force) technology ensures effortless tip ejection and a dependable seal while reducing user fatigue and maintaining consistency. As an adjustable volume pipette, HiPette-LTS is available in color with an array of volume ranges making it the right laboratory instrument for any settings where dependable liquid handling is needed. It is ideal for extreme workloads and a pillar of modern laboratory equipment that provides both performance and comfort."
+  ],
+  "product_images": [
+    {
+      "src":  "Hipette-LTS.png",
+      "alt": "HiPette-LTS"
+    }
+  ],
+ "features": [
+    {
+      "name": "Ergonomic Design & Comfort",
+      "value": [
+        "Lightweight construction reduces wrist strain",
+        "Easy loading and ejection of LTS tips",
+        "Smooth aspiration and dispensing",
+        "Comfortable handling for long sessions"
+      ]
+    },
+    {
+      "name": "Precision Performance",
+      "value": [
+        "LTS technology ensures multi-channel uniformity",
+        "Excellent accuracy and reproducibility",
+        "Reliable results across all volume ranges",
+        "Consistent liquid handling performance"
+      ]
+    },
+    {
+      "name": "Advanced Tip System",
+      "value": [
+        "Low tip ejection force for effortless operation",
+        "Cylindrical suction head with smaller sealing area",
+        "Front bumper design prevents excessive force",
+        "Thin-walled tips with front stop design"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Ideal for high-frequency pipetting tasks",
+        "Color-coded for easy volume identification",
+        "Simple volume adjustment mechanism",
+        "Durable construction for daily lab use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        "Volume Ranges: 0.1μL to 10mL (10 models)",
+        "Increments: From 0.002μL to 10μL depending on model",
+        "Systematic Error: ±0.04μL to ±60.00μL depending on volume",
+        "Random Error: ±0.02μL to ±20.00μL depending on volume"
+      ]
+    },
+    {
+      "name": "Compliance & Standards",
+      "value": [
+        "Meets industrial standard ISO8655-2",
+        "User calibration capability",
+        "Quality construction for reliable performance",
+        "Precision-engineered components"
+      ]
+    },
+    {
+      "name": "Physical Design",
+      "value": [
+        "Ergonomic lightweight construction",
+        "Color-coded volume identification",
+        "Smooth mechanical operation",
+        "Comfort-grip handle design"
+      ]
+    },
+    {
+      "name": "Performance Range",
+      "value": [
+        "Covers full spectrum from microliter to milliliter",
+        "High precision at lowest volumes",
+        "Consistent accuracy across all ranges",
+        "Reliable for various laboratory applications"
+      ]
+    }
+  ],
+  "id": "hipette-lts",
+  "sub_category_id": "mechanical-pipettes"
+}

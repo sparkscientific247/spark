@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DL-Mini01 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-Mini01 Electrophoresis Tank from Spark Scientific Pvt Ltd is designed for quick mini-gel runs with superior transparency and durability.",
+    "keywords": "DL-Mini01, DL-Mini01 Vertical electrophoresis tank (double plate), Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-Mini01",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-Mini01 Vertical Electrophoresis Tank (Double Plate) is a small, high-performance electrophoresis system specifically built for molecular biology research and meets rigorous molecular biology research applications. A reliable DLAB Electrophoresis Tank, it enables reliable, efficient, and precise separation and resolution of nucleic acids, proteins and other biomolecules, and other electrophoretic applications. This versatile electrophoresis tank is robust, safe, and user-friendly, and is essential lab equipment for any scientist or researcher. Whether used for routine or advanced applications, the DL-Mini01 produces reliable and leak-proof results, and is becoming the electrophoresis cell of choice for laboratories of any discipline."
+   ],
+  "product_images": [
+    {
+      "src": "DL-Mini01.png",
+      "alt": "DL-Mini01"
+    }
+  ],
+  "features": [
+    {
+      "name": "Design & Performance",
+      "value": [
+        "Leak-proof integrated glass design",
+        "Runs two gels simultaneously",
+        "Simple, reliable operation",
+        "For nucleic acid & protein samples"
+      ]
+    },
+    {
+      "name": "Safety Features",
+      "value": [
+        "Automatic power cutoff lid",
+        "Foolproof electrode installation",
+        "99.99% pure platinum electrodes",
+        "Anti-aging silicone seals"
+      ]
+    },
+    {
+      "name": "Durability & Quality",
+      "value": [
+        "High-purity platinum electrodes",
+        "Corrosion-resistant components",
+        "Long-lasting silicone pads",
+        "Robust construction"
+      ]
+    },
+    {
+      "name": "Versatility & Compatibility",
+      "value": [
+        "Multiple gel thickness options",
+        "Various sample comb choices",
+        "DL-ZY02 compatible",
+        "Flexible experimental setup"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Gel Dimensions",
+      "value": [
+        { "key": "Gel Area", "value": "8.3 × 7.3 cm" },
+        { "key": "Gel Thickness", "value": "0.75/1.0/1.5 mm" },
+        { "key": "Short Plate", "value": "10.1 × 7.3 cm" },
+        { "key": "Long Plate", "value": "10.1 × 8.2 cm" }
+      ]
+    },
+    {
+      "name": "Sample Configuration",
+      "value": [
+        { "value": "10-well comb included" },
+        { "value": "15-well comb included" },
+        { "value": "Multiple Thickness Options" },
+        { "value": "Dual gel capacity" }
+      ]
+    },
+    {
+      "name": "Electrical Specifications",
+      "value": [
+        { "value": "99.99% platinum electrodes" },
+        { "value": "Optimal Conductivity"},
+        { "value": "Corrosion Resistant" },
+        { "value": "Automatic Safety Cutoff" }
+      ]
+    },
+    {
+      "name": "Components & Accessories",
+      "value": [
+        { "value": "Includes casting stand" },
+        { "value": "Multiple combs included" },
+        { "value": "Glass plates provided" },
+        { "value": "DL-ZY02 compatible" }
+      ]
+    }
+  ],
+  "id": "dl-mini01",
+  "sub_category_id": "electrophoresis-tank"
+}

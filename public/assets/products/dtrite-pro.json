@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": "dTrite-Pro - Electronic Dispenser & Titrator | Spark Scientific Pvt Ltd",
+    "description": "dTrite-Pro Electronic Dispenser and Titrator from Spark Scientific Pvt Ltd offers precise liquid dispensing and titration for analytical laboratories.",
+    "keywords": "dTrite-Pro, dTrite-Pro Electronic Titration, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "dTrite-Pro",
+  "sub_heading": "Electronic Dispenser & Titrator",
+  "overview": [
+    "The dTrite-Pro Electronic Titration system provides laboratories with accuracy and connectivity. The advanced dFlow titrator delivers precision in dispensing liquid volumes ranging from 0.01mL to 100.0mL, while also offering Bluetooth, WiFi, and remote control for complex titration workflows. With its powerful 3500mAh battery and 1000-record memory, the dTrite-Pro digital Electronic Dispenser and Titrator makes liquid handling and data management reliable. The dTrite-Pro Electronic Titration system is essential; that is, dTrite-Pro is laboratory equipment that thoroughly encapsulates intelligent design and durable performance. The dTrite-Pro Electronic Titration system is an indispensable laboratory tool for analytical chemistry and various research applications."
+  ],
+  "product_images": [
+     {
+        "src": "dTrite-Pro (1).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (2).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (3).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (4).png",
+        "alt": "dTrite-Pro"
+      },
+       {
+        "src": "dTrite-Pro (5) -EN.png",
+        "alt": "dTrite-Pro"
+      },
+      {
+        "src": "dTrite-Pro (6).png",
+        "alt": "dTrite-Pro"
+      }
+  ],
+  "features": [
+    {
+      "name": "Precision Performance",
+      "value": [
+        "Wide 0.01mL-100.0mL volume range",
+        "10 programmable speed levels",
+        "High accuracy dispensing",
+        "Consistent titration results"
+      ]
+    },
+    {
+      "name": "Smart Connectivity",
+      "value": [
+        "Bluetooth and WiFi enabled",
+        "Remote control capability",
+        "1000-experiment memory",
+        "Easy data management"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Long-lasting 3500mAh battery",
+        "Simple intuitive operation",
+        "5 adjustable stirring speeds",
+        "Compact and portable"
+      ]
+    },
+    {
+      "name": "Reliable Quality",
+      "value": [
+        "ISO8655 compliant",
+        "Durable construction",
+        "Stable temperature performance",
+        "Low maintenance design"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Volume & Speed",
+      "value": [
+        { "key": "Range", "value": "0.01mL-100.0mL" },
+        { "key": "Max aspiration", "value": "10mL" },
+        { "key": "Min aspiration", "value": "10μL" },
+        { "key": "Speed", "value": "0.5-5mL/s" }
+      ]
+    },
+    {
+      "name": "Connectivity",
+      "value": [
+        { "key": "Bluetooth", "value": "Yes" },
+        { "key": "WiFi", "value": "Yes" },
+        { "key": "Remote control", "value": "Supported" },
+        { "key": "Memory", "value": "1000 records" }
+      ]
+    },
+    {
+      "name": "Power & Operation",
+      "value": [
+        { "key": "Battery", "value": "3500mAh" },
+        { "key": "Temperature", "value": "10-30°C" },
+        { "key": "Stirring", "value": "5 levels" },
+        { "key": "Compliance", "value": "ISO8655" }
+      ]
+    }
+  ],
+  "id": "dtrite-pro",
+  "sub_category_id": "electronic-dispenser-and-titrator"
+}

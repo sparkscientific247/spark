@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "SK-D1810-S - 3D Shaker | Spark Scientific Pvt Ltd",
+    "description": "SK-D1810-S 3D Shaker from Spark Scientific Pvt Ltd ensures smooth, uniform motion for gentle sample mixing. Ideal for biological and chemical labs.",
+    "keywords": "SK-D1810-S, Deck Rocking Shakers,Diagnostic Labs, Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments"
+  },
+  "heading": "SK-D1810-S",
+  "sub_heading": "Digital Rocking Shaker",
+  "overview": [
+    "The SK-D1810-S is an innovative Digital Rocking Shaker Machine that is specifically engineered for gentle, rapid mixing in both Diagnostic Labs and research labs. Within the reliable DLAB shakers series, this laboratory shaker has a smooth 3D motion that is ideal for mixing gentle and/or sensitive samples, as well as for staining gels and cell culture studies. The SK-D1810-S boasts a wide range speed of 10-80 rpm, it has a generous timer to allow experimenting at both the programmable time and speed. The machine offers both technical expertise with its high performance and a small footprint which makes it highly complementary for any modern laboratory. "
+  ],
+  "product_images": [
+    {
+      "src": "SK-D1810-S（2） (1).png",
+      "alt": "SK-D1810-S"
+    },
+    {
+      "src": "SK-D1810-S（3） (1).png",
+      "alt": "SK-D1810-S"
+    },
+     {
+      "src": "SK-D1810-S（4） (2).png",
+      "alt": "SK-D1810-S"
+    },
+     {
+      "src": "SK-D1810-S（5）.png",
+      "alt": "SK-D1810-S"
+    }
+  ],
+   "features": [
+    {
+      "name": "Advanced Motion & Control",
+      "value": [
+        "Gentle 3D motion for optimal sample mixing",
+        "Adjustable tilt angle of 10° for versatile applications",
+        "Wide speed range from 10 to 80 rpm",
+        "Precise digital control for consistent results"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear LED displays for speed and timer",
+        "Flexible timer from 1 minute to 99 hours 59 minutes",
+        "Simple interface for easy setup and operation",
+        "An intuitive Digital Rocking Shaker Machine"
+      ]
+    },
+    {
+      "name": "Robust & Reliable Performance",
+      "value": [
+        "Powerful brushless DC motor for long life",
+        "High max load capacity of 3 kg",
+        "A durable and reliable DLAB shaker",
+        "Low power consumption for energy efficiency"
+      ]
+    },
+    {
+      "name": "Safe & Compact Design",
+      "value": [
+        "Compact design saves valuable bench space",
+        "IP21 protection class for added safety",
+        "An essential piece of laboratory equipment",
+        "Stable operation for Diagnostic Labs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Timing",
+      "value": [
+        { "key": "Motion Type", "value": "3D Motion" },
+        { "key": "Tilt Angle", "value": "10°" },
+        { "key": "Speed Range", "value": "10–80 rpm" },
+        { "key": "Time Range", "value": "1min – 99h59min" }
+      ]
+    },
+    {
+      "name": "Motor & Power",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC Motor" },
+        { "key": "Power Input", "value": "20W" },
+        { "key": "Voltage", "value": "100–240V (Global Use)" },
+        { "key": "Frequency", "value": "50/60Hz" }
+      ]
+    },
+    {
+      "name": "Capacity & Display",
+      "value": [
+        { "key": "Max Load Capacity", "value": "3 kg" },
+        { "key": "Speed Display", "value": "LED Digital" },
+        { "key": "Timer Display", "value": "LED Digital" },
+        { "key": "Work Plate", "value": "268 × 268 mm" }
+      ]
+    },
+    {
+      "name": "Physical & Environmental",
+      "value": [
+        { "key": "Dimensions (W×D×H)", "value": "294 × 348 × 123 mm" },
+        { "key": "Weight", "value": "3.7 kg" },
+        { "key": "Ambient Temperature", "value": "5–40°C" },
+        { "key": "Ambient Humidity", "value": "<80% RH" }
+      ]
+    }
+  ],
+  "id": "sk-d1810-s",
+  "sub_category_id": "deck-rocking-shakers"
+}

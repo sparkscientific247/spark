@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "MX-Pro - Vortex Mixer | Spark Scientific Pvt Ltd",
+    "description": "MX-Pro Vortex Mixer by Spark Scientific Pvt Ltd ensures high-speed mixing for tubes and microplates. Reliable tool for molecular biology labs.",
+    "keywords": "MX-Pro , MX-Pro Infrared Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-Pro",
+  "sub_heading": "Vortex Mixer",
+  "overview": [
+    "The MX-Pro Infrared Digital Vortex Mixer is a smart, hands-free approach to modern laboratories. This innovative Digital Microplate Mixer automatically starts mixing when it detects a tube using dual-sided infrared sensing. With a speed range of 100 to 3000 rpm, it is suitable for resuspending gently to vigorous mixing. The MX-Pro has a sleek design with an LCD display for real-time monitoring and a brushless motor that requires no maintenance. The MX-Pro, as a versatile Lab Microplate Shaker, is a must-have piece of laboratory equipment and a high-quality Microplate Mixer for any laboratory workflow."
+  ],
+  "product_images": [
+    {
+      "src": "MX-Pro.png",
+      "alt": "MX-Pro"
+    },
+    {
+      "src": "MX-Pro(1).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(2).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(3).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(4).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(5).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(9).png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(7) .png",
+      "alt": "MX-Pro"
+    },
+     {
+      "src": "MX-Pro(8).png",
+      "alt": "MX-Pro"
+    },
+    {
+      "src": "MX-Pro(11).png",
+      "alt": "MX-Pro"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Automation",
+      "value": [
+        "Hands-free IR tube detection",
+        "Automatic start and stop",
+        "Touch-free sterile operation",
+        "Dual-sided sensor technology"
+      ]
+    },
+    {
+      "name": "Precise Control",
+      "value": [
+        "Clear LCD speed display",
+        "100–3000 rpm speed range",
+        "Real-time timer monitoring",
+        "IR and continuous run modes"
+      ]
+    },
+    {
+      "name": "Reliable Performance",
+      "value": [
+        "Maintenance-free brushless motor",
+        "Stable 4.5mm vortex motion",
+        "Consistent mixing results",
+        "Powerful motor performance"
+      ]
+    },
+    {
+      "name": "Safe Design",
+      "value": [
+        "Non-slip accessories",
+        "Sturdy stable base",
+        "Low noise operation",
+        "Multiple tube adapters"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Control",
+      "value": [
+        { "value": "Vortex motion type" },
+        { "value": "4.5mm orbital diameter" },
+        { "value": "100-3000rpm speed range" },
+        { "value": "IR & continuous operation" }
+      ]
+    },
+    {
+      "name": "Power & Motor",
+      "value": [
+        { "value": "Brushless DC motor" },
+        { "value": "24W power input" },
+        { "value": "100-240V voltage" },
+        { "value": "50/60Hz frequency" }
+      ]
+    },
+    {
+      "name": "Physical Details",
+      "value": [
+        { "value": "160×145×145mm dimensions" },
+        { "value": "3.9kg weight" },
+        { "value": "LCD display" },
+        { "value": "IP21 protection class" }
+      ]
+    },
+    {
+      "name": "Environment",
+      "value": [
+        { "value": "5-40°C temperature range" },
+        { "value": "≤80% humidity" },
+        { "value": "Quiet operation" },
+        { "value": "Lab-safe design" }
+      ]
+    }
+  ],
+  "id": "mx-pro",
+  "sub_category_id": "vortex-mixers"
+}

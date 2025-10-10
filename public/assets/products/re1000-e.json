@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "RE1000-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+    "description": "Get RE1000-E Industrial Rotary Evaporator from Spark Scientific Pvt Ltd for reliable evaporation and laboratory applications.",
+    "keywords": "RE1000-E, RE1000-E rotary evaporator,DLAB RE1000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+  },
+  "heading": "RE1000-E",
+  "sub_heading": "Industrial Rotary Evaporator",
+  "overview": [
+    "The RE1000-E rotary evaporator is the premier choice for using evaporation technology in industry. This digital rotary evaporator from DLAB combines rugged toughness with the latest technology to provide you with superior performance during solvent recovery and concentration. The DLAB RE1000-E rotary evaporator comes equipped with intelligent digital controls, highly efficient condensers, and trusted vacuum systems to provide a trusted appliance for Pharmaceutical Manufacturing and Chemical Processing laboratories. This Industrial Rotary Evaporator will outlast, out perform, and out class any laboratory or industrial rotary evaporator on the market today, setting a new standard of reliability and performance for large scale evaporation in the laboratory or industrial setting."
+  ],
+  "product_images": [
+    {
+      "src": "RE1000-E.png",
+      "alt": "RE1000-E"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Large 10L evaporation flask capacity",
+        "LCD display with real-time monitoring",
+        "Bath temperature range to 100°C",
+        "Rotation speed: 20-130 rpm digital control"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic lifting function",
+        "Over-temperature protection",
+        "Motor overload protection",
+        "Emergency stop function"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "High-efficiency condensation system",
+        "Corrosion-resistant components",
+        "Industrial-grade construction",
+        "Leak-proof sealing system"
+      ]
+    },
+    {
+      "name": "Precision",
+      "value": [
+        "PT1000 temperature sensor",
+        "±1°C temperature accuracy",
+        "200mm maximum lifting height",
+        "Advanced vacuum interface"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functions",
+      "value": [
+        { "key": "Maximum Rotation Speed", "value": "130 rpm" },
+        { "key": "Temperature Range", "value": "Ambient - 100°C" },
+        { "key": "Lifting Range", "value": "0-200mm" },
+        { "key": "Display", "value": "LCD digital interface" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Evaporation Flask", "value": "10L" },
+        { "key": "Dimension[D×W×H]", "value": "790x480x1130mm" },
+        { "key": "Heating Power", "value": "3000W" },
+        { "key": "Ultimate vacuum", "value": "9 m bar" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Chemical processing" },
+        { "value": "Industrial-scale research" },
+        { "value": "Large-volume solvent recovery" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power", "value": "220V/50Hz" },
+        { "key": "Permissible ambient temperature", "value": "5-40℃" },
+        { "key": "Time Setting Range", "value": "0-999 min" },
+        { "key": "Safety System", "value": "Safety shutdown system" }
+      ]
+    }
+  ],
+  "id": "re1000-e",
+  "sub_category_id": "industrial-rotary-evaporator"
+}

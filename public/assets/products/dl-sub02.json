@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DL-SUB02 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-SUB02 Electrophoresis Tank from Spark Scientific Pvt Ltd provides efficient separation and reliable performance for molecular biology studies.",
+    "keywords": "DL-SUB02, DL-SUB02 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-SUB02",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-SUB02 Multi-functional Horizontal Electrophoresis Tank from DLAB provides a dependable and flexible foundation for today's modern molecular biology labs. This cutting-edge piece of electrophoresis equipment is designed for quick separation, identification, preparation of DNA, and determination of molecular weight. The unique design allows generation of four different gel sizes in one leak-proof electrophoresis cell. Featuring high-purity platinum electrodes and a large variety of sample combs, this electrophoresis system provides excellent conductivity and flexibility. The DL-SUB02 Horizontal Electrophoresis Tank is reliable laboratory equipment for the synthesis and characterization of polymer, lipids, protein - all types of biomolecules in the social science category - emphasizing both direction and durability desirable for all tasks. In summary, the DL-SUB02 Horizontal Electrophoresis Tank is an essential piece of scientific instrumentation for research and diagnostics."
+  ],
+  "product_images": [
+    {
+      "src": "DL-SUB02.png",
+      "alt": "DL-SUB02"
+    }
+  ],
+  "features": [
+    {
+      "name": "Versatile Gel Configuration",
+      "value": [
+        "Four gel sizes: Large (120x120mm), Wide, Long, and Small",
+        "Accommodates 8 different sample combs (2 to 25 wells)",
+        "Holds up to four rows of combs simultaneously on the large tray",
+        "Fluorescent ruler on the tray bottom for easy measurement"
+      ]
+    },
+    {
+      "name": "Robust & Safe Design",
+      "value": [
+        "Constructed from polycarbonate for a leak-proof seal",
+        "Features a limit function to prevent electrode reversal",
+        "Detachable electrodes for easy maintenance and replacement",
+        "99.99% high-purity platinum for optimal conductivity and longevity"
+      ]
+    },
+    {
+      "name": "Optimized for Efficiency",
+      "value": [
+        "Suitable for rapid DNA separation and analysis",
+        "Large buffer volume (700mL) for stable runs",
+        "Combines large and small gel functionality in one unit",
+        "Streamlines workflow with flexible configuration options"
+      ]
+    },
+    {
+      "name": "Complete Ready-to-Use System",
+      "value": [
+        "Includes all essential trays and combs",
+        "Comprehensive standard configuration",
+        "Designed for ease of use and consistent results",
+        "A complete, integrated electrophoresis solution"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Gel Configuration",
+      "value": [
+        { "key": "Gel sizes", "value": "Four gel sizes: 120x120mm to 60x60mm" },
+        { "key": "Comb types", "value": "Eight comb types: 2 to 25 wells" },
+        { "key": "Buffer capacity", "value": "700mL" },
+        { "key": "Comb rows", "value": "Four comb rows simultaneously" }
+      ]
+    },
+    {
+      "name": "Electrode System",
+      "value": [
+        { "value": "99.99% pure platinum electrodes" },
+        { "value": "Detachable electrode design" },
+        { "value": "Anti-reverse polarity protection" },
+        { "value": "Optimal conductivity and longevity" }
+      ]
+    },
+    {
+      "name": "Construction Design",
+      "value": [
+        { "value": "Leak-proof polycarbonate construction" },
+        { "value": "Integrated fluorescent ruler" },
+        { "value": "Combined large/small gel functionality" },
+        { "value": "Complete DNA analysis capability" }
+      ]
+    },
+    {
+      "name": "Standard Configuration",
+      "value": [
+        { "value": "Main tank with electrodes" },
+        { "value": "Four gel tray sizes" },
+        { "value": "Eight sample combs included" },
+        { "value": "Full accessory set" }
+      ]
+    }
+  ],
+  "id": "dl-sub02",
+  "sub_category_id": "electrophoresis-tank"
+}

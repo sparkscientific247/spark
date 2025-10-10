@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Mini Pipette - Pipette Controller | Spark Scientific Pvt Ltd",
+    "description": "Mini Pipette Controller from Spark Scientific Pvt Ltd provides convenient and lightweight liquid transfer control for laboratory professionals.",
+    "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette, Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "Mini Pipette",
+  "sub_heading": "Pipette Controller",
+  "overview": [
+    "The Mini Pipette (Premium Model) is a fixed-volume pipette designed for quick and reliable liquid handling. An indispensable laboratory pipette filler characterized by an ultra-light and ergonomic plastic design that provides aspiration and dispensing accuracy is ideal for use with kits used in IVD assays and for high-throughput workflows. The compact pipette controller offers several color-coded volume options ranging from 10μL to 300μL for ease of use and compatibility with standard tips. Constructed to provide added accuracy and durability over time, the Mini Pipette is a key piece of laboratory equipment that provides seamless pipetting day in and day out in any lab space."
+  ],
+  "product_images": [
+      {
+        "src": "minipette1.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette2.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette3.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette4.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette5.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette6.png",
+        "alt": "Mini Pipette"
+      }
+      ,
+       {
+        "src": "minipette7.png",
+        "alt": "Mini Pipette"
+      },
+       {
+        "src": "minipette8.png",
+        "alt": "Mini Pipette"
+      }
+  ],
+"features": [
+    {
+      "name": "Ergonomic & User-Friendly Design",
+      "value": [
+        "Ultra-light and compact body for easy handling",
+        "Easy to press with familiar manual operation",
+        "Color-coded for quick volume identification",
+        "Comfortable grip for extended use"
+      ]
+    },
+    {
+      "name": "Precision & Reliability",
+      "value": [
+        "Accurate and consistent pipetting performance",
+        "Smooth aspiration and dispensing",
+        "Reliable quality for dependable results",
+        "Compatible with standard tips"
+      ]
+    },
+    {
+      "name": "Versatile Applications",
+      "value": [
+        "Ideal for IVD assay kit applications",
+        "Suitable for high-throughput workflows",
+        "Multiple fixed-volume options available",
+        "Supports customization needs"
+      ]
+    },
+    {
+      "name": "Efficient Operation",
+      "value": [
+        "Fast pipetting for improved productivity",
+        "Simplified workflow integration",
+        "Easy maintenance and cleaning",
+        "Durable laboratory-grade construction"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Volume Options",
+      "value": [
+        "Standard: 10μL to 200μL (10 color options)",
+        "New Style: 25μL to 300μL (7 color options)",
+        "Custom OEM volumes available",
+        "Color-coded identification system"
+      ]
+    },
+    {
+      "name": "Compatibility & Design",
+      "value": [
+        "Compatible with standard 200μL/300μL tips",
+        "Ergonomic compact body design",
+        "Lightweight construction",
+        "Easy operation mechanism"
+      ]
+    },
+    {
+      "name": "Performance",
+      "value": [
+        "Precise fixed-volume pipetting",
+        "Smooth liquid handling",
+        "Consistent performance",
+        "Reliable quality assurance"
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        "IVD assay kit applications",
+        "General laboratory pipetting",
+        "High-throughput workflows",
+        "Research and diagnostic use"
+      ]
+    }
+  ],
+  "id": "mini-pipette",
+  "sub_category_id": "pipette-controller"
+}

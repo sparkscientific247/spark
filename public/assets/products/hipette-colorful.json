@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "HiPette Colorful - Mechanical Pipette | Spark Scientific Pvt Ltd",
+    "description": "HiPette Colorful Mechanical Pipette from Spark Scientific Pvt Ltd combines accuracy and comfort with a vibrant design for modern laboratories.",
+    "keywords": "HiPette Colorful, HiPette Colorful Fully Autoclavable Mechanical Pipette, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
+  },
+  "heading": "HiPette Colorful",
+  "sub_heading": "Mechanical Pipette",
+  "overview": [
+    "The HiPette Colorful Fully Autoclavable Mechanical Pipette brings together precision engineering and colorful practicality for modern laboratories. Designed with ultralight ergonomics and simple operation in mind, this mechanical pipette provides accurate liquid handling from 0.1μL to 10mL in 10 volume ranges. The fully autoclavable construction and chemical resistant materials allow for complete sterilization. The color-coded hats make identifying each model easy. The HiPette Colorful offers a smooth knob adjustment, one-key volume lock, and a 4-digit display, making it an essential laboratory instrument producing reliable pipetting without fatigue to the user. It can be used across a variety of applications and is trusted laboratory equipment for researchers looking for valuable performance from their equipment while ensuring ease of use."
+  ],
+  "product_images": [
+    {
+      "src": "2.5ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "10ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "50ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "300ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "1000ul.png",
+      "alt": "HiPette Colorful"
+    },
+    {
+      "src": "5000ul.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette.1-2.5uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette0.5-10uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "Hipette-0.5-10uL.png",
+      "alt": "HiPette Colorful"
+    },
+     {
+      "src": "hipette-1.png",
+      "alt": "HiPette Colorful"
+    }
+  ],
+  "features": [
+    {
+      "name": "Ergonomic & User-Friendly Design",
+      "value": [
+        "Ultralight weight for reduced fatigue",
+        "Smooth, low-force button operation",
+        "Color-coded hats for easy range identification",
+        "Comfortable handling during prolonged use"
+      ]
+    },
+    {
+      "name": "Precision & Accuracy",
+      "value": [
+        "Accurate pipetting with minimal operating force",
+        "Reliable performance for small volumes",
+        "Consistent results across all applications",
+        "Enhanced liquid handling precision"
+      ]
+    },
+    {
+      "name": "Durability & Safety",
+      "value": [
+        "Fully autoclavable and chemical-resistant",
+        "UV sterilizable for complete hygiene",
+        "Filter element prevents liquid back-flow",
+        "Robust construction for long-term use"
+      ]
+    },
+    {
+      "name": "Advanced Functionality",
+      "value": [
+        "Simple disassembly for easy maintenance",
+        "4-digit volume display for clear reading",
+        "One-key volume lock to prevent errors",
+        "Smooth knob adjustment for quick settings"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        "Volume Ranges: 0.1μL to 10mL (10 models)",
+        "Increments: 0.002μL to 10μL per model",
+        "Systematic Error: ±0.04μL to ±60.00μL",
+        "Random Error: ±0.02μL to ±20.00μL"
+      ]
+    },
+    {
+      "name": "Design & Compliance",
+      "value": [
+        "Meets ISO8655-2 industrial standards",
+        "User calibration capability",
+        "Fully autoclavable materials",
+        "Chemical and UV-resistant construction"
+      ]
+    },
+    {
+      "name": "Operational Features",
+      "value": [
+        "4-digit volume display window",
+        "One-key volume lock setting",
+        "Easy disassembly for maintenance",
+        "Filter element for piston protection"
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        "Ergonomic mechanical operation",
+        "Color-coded identification system",
+        "Lightweight and user-friendly",
+        "Reliable laboratory equipment for daily use"
+      ]
+    }
+  ],
+  "id": "hipette-colorful",
+   "sub_category_id": "mechanical-pipettes"
+}

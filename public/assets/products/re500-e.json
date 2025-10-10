@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "RE500-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+    "description": "RE500-E Industrial Rotary Evaporator from Spark Scientific Pvt Ltd ensures efficient solvent removal for lab and industry.",
+    "keywords": "RE500-E, RE500-E rotary evaporator,DLAB RE500-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+  },
+  "heading": "RE500-E",
+  "sub_heading": "Industrial Rotary Evaporator",
+  "overview": [
+    "We offer the RE500-E advanced rotary evaporator, a new digital rotary evaporator designed for high-performance laboratories. The DLAB RE500-E evaporator combines precision engineering with robust construction, making it a staple in laboratory processes such as solvent recovery, distillation, and concentration. This Industrial Rotary Evaporator offers intelligent digital controls, efficient condensation, and reliable vacuum performance for the best performance in pharmaceutical, chemical and research laboratories. Serving as a premier laboratory instrument, the RE500-E provides incomparable efficiency and reliability making it an amazing option for modern laboratories requiring superior evaporation options."
+],
+  "product_images": [
+    {
+      "src": "RE500-E.png",
+      "alt": "RE500-E"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "High-efficiency evaporation system",
+        "Precise digital temperature control",
+        "Advanced vacuum technology",
+        "Rapid solvent recovery capability"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Digital LCD control interface",
+        "Corrosion-resistant construction",
+        "Modular design for flexibility",
+        "User-friendly operation"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic safety shutdown",
+        "Over-temperature protection",
+        "Leak detection system",
+        "Emergency stop function"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Rotation Speed", "value": "20–180 rpm" },
+        { "key": "Temperature Range", "value": "20–100℃" },
+        { "key": "Vacuum Performance", "value": "Advanced system" },
+        { "key": "Display", "value": "LCD" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Chemical processing" },
+        { "value": "Research laboratories" },
+        { "value": "Industrial applications" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Construction", "value": "Industrial-grade materials" },
+        { "key": "Compatibility", "value": "Standard glassware" },
+        { "key": "Design", "value": "Modular system" },
+        { "key": "Dimensions", "value": "600×290×720mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Heating Power", "value": "2000W" },
+        { "key": "Safety Systems", "value": "Multiple protections" },
+        { "key": "Compliance", "value": "Industry standards" },
+        { "key": "Certification", "value": "Quality assured" }
+      ]
+    }
+  ],
+ "id": "re500-e",
+  "sub_category_id": "industrial-rotary-evaporator"
+}

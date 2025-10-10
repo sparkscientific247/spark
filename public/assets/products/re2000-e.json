@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "RE2000-E - Industrial Rotary Evaporator | Spark Scientific Pvt Ltd",
+    "description": "RE2000-E Industrial Rotary Evaporator from Spark Scientific Pvt Ltd provides precise evaporation solutions for laboratory use.",
+    "keywords": "RE2000-E, RE2000-E rotary evaporator,DLAB RE2000-E evaporator,digital rotary evaporator Industrial Rotary Evaporator, Rotary Evaporator , laboratory equipment, laboratory instruments"
+  },
+  "heading": "RE2000-E",
+  "sub_heading": "Industrial Rotary Evaporator",
+  "overview": [
+    "The RE2000-E rotary evaporator provides great functionality for evaporation on an industrial scale. This is a modern digital rotary evaporator from DLAB with a heavy-duty 20L capacity and state-of-the-art engineering for reliable performance in solvent recovery and concentration operations. The DLAB RE2000-E evaporator has advanced digital controls, high efficiency condensation systems and industrial level thermal and vacuum performance for an essential laboratory instrument in pharmaceutical manufacturing and chemical processing. As a top-of-the-line laboratory instrument, this Industrial Rotary Evaporator provides maximum efficiency and reliability for all demanding evaporation applications in research or industry."
+  ],
+  "product_images": [
+    {
+      "src": "RE2000-E.png",
+      "alt": "RE2000-E"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "20L large-capacity evaporation",
+        "Digital precision temperature control",
+        "High-efficiency condensation system",
+        "Industrial-grade vacuum performance"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Advanced digital control interface",
+        "Corrosion-resistant construction",
+        "Modular component design",
+        "User-friendly operation system"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Automatic safety shutdown",
+        "Over-temperature protection",
+        "Motor overload protection",
+        "Emergency stop function"
+      ]
+    },
+    {
+      "name": "Precision",
+      "value": [
+        "Digital speed control",
+        "Accurate temperature monitoring",
+        "Stable rotation mechanism",
+        "Real-time parameter display"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Rotation Speed", "value": "20–130 rpm" },
+        { "key": "Temperature Range", "value": "Ambient to 100°C" },
+        { "key": "Vacuum Performance", "value": "Advanced system" },
+        { "key": "Display", "value": "Digital LCD interface" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Evaporation Flask", "value": "20L" },
+        { "key": "Heating Power", "value": "4000W" },
+        { "key": "Ultimate Vacuum", "value": "9 m bar" },
+        { "key": "Dimension[D×W×H]", "value": "900×490×1320mm" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Chemical processing" },
+        { "value": "Industrial research" },
+        { "value": "Large-scale solvent recovery" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "220V, 50/60Hz" },
+        { "key": "Lifting Stroke", "value": "180mm" },
+        { "key": "Time Setting Range", "value": "0–999 min" },
+        { "key": "Safety Standards", "value": "Industrial compliance" }
+      ]
+    }
+  ],
+  "id": "re2000-e",
+  "sub_category_id": "industrial-rotary-evaporator"
+}

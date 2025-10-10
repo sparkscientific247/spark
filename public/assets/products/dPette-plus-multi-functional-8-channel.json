@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "dPette+ Multi-functional 8-channel - Electronic Pipette | Spark Scientific Pvt Ltd",
+    "description": "dPette+ Electronic 8-Channel Pipette by Spark Scientific Pvt Ltd ensures efficient multi-sample pipetting with high precision and digital control.",
+    "keywords": "dPette+ Multi-functional 8-channel, dPette+ Multi-functional 8-channel Electronic Pipette,  Electronic Pipettes, Mechanical Pipettes, Digital pipettes for laboratory,  Liquid Handling,  laboratory equipment, laboratory instruments"
+  },
+  "heading": "dPette+ Multi-functional 8-channel",
+  "sub_heading": "Electronic Pipette",
+  "overview": [
+    "The dPette+ Multi-functional 8-channel electronic pipette, changes the game for efficiency in a busy laboratory. This modern electronic pipette is the result of well-engineered design, paired with unbeatable technical performance, offering accurate liquid handling in a variety of volumes. With its 360° rotatable head and easy-to-use function wheel, it is easy to pipette liquid, dispense liquid and mix, all with one pipette. With motorized digital control and double methods of charging, the dPette+ maintains its precision and operational function. The dPette+ is a versatile digital pipette for laboratory utilization, increasing productivity and reducing fatigue, making it a vital piece of equipment, and a precise, reliable laboratory instrument, for today's research laboratories."
+  ],
+  "product_images": [
+   {
+        "src": "dPette.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+       {
+        "src": "dPette1.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette2.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette3.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      },
+      {
+        "src": "dPette4.png",
+        "alt": "dPette+ Multi-functional 8-channel"
+      }
+  ],
+  "features": [
+    {
+      "name": "Advanced Functionality",
+      "value": [
+        "Multi-mode operation: pipetting, dispensing, and mixing",
+        "360° rotatable head for convenient handling",
+        "Motor-driven digital precision control",
+        "Easy function switching with intuitive wheel"
+      ]
+    },
+    {
+      "name": "Ergonomic Design",
+      "value": [
+        "Lightweight streamlined construction",
+        "Low operation force reduces user fatigue",
+        "Comfortable grip for extended use",
+        "Smooth, leak-free tip loading"
+      ]
+    },
+    {
+      "name": "Smart Operation",
+      "value": [
+        "Dual charging modes: USB and charging stand",
+        "Parameter knob for easy settings adjustment",
+        "Automatic calibration capability",
+        "User-friendly interface and controls"
+      ]
+    },
+    {
+      "name": "Precision Performance",
+      "value": [
+        "Excellent volume accuracy and reproducibility",
+        "Multiple volume ranges available",
+        "Consistent multi-channel performance",
+        "Reliable liquid handling results"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Technical Parameters",
+      "value": [
+        "Channels: 8-channel configuration",
+        "Volume Ranges: 0.5-10μL, 10-100μL, 15-300μL, 30-300μL",
+        "Increment: 0.01μL to 1μL depending on model",
+        "Systematic Error: ±0.08μL to ±1.80μL",
+        "Random Error: ±0.05μL to ±0.90μL"
+      ]
+    },
+    {
+      "name": "Operation & Control",
+      "value": [
+        "Function wheel for mode selection",
+        "Parameter knob for settings adjustment",
+        "Digital motor-driven system",
+        "360° rotation capability"
+      ]
+    },
+    {
+      "name": "Power & Connectivity",
+      "value": [
+        "Dual charging: USB and charging stand",
+        "Computer connectivity for calibration",
+        "Free software for automatic calibration",
+        "Long-lasting battery performance"
+      ]
+    },
+    {
+      "name": "Compliance & Standards",
+      "value": [
+        "Meets ISO 8655 industrial standards",
+        "User calibration capability",
+        "Quality construction for reliable use",
+        "Professional laboratory equipment grade"
+      ]
+    }
+  ],
+  "id": "dPette-plus-multi-functional-8-channel",
+  "sub_category_id": "electronic-pipettes"
+}

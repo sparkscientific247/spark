@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DEP-300 - Electrophoresis Power Supply | Spark Scientific Pvt Ltd",
+    "description": "DEP-300 Electrophoresis Power Supply from Spark Scientific Pvt Ltd provides reliable performance for DNA and protein gel electrophoresis.",
+    "keywords": "DEP-300, DEP-300 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
+  },
+  "heading": "DEP-300",
+  "sub_heading": "lectrophoresis Power Supply",
+  "overview": [
+    "The DEP-300 Electrophoresis Power Supply is a flexible laboratory piece of equipment manufactured by DLAB for precision and reliability in laboratory workflow routine. As a vital consumable item of DLAB, this scientific instrument is suitable for protein and nucleic acid separations, while the four output sockets, and three operational modes, provide versatility across multiple applications. The robust analytical instrument offers a steady level of performance, ease of use, and reliability as a common laboratory item in the modern research and diagnostic laboratory environment."
+  ],
+  "product_images": [
+    {
+      "src": "DEP-600 (2).png",
+      "alt": "DEP-300"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Control",
+      "value": [
+        "LCD touchscreen interface",
+        "Triple output modes (V/C/P)",
+        "High-resolution settings",
+        "Stable power delivery"
+      ]
+    },
+    {
+      "name": "Connectivity & Output",
+      "value": [
+        "4 independent output sockets",
+        "USB data recording",
+        "Flexible timing (1min-99h59min)",
+        "Multi-protocol memory"
+      ]
+    },
+    {
+      "name": "Safety Systems",
+      "value": [
+        "Overload protection",
+        "Short-circuit safety",
+        "Configurable alarms",
+        "No-load protection"
+      ]
+    },
+    {
+      "name": "Design & Build",
+      "value": [
+        "Compact footprint",
+        "Stackable design",
+        "Lightweight construction",
+        "Durable housing"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Power Output",
+      "value": [
+        { "key": "Voltage", "value": "0-300V" },
+        { "key": "Current", "value": "0-3000mA" },
+        { "key": "Power", "value": "0-400W" },
+        { "key": "Resolution", "value": "1V/1mA/1W" }
+      ]
+    },
+    {
+      "name": "Display & Control",
+      "value": [
+        { "value": " LCD touchscreen" },
+        { "value": " LCD touchscreen" },
+        { "value": " USB interface" },
+        { "value": "Digital control" }
+      ]
+    },
+    {
+      "name": "Physical Specs",
+      "value": [
+        { "key": "Size", "value": "310×260×115mm" },
+        { "key": "Weight", "value": "2.05kg" },
+        { "key": "Temp", "value": "0-40°C" },
+        { "key": "Humidity", "value": "≤95%" }
+      ]
+    },
+    {
+      "name": "System Features",
+      "value": [
+        { "value": "Output Sockets 4" },
+        { "key": "Timing", "value": "1min-99h59min" },
+        { "key": "Input", "value": "100-240V, 50/60Hz" },
+        { "value": "Safety certified" }
+      ]
+    }
+  ],
+  "id": "dep-300",
+  "sub_category_id": "electrophoresis-power-supplies"
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DL-SUB03+ - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+    "description": "DL-SUB03+ Advanced Electrophoresis Tank from Spark Scientific Pvt Ltd ensures enhanced cooling and stability for extended gel runs.",
+    "keywords": "DL-SUB03+, DL-SUB03+ Multi-functional blue light integrated horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+  },
+  "heading": "DL-SUB03+",
+  "sub_heading": "Electrophoresis Tank",
+  "overview": [
+    "The DL-SUB03+ Multi-functional Blue Light Integrated Horizontal Electrophoresis Tank from DLAB transforms the field of nucleic acid imaging. This modern electrophoresis device contains a blue light integrated matrix style system for real-time visualization of the electrophoretic bands while a run is taking place. As a highly efficient device, it supports the possibility to run up to 200 samples and has a separate gel preparation device. Equipped with a professional blue light shielding flip-cover, safety is guaranteed with normal laboratory duties while providing good visibility. As a necessary piece of lab equipment, an essentially reliable electrophoresis system utilizes innovative lighting technology and features such as moveable electrodes and leveling, making it a significant scientific instrument for today's molecular biology laboratory."
+  ],
+  "product_images": [
+    {
+      "src": "DL-SUB03+.png",
+      "alt": "DL-SUB03+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Blue Light System",
+      "value": [
+        "Matrix-style blue light transmission",
+        "Real-time band observation capability",
+        "Automatic 5-minute shutoff",
+        "Professional shielding flip-cover design"
+      ]
+    },
+    {
+      "name": "High-Capacity Design",
+      "value": [
+        "Processes up to 200 samples simultaneously",
+        "Two gel sizes: 13×20cm and 13×15cm",
+        "800mL buffer capacity",
+        "Multiple comb options available"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Movable electrodes for easy maintenance",
+        "Bottom level adjustment knob",
+        "Dedicated gel preparation device",
+        "Heat dissipation when cover opened"
+      ]
+    },
+    {
+      "name": "Professional Construction",
+      "value": [
+        "High-strength transparent polycarbonate",
+        "99.99% pure platinum alloy electrodes",
+        "Leak-proof and impact resistant",
+        "Space-saving gel box design"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Gel Configuration",
+      "value": [
+        { "key": "Sizes", "value": "13×20cm and 13×15cm" },
+        { "key": "Combs", "value": "1.0mm (14,18,26 teeth); 1.5mm (18 teeth)" },
+        { "key": "Capacity", "value": "Up to 200 samples" },
+        { "key": "Buffer", "value": "800mL volume" }
+      ]
+    },
+    {
+      "name": "Blue Light System",
+      "value": [
+        { "key": "Type", "value": "Matrix-style transmission" },
+        { "key": "Safety", "value": "Automatic 5-minute shutoff" },
+        { "key": "Design", "value": "Shielded flip-cover" },
+        { "key": "Function", "value": "Real-time observation" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Electrodes", "value": "Φ0.2mm pure platinum alloy" },
+        { "key": "Material", "value": "Transparent polycarbonate" },
+        { "key": "Size", "value": "365×150×130mm (1.5kg)" },
+        { "key": "Package", "value": "400×350×300mm (2.5kg)" }
+      ]
+    },
+    {
+      "name": "Performance Features",
+      "value": [
+        { "key": "Application", "value": "Nucleic acid electrophoresis" },
+        { "key": "Adjustment", "value": "Bottom level knob" },
+        { "key": "Maintenance", "value": "Movable electrodes" },
+        { "key": "Accessory", "value": "Gel preparation device" }
+      ]
+    }
+  ],
+  "id": "dl-sub03-plus",
+  "sub_category_id": "electrophoresis-tank"
+}

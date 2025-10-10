@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "OS-T400-Plus - Overhead Stirrers 20,40,70L | Spark Scientific Pvt Ltd",
+    "description": "OS-T400-Plus Overhead Stirrer by Spark Scientific Pvt Ltd supports 20–70L mixing, delivering powerful and precise performance.",
+    "keywords": "OS-T400-Plus, OS-T400-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
+  },
+  "heading": "OS-T400-Plus",
+  "sub_heading": "Overhead Stirrers 20,40,70L",
+  "overview": [
+    "The OS-T400-Plus overhead stirrer is an advanced laboratory instrument for high-end mixing applications that require precision and extreme torque. This professional digital LCD overhead stirrer has a high-efficiency motor that handles high viscosity samples up to 150,000 mPa·s and a wide speed range of 50–2200 rpm and torque up to 400N·cm. The clear LCD permits comprehensive real-time monitoring of speed, torque, and temperature, while the built-in timer (0–99h59min) enables precision processing control. Requiring a unique and high-performance OS-T400-Plus overhead stirrer as part of essential laboratory equipment is perfect for difficult chemical synthesis applications or extreme applications, biopharmaceuticals, and food industrial"
+],
+  "product_images": [
+    {
+      "src": "OS-T400-Plus (1).png",
+      "alt": "OS-T400-Plus"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Powerful 400N·cm torque for demanding applications",
+        "Wide speed range: 50–2200 rpm",
+        "Handles viscosities up to 1,50,000 mPa·s",
+        "Constant speed maintenance despite viscosity changes"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Clear LCD display for real-time monitoring",
+        "Built-in timer function (0–99h59min)",
+        "Forward, reverse, and intermittent mixing modes",
+        "Easy container replacement with through-top design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection system",
+        "Automatic torque calibration",
+        "Safety lock to prevent accidental operation",
+        "Stable and secure mounting system"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Speed Range", "value": "50–2200 rpm" },
+        { "key": "Maximum Torque", "value": "400N·cm" },
+        { "key": "Timer Range", "value": "0–99 hours 59 minutes" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Chemical synthesis and reactions" },
+        { "value": "Pharmaceutical manufacturing" },
+        { "value": "Food processing and analysis" },
+        { "value": "Biopharmaceutical research" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Maximum Capacity", "value": "100L (H₂O)" },
+        { "key": "Chuck Clamp Range", "value": "0.5–10mm diameter" },
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Weight", "value": "5.2kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Input Power", "value": "180W" },
+        { "key": "Motor Output Power", "value": "170W" },
+        { "key": "Voltage", "value": "100–240V, 50/60Hz" },
+        { "key": "Dimensions", "value": "101x270x264 mm" }
+      ]
+    }
+  ],
+    "id": "os-t400-plus",
+  "sub_category_id": "overhead-stirrers-20-40-70l"
+}

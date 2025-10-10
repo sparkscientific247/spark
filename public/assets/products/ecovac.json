@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "heading": "EcoVac ",
+  "sub_heading": "Vacuum Aspiration System",
+  "overview": [
+    "The EcoVac Economical Vacuum Aspirator 2L offers dependable vacuum power to effectively handle liquid and recover lab waste. Compact enough to fit in practically any workspace, this multipurpose vacuum aspiration system is designed specifically for a wide variety of applications including cell culture, DNA extraction, and microplate waste removal. The brushless motor allows for quiet, long-term operation and wear-resisting, autoclave-safe components help ensure sterility. In addition, the EcoVac features adjustable vacuum power and multiple aspiration modes to aid productivity and safety. The EcoVac is a reliable piece of lab equipment that supports practical function and consistent performance. The EcoVac is an important laboratory instrument for all modern research labs and diagnostic laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "EcoVac.png",
+      "alt": "EcoVac"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Compact & Versatile Design",
+      "value": [
+        "Small footprint fits anywhere in the lab",
+        "Works with various laboratory supplies",
+        "Flexible placement options",
+        "Space-saving construction"
+      ]
+    },
+    {
+      "name": "Safe & Efficient Operation",
+      "value": [
+        "Easy switch between aspiration modes",
+        "Reduces repetitive strain injury",
+        "Prevents aerosol contamination",
+        "Autoclave-safe liquid contact parts"
+      ]
+    },
+    {
+      "name": "Powerful Performance",
+      "value": [
+        "Adjustable vacuum level with indicator",
+        "Brushless motor for long life",
+        "Low noise operation",
+        "Consistent vacuum power"
+      ]
+    },
+    {
+      "name": "Practical Applications",
+      "value": [
+        "Ideal for cell culture work",
+        "Perfect for DNA extraction",
+        "Handles microplate waste",
+        "Versatile laboratory uses"
+      ]
+    }
+  ],
+ "specifications": [
+    {
+      "name": "Vacuum Performance",
+      "value": [
+        { "key": "Vacuum range", "value": "0-500mbar" },
+        { "key": "Aspirating speed", "value": "15L/min (air)" },
+        { "key": "Liquid flow rate", "value": "17mL/s" },
+        { "value": "Adjustable vacuum control" }
+      ]
+    },
+    {
+      "name": "Design & Capacity",
+      "value": [
+        { "value": "Standard 2L collection bottle" },
+        { "value": "Optional 1L bottle available" },
+        { "value": "Compact dimensions: 180x240x340mm" },
+        { "value": "Lightweight at 2.8kg" }
+      ]
+    },
+    {
+      "name": "Motor & Power",
+      "value": [
+        { "value": "Brushless motor technology" },
+        { "value": "100-220VAC power input" },
+        { "value": "50/60Hz compatibility" },
+        { "value": "Energy efficient operation" }
+      ]
+    },
+    {
+      "name": "Safety & Maintenance",
+      "value": [
+        { "value": "Hydrophobic filter protection" },
+        { "value": "Autoclavable components" },
+        { "value": "Easy cleaning" },
+        { "value": "Durable construction" }
+      ]
+    }
+  ],
+  "id": "ecovac",
+  "sub_category_id": "vacuum-aspiration-system"
+}

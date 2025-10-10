@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "DMS4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "description": "DMS4 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd provides smooth and efficient laboratory mixing without heating.",
+    "keywords": "DMS4, LCD Glass Ceramic Magnetic Stirrer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": " DMS4",
+  "sub_heading": "  Magnetic Stirrers (Non-Heating) ",
+  "overview": [
+    "The DMS4 LCD Glass Ceramic Magnetic Stirrer provides consistent and reliable mixing for a variety of laboratory applications. It is designed with a durable 4-inch glass ceramic plate that gives excellent chemical resistance (e.g. acid) and capable of handling temperature resistance. You can mix up to 10L smoothly at speeds between 50-1500 rpm, while a powerful brushless DC motor provides reliability. The clear LCD allows for monitoring in real time while the overload protection is a valuable feature in a laboratory environment. For life sciences, chemistry, or educational labs, the DMS4 Magnetic Stirrer is your best laboratory magnetic stirrer, providing reliable, consistent, and maintenance-free performance."
+  ],
+  "product_images": [
+    {
+      "src": "DMS5.png",
+      "alt": "DMS4"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Speed range: 50–1500 rpm",
+        "Max. stirring volume: 10L (H₂O)",
+        "Brushless DC motor for quiet, long-lasting use",
+        "Ideal for aqueous and viscous samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "4-inch glass ceramic plate",
+        "LCD digital speed display",
+        "Compact and ergonomic build",
+        "Easy-to-clean, chemical-resistant surface"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload and over-current protection",
+        "Spark-free motor operation",
+        "Stable and slip-resistant base",
+        "Low noise and vibration"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Speed Range", "value": "50–1500 rpm" },
+        { "key": "Display", "value": "LCD" },
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Weight", "value": "1.8 kg" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "key": "", "value": "Life science and biochemistry labs" },
+        { "key": "", "value": "Academic and teaching laboratories" },
+        { "key": "", "value": "Quality control and industrial mixing" },
+        { "key": "", "value": "Sample preparation and reagent mixing" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate", "value": "100×100mm (4-inch)" },
+        { "key": "Material", "value": "Glass ceramic" },
+        { "key": "Max. Stirring Volume", "value": "10L (H₂O)" },
+        { "key": "Dimensions", "value": "270×175×108mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Output", "value": "30W" },
+        { "key": "Protection", "value": "IP21 rated" },
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Data Connector", "value": "RS232" }
+      ]
+    }
+  ],
+  "id": "dms4",
+  "sub_category_id": "magnetic-stirrers"
+}

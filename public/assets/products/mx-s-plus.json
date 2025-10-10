@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "MX-S+ - Vortex Mixer | Spark Scientific Pvt Ltd",
+    "description": "MX-S+ Vortex Mixer from Spark Scientific Pvt Ltd delivers fast, stable, and precise sample mixing. Compact and ideal for everyday lab use.",
+    "keywords": "X-S+ , MX-S+ Digital Vortex Mixer, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments"
+  },
+  "heading": "MX-S+",
+  "sub_heading": "Vortex Mixer",
+  "overview": [
+    "Introducing the MX-S+ Digital Vortex Mixer, the compact mixer designed for easy mixing of microplates and tubes. The Lab Microplate Shaker is able to provide a powerful vortex motion at adjustable speeds, ranging from 100 to 3000 rpm, making its use possible for anything from gentle resuspension to vigorous mixing. The bright LCD screen of the MX-S+ will provide real-time feedback to allow precise control of the vortex. As a durable, maintenance-free Digital Microplate Mixer, the MX-S+ is key to any laboratory, giving researchers the reliability and performance that make it a preferred Microplate Mixer for Laboratory workflows, as well as valuable addition to laboratory instruments. "
+  ],
+  "product_images": [
+    {
+      "src": "MX-S+.png",
+      "alt": "MX-S+"
+    },
+    {
+      "src": "MX-S+ (2).png",
+      "alt": "MX-S+"
+    },
+    {
+      "src": "MX-S+ (4).png",
+      "alt": "MX-S+"
+    },
+    {
+      "src": "MX-S+ (5).png",
+      "alt": "MX-S+"
+    },
+    {
+      "src": "MX-S+ (7).png",
+      "alt": "MX-S+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Intelligent Control & Display",
+      "value": [
+        "Clear LCD screen shows real-time speed and time",
+        "Easy speed adjustment from gentle to vigorous mixing",
+        "Simple touch operation for instant start",
+        "User-friendly interface for effortless control"
+      ]
+    },
+    {
+      "name": "Powerful & Reliable Performance",
+      "value": [
+        "High-speed vortex motion up to 3000 rpm",
+        "Maintenance-free brushless DC motor",
+        "Consistent 4mm orbital diameter for reliability",
+        "Powerful performance for thorough mixing"
+      ]
+    },
+    {
+      "name": "Versatile & Secure Operation",
+      "value": [
+        "Stable, pressure-mounted accessories prevent slippage",
+        "Includes adapters for various tubes and plates",
+        "Sturdy base ensures safety during operation",
+        "Suitable for multiple sample types"
+      ]
+    },
+    {
+      "name": "Optimized Lab Design",
+      "value": [
+        "Compact design saves bench space",
+        "Low noise operation for quiet labs",
+        "IP21 protection for added safety",
+        "Essential laboratory equipment for daily use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Motion & Control",
+      "value": [
+        { "value": "Vortex" },
+        { "value": "4mm" },
+        { "value": "100-3000rpm" },
+        { "value": "Touch, Continuous" }
+      ]
+    },
+    {
+      "name": "Motor & Power",
+      "value": [
+        { "value": "Brushless DC" },
+        { "value": "24W" },
+        { "value": "100-240V" },
+        { "value": "50/60Hz" }
+      ]
+    },
+    {
+      "name": "Physical & Display",
+      "value": [
+        { "value": "160x146x115mm" },
+        { "value": "3.4kg" },
+        { "value": "LCD" },
+        { "value": "Compact and portable design" }
+      ]
+    },
+    {
+      "name": "Environmental",
+      "value": [
+        { "value": "5-40°C ambient temperature" },
+        { "value": "80% RH" },
+        { "value": "IP21 protection class" },
+        { "value": "Low noise operation" }
+      ]
+    }
+  ],
+  "id": "mx-s-plus",
+  "sub_category_id": "vortex-mixers"
+}
