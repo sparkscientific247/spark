@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "DCD10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DCD10 Multi-Parameter Portable Meter by Spark Scientific Pvt Ltd provides quick and precise analysis for laboratory and field testing.",
+    "keywords": "DCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+  },
+  "heading": "DCD10",
+  "sub_heading": "Portable Multi-Parameter Meter",
+  "overview": [
+    "The DCD10 is the ultimate in field testing as a superior Portable Multi-Parameter Meter that consolidates the measurement of conductivity, TDS, salinity and dissolved oxygen in an easy to use instrument in one. This unique Handheld multi-parameter tester offers high accuracy with conductivity accuracy rated as ±0.5%, and DO reaches to as much as 20.00 mg/L with precise measure. The DCD10 basically serves as a Water quality portable analyzer, with an Intelligent operating system and Auto timing data logger. The unit has IP57 protection and USB-C charging meaning you can pack the power of a Multi-parameter lab instrument to analyze any water quality from any environment."
+  ],
+  "product_images": [
+        {
+      "src": "DCD10.png",
+      "alt": "DCD10 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Comprehensive Multi-Parameter Testing",
+      "value": [
+        "Integrated conductivity and DO",
+        "High-precision TDS measurement",
+        "Automatic DO compensation",
+        "Professional salinity analysis"
+      ]
+    },
+    {
+      "name": "Advanced Intelligent Operation",
+      "value": [
+        "Intelligent operating system",
+        "Auto timing data logger",
+        "Automatic calibration",
+        "Data management functions"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Large color display",
+        "Intuitive menu navigation",
+        "Easy calibration process",
+        "Simple parameter setting"
+      ]
+    },
+    {
+      "name": "Robust Field Performance",
+      "value": [
+        "IP57 protection rating",
+        "Type-C charging",
+        "Long-life battery",
+        "Complete probe system"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0~2000.0 mS/cm"
+        },
+        {
+          "key": "TDS",
+          "value": "0~100.0 g/L"
+        },
+        {
+          "key": "Salinity",
+          "value": "0~100 ppt"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5% FS"
+        }
+      ]
+    },
+    {
+      "name": "DO Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00~20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0~200.0%"
+        },
+        {
+          "value": "Automatic compensation"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature range",
+          "value": "0.0~100.0°C"
+        },
+        {
+          "value": "IP57 protection"
+        },
+        {
+          "value": "Type-C charging"
+        },
+        {
+          "value": "Rechargeable battery"
+        }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        {
+          "value": "Conductivity and DO probes"
+        },
+        {
+          "value": "Standard solutions"
+        },
+        {
+          "value": "Charging cable"
+        },
+        {
+          "value": "Complete test kit"
+        }
+      ]
+    }
+  ],
+  "id": "dcd10",
+  "sub_category_id": "portable-meters-multiple-parameter"
+}

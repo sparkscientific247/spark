@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "DPC100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPC100 Multi-Parameter Benchtop Meter by Spark Scientific Pvt Ltd offers reliable measurements of pH, EC, and DO for comprehensive lab testing.",
+    "keywords": "DPC100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPC100",
+  "sub_heading": "Benchtop Multi-Parameter Meter",
+  "overview": [
+    "The DPC100 from our BENCHTOP-Classical range is a flexible multi-parameter meter for laboratory evaluation. This unit combines pH, ORP, Conductivity, TDS, Salinity, and Resistivity measurements into one device. Automatic calibration, with a clear indicator of calibration status, and integrated ATC measurement optimizes your workload, while the stable reading indicator meter always ensures reliable results. The DPC100 is essential laboratory equipment that incorporates solid performance with ease of use, making it a vital instrumentation for research applications, quality control, and teaching."
+  ],
+  "product_images": [
+    {
+      "src": "DPC100.png",
+      "alt": "DPC100"
+    },
+    {
+      "src": "DPC1001.png",
+      "alt": "DPC100"
+    }
+  ],
+  "features": [
+    {
+      "name": "Multi-Parameter Capability",
+      "value": [
+        "All-in-one pH, ORP, and Conductivity",
+        "Measures TDS, Salinity, and Resistivity",
+        "Wide auto-ranging conductivity measurement",
+        "Comprehensive water quality analysis"
+      ]
+    },
+    {
+      "name": "Precision & Accuracy",
+      "value": [
+        "Automatic calibration for all parameters",
+        "Automatic Temperature Compensation (ATC)",
+        "Stable reading indicator",
+        "High-accuracy measurements"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear calibration status indication",
+        "Data export via USB flash drive",
+        "Simple intuitive interface",
+        "Flexible probe holder"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Includes both pH and conductivity probes",
+        "Comprehensive buffer solutions",
+        "Ready-to-use out of the box",
+        "DC 12V power supply"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.00 to 20.00 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.01 pH"
+        },
+        {
+          "key": "Calibration",
+          "value": "3-point automatic"
+        },
+        {
+          "key": "ATC",
+          "value": "0.0-100.0°C"
+        }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.1% F.S."
+        },
+        {
+          "value": "Wide measurement capability"
+        },
+        {
+          "value": "High-resolution display"
+        }
+      ]
+    },
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-200.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±1.0% F.S."
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        },
+        {
+          "key": "ATC",
+          "value": "0.0-50.0°C"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "value": "Complete test kit included"
+        }
+      ]
+    }
+  ],
+  "id": "dpc100",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "DPC1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DPC1+ Bluetooth Pocket Tester by Spark Scientific Pvt Ltd ensures accurate ion detection with real-time data sharing via mobile app.",
+    "keywords": "DPC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPC1+",
+  "sub_heading": "Bluetooth Pocket Tester",
+  "overview": [
+    "The DPC1+ signals a new era in portable analysis as the most intelligent multi-parameter tester available. This fully portable water tester uses Bluetooth technology to make testing simple and precise as a lab-grade pH pocket tester, conductivity tester, and TDS tester, all in one! The DPC1+ includes a practical replaceable probe tester system; laboratory-grade reliability right at your field site! The DPC1+ has smart features such as user calibration reminders, classified sample ID's, and timing data logging that help turn your mobile device into a powerful data hub, therefore, the pocket tester (Bluetooth) is the future of connected laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "DPC1+ (1).png",
+      "alt": "DPC1+"
+    },
+    {
+      "src": "DPC1+ (2).png",
+      "alt": "DPC1+"
+    },
+    {
+      "src": "DPC1+.png",
+      "alt": "DPC1+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Connected Performance",
+      "value": [
+        "Bluetooth mobile app connectivity",
+        "Multiple data display modes",
+        "Timing datalogging capability",
+        "Sample ID classification system"
+      ]
+    },
+    {
+      "name": "Advanced Multi-Parameter Testing",
+      "value": [
+        "Comprehensive pH/ORP/Conductivity testing",
+        "High accuracy across all parameters",
+        "Automatic Temperature Compensation",
+        "Multi-point automatic calibration"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear operation guider",
+        "Replaceable probe design",
+        "Calibration reminder function",
+        "Simple one-hand operation"
+      ]
+    },
+    {
+      "name": "Complete Field Solution",
+      "value": [
+        "IP67 waterproof protection",
+        "Hard carrying case included",
+        "Full calibration solutions",
+        "Ready for immediate use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        { "key": "Range", "value": "-2.00 to 16.00 pH" },
+        { "key": "Resolution", "value": "0.1/0.01 pH" },
+        { "key": "Accuracy", "value": "±0.01 pH" },
+        { "value": "3-point automatic calibration" }
+      ]
+    },
+    {
+      "name": "ORP & Conductivity Performance",
+      "value": [
+        { "key": "ORP Range", "value": "-1000.0 to +1000.0 mV" },
+        { "key": "Conductivity", "value": "0-19.99 mS/cm" },
+        { "key": "TDS", "value": "0.0 mg/L-10.0 g/L" },
+        { "value": "High accuracy across all parameters" }
+      ]
+    },
+    {
+      "name": "Temperature & Smart Features",
+      "value": [
+        { "key": "Range", "value": "0-60°C (32-140°F)" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Automatic data logging" },
+        { "value": "Sample ID classification" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "DPC1-S multi-parameter probe" },
+        { "value": "pH buffer solutions (4.00/7.00)" },
+        { "value": "KCl soaking solution" },
+        { "value": "Hard carrying case & vials" }
+      ]
+    }
+  ],
+  "id": "dpc1-plus",
+  "sub_category_id": "pocket-testers-bluetooth"
+}

@@ -17508,7 +17508,15 @@
     ],
     "product_images": [
       {
-        "src": "DEP-600.png",
+        "src": "DEP-600 (1).png",
+        "alt": "DEP-600"
+      },
+      {
+        "src": "DEP-600 (2).png",
+        "alt": "DEP-600"
+      },
+      {
+        "src": "DEP-600 (4).png",
         "alt": "DEP-600"
       }
     ],
@@ -18091,7 +18099,7 @@
         "src": "dPette.png",
         "alt": "dPette+ Multi-functional 8-channel"
       },
-       {
+      {
         "src": "dPette1.png",
         "alt": "dPette+ Multi-functional 8-channel"
       },
@@ -18204,19 +18212,19 @@
         "src": "dTrite-Pro (1).png",
         "alt": "dTrite-Pro"
       },
-       {
+      {
         "src": "dTrite-Pro (2).png",
         "alt": "dTrite-Pro"
       },
-       {
+      {
         "src": "dTrite-Pro (3).png",
         "alt": "dTrite-Pro"
       },
-       {
+      {
         "src": "dTrite-Pro (4).png",
         "alt": "dTrite-Pro"
       },
-       {
+      {
         "src": "dTrite-Pro (5) -EN.png",
         "alt": "dTrite-Pro"
       },
@@ -18403,48 +18411,48 @@
     "overview": [
       "The HiPette Colorful Fully Autoclavable Mechanical Pipette brings together precision engineering and colorful practicality for modern laboratories. Designed with ultralight ergonomics and simple operation in mind, this mechanical pipette provides accurate liquid handling from 0.1μL to 10mL in 10 volume ranges. The fully autoclavable construction and chemical resistant materials allow for complete sterilization. The color-coded hats make identifying each model easy. The HiPette Colorful offers a smooth knob adjustment, one-key volume lock, and a 4-digit display, making it an essential laboratory instrument producing reliable pipetting without fatigue to the user. It can be used across a variety of applications and is trusted laboratory equipment for researchers looking for valuable performance from their equipment while ensuring ease of use."
     ],
-     "product_images": [
-    {
-      "src": "2.5ul.png",
-      "alt": "HiPette Colorful"
-    },
-    {
-      "src": "10ul.png",
-      "alt": "HiPette Colorful"
-    },
-    {
-      "src": "50ul.png",
-      "alt": "HiPette Colorful"
-    },
-    {
-      "src": "300ul.png",
-      "alt": "HiPette Colorful"
-    },
-    {
-      "src": "1000ul.png",
-      "alt": "HiPette Colorful"
-    },
-    {
-      "src": "5000ul.png",
-      "alt": "HiPette Colorful"
-    },
-     {
-      "src": "Hipette.1-2.5uL.png",
-      "alt": "HiPette Colorful"
-    },
-     {
-      "src": "Hipette0.5-10uL.png",
-      "alt": "HiPette Colorful"
-    },
-     {
-      "src": "Hipette-0.5-10uL.png",
-      "alt": "HiPette Colorful"
-    },
-     {
-      "src": "hipette-1.png",
-      "alt": "HiPette Colorful"
-    }
-  ],
+    "product_images": [
+      {
+        "src": "2.5ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "10ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "50ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "300ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "1000ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "5000ul.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "Hipette.1-2.5uL.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "Hipette0.5-10uL.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "Hipette-0.5-10uL.png",
+        "alt": "HiPette Colorful"
+      },
+      {
+        "src": "hipette-1.png",
+        "alt": "HiPette Colorful"
+      }
+    ],
     "features": [
       {
         "name": "Ergonomic & User-Friendly Design",
@@ -18739,32 +18747,31 @@
         "src": "minipette1.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette2.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette3.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette4.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette5.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette6.png",
         "alt": "Mini Pipette"
-      }
-      ,
-       {
+      },
+      {
         "src": "minipette7.png",
         "alt": "Mini Pipette"
       },
-       {
+      {
         "src": "minipette8.png",
         "alt": "Mini Pipette"
       }
@@ -21395,5 +21402,4575 @@
     ],
     "id": "tc2000-g3",
     "sub_category_id": "thermal-cyclers"
+  },
+  {
+    "meta": {
+      "title": "DL-Mini01 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-Mini01 Electrophoresis Tank from Spark Scientific Pvt Ltd is designed for quick mini-gel runs with superior transparency and durability.",
+      "keywords": "DL-Mini01, DL-Mini01 Vertical electrophoresis tank (double plate), Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-Mini01",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-Mini01 Vertical Electrophoresis Tank (Double Plate) is a small, high-performance electrophoresis system specifically built for molecular biology research and meets rigorous molecular biology research applications. A reliable DLAB Electrophoresis Tank, it enables reliable, efficient, and precise separation and resolution of nucleic acids, proteins and other biomolecules, and other electrophoretic applications. This versatile electrophoresis tank is robust, safe, and user-friendly, and is essential lab equipment for any scientist or researcher. Whether used for routine or advanced applications, the DL-Mini01 produces reliable and leak-proof results, and is becoming the electrophoresis cell of choice for laboratories of any discipline."
+    ],
+    "product_images": [
+      {
+        "src": "DL-MINI01.png",
+        "alt": "DL-Mini01"
+      }
+    ],
+    "features": [
+      {
+        "name": "Design & Performance",
+        "value": [
+          "Leak-proof integrated glass design",
+          "Runs two gels simultaneously",
+          "Simple, reliable operation",
+          "For nucleic acid & protein samples"
+        ]
+      },
+      {
+        "name": "Safety Features",
+        "value": [
+          "Automatic power cutoff lid",
+          "Foolproof electrode installation",
+          "99.99% pure platinum electrodes",
+          "Anti-aging silicone seals"
+        ]
+      },
+      {
+        "name": "Durability & Quality",
+        "value": [
+          "High-purity platinum electrodes",
+          "Corrosion-resistant components",
+          "Long-lasting silicone pads",
+          "Robust construction"
+        ]
+      },
+      {
+        "name": "Versatility & Compatibility",
+        "value": [
+          "Multiple gel thickness options",
+          "Various sample comb choices",
+          "DL-ZY02 compatible",
+          "Flexible experimental setup"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Gel Dimensions",
+        "value": [
+          { "key": "Gel Area", "value": "8.3 × 7.3 cm" },
+          { "key": "Gel Thickness", "value": "0.75/1.0/1.5 mm" },
+          { "key": "Short Plate", "value": "10.1 × 7.3 cm" },
+          { "key": "Long Plate", "value": "10.1 × 8.2 cm" }
+        ]
+      },
+      {
+        "name": "Sample Configuration",
+        "value": [
+          { "value": "10-well comb included" },
+          { "value": "15-well comb included" },
+          { "value": "Multiple Thickness Options" },
+          { "value": "Dual gel capacity" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "99.99% platinum electrodes" },
+          { "value": "Optimal Conductivity" },
+          { "value": "Corrosion Resistant" },
+          { "value": "Automatic Safety Cutoff" }
+        ]
+      },
+      {
+        "name": "Components & Accessories",
+        "value": [
+          { "value": "Includes casting stand" },
+          { "value": "Multiple combs included" },
+          { "value": "Glass plates provided" },
+          { "value": "DL-ZY02 compatible" }
+        ]
+      }
+    ],
+    "id": "dl-mini01",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-Mini04 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-Mini04 Electrophoresis Tank by Spark Scientific Pvt Ltd ensures reliable gel separation and leak-proof performance for routine experiments.",
+      "keywords": "DL-Mini04, DL-Mini04 Vertical electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-Mini04",
+    "sub_heading": " Electrophoresis Tank",
+    "overview": [
+      "The DL-Mini04 Vertical Electrophoresis Tank is an efficient, highly functional, and fully adjustable electrophoresis system that has been put together to fit the modern molecular biology laboratory's varied and demanding standards. The tank is a reliable DLAB Electrophoresis Tank, capable of performing efficient gel electrophoresis of nucleic acids, proteins, and other biomolecules alike. The electrophoresis unit has support for four gel electrophoresis at a time; the electrophoresis equipment is ideal for high throughput. The DL-Mini04 Vertical Electrophoresis Tank was engineered for durability, safety, ease of use, and a laboratory equipment design that checks all boxes for reliability and consistency of leak- free results. This electrophoresis cell is compatible with the DL-ZY03 for blot transfer, and it satisfies a balance of possibilities between the advancement of electrophoresis science and practicality that guarantees it is distinct among the collection of scientific instruments and professional use. "
+    ],
+    "product_images": [
+      {
+        "src": "DL-MINI04.png",
+        "alt": "DL-Mini04"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Design",
+        "value": [
+          "Leak-proof permanent edge gasket",
+          "Cam-lock gel frame",
+          "Non-interference plastic combs",
+          "Uniform polymerization design"
+        ]
+      },
+      {
+        "name": "Efficient Performance",
+        "value": [
+          "45-minute SDS-PAGE at 200V",
+          "High-purity platinum electrodes",
+          "Parallel two-gel observation",
+          "Four-gel capacity"
+        ]
+      },
+      {
+        "name": "Enhanced Durability",
+        "value": [
+          "Thickened glass plates",
+          "Reinforced edge gaskets",
+          "Robust construction",
+          "Long-lasting components"
+        ]
+      },
+      {
+        "name": "Full Compatibility",
+        "value": [
+          "DL-ZY03 transfer compatible",
+          "Works with precast gels",
+          "Matches import specifications",
+          "Flexible gel options"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "System Capacity",
+        "value": [
+          { "value": "1-4 gel capacity" },
+          { "value": "0.75/1.0/1.5mm thickness" },
+          { "value": "10 & 15 tooth combs" },
+          { "value": "Short & long glass plates" }
+        ]
+      },
+      {
+        "name": "Gel Dimensions",
+        "value": [
+          { "key": "Hand-cast", "value": "8.3×7.3cm" },
+          { "key": "Precast", "value": "8.6×6.8cm" },
+          { "value": "Default 1.0mm thickness" },
+          { "value": "Multiple format support" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "Platinum electrodes" },
+          { "value": "Standard voltage compatible" },
+          { "value": "Optimal conductivity" },
+          { "value": "Stable current flow" }
+        ]
+      },
+      {
+        "name": "Included Components",
+        "value": [
+          { "value": "Lid, tank, electrodes" },
+          { "value": "Glass plates (thick/thin)" },
+          { "value": "10-well combs (5 units)" },
+          { "value": "Stands, frames, tools" }
+        ]
+      }
+    ],
+    "id": "dl-mini04",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-ZY02 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-ZY02 Electrophoresis Tank from Spark Scientific Pvt Ltd offers precision results with safe, durable construction for DNA and protein analysis.",
+      "keywords": "DL-ZY02, DL-ZY02 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-ZY02",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-ZY02 Transfer Electrophoresis Tank is a specially designed electrophoresis tank for fast and high-quality protein transfer. It is designed to work with DL-MINI01 and DL-MINI04 Vertical Electrophoresis Tanks and guarantees high-efficiency blots due to optimized electric fields and cooling options. The electrophoresis tank has 99.99% platinum electrodes and a leak-proof polycarbonate design, ensuring dependable performance for protein gel electrophoresis. The DL-ZY02 is a necessary instrument in the molecular biology lab equipment family, standing out among scientific instruments for its ease of use and accuracy."
+    ],
+    "product_images": [
+      {
+        "src": "DL-ZY02.png",
+        "alt": "DL-ZY02"
+      }
+    ],
+    "features": [
+      {
+        "name": "Efficient Transfer Design",
+        "value": [
+          "Fast, high-quality protein transfer",
+          "Transfers two 83×73mm gels simultaneously",
+          "4cm electrode spacing for strong electric field",
+          "Special bubble roller for bubble removal"
+        ]
+      },
+      {
+        "name": "Premium Materials & Construction",
+        "value": [
+          "Highly transparent polycarbonate tank",
+          "One-time injection molding, leak-proof",
+          "99.99% high-purity platinum electrodes",
+          "Corrosion and aging resistant"
+        ]
+      },
+      {
+        "name": "Temperature Control Options",
+        "value": [
+          "Built-in ice cooling unit included",
+          "Blue cooling unit available",
+          "Efficient heat absorption",
+          "Stable transfer conditions"
+        ]
+      },
+      {
+        "name": "Safety & Usability",
+        "value": [
+          "Multiple security designs",
+          "Special open gel holder cassette",
+          "Easy to operate and handle",
+          "Compatible with DL-Mini01/04"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Transfer Parameters",
+        "value": [
+          { "key": "Transfer area", "value": "110×90mm" },
+          { "key": "Effective gel area", "value": "110×90mm" },
+          { "value": "Compatible with DL-Mini01/04" },
+          { "value": "Dual gel transfer capability" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "High-purity platinum electrodes" },
+          { "value": "Optimized electrode spacing" },
+          { "value": "Efficient field generation" },
+          { "value": "Stable current delivery" }
+        ]
+      },
+      {
+        "name": "Cooling System",
+        "value": [
+          { "value": "Ice cooling unit (1 piece)" },
+          { "value": "Blue cooling unit (2 pieces)" },
+          { "value": "Effective heat management" },
+          { "value": "Maintains optimal temperature" }
+        ]
+      },
+      {
+        "name": "Standard Configuration",
+        "value": [
+          { "value": "Lid with cables (1 set)" },
+          { "value": "Bottom tank (1 piece)" },
+          { "value": "Transfer core (1 set)" },
+          { "value": "Gel holder cassettes (2 pieces)" },
+          { "value": "Transfer sponge pads (4 pieces)" }
+        ]
+      }
+    ],
+    "id": "dl-zy02",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-ZY03 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-ZY03 Electrophoresis Tank by Spark Scientific Pvt Ltd ensures efficient gel runs with superior heat dissipation and sample clarity.",
+      "keywords": "DL-ZY03, DL-ZY03 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-ZY03",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-ZY03 Transfer Electrophoresis Tank is a specialized electrophoresis system developed for rapid and high-quality protein transfer from small gels. As a dependable DLAB variety of electrophoresis tank, the DL-ZY03 is capable of executing a gel electrophoresis transfer while utilizing its optimized 4cm electrode spacing, and a built-in cooling system. This advanced electrophoresis instrument is capable of transferring two 83x73mm gels simultaneously, making it ideal for high-throughput protein analysis. The DL-ZY03 features 99.99% platinum electrodes, and a leak-proof polycarbonate construction, ensuring performance consistency while providing you with an important piece of lab equipment for your molecular biology workflows, alongside other scientific instruments, for reliable and precise work."
+    ],
+    "product_images": [
+      {
+        "src": "DL-ZY03.png",
+        "alt": "DL-ZY03"
+      }
+    ],
+    "features": [
+      {
+        "name": "Efficient Transfer Performance",
+        "value": [
+          "Fast, high-quality protein transfer",
+          "Dual gel transfer capability",
+          "4cm electrode spacing for strong electric field",
+          "Special bubble roller for bubble removal"
+        ]
+      },
+      {
+        "name": "Premium Construction",
+        "value": [
+          "Highly transparent polycarbonate material",
+          "One-time injection molding, leak-proof",
+          "99.99% high-purity platinum electrodes",
+          "Corrosion and aging resistant"
+        ]
+      },
+      {
+        "name": "Temperature Management",
+        "value": [
+          "Built-in blue cooling unit",
+          "Efficient heat absorption",
+          "Maintains optimal temperature",
+          "Stable transfer conditions"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Special open gel holder cassette",
+          "Easy to operate and handle",
+          "Compatible with standard protocols",
+          "Safe and reliable operation"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Transfer Parameters",
+        "value": [
+          { "key": "Effective transfer area", "value": "110×90mm" },
+          { "key": "Dual gel transfer", "value": "83×73mm gels" },
+          { "value": "Electrode spacing: 4cm" },
+          { "value": "High-purity platinum electrodes" }
+        ]
+      },
+      {
+        "name": "Cooling System",
+        "value": [
+          { "value": "Blue cooling unit included" },
+          { "value": "Efficient heat management" },
+          { "value": "Maintains transfer efficiency" },
+          { "value": "Prevents overheating" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "99.99% platinum electrodes" },
+          { "value": "Optimal conductivity" },
+          { "value": "Strong electric field generation" },
+          { "value": "Stable current delivery" }
+        ]
+      },
+      {
+        "name": "Standard Configuration",
+        "value": [
+          { "value": "Lid with cables (1 set)" },
+          { "value": "Bottom tank (1 piece)" },
+          { "value": "Transfer core (1 set)" },
+          { "value": "Gel holder cassettes (2 pieces)" },
+          { "value": "Blue cooling unit (1 piece)" },
+          { "value": "Transfer sponge pads (4 pieces)" }
+        ]
+      }
+    ],
+    "id": "dl-zy03",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-ZY04 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-ZY04 Electrophoresis Tank from Spark Scientific Pvt Ltd offers advanced gel separation with durable, easy-to-clean design.",
+      "keywords": "DL-ZY04, DL-ZY04 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-ZY04",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-ZY04 Transfer Electrophoresis Tank is an advanced electrophoresis system that has been purposefully designed as part of a professional-grade transfer electrophoresis system that enhances high-throughput for protein transfers from small gels. The DLAB electrophoresis tank is a high-end molecular biology electrophoresis tank that has greater performance during gel electrophoresis, owing to the supporting 5.5cm electrode spacing and integrated cooling system. The specialized DLAB electrophoresis tank is able to process four, 83×73 mm, gels at once, making this apparatus essential for challenging protein analysis environments. The DL-ZY04 has 99.99% platinum electrodes that offer reliability in performance in polycarbonate construction, and as essential laboratory equipment, it represents the highest class of scientific instruments in typical laboratory settings in molecular biology."
+    ],
+    "product_images": [
+      {
+        "src": "DL-ZY04.png",
+        "alt": "DL-ZY04"
+      }
+    ],
+    "features": [
+      {
+        "name": "High-Capacity Transfer",
+        "value": [
+          "Transfers four gels simultaneously",
+          "Fast, high-quality protein transfer",
+          "5.5cm optimized electrode spacing",
+          "Special bubble removal roller"
+        ]
+      },
+      {
+        "name": "Premium Construction",
+        "value": [
+          "Transparent polycarbonate material",
+          "Leak-proof injection molding",
+          "99.99% platinum electrodes",
+          "Corrosion and aging resistant"
+        ]
+      },
+      {
+        "name": "Advanced Cooling",
+        "value": [
+          "Built-in blue cooling unit",
+          "Efficient heat absorption",
+          "Stable temperature control",
+          "Optimal transfer conditions"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Special open gel cassettes",
+          "Easy operation and handling",
+          "Multiple security features",
+          "Compatible with standard protocols"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Transfer Parameters",
+        "value": [
+          { "key": "Effective area", "value": "110×90mm" },
+          { "value": "Four gel capacity" },
+          { "value": "5.5cm electrode distance" },
+          { "value": "High-purity platinum electrodes" }
+        ]
+      },
+      {
+        "name": "Cooling System",
+        "value": [
+          { "value": "Blue cooling unit included" },
+          { "value": "Efficient heat management" },
+          { "value": "Prevents overheating" },
+          { "value": "Maintains efficiency" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "99.99% platinum electrodes" },
+          { "value": "Strong electric field" },
+          { "value": "Optimal conductivity" },
+          { "value": "Stable current delivery" }
+        ]
+      },
+      {
+        "name": "Standard Configuration",
+        "value": [
+          { "value": "Lid with cables (1 set)" },
+          { "value": "Bottom tank (1 piece)" },
+          { "value": "Transfer core (1 set)" },
+          { "value": "Gel holder cassettes (4)" },
+          { "value": "Blue cooling unit (1)" },
+          { "value": "Transfer sponge pads (8)" }
+        ]
+      }
+    ],
+    "id": "dl-zy04",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-SUB01 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-SUB01 Electrophoresis Tank by Spark Scientific Pvt Ltd ensures smooth electrophoresis runs with high-quality components and consistent results.",
+      "keywords": "DL-SUB01, DL-SUB01 Horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-SUB01",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-SUB01 Horizontal Electrophoresis Tank, an electrophoresis system for rapid separation, identification, and preparation of DNA samples. This DLAB Electrophoresis Tank is dependable in delivering great results in gel electrophoresis, including molecular weight determination and organelle, protein, or nucleic acid analysis. This compact and easy to use electrophoresis tank has its own telescopic elastic gel maker for clean, guaranteed leak-proof operation and detachable electrodes for quick cleaning and maintenance. The DL-SUB01 Horizontal Electrophoresis Tank has good designed heat dissipation and utilizes high-purity platinum electrodes for consistent results. It is an essential piece of lab equipment in any molecular biology laboratory and a great addition for any scientist or research lab team."
+    ],
+    "product_images": [
+      {
+        "src": "DL-SUB01.png",
+        "alt": "DL-SUB01"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision DNA Analysis",
+        "value": [
+          "Rapid DNA separation and identification",
+          "Molecular weight determination",
+          "Leak-proof polycarbonate construction",
+          "Efficient heat dissipation design"
+        ]
+      },
+      {
+        "name": "Advanced Electrode System",
+        "value": [
+          "99.99% high-purity platinum electrodes",
+          "Detachable electrode design",
+          "Anti-aging and corrosion resistant",
+          "Optimal electrical conductivity"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Telescopic elastic gel maker",
+          "Clean and leak-free operation",
+          "Electrode reverse installation protection",
+          "Easy replacement and maintenance"
+        ]
+      },
+      {
+        "name": "Versatile Configuration",
+        "value": [
+          "Multiple comb options included",
+          "Compact and efficient design",
+          "Suitable for various applications",
+          "Reliable performance guarantee"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "System Parameters",
+        "value": [
+          { "key": "Gel size", "value": "60×75mm (W×L)" },
+          { "key": "Buffer volume", "value": "300mL" },
+          { "key": "Sample combs", "value": "1.0/1.5mm" },
+          { "key": "Well options", "value": "6/11 wells" }
+        ]
+      },
+      {
+        "name": "Electrical Specifications",
+        "value": [
+          { "value": "99.99% platinum electrodes" },
+          { "value": "Optimal conductivity" },
+          { "value": "Detachable design" },
+          { "value": "Anti-aging properties" }
+        ]
+      },
+      {
+        "name": "Component Details",
+        "value": [
+          { "value": "Polycarbonate construction" },
+          { "value": "Heat dissipation design" },
+          { "value": "Leak-proof manufacturing" },
+          { "value": "Durable materials" }
+        ]
+      },
+      {
+        "name": "Standard Configuration",
+        "value": [
+          { "value": "Lid with cables (1 set)" },
+          { "value": "Body tank with electrodes (1 set)" },
+          { "value": "Gel box (1 piece)" },
+          { "value": "Gel tray (1 piece)" },
+          { "value": "1.0mm 6-well combs (2 pieces)" },
+          { "value": "1.0mm 11-well combs (2 pieces)" },
+          { "value": "1.5mm 6-well combs (2 pieces)" }
+        ]
+      }
+    ],
+    "id": "dl-sub01",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-SUB02 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-SUB02 Electrophoresis Tank from Spark Scientific Pvt Ltd provides efficient separation and reliable performance for molecular biology studies.",
+      "keywords": "DL-SUB02, DL-SUB02 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-SUB02",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-SUB02 Multi-functional Horizontal Electrophoresis Tank from DLAB provides a dependable and flexible foundation for today's modern molecular biology labs. This cutting-edge piece of electrophoresis equipment is designed for quick separation, identification, preparation of DNA, and determination of molecular weight. The unique design allows generation of four different gel sizes in one leak-proof electrophoresis cell. Featuring high-purity platinum electrodes and a large variety of sample combs, this electrophoresis system provides excellent conductivity and flexibility. The DL-SUB02 Horizontal Electrophoresis Tank is reliable laboratory equipment for the synthesis and characterization of polymer, lipids, protein - all types of biomolecules in the social science category - emphasizing both direction and durability desirable for all tasks. In summary, the DL-SUB02 Horizontal Electrophoresis Tank is an essential piece of scientific instrumentation for research and diagnostics."
+    ],
+    "product_images": [
+      {
+        "src": "DL-SUB02.png",
+        "alt": "DL-SUB02"
+      }
+    ],
+    "features": [
+      {
+        "name": "Versatile Gel Configuration",
+        "value": [
+          "Four gel sizes: Large (120x120mm), Wide, Long, and Small",
+          "Accommodates 8 different sample combs (2 to 25 wells)",
+          "Holds up to four rows of combs simultaneously on the large tray",
+          "Fluorescent ruler on the tray bottom for easy measurement"
+        ]
+      },
+      {
+        "name": "Robust & Safe Design",
+        "value": [
+          "Constructed from polycarbonate for a leak-proof seal",
+          "Features a limit function to prevent electrode reversal",
+          "Detachable electrodes for easy maintenance and replacement",
+          "99.99% high-purity platinum for optimal conductivity and longevity"
+        ]
+      },
+      {
+        "name": "Optimized for Efficiency",
+        "value": [
+          "Suitable for rapid DNA separation and analysis",
+          "Large buffer volume (700mL) for stable runs",
+          "Combines large and small gel functionality in one unit",
+          "Streamlines workflow with flexible configuration options"
+        ]
+      },
+      {
+        "name": "Complete Ready-to-Use System",
+        "value": [
+          "Includes all essential trays and combs",
+          "Comprehensive standard configuration",
+          "Designed for ease of use and consistent results",
+          "A complete, integrated electrophoresis solution"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Gel Configuration",
+        "value": [
+          {
+            "key": "Gel sizes",
+            "value": "Four gel sizes: 120x120mm to 60x60mm"
+          },
+          { "key": "Comb types", "value": "Eight comb types: 2 to 25 wells" },
+          { "key": "Buffer capacity", "value": "700mL" },
+          { "key": "Comb rows", "value": "Four comb rows simultaneously" }
+        ]
+      },
+      {
+        "name": "Electrode System",
+        "value": [
+          { "value": "99.99% pure platinum electrodes" },
+          { "value": "Detachable electrode design" },
+          { "value": "Anti-reverse polarity protection" },
+          { "value": "Optimal conductivity and longevity" }
+        ]
+      },
+      {
+        "name": "Construction Design",
+        "value": [
+          { "value": "Leak-proof polycarbonate construction" },
+          { "value": "Integrated fluorescent ruler" },
+          { "value": "Combined large/small gel functionality" },
+          { "value": "Complete DNA analysis capability" }
+        ]
+      },
+      {
+        "name": "Standard Configuration",
+        "value": [
+          { "value": "Main tank with electrodes" },
+          { "value": "Four gel tray sizes" },
+          { "value": "Eight sample combs included" },
+          { "value": "Full accessory set" }
+        ]
+      }
+    ],
+    "id": "dl-sub02",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-SUB03 - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-SUB03 Electrophoresis Tank by Spark Scientific Pvt Ltd offers optimized buffer flow and clear visualization for accurate DNA electrophoresis.",
+      "keywords": "DL-SUB03, DL-SUB03 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-SUB03",
+    "sub_heading": " Electrophoresis Tank",
+    "overview": [
+      "DLAB's DL-SUB03 Multi-functional Horizontal Electrophoresis Tank is the next generation of DNA analysis tools. This high-quality electrophoresis system is designed to separate, identify, and accurately determine molecular weight of nucleic acids. The professional shielding blue light clamshell design and two optimized gel sizes have made multi-use electrophoresis technology even more convenient for normal laboratory or high-throughput molecular biology applications. Combined with 99.99% high-purity platinum electrodes and precise leveling adjustment, the DL-SUB03 Horizontal Electrophoresis Tank provides consistent, robust results. As an essential part of laboratory technology, this flexible electrophoresis cell ensures superior performance in any molecular biology workflow."
+    ],
+    "product_images": [
+      {
+        "src": "DL-SUB03.png",
+        "alt": "DL-SUB03"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Design & Safety",
+        "value": [
+          "Blue light shielding clamshell design",
+          "Professional heat dissipation system",
+          "Bottom level adjustment knob",
+          "Space-saving front/back gel box design"
+        ]
+      },
+      {
+        "name": "Precision Electrophoresis",
+        "value": [
+          "High-purity platinum electrodes (99.99%)",
+          "Optimized for nucleic acid separation",
+          "Background strip for sample visualization",
+          "Leak-proof polycarbonate construction"
+        ]
+      },
+      {
+        "name": "Flexible Configuration",
+        "value": [
+          "Two gel sizes: 130×200mm and 130×150mm",
+          "Multiple comb options: 14, 18, 26 wells",
+          "800mL buffer capacity",
+          "High-throughput capability"
+        ]
+      },
+      {
+        "name": "Complete Package",
+        "value": [
+          "Includes both gel tray sizes",
+          "Multiple thickness combs (1.0mm, 1.5mm)",
+          "Ready-to-use configuration",
+          "Comprehensive accessory set"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Gel Configuration",
+        "value": [
+          { "key": "Sizes", "value": "130×200mm and 130×150mm" },
+          { "key": "Combs", "value": "14, 18, 26 wells (1.0mm)" },
+          { "key": "Additional", "value": "18-well comb (1.5mm)" },
+          { "key": "Buffer", "value": "800mL capacity" }
+        ]
+      },
+      {
+        "name": "Construction",
+        "value": [
+          {
+            "key": "Material",
+            "value": "High-strength transparent polycarbonate"
+          },
+          { "key": "Electrodes", "value": "99.99% pure platinum" },
+          { "key": "Design", "value": "Blue light shielding clamshell" },
+          { "key": "Feature", "value": "Bottom level adjustment" }
+        ]
+      },
+      {
+        "name": "Performance",
+        "value": [
+          { "key": "Application", "value": "Nucleic acid electrophoresis" },
+          { "key": "Capacity", "value": "High-throughput capable" },
+          { "key": "Design", "value": "Space-saving configuration" },
+          { "key": "Visibility", "value": "Background strip for observation" }
+        ]
+      },
+      {
+        "name": "Included Components",
+        "value": [
+          { "value": "Main tank with electrodes and lid" },
+          { "value": "Two gel tray sizes" },
+          { "value": "Eight sample combs" },
+          { "value": "Complete gel box system" }
+        ]
+      }
+    ],
+    "id": "dl-sub03",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DL-SUB03+ - Electrophoresis Tank | Spark Scientific Pvt Ltd",
+      "description": "DL-SUB03+ Advanced Electrophoresis Tank from Spark Scientific Pvt Ltd ensures enhanced cooling and stability for extended gel runs.",
+      "keywords": "DL-SUB03+, DL-SUB03+ Multi-functional blue light integrated horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments"
+    },
+    "heading": "DL-SUB03+",
+    "sub_heading": "Electrophoresis Tank",
+    "overview": [
+      "The DL-SUB03+ Multi-functional Blue Light Integrated Horizontal Electrophoresis Tank from DLAB transforms the field of nucleic acid imaging. This modern electrophoresis device contains a blue light integrated matrix style system for real-time visualization of the electrophoretic bands while a run is taking place. As a highly efficient device, it supports the possibility to run up to 200 samples and has a separate gel preparation device. Equipped with a professional blue light shielding flip-cover, safety is guaranteed with normal laboratory duties while providing good visibility. As a necessary piece of lab equipment, an essentially reliable electrophoresis system utilizes innovative lighting technology and features such as moveable electrodes and leveling, making it a significant scientific instrument for today's molecular biology laboratory."
+    ],
+    "product_images": [
+      {
+        "src": "DL-SUB03+.png",
+        "alt": "DL-SUB03+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Blue Light System",
+        "value": [
+          "Matrix-style blue light transmission",
+          "Real-time band observation capability",
+          "Automatic 5-minute shutoff",
+          "Professional shielding flip-cover design"
+        ]
+      },
+      {
+        "name": "High-Capacity Design",
+        "value": [
+          "Processes up to 200 samples simultaneously",
+          "Two gel sizes: 13×20cm and 13×15cm",
+          "800mL buffer capacity",
+          "Multiple comb options available"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Movable electrodes for easy maintenance",
+          "Bottom level adjustment knob",
+          "Dedicated gel preparation device",
+          "Heat dissipation when cover opened"
+        ]
+      },
+      {
+        "name": "Professional Construction",
+        "value": [
+          "High-strength transparent polycarbonate",
+          "99.99% pure platinum alloy electrodes",
+          "Leak-proof and impact resistant",
+          "Space-saving gel box design"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Gel Configuration",
+        "value": [
+          { "key": "Sizes", "value": "13×20cm and 13×15cm" },
+          {
+            "key": "Combs",
+            "value": "1.0mm (14,18,26 teeth); 1.5mm (18 teeth)"
+          },
+          { "key": "Capacity", "value": "Up to 200 samples" },
+          { "key": "Buffer", "value": "800mL volume" }
+        ]
+      },
+      {
+        "name": "Blue Light System",
+        "value": [
+          { "key": "Type", "value": "Matrix-style transmission" },
+          { "key": "Safety", "value": "Automatic 5-minute shutoff" },
+          { "key": "Design", "value": "Shielded flip-cover" },
+          { "key": "Function", "value": "Real-time observation" }
+        ]
+      },
+      {
+        "name": "Physical Specifications",
+        "value": [
+          { "key": "Electrodes", "value": "Φ0.2mm pure platinum alloy" },
+          { "key": "Material", "value": "Transparent polycarbonate" },
+          { "key": "Size", "value": "365×150×130mm (1.5kg)" },
+          { "key": "Package", "value": "400×350×300mm (2.5kg)" }
+        ]
+      },
+      {
+        "name": "Performance Features",
+        "value": [
+          { "key": "Application", "value": "Nucleic acid electrophoresis" },
+          { "key": "Adjustment", "value": "Bottom level knob" },
+          { "key": "Maintenance", "value": "Movable electrodes" },
+          { "key": "Accessory", "value": "Gel preparation device" }
+        ]
+      }
+    ],
+    "id": "dl-sub03-plus",
+    "sub_category_id": "electrophoresis-tank"
+  },
+  {
+    "meta": {
+      "title": "DDO100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DDO100 Benchtop DO Meter from Spark Scientific Pvt Ltd delivers stable oxygen readings for laboratory water analysis.",
+      "keywords": "DDO100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DDO100",
+    "sub_heading": "Benchtop Single Parameter Meter",
+    "overview": [
+      "The DDO100 Benchtop Single Parameter Meter is a high-quality instrument for analyzing dissolved oxygen. As an important instrument in the Classical series, this dedicated laboratory meter provides direct DO measurements in mg/L and percent saturation. It improves your workflow through automatic calibration and the inclusion of a clear indication device for calibration. Reflexively apply automatic temperature compensation and barometric pressure compensation to ensure readings that are both fast and stable. This important piece of laboratory equipment was developed for reliability and convenience of use, which is precisely why this is a fundamental laboratory instrument for environmental monitoring, aquaculture, and wastewater treatment."
+    ],
+    "product_images": [
+      {
+        "src": "DPH100.png",
+        "alt": "DDO100 "
+      },
+      {
+        "src": "DPH1001.png",
+        "alt": "DDO100 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision DO Measurement",
+        "value": [
+          "Dedicated Dissolved Oxygen analysis",
+          "High-accuracy measurement in mg/L and %",
+          "Automatic Temperature & Pressure Compensation",
+          "Manual salinity compensation"
+        ]
+      },
+      {
+        "name": "Streamlined Operation",
+        "value": [
+          "Automatic calibration process",
+          "Clear calibration confirmation",
+          "Data export via USB flash drive",
+          "Simple, intuitive user interface"
+        ]
+      },
+      {
+        "name": "Robust Benchtop Design",
+        "value": [
+          "Classical series laboratory construction",
+          "Flexible probe holder included",
+          "Stable reading indicator",
+          "Reliable polarographic DO probe"
+        ]
+      },
+      {
+        "name": "Complete Ready-to-Use Kit",
+        "value": [
+          "Meter is fully equipped and ready to operate",
+          "Includes DO probe and maintenance kit",
+          "DC 12V power adaptor provided",
+          "All essential laboratory accessories included"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Dissolved Oxygen Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00~20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0~200.0%"
+          },
+          {
+            "key": "Calibration",
+            "value": "Automatic"
+          }
+        ]
+      },
+      {
+        "name": "Compensation Features",
+        "value": [
+          {
+            "key": "Temperature ATC",
+            "value": "0.0~50.0°C"
+          },
+          {
+            "key": "Pressure Compensation",
+            "value": "0~200.0 kPa"
+          },
+          {
+            "key": "Salinity Compensation",
+            "value": "0~45 ppt (Manual)"
+          },
+          {
+            "value": "Comprehensive compensation for accuracy"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0~100.0°C / 32.0~212.0°F"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "value": "Wide measurement capability"
+          },
+          {
+            "value": "Dual unit display"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk / Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Probe",
+            "value": "Polarographic DO Probe (2m cable)"
+          },
+          {
+            "key": "Accessories",
+            "value": "Full maintenance kit included"
+          }
+        ]
+      }
+    ],
+    "id": "ddo100",
+    "sub_category_id": "benchtop-classical-series-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DORP1 - Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "DORP1 Pocket Tester by Spark Scientific Pvt Ltd ensures reliable ORP measurements with compact design and easy operation.",
+      "keywords": "DORP1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DORP1",
+    "sub_heading": "Pocket Tester",
+    "overview": [
+      "The DORP1 Pocket Tester is a portable water tester developed for the precise measurement of Oxidation-Reduction Potential (ORP). This compact replaceable probe tester provides laboratory-level precision in non-laboratory surroundings (meaning using it while it is not in the laboratory). These features and reliability make the DORP1 an ideal device for water quality testing, aquaculture testing, and environmental monitoring. To ensure reliability, the DORP1 has a ORP measurement range of -1000.0 to +1000.0 mV and automatic temperature compensation to ensure your measurements are reliable and accurate. With the pocket tester you get a standard solution, sample vials, and a protective hard case. As an essential laboratory equipment that provides convenience of its palm-size, the DORP1 provides professional performance in practical applications."
+    ],
+    "product_images": [
+      {
+        "src": "DORP1.png",
+        "alt": "DORP1"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Measurement",
+        "value": [
+          "Dedicated ORP measurement",
+          "Temperature compensation",
+          "High accuracy: ±0.1% F.S.",
+          "Wide measurement range"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Replaceable probe system",
+          "Clear backlit display",
+          "Simple one-hand operation",
+          "Auto power off"
+        ]
+      },
+      {
+        "name": "Portable Protection",
+        "value": [
+          "Compact pocket size",
+          "Hard carrying case",
+          "IP67 waterproof rating",
+          "Field-ready lanyard"
+        ]
+      },
+      {
+        "name": "Complete Kit",
+        "value": [
+          "Pre-installed batteries",
+          "Standard ORP solution",
+          "Soaking solution",
+          "Sample vials included"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "ORP Parameters",
+        "value": [
+          { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
+          { "key": "Resolution", "value": "0.1/1 mV" },
+          { "key": "Accuracy", "value": "±0.1% F.S." },
+          { "key": "Temperature Compensation" }
+        ]
+      },
+      {
+        "name": "Temperature Specs",
+        "value": [
+          { "key": "Range", "value": "0-60°C (32-140°F)" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Automatic Compensation" },
+          { "value": "Wide operating range" }
+        ]
+      },
+      {
+        "name": "Power & Display",
+        "value": [
+          { "value": "4 × AAA, Batteries" },
+          { "value": "Low Power Indicator" },
+          { "value": "Backlit LCD Screen" },
+          { "value": "Auto Shut-off" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "DORP1-S probe" },
+          { "value": "ORP Standard Solution" },
+          { "value": "KCl Soaking Solution" },
+          { "value": "Hard Carrying Case" }
+        ]
+      }
+    ],
+    "id": "dorp1",
+    "sub_category_id": "pocket-testers"
+  },
+  {
+    "meta": {
+      "title": "Dec1 - Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "Dec1 Pocket Tester from Spark Scientific Pvt Ltd provides fast EC and conductivity readings for water and solution testing.",
+      "keywords": "Dec1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DEC 1",
+    "sub_heading": "Pocket Tester",
+    "overview": [
+      "The DEC 1 Pocket Tester is an adaptable portable water tester designed for accurate measurements of primary water parameters. This pocket-sized interchangeable probe tester provides laboratory-level precision for conductivity, TDS, salinity, and resistance in any environment. Reliable and versatile, the DEC 1 is ideal for water quality testing, hydroponics, aquaculture, and environmental monitoring. Featuring a conductivity range of 0-19.99 mS/cm and automatic temperature compensation, it ensures precise results. Supplied with a standard solution, sample vials, and a protective hard case, the DEC 1 combines palm-size convenience with professional-level performance for field and laboratory applications."
+    ],
+    "product_images": [
+      {
+        "src": "DEC1.png",
+        "alt": "DEC 1"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Measurement",
+        "value": [
+          "Multi-parameter conductivity testing",
+          "Auto-ranging capability",
+          "Temperature compensation",
+          "High accuracy performance"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Replaceable probe system",
+          "Clear display readout",
+          "One-hand operation",
+          "Auto power off"
+        ]
+      },
+      {
+        "name": "Portable Protection",
+        "value": [
+          "Compact pocket size",
+          "Hard carrying case",
+          "Field-ready lanyard",
+          "Durable construction"
+        ]
+      },
+      {
+        "name": "Complete Kit",
+        "value": [
+          "Pre-installed batteries",
+          "Standard solution",
+          "Sample vials",
+          "Ready for immediate use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Measurement Parameters",
+        "value": [
+          { "key": "Conductivity Range", "value": "0-19.99 mS/cm" },
+          { "key": "TDS Range", "value": "0-10.0 g/L" },
+          { "key": "Salinity Range", "value": "0-10 ppt" },
+          { "key": "Resistivity", "value": "50Ω·cm - 20MΩ·cm" }
+        ]
+      },
+      {
+        "name": "Performance Specifications",
+        "value": [
+          { "value": "High resolution display" },
+          { "value": "±1.0% F.S. accuracy" },
+          { "value": "Temperature Compensation" },
+          { "value": "Auto-ranging Function" }
+        ]
+      },
+      {
+        "name": "Temperature Specifications",
+        "value": [
+          { "key": "Wide range", "value": "0-60°C" },
+          { "key": "High accuracy", "value": "±0.2°C" },
+          { "value": "Automatic Compensation" },
+          { "value": "Stable Performance" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "DEC1-S probes" },
+          { "value": "Standard Solution" },
+          { "value": "Sample Vials" },
+          { "value": "Hard Carrying Case" }
+        ]
+      }
+    ],
+    "id": "dec1",
+    "sub_category_id": "pocket-testers"
+  },
+  {
+    "meta": {
+      "title": "DPH1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "DPH1+ Bluetooth Pocket Tester from Spark Scientific Pvt Ltd enables wireless data logging and accurate pH measurement with mobile app connectivity.",
+      "keywords": "DPH1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+
+    "heading": "DPH1+",
+    "sub_heading": "Bluetooth Pocket Tester",
+    "overview": [
+      "Introducing the DPH1+, the smart pH pocket tester that combines Bluetooth connectivity with lab-class accuracy. This advanced portable water tester is designed for professionals who need precise pH and ORP values. As a dedicated multi-parameter acidity and oxidation reduction potential tester with a replaceable probe system, the DPH1+ delivers reliable lab-level performance in the field, featuring calibration reminders, sample ID classifications, and timing datalogging. With seamless Bluetooth connectivity, your mobile device becomes a smart data hub, making the DPH1+ the most connected tool for modern laboratory and field applications."
+    ],
+    "product_images": [
+      {
+        "src": "DPH1+ (1).png",
+        "alt": "DPH1+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Smart Connected Performance",
+        "value": [
+          "Bluetooth mobile app connectivity",
+          "Multiple data display modes",
+          "Timing datalogging capability",
+          "Sample ID classification system"
+        ]
+      },
+      {
+        "name": "Advanced pH & ORP Measurement",
+        "value": [
+          "High accuracy pH testing",
+          "Wide ORP measurement range",
+          "Automatic Temperature Compensation",
+          "Multi-point automatic calibration"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Clear operation guider",
+          "Calibration reminder function",
+          "Replaceable probe design",
+          "Long-lasting battery life"
+        ]
+      },
+      {
+        "name": "Complete Field Solution",
+        "value": [
+          "IP67 waterproof protection",
+          "Hard carrying case included",
+          "Full calibration solutions",
+          "Ready for immediate use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          { "key": "Range", "value": "-2.00 to 16.00 pH" },
+          { "key": "Resolution", "value": "0.1/0.01 pH" },
+          { "key": "Accuracy", "value": "±0.01 pH" },
+          { "value": "3-point automatic calibration" }
+        ]
+      },
+      {
+        "name": "ORP Performance",
+        "value": [
+          { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
+          { "key": "Resolution", "value": "0.1/1 mV" },
+          { "key": "Accuracy", "value": "±0.1% F.S." },
+          { "value": "Wide measurement capability" }
+        ]
+      },
+      {
+        "name": "Temperature & Smart Features",
+        "value": [
+          { "key": "Range", "value": "0-60°C (32-140°F)" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Automatic Data Logging" },
+          { "value": "Sample ID Classification" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "DPH1-S pH/ORP probe" },
+          { "value": "pH buffer solutions (4.00/7.00/10.01)" },
+          { "value": " KCl soaking solution" },
+          { "value": "Hard carrying case & vials" }
+        ]
+      }
+    ],
+    "id": "dph1-plus",
+    "sub_category_id": "pocket-testers-bluetooth"
+  },
+  {
+    "meta": {
+      "title": "DORP1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "DORP1+ Bluetooth Pocket Tester by Spark Scientific Pvt Ltd offers smart ORP testing with Bluetooth connectivity for efficient field analysis.",
+      "keywords": "DPH1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DORP1+",
+    "sub_heading": "Pocket Tester with Bluetooth",
+    "overview": [
+      "Introducing the DORP1+, the smart Portable water tester dedicated to accurate Oxidation-Reduction Potential (ORP) measurement. The DORP1+ pocket tester (Bluetooth) is designed with robust hardware and smart connectivity to bring you the same accuracy as traditional laboratory equipment in your field site. The DORP1+ has a reliable replaceable probe tester system and was designed to be used by professionals in water quality, aquaculture, and environmental monitoring. The DORP1+ has built-in Bluetooth allowing it to sync data to your mobile device, providing functionality like timing datalogging, classifying sample IDs, and switching between different display modes. It's the new connected modern instrument among laboratory instruments."
+    ],
+    "product_images": [
+      {
+        "src": "DORP1+ (1).png",
+        "alt": "DORP1+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Smart Connected Performance",
+        "value": [
+          "Bluetooth mobile app connectivity",
+          "Multiple data display modes",
+          "Timing datalogging capability",
+          "Sample ID classification system"
+        ]
+      },
+      {
+        "name": "Advanced ORP Measurement",
+        "value": [
+          "High accuracy ORP testing",
+          "Wide ORP measurement range",
+          "Automatic Temperature Compensation",
+          "Calibration reminder function"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Clear operation guider",
+          "Replaceable probe design",
+          "Long-lasting battery life",
+          "Simple one-hand operation"
+        ]
+      },
+      {
+        "name": "Complete Field Solution",
+        "value": [
+          "IP67 waterproof protection",
+          "Hard carrying case included",
+          "Standard ORP solution",
+          "Ready for immediate use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "ORP Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-1000.0 to +1000.0 mV"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/1 mV"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.1% F.S."
+          },
+          {
+            "value": "Wide measurement capability"
+          }
+        ]
+      },
+      {
+        "name": "Temperature & Smart Features",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-60°C (32-140°F)"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Automatic data logging"
+          },
+          {
+            "key": "Sample ID classification"
+          }
+        ]
+      },
+      {
+        "name": "General Operation",
+        "value": [
+          {
+            "value": "Calibration reminder"
+          },
+          {
+            "value": "Various display modes"
+          },
+          {
+            "value": "Operation guider"
+          },
+          {
+            "value": "Bluetooth connectivity"
+          }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          {
+            "value": "DORP1-S ORP probe"
+          },
+          {
+            "value": "Standard ORP solution (222 mV)"
+          },
+          {
+            "value": "KCl soaking solution"
+          },
+          {
+            "value": "Hard carrying case & vial"
+          }
+        ]
+      }
+    ],
+    "id": "dorp1-plus",
+    "sub_category_id": "pocket-testers-bluetooth"
+  },
+  {
+    "meta": {
+      "title": "DEC1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "DEC1+ Bluetooth Pocket Tester from Spark Scientific Pvt Ltd provides wireless conductivity and EC measurement for lab and field applications.",
+      "keywords": "DEC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DEC1+",
+    "sub_heading": "Bluetooth Pocket Tester",
+    "overview": [
+      "Introducing the DEC1+, the smart Portable water tester designed to accurately measure conductivity, TDS, salinity and resistivity. This advanced Pocket Tester (Bluetooth) combines tough hardware with smart connectivity and will provide you with the accuracy of laboratory equipment directly to the field site. The DEC1+ also uses a robust Replaceable probe tester system. It is ultimately designed toward professionals engaged in water quality, hydroponics or environmental monitoring. With built-in Bluetooth, your data seamlessly syncs to your mobile device to enable features like timing datalogging, sample ID classification and various display modes. It is the modern connected multi-parameter tester of professionals in laboratory instruments."
+    ],
+    "product_images": [
+      {
+        "src": "DEC1+.png",
+        "alt": "DEC1+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Smart Connected Performance",
+        "value": [
+          "Bluetooth mobile app connectivity",
+          "Multiple data display modes",
+          "Timing datalogging capability",
+          "Sample ID classification system"
+        ]
+      },
+      {
+        "name": "Advanced Conductivity Measurement",
+        "value": [
+          "High accuracy conductivity testing",
+          "Wide TDS and salinity range",
+          "Automatic Temperature Compensation",
+          "Calibration reminder function"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Clear operation guider",
+          "Replaceable probe design",
+          "Long-lasting battery life",
+          "Simple one-hand operation"
+        ]
+      },
+      {
+        "name": "Complete Field Solution",
+        "value": [
+          "IP67 waterproof protection",
+          "Hard carrying case included",
+          "Standard conductivity solution",
+          "Ready for immediate use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          { "key": "Range", "value": "0-19.99 mS/cm (Auto-ranging)" },
+          { "key": "TDS", "value": "0.0 mg/L - 10.0 g/L" },
+          { "key": "Salinity", "value": "0-10 ppt" },
+          { "key": "Accuracy", "value": "±1.0% F.S." }
+        ]
+      },
+      {
+        "name": "Temperature & Smart Features",
+        "value": [
+          { "key": "Range", "value": "0-60°C (32-140°F)" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Automatic data logging" },
+          { "value": "Sample ID classification" }
+        ]
+      },
+      {
+        "name": "General Operation",
+        "value": [
+          { "value": "Calibration reminder" },
+          { "value": "Various display modes" },
+          { "value": "Operation guider" },
+          { "value": "Bluetooth connectivity" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "DEC1-S conductivity probe" },
+          { "value": "Standard conductivity solution" },
+          { "value": "Sample vials and lanyard" },
+          { "value": "Hard carrying case" }
+        ]
+      }
+    ],
+    "id": "dec1-plus",
+    "sub_category_id": "pocket-testers-bluetooth"
+  },
+  {
+    "meta": {
+      "title": "DPC1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+      "description": "DPC1+ Bluetooth Pocket Tester by Spark Scientific Pvt Ltd ensures accurate ion detection with real-time data sharing via mobile app.",
+      "keywords": "DPC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPC1+",
+    "sub_heading": "Bluetooth Pocket Tester",
+    "overview": [
+      "The DPC1+ signals a new era in portable analysis as the most intelligent multi-parameter tester available. This fully portable water tester uses Bluetooth technology to make testing simple and precise as a lab-grade pH pocket tester, conductivity tester, and TDS tester, all in one! The DPC1+ includes a practical replaceable probe tester system; laboratory-grade reliability right at your field site! The DPC1+ has smart features such as user calibration reminders, classified sample ID's, and timing data logging that help turn your mobile device into a powerful data hub, therefore, the pocket tester (Bluetooth) is the future of connected laboratory instruments."
+    ],
+    "product_images": [
+      {
+        "src": "DPC1+ (1).png",
+        "alt": "DPC1+"
+      },
+      {
+        "src": "DPC1+ (2).png",
+        "alt": "DPC1+"
+      },
+      {
+        "src": "DPC1+.png",
+        "alt": "DPC1+"
+      }
+    ],
+    "features": [
+      {
+        "name": "Smart Connected Performance",
+        "value": [
+          "Bluetooth mobile app connectivity",
+          "Multiple data display modes",
+          "Timing datalogging capability",
+          "Sample ID classification system"
+        ]
+      },
+      {
+        "name": "Advanced Multi-Parameter Testing",
+        "value": [
+          "Comprehensive pH/ORP/Conductivity testing",
+          "High accuracy across all parameters",
+          "Automatic Temperature Compensation",
+          "Multi-point automatic calibration"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Clear operation guider",
+          "Replaceable probe design",
+          "Calibration reminder function",
+          "Simple one-hand operation"
+        ]
+      },
+      {
+        "name": "Complete Field Solution",
+        "value": [
+          "IP67 waterproof protection",
+          "Hard carrying case included",
+          "Full calibration solutions",
+          "Ready for immediate use"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          { "key": "Range", "value": "-2.00 to 16.00 pH" },
+          { "key": "Resolution", "value": "0.1/0.01 pH" },
+          { "key": "Accuracy", "value": "±0.01 pH" },
+          { "value": "3-point automatic calibration" }
+        ]
+      },
+      {
+        "name": "ORP & Conductivity Performance",
+        "value": [
+          { "key": "ORP Range", "value": "-1000.0 to +1000.0 mV" },
+          { "key": "Conductivity", "value": "0-19.99 mS/cm" },
+          { "key": "TDS", "value": "0.0 mg/L-10.0 g/L" },
+          { "value": "High accuracy across all parameters" }
+        ]
+      },
+      {
+        "name": "Temperature & Smart Features",
+        "value": [
+          { "key": "Range", "value": "0-60°C (32-140°F)" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Automatic data logging" },
+          { "value": "Sample ID classification" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "DPC1-S multi-parameter probe" },
+          { "value": "pH buffer solutions (4.00/7.00)" },
+          { "value": "KCl soaking solution" },
+          { "value": "Hard carrying case & vials" }
+        ]
+      }
+    ],
+    "id": "dpc1-plus",
+    "sub_category_id": "pocket-testers-bluetooth"
+  },
+  {
+    "meta": {
+      "title": "DPH10 - Portable Meter (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPH10 Portable pH Meter from Spark Scientific Pvt Ltd provides accurate field measurements with robust design and easy calibration.",
+      "keywords": "DPH10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPC10",
+    "sub_heading": "Portable Multi-Parameter Meter",
+    "overview": [
+      "The DPC10 is a new level of field testing for the best in class Portable Multi-Parameter Meter, and is also a Single Device for high-precision pH, ORP, and conductivity measurement. This advanced Handheld multi-parameter tester combines high performance with ease of use, providing multiple levels of accuracy and precision with a resolution up to ±0.002 pH and conductivity measurement of up to 2000 mS/cm. Designed as a fully featured Water quality portable analyzer utilizing an Intelligent operating system, Auto timing data logger, and a robust, colorful 3.5\" display. Equipped with IP57 protection and USB-C charging. The DPC10 has all the benefits of a Multi-parameter testing capability wherever you need it."
+    ],
+    "product_images": [
+      {
+        "src": "DPH10.png",
+        "alt": "DPC10"
+      },
+      {
+        "src": "DPH1+ (1).png",
+        "alt": "DPC10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Comprehensive Multi-Parameter Analysis",
+        "value": [
+          "Integrated pH, ORP, and conductivity",
+          "High-precision measurement",
+          "Wide parameter ranges",
+          "Professional water analysis"
+        ]
+      },
+      {
+        "name": "Advanced Intelligent Operation",
+        "value": [
+          "Intelligent operating system",
+          "Auto timing data logger",
+          "Multi-point calibration",
+          "Data management functions"
+        ]
+      },
+      {
+        "name": "User-Friendly Interface",
+        "value": [
+          "Large color display",
+          "Intuitive menu navigation",
+          "Easy calibration process",
+          "Simple parameter setting"
+        ]
+      },
+      {
+        "name": "Robust Field Design",
+        "value": [
+          "IP57 protection rating",
+          "Type-C charging",
+          "Long-life battery",
+          "Hard carrying case"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          { "key": "Range", "value": "-2.000~20.000 pH" },
+          { "key": "Resolution", "value": "0.1/0.01/0.001" },
+          { "key": "Accuracy", "value": "±0.002 pH" },
+          { "value": "3-point auto calibration" }
+        ]
+      },
+      {
+        "name": "ORP & Conductivity Performance",
+        "value": [
+          { "key": "ORP Range", "value": "-1999.9~+1999.9 mV" },
+          { "key": "Conductivity", "value": "0~2000.0 mS/cm" },
+          { "key": "TDS", "value": "0~100.0 g/L" },
+          { "value": "High accuracy measurement" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "key": "Temperature range", "value": "0.0~100.0°C" },
+          { "value": "IP57 protection" },
+          { "value": "Type-C charging" },
+          { "value": "Rechargeable battery" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "pH and conductivity probes" },
+          { "value": "Buffer solutions" },
+          { "value": "Standard solutions" },
+          { "value": "Hard carrying case" }
+        ]
+      }
+    ],
+    "id": "dpc10",
+    "sub_category_id": "portable-meters-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DORP10 - Portable Meter (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DORP10 Portable ORP Meter by Spark Scientific Pvt Ltd delivers reliable on-site oxidation-reduction readings for water quality monitoring.",
+      "keywords": "DORP10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DORP10",
+    "sub_heading": "Portable ORP Meter",
+    "overview": [
+      "The DORP10 establishes the benchmark for Portable Meters (Single-Parameter), providing exceptional accuracy in Oxidation-Reduction Potential (ORP) measurement. This state-of-the-art laboratory meter is designed for the professional community with critical performance in water quality, environmental testing, and industrial processes. As a single-parameter meter, the DORP10 can deliver exceptional accuracy of ±0.03% and has a measurement range of -1999.9 to +1999.9 mV. Equipped with IP57 protection, USB-C charging, and an exceptional build, the DORP10 is the best in intelligent portable meters, offering lab-precision in the field with unrivalled reliability."
+    ],
+    "product_images": [
+      {
+        "src": "DORP10.png",
+        "alt": "DORP10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Ultra-Precision ORP Measurement",
+        "value": [
+          "High-accuracy ORP measurement",
+          "Wide measurement range",
+          "Excellent resolution",
+          "Professional-grade performance"
+        ]
+      },
+      {
+        "name": "Advanced User Interface",
+        "value": [
+          "Large color display",
+          "Intuitive operation",
+          "Easy data reading",
+          "Simple calibration"
+        ]
+      },
+      {
+        "name": "Smart System Management",
+        "value": [
+          "Type-C charging",
+          "Rechargeable battery",
+          "Data storage capability",
+          "Automatic features"
+        ]
+      },
+      {
+        "name": "Professional Construction",
+        "value": [
+          "IP57 protection rating",
+          "Complete accessory set",
+          "Hard carrying case",
+          "Field-ready design"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "ORP Performance",
+        "value": [
+          { "key": "Range", "value": "-1999.9~+1999.9 mV" },
+          { "key": "Resolution", "value": "0.1/1" },
+          { "key": "Accuracy", "value": "±0.03% F.S." },
+          { "value": "High-precision measurement" }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          { "key": "Range", "value": "0.0~100.0°C" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Wide operating range" },
+          { "value": "Precise monitoring" }
+        ]
+      },
+      {
+        "name": "Power & Protection",
+        "value": [
+          { "value": "Type-C charging" },
+          { "value": "Rechargeable battery" },
+          { "value": "IP57 rating" },
+          { "value": "Robust construction" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "Plastic ORP probe" },
+          { "value": "Temperature probe" },
+          { "value": "Standard solution" },
+          { "value": "Hard carrying case" }
+        ]
+      }
+    ],
+    "id": "dorp10",
+    "sub_category_id": "portable-meters-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DEC10 - Portable Meter (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DEC10 Portable Conductivity Meter from Spark Scientific Pvt Ltd ensures high-accuracy EC readings for laboratory and field applications.",
+      "keywords": "Dec10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DEC10",
+    "sub_heading": "Portable Conductivity Meter",
+    "overview": [
+      "The DEC10 establishes a new accuracy level in Portable Meters (Single Parameter) and provides a metric for precision readings of conductivity, TDS, salinity, and resistivity. This intelligent handheld laboratory meter has been designed for professionals in water treatment, environmental science, and industry that need trusted data in the field. The DEC10 is a dedicated single parameter meter truly unique in accuracy at ±0.5%, and range, up to 2000 mS/cm. The DEC10 provides an IP57 rating, USB-C charging, and user-friendly functionality which contribute excellent performance as an intelligent portable meter by combining laboratory equipment accuracy with field appropriate durability."
+    ],
+    "product_images": [
+      {
+        "src": "DEC10.png",
+        "alt": "DEC10"
+      }
+    ],
+    "features": [
+      {
+        "name": "High-Precision Conductivity Measurement",
+        "value": [
+          "Wide conductivity range",
+          "Multi-parameter testing",
+          "High accuracy performance",
+          "Auto-ranging capability"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Large color display",
+          "Intuitive menu navigation",
+          "Easy calibration process",
+          "Simple data management"
+        ]
+      },
+      {
+        "name": "Advanced System Features",
+        "value": [
+          "Type-C charging port",
+          "Long-life battery",
+          "Data storage function",
+          "Automatic temperature compensation"
+        ]
+      },
+      {
+        "name": "Robust & Portable Design",
+        "value": [
+          "IP57 protection rating",
+          "Complete calibration set",
+          "Hard carrying case",
+          "Field-ready construction"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          { "key": "Range", "value": "0~2000.0 mS/cm" },
+          { "key": "TDS", "value": "0~100.0 g/L" },
+          { "key": "Salinity", "value": "0~100 ppt" },
+          { "key": "Accuracy", "value": "±0.5% FS" }
+        ]
+      },
+      {
+        "name": "Measurement Performance",
+        "value": [
+          { "value": "High resolution display" },
+          { "value": "Auto-ranging function" },
+          { "value": "One-point calibration" },
+          { "value": "Wide temperature range" }
+        ]
+      },
+      {
+        "name": "Temperature & Power",
+        "value": [
+          { "key": "Range", "value": "0.0~100.0°C" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Type-C charging" },
+          { "value": "Rechargeable battery" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "Plastic ATC Cond probe" },
+          { "value": "Standard solutions" },
+          { "value": "Hard carrying case" },
+          { "value": "Charging cable" }
+        ]
+      }
+    ],
+    "id": "dec10",
+    "sub_category_id": "portable-meters-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DDO10 (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
+      "description": "DDO10 Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
+      "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DDO10 (Polarographic Type)",
+    "sub_heading": "Portable Dissolved Oxygen Meter",
+    "overview": [
+      "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
+    ],
+    "product_images": [
+      {
+        "src": "DDO10.png",
+        "alt": "DDO10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision DO Measurement",
+        "value": [
+          "Wide DO and saturation range",
+          "Automatic pressure compensation",
+          "Automatic temperature compensation",
+          "Manual salinity compensation"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Large color display",
+          "Intuitive menu navigation",
+          "Easy calibration process",
+          "Simple data management"
+        ]
+      },
+      {
+        "name": "Advanced System Features",
+        "value": [
+          "Type-C charging port",
+          "Long-life battery",
+          "Data storage function",
+          "Automatic compensation"
+        ]
+      },
+      {
+        "name": "Robust & Portable Design",
+        "value": [
+          "IP57 protection rating",
+          "Complete probe kit",
+          "Hard carrying case",
+          "Field-ready construction"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "DO Performance",
+        "value": [
+          { "key": "Range", "value": "0.00~20.00 mg/L" },
+          { "key": "Saturation", "value": "0.0~200.0%" },
+          { "key": "Accuracy", "value": "±0.30 mg/L" },
+          { "value": "Comprehensive compensation" }
+        ]
+      },
+      {
+        "name": "Measurement Performance",
+        "value": [
+          { "value": "Automatic pressure compensation" },
+          { "value": "Automatic temperature compensation" },
+          { "value": "Manual salinity compensation" },
+          { "value": "Wide operating range" }
+        ]
+      },
+      {
+        "name": "Temperature & Power",
+        "value": [
+          { "key": "Range", "value": "0.0~100.0°C" },
+          { "key": "Accuracy", "value": "±0.2°C" },
+          { "value": "Type-C charging" },
+          { "value": "Rechargeable battery" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "Polarographic DO probe" },
+          { "value": "Membrane refill solution" },
+          { "value": "Sensor caps" },
+          { "value": "Hard carrying case" }
+        ]
+      }
+    ],
+    "id": "ddo10-polarographic",
+    "sub_category_id": "portable-meters-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DDOPRO10 (Optical Type) - Portable Meter | Spark Scientific Pvt Ltd",
+      "description": "DDOPRO10 Optical Dissolved Oxygen Meter from Spark Scientific Pvt Ltd ensures accurate DO readings with low maintenance optical sensors.",
+      "keywords": "DDOPRO10(Optical Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DDOPRO10 (Optical Type)",
+    "sub_heading": "Portable Optical Dissolved Oxygen Meter",
+    "overview": [
+      "The DDOPRO10 (Optical Type) embodies the highest level of optical dissolved oxygen sensing in Portable Meters (Single Parameter). This advanced handheld laboratory instrument utilizes optical technology to deliver better accuracy of ±0.20 mg/L, in addition to not requiring membrane changes or electrolyte refills. The DDOPRO10 is designed for reliability and a maintenance-free experience and is suitable for researchers, aquaculturists, and environmental monitoring professionals. This intelligent portable meter accounts for automatic temperature compensation and barometric pressure, features IP57 protection, and is rechargeable via USB-C. The DDOPRO10 has brought precision optical laboratory instruments into the field and is the smartest way to measure DO where conditions are challenging."
+    ],
+    "product_images": [
+      {
+        "src": "DDOPRO10.png",
+        "alt": "DDOPRO10"
+      },
+      {
+        "src": "DDOPRO10-2.png",
+        "alt": "DDOPRO10"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Optical Sensing",
+        "value": [
+          "Optical DO technology",
+          "No membranes required",
+          "Minimal maintenance",
+          "Long-term stability"
+        ]
+      },
+      {
+        "name": "Precision Measurement",
+        "value": [
+          "High accuracy DO reading",
+          "Automatic pressure compensation",
+          "Temperature compensation",
+          "Salinity compensation"
+        ]
+      },
+      {
+        "name": "Smart Operation",
+        "value": [
+          "Large color display",
+          "Intuitive interface",
+          "Long battery life",
+          "Data storage capability"
+        ]
+      },
+      {
+        "name": "Professional Design",
+        "value": [
+          "IP57 protection rating",
+          "Type-C charging",
+          "Complete kit included",
+          "Field-ready construction"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "DO Performance",
+        "value": [
+          { "key": "Range", "value": "0.00~20.00 mg/L" },
+          { "key": "Accuracy", "value": "±0.20 mg/L" },
+          { "key": "Saturation", "value": "0.0~200.0%" },
+          { "value": "Optical sensing technology" }
+        ]
+      },
+      {
+        "name": "Compensation Systems",
+        "value": [
+          { "value": "Automatic pressure" },
+          { "value": "Automatic temperature" },
+          { "value": "Manual salinity" },
+          { "value": "Wide compensation range" }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          { "key": "Temperature range", "value": "0.0~100.0°C" },
+          { "value": "IP57 protection" },
+          { "value": "Type-C charging" },
+          { "value": "Rechargeable battery" }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          { "value": "Optical DO probe" },
+          { "value": "Charging cable" },
+          { "value": "Hard carrying case" },
+          { "value": "Complete documentation" }
+        ]
+      }
+    ],
+    "id": "ddopro10-optical",
+    "sub_category_id": "portable-meters-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPD10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPD10 Multi-Parameter Meter from Spark Scientific Pvt Ltd offers easy data logging and accurate field measurements.",
+      "keywords": "DPD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+    },
+    "heading": "DPD10",
+    "sub_heading": "Portable Multi-Parameter Meter",
+    "overview": [
+      "The DPD10 raises field testing to a new level as the Ultimate Portable Multi-Parameter Meter featuring high-accuracy pH, ORP, and dissolved oxygen measurement in one device. The professional grade Handheld multi-parameter tester has a remarkable ±0.002 pH accuracy and reliable DO measurement up to 20.00 mg/L. Evolving the measurement of pH / Conductivity / DO measurement portable and Dissolved oxygen portable meter. The DPD10 is equipped with an Intelligent operating system and Auto timing data logger. Rated at IP57 protection and rechargeable with USB-C, the DPD10 offers all the features of a Multi-parameter lab instrument for complete water quality analysis at any location."
+    ],
+    "product_images": [
+      {
+        "src": "DPD10.png",
+        "alt": "DPD10 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Comprehensive Multi-Parameter Testing",
+        "value": [
+          "Integrated pH, ORP, and DO",
+          "High-precision measurement",
+          "Automatic DO compensation",
+          "Professional water analysis"
+        ]
+      },
+      {
+        "name": "Advanced Intelligent Operation",
+        "value": [
+          "Intelligent operating system",
+          "Auto timing data logger",
+          "Multi-point pH calibration",
+          "Data management functions"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Large color display",
+          "Intuitive menu navigation",
+          "Easy calibration process",
+          "Simple parameter setting"
+        ]
+      },
+      {
+        "name": "Robust Field Performance",
+        "value": [
+          "IP57 protection rating",
+          "Type-C charging",
+          "Long-life battery",
+          "Complete probe system"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000~20.000 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/0.01/0.001"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "value": "3-point auto calibration"
+          }
+        ]
+      },
+      {
+        "name": "ORP & DO Performance",
+        "value": [
+          {
+            "key": "ORP Range",
+            "value": "-1999.9~+1999.9 mV"
+          },
+          {
+            "key": "DO Range",
+            "value": "0.00~20.00 mg/L"
+          },
+          {
+            "key": "DO Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "value": "Automatic compensation"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature Range",
+            "value": "0.0~100.0°C"
+          },
+          {
+            "value": "IP57 protection"
+          },
+          {
+            "value": "Type-C charging"
+          },
+          {
+            "value": "Rechargeable battery"
+          }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          {
+            "value": "pH and DO probes"
+          },
+          {
+            "value": "Buffer solutions"
+          },
+          {
+            "value": "Membrane refill kit"
+          },
+          {
+            "value": "Hard carrying case"
+          }
+        ]
+      }
+    ],
+    "id": "dpd10",
+    "sub_category_id": "portable-meters-multiple-parameter"
+  },
+  {
+    "meta": {
+      "title": "DCD10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DCD10 Multi-Parameter Portable Meter by Spark Scientific Pvt Ltd provides quick and precise analysis for laboratory and field testing.",
+      "keywords": "DCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+    },
+    "heading": "DCD10",
+    "sub_heading": "Portable Multi-Parameter Meter",
+    "overview": [
+      "The DCD10 is the ultimate in field testing as a superior Portable Multi-Parameter Meter that consolidates the measurement of conductivity, TDS, salinity and dissolved oxygen in an easy to use instrument in one. This unique Handheld multi-parameter tester offers high accuracy with conductivity accuracy rated as ±0.5%, and DO reaches to as much as 20.00 mg/L with precise measure. The DCD10 basically serves as a Water quality portable analyzer, with an Intelligent operating system and Auto timing data logger. The unit has IP57 protection and USB-C charging meaning you can pack the power of a Multi-parameter lab instrument to analyze any water quality from any environment."
+    ],
+    "product_images": [
+      {
+        "src": "DCD10.png",
+        "alt": "DCD10 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Comprehensive Multi-Parameter Testing",
+        "value": [
+          "Integrated conductivity and DO",
+          "High-precision TDS measurement",
+          "Automatic DO compensation",
+          "Professional salinity analysis"
+        ]
+      },
+      {
+        "name": "Advanced Intelligent Operation",
+        "value": [
+          "Intelligent operating system",
+          "Auto timing data logger",
+          "Automatic calibration",
+          "Data management functions"
+        ]
+      },
+      {
+        "name": "User-Friendly Design",
+        "value": [
+          "Large color display",
+          "Intuitive menu navigation",
+          "Easy calibration process",
+          "Simple parameter setting"
+        ]
+      },
+      {
+        "name": "Robust Field Performance",
+        "value": [
+          "IP57 protection rating",
+          "Type-C charging",
+          "Long-life battery",
+          "Complete probe system"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0~2000.0 mS/cm"
+          },
+          {
+            "key": "TDS",
+            "value": "0~100.0 g/L"
+          },
+          {
+            "key": "Salinity",
+            "value": "0~100 ppt"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% FS"
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00~20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0~200.0%"
+          },
+          {
+            "value": "Automatic compensation"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature range",
+            "value": "0.0~100.0°C"
+          },
+          {
+            "value": "IP57 protection"
+          },
+          {
+            "value": "Type-C charging"
+          },
+          {
+            "value": "Rechargeable battery"
+          }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          {
+            "value": "Conductivity and DO probes"
+          },
+          {
+            "value": "Standard solutions"
+          },
+          {
+            "value": "Charging cable"
+          },
+          {
+            "value": "Complete test kit"
+          }
+        ]
+      }
+    ],
+    "id": "dcd10",
+    "sub_category_id": "portable-meters-multiple-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPO10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPO10 Portable Multi-Parameter Meter from Spark Scientific Pvt Ltd offers reliable readings for pH, ORP, DO, and conductivity.",
+      "keywords": "DPO10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+    },
+    "heading": "DPO10",
+    "sub_heading": "Portable Multi-Parameter Meter",
+    "overview": [
+      "The DPO10 sets a new benchmark in precision as a dedicated Portable Multi-Parameter Meter, measuring pH and ORP with ultra-precision. This handheld multi-parameter tester is designed for the most demanding lab applications, with ±0.002 pH accuracy and an ORP range of ±1999.9 mV. The DPO10 is ideal for critical applications in water treatment, labs, and environmental testing, offering a specialized portable Water quality analyzer approach. An Intelligent operating system, auto-timing data logger, and IP57 design provide the reliability of a lab Multi-parameter instrument in a portable design with USB-C charging."
+    ],
+    "product_images": [
+      {
+        "src": "DPO10.png",
+        "alt": "DPO10 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Ultra-Precision pH & ORP",
+        "value": [
+          "High-accuracy pH measurement",
+          "Wide-range ORP capability",
+          "Multi-point auto calibration",
+          "Automatic temperature compensation"
+        ]
+      },
+      {
+        "name": "Intelligent System Operation",
+        "value": [
+          "Intelligent operating system",
+          "Auto timing data logger",
+          "Data storage and management",
+          "User-friendly calibration"
+        ]
+      },
+      {
+        "name": "Professional User Interface",
+        "value": [
+          "Large color TFT display",
+          "Intuitive menu navigation",
+          "Easy operation design",
+          "Clear data visualization"
+        ]
+      },
+      {
+        "name": "Rugged Field Design",
+        "value": [
+          "IP57 protection rating",
+          "Type-C charging port",
+          "Rechargeable battery",
+          "Hard carrying case"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000~20.000 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/0.01/0.001"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "value": "3-point automatic calibration"
+          }
+        ]
+      },
+      {
+        "name": "ORP Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-1999.9~+1999.9 mV"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/1"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.03% F.S."
+          },
+          {
+            "value": "Wide measurement capability"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature range",
+            "value": "0.0~100.0°C"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "value": "IP57 protection rating"
+          },
+          {
+            "value": "Type-C charging"
+          }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          {
+            "value": "pH and ORP probes"
+          },
+          {
+            "value": "Temperature probe"
+          },
+          {
+            "value": "Buffer solutions"
+          },
+          {
+            "value": "Standard ORP solution"
+          }
+        ]
+      }
+    ],
+    "id": "dpo10",
+    "sub_category_id": "portable-meters-multiple-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPCD10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPCD10 Multi-Parameter Portable Meter by Spark Scientific Pvt Ltd delivers advanced functionality for water analysis and environmental testing.",
+      "keywords": "DPCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+    },
+    "heading": "DPCD10",
+    "sub_heading": "Portable Multi-Parameter Meter",
+    "overview": [
+      "The DPCD10 is the most advanced water testing technology available in an all-in-one Portable Multi Parameter Meter. A Hand-held multi-parameter tester, the DPCD10 is designed to integrate 4 important measurement types, such as pH, ORP, conductivity/TDS/salinity, and dissolved oxygen. The pH resolution is accurate to the ±0.002 range, the conductivity range is accurate to ±0.5%, and DO is trustworthy, making it truly the ultimate Water quality portable Analyzer. The DPCD10 even boasts an Intelligent operating system, Auto timing data logger, IP57 protection, and utilizes USB-C charging for any situation. All laboratory instruments are incorporated into the DPCD10 as a field-ready, versatile suite of instruments for Environmental and Industry Monitoring."
+    ],
+    "product_images": [
+      {
+        "src": "DPCD10.png",
+        "alt": "DPCD10 "
+      },
+      {
+        "src": "DPCD10-2.png",
+        "alt": "DPCD10 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Complete Multi-Parameter Testing",
+        "value": [
+          "Integrated pH, ORP, conductivity & DO",
+          "High-precision measurement across all parameters",
+          "Automatic temperature and pressure compensation",
+          "Professional-grade water quality analysis"
+        ]
+      },
+      {
+        "name": "Advanced Intelligent Operation",
+        "value": [
+          "Intelligent operating system with auto data logging",
+          "Multi-point calibration for pH and conductivity",
+          "Extensive data storage and management",
+          "User-guided calibration processes"
+        ]
+      },
+      {
+        "name": "Professional User Interface",
+        "value": [
+          "Large color TFT display for clear data visualization",
+          "Intuitive menu navigation and operation",
+          "Customizable parameter settings",
+          "Real-time data display"
+        ]
+      },
+      {
+        "name": "Rugged Field Design",
+        "value": [
+          "IP57 protection against dust and moisture",
+          "Type-C charging for universal compatibility",
+          "Long-life rechargeable battery",
+          "Comprehensive professional probe kit"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000~20.000 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/0.01/0.001"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "value": "3-point automatic calibration"
+          }
+        ]
+      },
+      {
+        "name": "ORP & Conductivity Performance",
+        "value": [
+          {
+            "key": "ORP Range",
+            "value": "-1999.9~+1999.9 mV"
+          },
+          {
+            "key": "Conductivity",
+            "value": "0~2000.0 mS/cm"
+          },
+          {
+            "key": "TDS",
+            "value": "0~100.0 g/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% F.S."
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00~20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "value": "Automatic pressure and temperature compensation"
+          },
+          {
+            "value": "Manual salinity compensation"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature range",
+            "value": "0.0~100.0°C"
+          },
+          {
+            "value": "IP57 protection rating"
+          },
+          {
+            "value": "Type-C charging"
+          },
+          {
+            "value": "Complete accessory package"
+          }
+        ]
+      },
+      {
+        "name": "Included Accessories",
+        "value": [
+          {
+            "value": "pH, conductivity and DO probes"
+          },
+          {
+            "value": "Comprehensive buffer and standard solutions"
+          },
+          {
+            "value": "Membrane maintenance kit"
+          },
+          {
+            "value": "Hard carrying case and charging cable"
+          }
+        ]
+      }
+    ],
+    "id": "dpcd10",
+    "sub_category_id": "portable-meters-multiple-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPH100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPH100 Benchtop pH Meter from Spark Scientific Pvt Ltd ensures precise lab measurements with easy calibration and stable readings.",
+      "keywords": "DPH100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPH100",
+    "sub_heading": "Benchtop Single Parameter Meter",
+    "overview": [
+      "The DPH100 Benchtop Single Parameter Meter exemplifies laboratory measurement reliability and user-friendliness. As one of the instruments in our Classical series, it is designed for accurate pH, ORP, and temperature measurements. It is designed to facilitate your workflow with automatic calibration and a clear calibration indicator. The DPH100, in addition to integrated ATC (Automatic Temperature Compensation), will quickly provide a steady reading that you can rely on. This laboratory benchtop pH meter is the ideal combination of advanced technology and simple usage, making it an essential laboratory item for any setting whether it is research, QA/QC, or education."
+    ],
+    "product_images": [
+      {
+        "src": "DDO100.png",
+        "alt": "DPH100 "
+      },
+      {
+        "src": "DDO1001.png",
+        "alt": "DPH100 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Measurement",
+        "value": [
+          "High-accuracy pH and ORP measurement",
+          "Automatic Temperature Compensation (ATC)",
+          "Stable reading indicator",
+          "Clear calibration confirmation"
+        ]
+      },
+      {
+        "name": "Efficient Operation",
+        "value": [
+          "1 to 3-point automatic calibration",
+          "Simultaneous parameter and temperature display",
+          "Data export via USB flash drive",
+          "Simple, intuitive keypad operation"
+        ]
+      },
+      {
+        "name": "Benchtop Design",
+        "value": [
+          "Classical series laboratory construction",
+          "Flexible probe holder included",
+          "Clear calibration status indication",
+          "Stable measurement readings"
+        ]
+      },
+      {
+        "name": "Complete Package",
+        "value": [
+          "Ready-to-use out of the box",
+          "Includes ATC pH probe and solutions",
+          "DC 12V power adaptor included",
+          "All essential lab accessories provided"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.00 to 20.00 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.01 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/0.01"
+          },
+          {
+            "key": "Calibration",
+            "value": "1,2,3-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "ORP Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.1% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/1"
+          },
+          {
+            "value": "Wide measurement capability"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0-100.0°C (32.0-212.0°F)"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "ATC Range",
+            "value": "0.0-100.0°C"
+          },
+          {
+            "value": "Dual unit display"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Probe",
+            "value": "Plastic ATC pH probe D201T"
+          },
+          {
+            "key": "Solutions",
+            "value": "pH 4.00, 7.00, 10.01 buffers"
+          }
+        ]
+      }
+    ],
+    "id": "dph100",
+    "sub_category_id": "benchtop-classical-series-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DEC100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DEC100 Benchtop Conductivity Meter by Spark Scientific Pvt Ltd provides accurate EC readings for research and industrial applications.",
+      "keywords": "DEC100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DEC100",
+    "sub_heading": "Benchtop Single Parameter Meter",
+    "overview": [
+      "The DEC100 Benchtop Single Parameter Meter is a fundamental instrument for precise conductivity measurements. The DEC100 is an important member of our Classical series of single parameter readouts that measures Conductivity, TDS, Salinity and Resistivity. It has been designed for simplicity and accurate detail in measurement - automatic calibration, with a clear device indication on the calibration process - the DEC100 also has ATC (Automatic Temperature Compensation) rated. Fast, and stable readings for quality control and laboratory work standards, every laboratory really should own one. It combines performance and ease of operation and is a very valuable general laboratory instrument for quality control, research or education programs."
+    ],
+    "product_images": [
+      {
+        "src": "DEC100.png",
+        "alt": "DEC100"
+      },
+      {
+        "src": "DEC1001.png",
+        "alt": "DEC100"
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision Conductivity Measurement",
+        "value": [
+          "All-in-one Cond, TDS, Salinity, and Resistivity",
+          "High-accuracy measurement with auto-ranging",
+          "Automatic Temperature Compensation (ATC)",
+          "Stable reading indicator"
+        ]
+      },
+      {
+        "name": "Streamlined Operation",
+        "value": [
+          "1-point automatic calibration",
+          "Clear calibration confirmation",
+          "Data export via USB flash drive",
+          "Simple, intuitive user interface"
+        ]
+      },
+      {
+        "name": "Robust Benchtop Design",
+        "value": [
+          "Classical series laboratory construction",
+          "Flexible probe holder included",
+          "Dedicated conductivity probe",
+          "Stable measurement readings"
+        ]
+      },
+      {
+        "name": "Complete Ready-to-Use Kit",
+        "value": [
+          "Meter is fully equipped and ready to operate",
+          "Includes ATC conductivity probe and standards",
+          "DC 12V power adaptor provided",
+          "All essential laboratory accessories included"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-200.0 mS/cm (Auto-ranging)"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±1.0% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "Derived Parameters",
+        "value": [
+          {
+            "key": "TDS Range",
+            "value": "0-100.0 g/L"
+          },
+          {
+            "key": "Resistivity Range",
+            "value": "5.00 Ω·cm - 100.0 MΩ·cm"
+          },
+          {
+            "key": "Salinity Range",
+            "value": "0-100 ppt"
+          },
+          {
+            "key": "Auto-ranging",
+            "value": "6 ranges for precise measurement"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0-100.0°C / 32.0-212.0°F"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "ATC Range",
+            "value": "0.0-50.0°C / 32.0-122.0°F"
+          },
+          {
+            "value": "Automatic compensation for accuracy"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk / Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Probe",
+            "value": "Plastic ATC Cond Probe DCON201T (K=1.0)"
+          },
+          {
+            "key": "Standards",
+            "value": "84μs, 1413μs, 12.88mS/cm solutions"
+          }
+        ]
+      }
+    ],
+    "id": "dec100",
+    "sub_category_id": "benchtop-classical-series-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DDO100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DDO100 Benchtop DO Meter from Spark Scientific Pvt Ltd delivers stable oxygen readings for laboratory water analysis.",
+      "keywords": "DDO100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DDO100",
+    "sub_heading": "Benchtop Single Parameter Meter",
+    "overview": [
+      "The DDO100 Benchtop Single Parameter Meter is a high-quality instrument for analyzing dissolved oxygen. As an important instrument in the Classical series, this dedicated laboratory meter provides direct DO measurements in mg/L and percent saturation. It improves your workflow through automatic calibration and the inclusion of a clear indication device for calibration. Reflexively apply automatic temperature compensation and barometric pressure compensation to ensure readings that are both fast and stable. This important piece of laboratory equipment was developed for reliability and convenience of use, which is precisely why this is a fundamental laboratory instrument for environmental monitoring, aquaculture, and wastewater treatment."
+    ],
+    "product_images": [
+      {
+        "src": "DPH100.png",
+        "alt": "DDO100 "
+      },
+      {
+        "src": "DPH1001.png",
+        "alt": "DDO100 "
+      }
+    ],
+    "features": [
+      {
+        "name": "Precision DO Measurement",
+        "value": [
+          "Dedicated Dissolved Oxygen analysis",
+          "High-accuracy measurement in mg/L and %",
+          "Automatic Temperature & Pressure Compensation",
+          "Manual salinity compensation"
+        ]
+      },
+      {
+        "name": "Streamlined Operation",
+        "value": [
+          "Automatic calibration process",
+          "Clear calibration confirmation",
+          "Data export via USB flash drive",
+          "Simple, intuitive user interface"
+        ]
+      },
+      {
+        "name": "Robust Benchtop Design",
+        "value": [
+          "Classical series laboratory construction",
+          "Flexible probe holder included",
+          "Stable reading indicator",
+          "Reliable polarographic DO probe"
+        ]
+      },
+      {
+        "name": "Complete Ready-to-Use Kit",
+        "value": [
+          "Meter is fully equipped and ready to operate",
+          "Includes DO probe and maintenance kit",
+          "DC 12V power adaptor provided",
+          "All essential laboratory accessories included"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Dissolved Oxygen Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00~20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0~200.0%"
+          },
+          {
+            "key": "Calibration",
+            "value": "Automatic"
+          }
+        ]
+      },
+      {
+        "name": "Compensation Features",
+        "value": [
+          {
+            "key": "Temperature ATC",
+            "value": "0.0~50.0°C"
+          },
+          {
+            "key": "Pressure Compensation",
+            "value": "0~200.0 kPa"
+          },
+          {
+            "key": "Salinity Compensation",
+            "value": "0~45 ppt (Manual)"
+          },
+          {
+            "value": "Comprehensive compensation for accuracy"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0~100.0°C / 32.0~212.0°F"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "value": "Wide measurement capability"
+          },
+          {
+            "value": "Dual unit display"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk / Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Probe",
+            "value": "Polarographic DO Probe (2m cable)"
+          },
+          {
+            "key": "Accessories",
+            "value": "Full maintenance kit included"
+          }
+        ]
+      }
+    ],
+    "id": "ddo100",
+    "sub_category_id": "benchtop-classical-series-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPC100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPC100 Multi-Parameter Benchtop Meter by Spark Scientific Pvt Ltd offers reliable measurements of pH, EC, and DO for comprehensive lab testing.",
+      "keywords": "DPC100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPC100",
+    "sub_heading": "Benchtop Multi-Parameter Meter",
+    "overview": [
+      "The DPC100 from our BENCHTOP-Classical range is a flexible multi-parameter meter for laboratory evaluation. This unit combines pH, ORP, Conductivity, TDS, Salinity, and Resistivity measurements into one device. Automatic calibration, with a clear indicator of calibration status, and integrated ATC measurement optimizes your workload, while the stable reading indicator meter always ensures reliable results. The DPC100 is essential laboratory equipment that incorporates solid performance with ease of use, making it a vital instrumentation for research applications, quality control, and teaching."
+    ],
+    "product_images": [
+      {
+        "src": "DPC100.png",
+        "alt": "DPC100"
+      },
+      {
+        "src": "DPC1001.png",
+        "alt": "DPC100"
+      }
+    ],
+    "features": [
+      {
+        "name": "Multi-Parameter Capability",
+        "value": [
+          "All-in-one pH, ORP, and Conductivity",
+          "Measures TDS, Salinity, and Resistivity",
+          "Wide auto-ranging conductivity measurement",
+          "Comprehensive water quality analysis"
+        ]
+      },
+      {
+        "name": "Precision & Accuracy",
+        "value": [
+          "Automatic calibration for all parameters",
+          "Automatic Temperature Compensation (ATC)",
+          "Stable reading indicator",
+          "High-accuracy measurements"
+        ]
+      },
+      {
+        "name": "User-Friendly Operation",
+        "value": [
+          "Clear calibration status indication",
+          "Data export via USB flash drive",
+          "Simple intuitive interface",
+          "Flexible probe holder"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Includes both pH and conductivity probes",
+          "Comprehensive buffer solutions",
+          "Ready-to-use out of the box",
+          "DC 12V power supply"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.00 to 20.00 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.01 pH"
+          },
+          {
+            "key": "Calibration",
+            "value": "3-point automatic"
+          },
+          {
+            "key": "ATC",
+            "value": "0.0-100.0°C"
+          }
+        ]
+      },
+      {
+        "name": "ORP Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.1% F.S."
+          },
+          {
+            "value": "Wide measurement capability"
+          },
+          {
+            "value": "High-resolution display"
+          }
+        ]
+      },
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-200.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±1.0% F.S."
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          },
+          {
+            "key": "ATC",
+            "value": "0.0-50.0°C"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "value": "Complete test kit included"
+          }
+        ]
+      }
+    ],
+    "id": "dpc100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DCD100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DCD100 Benchtop Meter by Spark Scientific Pvt Ltd measures multiple parameters simultaneously with high accuracy and user-friendly interface.",
+      "keywords": "DCD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DCD100",
+    "sub_heading": "Benchtop Multi-Parameter Meter",
+    "overview": [
+      "The DCD100, rated to the BENCHTOP-Classical (Multi parameter) series, is the ultimate unit optimising broad-based water analysis. The advanced Classical series laboratory meter is specially designed for determining measurements Conductivity, TDS, Salinity, Resistivity, and more measurements are taken on dissolved oxygen. It helps with in-lab environment workflow using its automatic calibration functions, its clear calibration indication device, and its in-built ATC measurement device to facilitate temperature stable results. As a robust multi parameter analyzer that provides a stable reading indication, the DCD100 is essential laboratory equipment used for functions such as in wastewater treatment, aquaculture, or environmental research."
+    ],
+    "product_images": [
+      {
+        "src": "DCD100.png",
+        "alt": "DCD100"
+      },
+      {
+        "src": "DCD1001.png",
+        "alt": "DCD100"
+      }
+    ],
+    "features": [
+      {
+        "name": "Dual-Parameter Analysis",
+        "value": [
+          "Integrated Conductivity & DO measurement",
+          "Measures TDS, Salinity, and Resistivity",
+          "Professional water quality assessment",
+          "Wide auto-ranging conductivity"
+        ]
+      },
+      {
+        "name": "Precision Measurement System",
+        "value": [
+          "Automatic calibration for all parameters",
+          "Automatic Temperature Compensation (ATC)",
+          "Stable reading indicator",
+          "High-accuracy sensors"
+        ]
+      },
+      {
+        "name": "Advanced DO Compensation",
+        "value": [
+          "Automatic pressure compensation",
+          "Automatic temperature compensation",
+          "Manual salinity compensation",
+          "Enhanced DO measurement accuracy"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Includes conductivity and DO probes",
+          "Comprehensive calibration solutions",
+          "DO membrane maintenance kit",
+          "Ready-to-use professional package"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-200.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±1.0% F.S."
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          },
+          {
+            "key": "ATC",
+            "value": "0.0-50.0°C"
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00-20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0-200.0%"
+          },
+          {
+            "key": "Pressure Compensation",
+            "value": "0-200.0 kPa"
+          }
+        ]
+      },
+      {
+        "name": "Derived Parameters",
+        "value": [
+          {
+            "key": "TDS Range",
+            "value": "0-100.0 g/L"
+          },
+          {
+            "key": "Salinity Range",
+            "value": "0-100 ppt"
+          },
+          {
+            "key": "Resistivity",
+            "value": "5.00Ω·cm-100.0MΩ·cm"
+          },
+          {
+            "value": "Auto-ranging capability"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "value": "Complete probe and solution kit"
+          }
+        ]
+      }
+    ],
+    "id": "dcd100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPCD100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPCD100 Multi-Parameter Benchtop Meter from Spark Scientific Pvt Ltd provides efficient and accurate data for analytical laboratories.",
+      "keywords": "DPCD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPCD100",
+    "sub_heading": "Benchtop Multi-Parameter Meter",
+    "overview": [
+      "The DPCD100 signifies the highest model in the BENCHTOP-Classical (Multi parameter) series, providing the greatest versatility for a comprehensive water quality measuring solution. The Classical series laboratory meter allows you to accurately measure pH, ORP, Conductivity, TDS, Salinity, Resistivity, and Dissolved Oxygen, all in a single device. Laboratory workflow becomes more efficient with automatic calibration, a visual calibration indication device, and embedded ATC measurement for maximum precision. As a complete laboratory benchtop system that provides the ability to indicate a stable reading, the DPCD100 is the ideal laboratory tool for various applications in research, environmental evaluation and monitoring, and industrial quality control."
+    ],
+    "product_images": [
+      {
+        "src": "DPCD100.png",
+        "alt": "DPCD100"
+      },
+      {
+        "src": "DPCD1001.png",
+        "alt": "DPCD100"
+      }
+    ],
+    "features": [
+      {
+        "name": "Complete Multi-Parameter Testing",
+        "value": [
+          "All-in-one pH, ORP, Conductivity & DO",
+          "Measures TDS, Salinity, and Resistivity",
+          "Professional water quality analysis",
+          "Wide auto-ranging capability"
+        ]
+      },
+      {
+        "name": "Intelligent Calibration System",
+        "value": [
+          "Automatic calibration for all parameters",
+          "Multi-point pH calibration (1-3 points)",
+          "Clear calibration status indication",
+          "User-guided calibration processes"
+        ]
+      },
+      {
+        "name": "Advanced Compensation Technology",
+        "value": [
+          "Automatic Temperature Compensation (ATC)",
+          "Integrated barometric pressure compensation",
+          "Manual salinity compensation",
+          "Enhanced measurement accuracy"
+        ]
+      },
+      {
+        "name": "Professional Laboratory Solution",
+        "value": [
+          "Includes pH, conductivity and DO probes",
+          "Comprehensive buffer and standard solutions",
+          "Complete DO membrane maintenance kit",
+          "Ready-to-use professional package"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.00 to 20.00 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.01 pH"
+          },
+          {
+            "key": "Calibration",
+            "value": "3-point automatic"
+          },
+          {
+            "key": "ATC",
+            "value": "0.0-100.0°C"
+          }
+        ]
+      },
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-200.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±1.0% F.S."
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          },
+          {
+            "key": "ATC",
+            "value": "0.0-50.0°C"
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00-20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0-200.0%"
+          },
+          {
+            "value": "Automatic pressure compensation"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "ORP Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          }
+        ]
+      }
+    ],
+    "id": "dpcd100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPH100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPH100T Touch Screen pH Meter from Spark Scientific Pvt Ltd features a digital display and high accuracy for professional lab use.",
+      "keywords": "DPH100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPH100T",
+    "sub_heading": "Benchtop Touch Screen pH/ORP Meter",
+    "overview": [
+      "The DPH100T Benchtop Touch Screen Meter changes the face of pH and ORP testing with ease and accuracy. The advanced single parameter benchtop analyzer features an innovative 7\" touch screen laboratory meter that makes easy operation a reality. This simple to operate lab instrument provides automatic calibration and accurate measurement resulting in better labor efficiency. This touch screen laboratory monitor is not just a pH meter—it is also a multifunction benchtop meter for data logging and export. DPH100T is a sophisticated piece of technology that will offer simple operation, raising the bar for laboratory equipment and a very high-quality lab instrument in research, quality control, and pharmaceutical uses."
+    ],
+    "product_images": [
+      {
+        "src": "dph100t.png",
+        "alt": "DPH100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Screen Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "User-friendly graphic interface",
+          "Intuitive gesture-based navigation",
+          "Easy parameter setup and viewing"
+        ]
+      },
+      {
+        "name": "High-Precision Measurement",
+        "value": [
+          "Exceptional pH accuracy (±0.002pH)",
+          "Wide pH measurement range (-2.000~20.000)",
+          "Advanced ORP measurement capability",
+          "Automatic Temperature Compensation"
+        ]
+      },
+      {
+        "name": "Intelligent Calibration System",
+        "value": [
+          "Up to 5-point automatic calibration",
+          "Smart calibration prompts",
+          "Flexible calibration options",
+          "Calibration data storage"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Integrated magnetic stirrer",
+          "Refillable glass pH electrode",
+          "Multiple data export options",
+          "Professional probe holder included"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000 to 20.000 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.01/0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "5-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "ORP Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.03% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.1/1"
+          },
+          {
+            "value": "Wide measurement capability"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0-100.0°C"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "ATC Range",
+            "value": "0.0-100.0°C"
+          },
+          {
+            "value": "Dual unit display"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Display",
+            "value": "7-inch touch screen"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Accessories",
+            "value": "Complete professional kit"
+          }
+        ]
+      }
+    ],
+    "id": "dph100t",
+    "sub_category_id": "benchtop-touch-screen-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DEC100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DEC100T Conductivity Meter by Spark Scientific Pvt Ltd offers a smart touch interface with fast and precise EC readings.",
+      "keywords": "DEC100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DEC100T",
+    "sub_heading": "Benchtop Touch Screen Conductivity Meter",
+    "overview": [
+      "With the DEC100T Benchtop Touch Screen Meter, you will set yourself for a new standard in conductivity analysis. The advanced single parameter benchtop analyzer consists of a user-responsive 7″ touch screen laboratory meter, thereby allowing for complex measurements to be made in the utmost straightforward ideal. As a true user-friendly laboratorial instrument, the DEC100T offers automatic calibration, taking the additional hassle of ensuring your laboratory readings of Conductivity, TDS, Salinity, and Resistivity are accurate and reliable. Furthermore, the DEC100T offers multi-function benchtop meter capabilities, including data logging and an integrated magnetic stirrer, streamlining your laboratory people's workflow. The DEC100T is a fundamental part of modern laboratory equipment, offering high reliability and efficiency for any laboratory environment."
+    ],
+    "product_images": [
+      {
+        "src": "DEC100T.png",
+        "alt": "DEC100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive graphic user interface",
+          "Simple gesture-based navigation",
+          "Easy parameter selection and setup"
+        ]
+      },
+      {
+        "name": "High-Precision Conductivity",
+        "value": [
+          "Wide measurement range (0-2000 mS/cm)",
+          "High accuracy (±0.5% F.S.)",
+          "Auto-ranging across multiple scales",
+          "Adjustable TDS factor"
+        ]
+      },
+      {
+        "name": "Intelligent Operation",
+        "value": [
+          "Automatic one-point calibration",
+          "Automatic Temperature Compensation",
+          "Integrated data logging function",
+          "Multi-parameter measurement"
+        ]
+      },
+      {
+        "name": "Complete Lab Solution",
+        "value": [
+          "Built-in magnetic stirrer",
+          "Glass ATC conductivity probe",
+          "Multiple data export options",
+          "Complete calibration solutions set"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-2000.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "Derived Parameters",
+        "value": [
+          {
+            "key": "TDS Range",
+            "value": "0-100.0 g/L"
+          },
+          {
+            "key": "Salinity Range",
+            "value": "0-100 ppt"
+          },
+          {
+            "key": "Resistivity",
+            "value": "5.000Ω·cm-100.0MΩ·cm"
+          },
+          {
+            "value": "Auto-ranging capability"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0-100.0°C"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "ATC Range",
+            "value": "0.0-50.0°C"
+          },
+          {
+            "value": "Wide operating range"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Display",
+            "value": "7-inch touch screen"
+          },
+          {
+            "key": "Probe",
+            "value": "Glass ATC Conductivity Probe"
+          }
+        ]
+      }
+    ],
+    "id": "dec100t",
+    "sub_category_id": "benchtop-touch-screen-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DDO100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DDO100T Touch Screen DO Meter from Spark Scientific Pvt Ltd ensures reliable oxygen measurements with intuitive operation.",
+      "keywords": "DDO100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DDO100T",
+    "sub_heading": "Benchtop Touch Screen Dissolved Oxygen Meter",
+    "overview": [
+      "The DDO100T Benchtop Touch Screen Meter offers the highest level of accuracy in dissolved oxygen testing. This advanced single parameter benchtop analyzer has a colorful 7″ touch screen laboratory meter that serves as an innovative lab instrument. It makes DO measurement simple through automatic calibration, in addition to features such as automatic pressure and temperature compensation. As a multi-function benchtop meter that features data logging and an integrated magnetic stirrer, it brings efficiency to your entire process. The DDO100T achieves high performance that is necessary laboratory equipment, and serves as the ideal laboratory instrument for key applications like aquaculture, wastewater testing, and biological studies."
+    ],
+    "product_images": [
+      {
+        "src": "DDO100T.png",
+        "alt": "DDO100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Screen Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive graphic user interface",
+          "Simple gesture-based operation",
+          "Easy data visualization and access"
+        ]
+      },
+      {
+        "name": "High-Precision DO Analysis",
+        "value": [
+          "Accurate dissolved oxygen measurement",
+          "Wide range (0.00-20.00 mg/L)",
+          "Percent saturation measurement (0.0-200.0%)",
+          "Automatic pressure & temperature compensation"
+        ]
+      },
+      {
+        "name": "Intelligent Operation",
+        "value": [
+          "Automatic calibration system",
+          "Manual salinity compensation (0-45 ppt)",
+          "Integrated timing data logger",
+          "User-configurable parameter settings"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Integrated magnetic stirrer",
+          "Polarographic DO probe with 2m cable",
+          "Complete membrane maintenance kit",
+          "Multiple data export options"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Dissolved Oxygen Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00-20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0-200.0%"
+          },
+          {
+            "value": "Automatic calibration"
+          }
+        ]
+      },
+      {
+        "name": "Compensation Features",
+        "value": [
+          {
+            "key": "Pressure Compensation",
+            "value": "0-200.0 kPa"
+          },
+          {
+            "key": "Temperature ATC",
+            "value": "0.0-50.0°C"
+          },
+          {
+            "key": "Salinity Compensation",
+            "value": "0-45 ppt (Manual)"
+          },
+          {
+            "value": "Comprehensive accuracy control"
+          }
+        ]
+      },
+      {
+        "name": "Temperature Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.0-100.0°C / 32.0-212.0°F"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "value": "Wide measurement capability"
+          },
+          {
+            "value": "Dual unit support"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Display",
+            "value": "7-inch touch screen"
+          },
+          {
+            "key": "Accessories",
+            "value": "Full maintenance kit included"
+          }
+        ]
+      }
+    ],
+    "id": "ddo100t",
+    "sub_category_id": "benchtop-touch-screen-single-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPC100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPC100T Multi-Parameter Touch Screen Meter by Spark Scientific Pvt Ltd combines modern interface with precise analytical performance.",
+      "keywords": "DPC100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPC100T",
+    "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+    "overview": [
+      "Touch Screen (Multi Parameter) Benchtop Series signifies the future of laboratory analysis through multi-parameter testing and easy-to-use touch-screen control. This new multi parameter laboratory analyzer features an easy-to-use 7″ touch screen laboratory meter with a bright display. The SERIES is among the truly easy-to-use lab instruments available on the market due to its simple automatic calibration, logging data, and integrated magnetic stirrer. This multi-function benchtop meter will simplify complicated workflows, making it essential lab equipment for modern laboratories engaged in research work, quality control, and environmental testing, all while maintaining the highest level of efficiency and precision."
+    ],
+    "product_images": [
+      {
+        "src": "DPC100T.png",
+        "alt": "DPC100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive graphic and text navigation",
+          "User-friendly operating system",
+          "Easy multi-parameter management"
+        ]
+      },
+      {
+        "name": "Intelligent Measurement System",
+        "value": [
+          "Automatic calibration for all parameters",
+          "Automatic temperature compensation",
+          "Programmable timing data logger",
+          "Multi-point calibration (up to 5-point)"
+        ]
+      },
+      {
+        "name": "Comprehensive Data Management",
+        "value": [
+          "500 readings per parameter storage",
+          "Multiple data export options",
+          "Flash disk, PC, and wireless printer support",
+          "Flexible data handling system"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Integrated magnetic stirrer",
+          "Flexible probe holder system",
+          "Various electrode holders included",
+          "IP54 splash protection rating"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Display & Interface",
+        "value": [
+          {
+            "key": "Display",
+            "value": "7-inch high-resolution touch screen"
+          },
+          {
+            "key": "Navigation",
+            "value": "Graphic and text-based navigation"
+          },
+          {
+            "key": "Interface",
+            "value": "User-friendly interface design"
+          },
+          {
+            "key": "Display Capability",
+            "value": "Multi-parameter display capability"
+          }
+        ]
+      },
+      {
+        "name": "Measurement Performance",
+        "value": [
+          {
+            "key": "Calibration",
+            "value": "Automatic calibration system"
+          },
+          {
+            "key": "Temperature Compensation",
+            "value": "Automatic"
+          },
+          {
+            "key": "Calibration Points",
+            "value": "Up to 5-point calibration capability"
+          },
+          {
+            "key": "Logger",
+            "value": "Timing data logger function"
+          }
+        ]
+      },
+      {
+        "name": "Data Management",
+        "value": [
+          {
+            "key": "Storage",
+            "value": "500 readings per parameter"
+          },
+          {
+            "key": "Export Options",
+            "value": "Flash disk / PC / Wireless printer"
+          }
+        ]
+      },
+      {
+        "name": "Physical & Accessories",
+        "value": [
+          {
+            "key": "Protection",
+            "value": "IP54 splash protection"
+          },
+          {
+            "key": "Stirrer",
+            "value": "Integrated magnetic stirrer"
+          },
+          {
+            "key": "Probe Holder",
+            "value": "Flexible system with multiple holders"
+          },
+          {
+            "key": "Accessories",
+            "value": "Standard calibration solutions"
+          }
+        ]
+      }
+    ],
+    "id": "dpc100t",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPD100T Benchtop Multi-Parameter Meter from Spark Scientific Pvt Ltd offers digital precision and easy operation for analytical labs.",
+      "keywords": "DPD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPD100T",
+    "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+    "overview": [
+      "The DPD100T from our BENCHTOP - Touch screen (Multi parameter) series is the ultimate all-in-one analytical solution. This multi parameter benchtop analyzer combines pH, ORP, and full conductivity testing – (TDS, Salinity, Resistivity) - into a single effortless platform. With its color, 7-inch touch screen laboratory meter, monitoring complex analysis has never been easier, establishing DPD100T as an extremely simple lab instrument for use. It is true that everything about the DPD100T book is easy. Automatic calibration, data-logging feature, an integrated magnetic stirrer, and portability to the business of laboratory workflow. In short, this multi-function benchtop meter is perfect for labs within the pharmaceutical industry, chemical industry, and environmental labs, where accurate, reliable multi-parameters would consistently be used."
+    ],
+    "product_images": [
+      {
+        "src": "DPD100T.png",
+        "alt": "DPD100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive graphic and text navigation",
+          "User-friendly multi-parameter management",
+          "Easy access to all functions and data"
+        ]
+      },
+      {
+        "name": "Multi-Parameter Precision",
+        "value": [
+          "High-accuracy pH, ORP, and Conductivity",
+          "Measures TDS, Salinity, and Resistivity",
+          "Wide auto-ranging conductivity (0-2000 mS/cm)",
+          "Ultra-precise pH measurement (±0.002pH)"
+        ]
+      },
+      {
+        "name": "Intelligent Operation",
+        "value": [
+          "Up to 5-point automatic pH calibration",
+          "1-point automatic conductivity calibration",
+          "Automatic Temperature Compensation (ATC)",
+          "Integrated timing data logger"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Suite",
+        "value": [
+          "Integrated magnetic stirrer",
+          "Professional glass probes (pH & Conductivity)",
+          "Multiple data export options",
+          "Comprehensive buffer and standard solutions"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000 to 20.000 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.01/0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "5-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-2000.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "ORP & Derived Parameters",
+        "value": [
+          {
+            "key": "ORP Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "TDS Range",
+            "value": "0-100.0 g/L (adjustable factor)"
+          },
+          {
+            "key": "Salinity",
+            "value": "0-100 ppt"
+          },
+          {
+            "key": "Resistivity",
+            "value": "5.000Ω·cm-100.0MΩ·cm"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Display",
+            "value": "7-inch Touch Screen"
+          }
+        ]
+      }
+    ],
+    "id": "dpd100t",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DCD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DCD100T Multi-Parameter Touch Meter by Spark Scientific Pvt Ltd provides advanced measurement accuracy with intuitive touch operation.",
+      "keywords": "DCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DCD100T",
+    "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+    "overview": [
+      "The DCD100T BENCHTOP - Touch screen (Multi parameter) meter provides the utmost accuracy for complete water assessment. This high-tech multi-parameter benchtop analyzer is designed for professional conductivity measurements (TDS, Salinity, Resistivity) and dissolved oxygen tests. Featuring a bright laboratory meter with a 7″ touch screen, it offers an exceptionally friendly experience for lab equipment. It has many features to improve work flow, including automatic calibration, data logging with memory, and an integrated magnetic stirrer for up to 99 samples! The DCD100T is essential lab equipment where dependability is crucial, such as for water quality monitoring, aquaculture studies, and waste water treatment."
+    ],
+    "product_images": [
+      {
+        "src": "DCD100T.png",
+        "alt": "DCD100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive graphic user interface",
+          "Simple parameter management",
+          "Easy data visualization"
+        ]
+      },
+      {
+        "name": "Dual-Parameter Precision",
+        "value": [
+          "Professional conductivity analysis",
+          "Accurate dissolved oxygen measurement",
+          "Auto-ranging conductivity capability",
+          "Multiple derived parameters"
+        ]
+      },
+      {
+        "name": "Intelligent Operation",
+        "value": [
+          "Automatic one-point calibration",
+          "Advanced ATC compensation",
+          "Automatic DO compensation",
+          "Integrated data logging"
+        ]
+      },
+      {
+        "name": "Complete Laboratory Solution",
+        "value": [
+          "Built-in magnetic stirrer",
+          "Glass conductivity probe",
+          "Polarographic DO probe",
+          "Complete accessory kit"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-2000.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% F.S."
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.001"
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00-20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0-200.0%"
+          },
+          {
+            "key": "Pressure Compensation",
+            "value": "0-200.0 kPa"
+          }
+        ]
+      },
+      {
+        "name": "Derived Parameters",
+        "value": [
+          {
+            "key": "TDS",
+            "value": "0-100.0 g/L (adjustable)"
+          },
+          {
+            "key": "Salinity",
+            "value": "0-100 ppt"
+          },
+          {
+            "key": "Resistivity",
+            "value": "5.000Ω·cm-100.0MΩ·cm"
+          },
+          {
+            "key": "Temperature ATC",
+            "value": "0.0-50.0°C"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          },
+          {
+            "key": "Protection",
+            "value": "IP54 rating"
+          }
+        ]
+      }
+    ],
+    "id": "dcd100t",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
+  },
+  {
+    "meta": {
+      "title": "DPCD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+      "description": "DPCD100T Benchtop Touch Screen Meter from Spark Scientific Pvt Ltd ensures comprehensive lab analysis with precision and efficiency.",
+      "keywords": "DPCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+    },
+    "heading": "DPCD100T",
+    "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+    "overview": [
+      "The DPCD100T is the flagship model in the BENCHTOP - Touch screen (multi parameter) series. It provides the most complete all-in-one water quality analysis platform. This ultimate multi parameter benchtop analyzer includes high quality pH, ORP, conductivity (TDS, Salinity, Resistivity), and dissolved oxygen measurement. The 7″ brilliant touch screen laboratory meter provides the easiest lab instrument experience and will streamline even the most complex testing procedures. Fully automatic calibration, data logging, and a built-in magnetic stirrer deliver maximum efficiency for this multi-function benchtop meter. The DPCD100T is the ultimate laboratory instrument for the most demanding pharmaceuticals, environmental, and industrial research."
+    ],
+    "product_images": [
+      {
+        "src": "DPCD100T.png",
+        "alt": "DPCD100T"
+      }
+    ],
+    "features": [
+      {
+        "name": "Advanced Touch Interface",
+        "value": [
+          "7-inch high-resolution touch screen",
+          "Intuitive multi-parameter management",
+          "User-friendly graphic interface",
+          "Easy data visualization and navigation"
+        ]
+      },
+      {
+        "name": "Complete Multi-Parameter Analysis",
+        "value": [
+          "All-in-one pH, ORP, Conductivity & DO",
+          "Ultra-precise pH measurement (±0.002pH)",
+          "Wide conductivity range (0-2000 mS/cm)",
+          "Professional dissolved oxygen analysis"
+        ]
+      },
+      {
+        "name": "Intelligent Operation System",
+        "value": [
+          "Up to 5-point automatic pH calibration",
+          "1-point automatic conductivity calibration",
+          "Advanced automatic DO compensation",
+          "Integrated data logging and storage"
+        ]
+      },
+      {
+        "name": "Professional Laboratory Suite",
+        "value": [
+          "Integrated magnetic stirrer",
+          "Complete professional probe set",
+          "Comprehensive calibration solutions",
+          "Multiple data export capabilities"
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "name": "pH Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "-2.000 to 20.000 pH"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.002 pH"
+          },
+          {
+            "key": "Resolution",
+            "value": "0.01/0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "5-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "Conductivity Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0-2000.0 mS/cm"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.5% F.S."
+          },
+          {
+            "key": "Resolution",
+            "value": "0.001"
+          },
+          {
+            "key": "Calibration",
+            "value": "1-point automatic"
+          }
+        ]
+      },
+      {
+        "name": "DO Performance",
+        "value": [
+          {
+            "key": "Range",
+            "value": "0.00-20.00 mg/L"
+          },
+          {
+            "key": "Accuracy",
+            "value": "±0.30 mg/L"
+          },
+          {
+            "key": "Saturation",
+            "value": "0.0-200.0%"
+          },
+          {
+            "key": "Automatic Pressure Compensation",
+            "value": "Yes"
+          }
+        ]
+      },
+      {
+        "name": "General Specifications",
+        "value": [
+          {
+            "key": "ORP Range",
+            "value": "±1999.9 mV"
+          },
+          {
+            "key": "Temperature Accuracy",
+            "value": "±0.2°C"
+          },
+          {
+            "key": "Data Export",
+            "value": "Flash disk/PC/Printer"
+          },
+          {
+            "key": "Power Supply",
+            "value": "DC 12V"
+          }
+        ]
+      }
+    ],
+    "id": "dpcd100t",
+    "sub_category_id": "benchtop-classical-series-multi-parameter"
   }
 ]

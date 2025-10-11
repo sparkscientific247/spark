@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "DDO100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DDO100 Benchtop DO Meter from Spark Scientific Pvt Ltd delivers stable oxygen readings for laboratory water analysis.",
+    "keywords": "DDO100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+  },
+  "heading": "DDO100",
+  "sub_heading": "Benchtop Single Parameter Meter",
+  "overview": [
+    "The DDO100 Benchtop Single Parameter Meter is a high-quality instrument for analyzing dissolved oxygen. As an important instrument in the Classical series, this dedicated laboratory meter provides direct DO measurements in mg/L and percent saturation. It improves your workflow through automatic calibration and the inclusion of a clear indication device for calibration. Reflexively apply automatic temperature compensation and barometric pressure compensation to ensure readings that are both fast and stable. This important piece of laboratory equipment was developed for reliability and convenience of use, which is precisely why this is a fundamental laboratory instrument for environmental monitoring, aquaculture, and wastewater treatment."
+  ],
+  "product_images": [
+ {
+      "src": "DPH100.png",
+      "alt": "DDO100 "
+    },
+    {
+      "src": "DPH1001.png",
+      "alt": "DDO100 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision DO Measurement",
+      "value": [
+        "Dedicated Dissolved Oxygen analysis",
+        "High-accuracy measurement in mg/L and %",
+        "Automatic Temperature & Pressure Compensation",
+        "Manual salinity compensation"
+      ]
+    },
+    {
+      "name": "Streamlined Operation",
+      "value": [
+        "Automatic calibration process",
+        "Clear calibration confirmation",
+        "Data export via USB flash drive",
+        "Simple, intuitive user interface"
+      ]
+    },
+    {
+      "name": "Robust Benchtop Design",
+      "value": [
+        "Classical series laboratory construction",
+        "Flexible probe holder included",
+        "Stable reading indicator",
+        "Reliable polarographic DO probe"
+      ]
+    },
+    {
+      "name": "Complete Ready-to-Use Kit",
+      "value": [
+        "Meter is fully equipped and ready to operate",
+        "Includes DO probe and maintenance kit",
+        "DC 12V power adaptor provided",
+        "All essential laboratory accessories included"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Dissolved Oxygen Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00~20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0~200.0%"
+        },
+        {
+          "key": "Calibration",
+          "value": "Automatic"
+        }
+      ]
+    },
+    {
+      "name": "Compensation Features",
+      "value": [
+        {
+          "key": "Temperature ATC",
+          "value": "0.0~50.0°C"
+        },
+        {
+          "key": "Pressure Compensation",
+          "value": "0~200.0 kPa"
+        },
+        {
+          "key": "Salinity Compensation",
+          "value": "0~45 ppt (Manual)"
+        },
+        {
+          "value": "Comprehensive compensation for accuracy"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0~100.0°C / 32.0~212.0°F"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "value": "Wide measurement capability"
+        },
+        {
+          "value": "Dual unit display"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk / Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Probe",
+          "value": "Polarographic DO Probe (2m cable)"
+        },
+        {
+          "key": "Accessories",
+          "value": "Full maintenance kit included"
+        }
+      ]
+    }
+  ],
+  "id": "ddo100",
+  "sub_category_id": "benchtop-classical-series-single-parameter"
+}

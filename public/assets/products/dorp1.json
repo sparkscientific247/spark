@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DORP1 - Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DORP1 Pocket Tester by Spark Scientific Pvt Ltd ensures reliable ORP measurements with compact design and easy operation.",
+    "keywords": "DORP1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DORP1",
+  "sub_heading": "Pocket Tester",
+  "overview": [
+    "The DORP1 Pocket Tester is a portable water tester developed for the precise measurement of Oxidation-Reduction Potential (ORP). This compact replaceable probe tester provides laboratory-level precision in non-laboratory surroundings (meaning using it while it is not in the laboratory). These features and reliability make the DORP1 an ideal device for water quality testing, aquaculture testing, and environmental monitoring. To ensure reliability, the DORP1 has a ORP measurement range of -1000.0 to +1000.0 mV and automatic temperature compensation to ensure your measurements are reliable and accurate. With the pocket tester you get a standard solution, sample vials, and a protective hard case. As an essential laboratory equipment that provides convenience of its palm-size, the DORP1 provides professional performance in practical applications."
+    ],
+  "product_images": [
+    {
+      "src": "DORP1.png",
+      "alt": "DORP1"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Measurement",
+      "value": [
+        "Dedicated ORP measurement",
+        "Temperature compensation",
+        "High accuracy: ±0.1% F.S.",
+        "Wide measurement range"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Replaceable probe system",
+        "Clear backlit display",
+        "Simple one-hand operation",
+        "Auto power off"
+      ]
+    },
+    {
+      "name": "Portable Protection",
+      "value": [
+        "Compact pocket size",
+        "Hard carrying case",
+        "IP67 waterproof rating",
+        "Field-ready lanyard"
+      ]
+    },
+    {
+      "name": "Complete Kit",
+      "value": [
+        "Pre-installed batteries",
+        "Standard ORP solution",
+        "Soaking solution",
+        "Sample vials included"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "ORP Parameters",
+      "value": [
+        { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
+        { "key": "Resolution", "value": "0.1/1 mV" },
+        { "key": "Accuracy", "value": "±0.1% F.S." },
+        { "key": "Temperature Compensation"}
+      ]
+    },
+    {
+      "name": "Temperature Specs",
+      "value": [
+        { "key": "Range", "value": "0-60°C (32-140°F)" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Automatic Compensation" },
+          { "value": "Wide operating range" }
+      ]
+    },
+    {
+      "name": "Power & Display",
+      "value": [
+        { "value": "4 × AAA, Batteries" },
+        { "value": "Low Power Indicator"},
+        { "value": "Backlit LCD Screen" },
+        { "value": "Auto Shut-off"}
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "DORP1-S probe" },
+        { "value": "ORP Standard Solution" },
+        { "value": "KCl Soaking Solution" },
+        { "value": "Hard Carrying Case" }
+      ]
+    }
+  ],
+  "id": "dorp1",
+  "sub_category_id": "pocket-testers"
+}

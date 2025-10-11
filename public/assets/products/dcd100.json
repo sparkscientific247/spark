@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "DCD100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DCD100 Benchtop Meter by Spark Scientific Pvt Ltd measures multiple parameters simultaneously with high accuracy and user-friendly interface.",
+    "keywords": "DCD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+  },
+  "heading": "DCD100",
+  "sub_heading": "Benchtop Multi-Parameter Meter",
+  "overview": [
+    "The DCD100, rated to the BENCHTOP-Classical (Multi parameter) series, is the ultimate unit optimising broad-based water analysis. The advanced Classical series laboratory meter is specially designed for determining measurements Conductivity, TDS, Salinity, Resistivity, and more measurements are taken on dissolved oxygen. It helps with in-lab environment workflow using its automatic calibration functions, its clear calibration indication device, and its in-built ATC measurement device to facilitate temperature stable results. As a robust multi parameter analyzer that provides a stable reading indication, the DCD100 is essential laboratory equipment used for functions such as in wastewater treatment, aquaculture, or environmental research."
+  ],
+  "product_images": [
+    {
+      "src": "DCD100.png",
+      "alt": "DCD100"
+    },
+    {
+      "src": "DCD1001.png",
+      "alt": "DCD100"
+    }
+  ],
+  "features": [
+    {
+      "name": "Dual-Parameter Analysis",
+      "value": [
+        "Integrated Conductivity & DO measurement",
+        "Measures TDS, Salinity, and Resistivity",
+        "Professional water quality assessment",
+        "Wide auto-ranging conductivity"
+      ]
+    },
+    {
+      "name": "Precision Measurement System",
+      "value": [
+        "Automatic calibration for all parameters",
+        "Automatic Temperature Compensation (ATC)",
+        "Stable reading indicator",
+        "High-accuracy sensors"
+      ]
+    },
+    {
+      "name": "Advanced DO Compensation",
+      "value": [
+        "Automatic pressure compensation",
+        "Automatic temperature compensation",
+        "Manual salinity compensation",
+        "Enhanced DO measurement accuracy"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Includes conductivity and DO probes",
+        "Comprehensive calibration solutions",
+        "DO membrane maintenance kit",
+        "Ready-to-use professional package"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-200.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±1.0% F.S."
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        },
+        {
+          "key": "ATC",
+          "value": "0.0-50.0°C"
+        }
+      ]
+    },
+    {
+      "name": "DO Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00-20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0-200.0%"
+        },
+        {
+          "key": "Pressure Compensation",
+          "value": "0-200.0 kPa"
+        }
+      ]
+    },
+    {
+      "name": "Derived Parameters",
+      "value": [
+        {
+          "key": "TDS Range",
+          "value": "0-100.0 g/L"
+        },
+        {
+          "key": "Salinity Range",
+          "value": "0-100 ppt"
+        },
+        {
+          "key": "Resistivity",
+          "value": "5.00Ω·cm-100.0MΩ·cm"
+        },
+        {
+          "value": "Auto-ranging capability"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "value": "Complete probe and solution kit"
+        }
+      ]
+    }
+  ],
+  "id": "dcd100",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

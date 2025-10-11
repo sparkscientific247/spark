@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "DPD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPD100T Benchtop Multi-Parameter Meter from Spark Scientific Pvt Ltd offers digital precision and easy operation for analytical labs.",
+    "keywords": "DPD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPD100T",
+  "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+  "overview": [
+    "The DPD100T from our BENCHTOP - Touch screen (Multi parameter) series is the ultimate all-in-one analytical solution. This multi parameter benchtop analyzer combines pH, ORP, and full conductivity testing – (TDS, Salinity, Resistivity) - into a single effortless platform. With its color, 7-inch touch screen laboratory meter, monitoring complex analysis has never been easier, establishing DPD100T as an extremely simple lab instrument for use. It is true that everything about the DPD100T book is easy. Automatic calibration, data-logging feature, an integrated magnetic stirrer, and portability to the business of laboratory workflow. In short, this multi-function benchtop meter is perfect for labs within the pharmaceutical industry, chemical industry, and environmental labs, where accurate, reliable multi-parameters would consistently be used."
+  ],
+  "product_images": [
+    {
+      "src": "DPD100T.png",
+      "alt": "DPD100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive graphic and text navigation",
+        "User-friendly multi-parameter management",
+        "Easy access to all functions and data"
+      ]
+    },
+    {
+      "name": "Multi-Parameter Precision",
+      "value": [
+        "High-accuracy pH, ORP, and Conductivity",
+        "Measures TDS, Salinity, and Resistivity",
+        "Wide auto-ranging conductivity (0-2000 mS/cm)",
+        "Ultra-precise pH measurement (±0.002pH)"
+      ]
+    },
+    {
+      "name": "Intelligent Operation",
+      "value": [
+        "Up to 5-point automatic pH calibration",
+        "1-point automatic conductivity calibration",
+        "Automatic Temperature Compensation (ATC)",
+        "Integrated timing data logger"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Suite",
+      "value": [
+        "Integrated magnetic stirrer",
+        "Professional glass probes (pH & Conductivity)",
+        "Multiple data export options",
+        "Comprehensive buffer and standard solutions"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000 to 20.000 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.01/0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "5-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-2000.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "ORP & Derived Parameters",
+      "value": [
+        {
+          "key": "ORP Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "TDS Range",
+          "value": "0-100.0 g/L (adjustable factor)"
+        },
+        {
+          "key": "Salinity",
+          "value": "0-100 ppt"
+        },
+        {
+          "key": "Resistivity",
+          "value": "5.000Ω·cm-100.0MΩ·cm"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Display",
+          "value": "7-inch Touch Screen"
+        }
+      ]
+    }
+  ],
+  "id": "dpd100t",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

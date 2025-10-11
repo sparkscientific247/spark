@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DDO10 (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
+    "description": "DDO10 Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
+    "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DDO10 (Polarographic Type)",
+  "sub_heading": "Portable Dissolved Oxygen Meter",
+  "overview": [
+    "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
+  ],
+  "product_images": [
+    {
+      "src": "DDO10.png",
+      "alt": "DDO10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision DO Measurement",
+      "value": [
+        "Wide DO and saturation range",
+        "Automatic pressure compensation",
+        "Automatic temperature compensation",
+        "Manual salinity compensation"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Large color display",
+        "Intuitive menu navigation",
+        "Easy calibration process",
+        "Simple data management"
+      ]
+    },
+    {
+      "name": "Advanced System Features",
+      "value": [
+        "Type-C charging port",
+        "Long-life battery",
+        "Data storage function",
+        "Automatic compensation"
+      ]
+    },
+    {
+      "name": "Robust & Portable Design",
+      "value": [
+        "IP57 protection rating",
+        "Complete probe kit",
+        "Hard carrying case",
+        "Field-ready construction"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "DO Performance",
+      "value": [
+        { "key": "Range", "value": "0.00~20.00 mg/L" },
+        { "key": "Saturation", "value": "0.0~200.0%" },
+        { "key": "Accuracy", "value": "±0.30 mg/L" },
+        { "value": "Comprehensive compensation" }
+      ]
+    },
+    {
+      "name": "Measurement Performance",
+      "value": [
+        { "value": "Automatic pressure compensation" },
+        { "value": "Automatic temperature compensation" },
+        { "value": "Manual salinity compensation" },
+        { "value": "Wide operating range" }
+      ]
+    },
+    {
+      "name": "Temperature & Power",
+      "value": [
+        { "key": "Range", "value": "0.0~100.0°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Type-C charging" },
+        { "value": "Rechargeable battery" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "Polarographic DO probe" },
+        { "value": "Membrane refill solution" },
+        { "value": "Sensor caps" },
+        { "value": "Hard carrying case" }
+      ]
+    }
+  ],
+  "id": "ddo10-polarographic",
+  "sub_category_id": "portable-meters-single-parameter"
+}

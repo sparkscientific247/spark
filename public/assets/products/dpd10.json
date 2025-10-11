@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "DPD10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPD10 Multi-Parameter Meter from Spark Scientific Pvt Ltd offers easy data logging and accurate field measurements.",
+    "keywords": "DPD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+  },
+  "heading": "DPD10",
+  "sub_heading": "Portable Multi-Parameter Meter",
+  "overview": [
+    "The DPD10 raises field testing to a new level as the Ultimate Portable Multi-Parameter Meter featuring high-accuracy pH, ORP, and dissolved oxygen measurement in one device. The professional grade Handheld multi-parameter tester has a remarkable ±0.002 pH accuracy and reliable DO measurement up to 20.00 mg/L. Evolving the measurement of pH / Conductivity / DO measurement portable and Dissolved oxygen portable meter. The DPD10 is equipped with an Intelligent operating system and Auto timing data logger. Rated at IP57 protection and rechargeable with USB-C, the DPD10 offers all the features of a Multi-parameter lab instrument for complete water quality analysis at any location."
+  ],
+  "product_images": [
+    {
+      "src": "DPD10.png",
+      "alt": "DPD10 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Comprehensive Multi-Parameter Testing",
+      "value": [
+        "Integrated pH, ORP, and DO",
+        "High-precision measurement",
+        "Automatic DO compensation",
+        "Professional water analysis"
+      ]
+    },
+    {
+      "name": "Advanced Intelligent Operation",
+      "value": [
+        "Intelligent operating system",
+        "Auto timing data logger",
+        "Multi-point pH calibration",
+        "Data management functions"
+      ]
+    },
+    {
+      "name": "User-Friendly Design",
+      "value": [
+        "Large color display",
+        "Intuitive menu navigation",
+        "Easy calibration process",
+        "Simple parameter setting"
+      ]
+    },
+    {
+      "name": "Robust Field Performance",
+      "value": [
+        "IP57 protection rating",
+        "Type-C charging",
+        "Long-life battery",
+        "Complete probe system"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000~20.000 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/0.01/0.001"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "value": "3-point auto calibration"
+        }
+      ]
+    },
+    {
+      "name": "ORP & DO Performance",
+      "value": [
+        {
+          "key": "ORP Range",
+          "value": "-1999.9~+1999.9 mV"
+        },
+        {
+          "key": "DO Range",
+          "value": "0.00~20.00 mg/L"
+        },
+        {
+          "key": "DO Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "value": "Automatic compensation"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Range",
+          "value": "0.0~100.0°C"
+        },
+        {
+          "value": "IP57 protection"
+        },
+        {
+          "value": "Type-C charging"
+        },
+        {
+          "value": "Rechargeable battery"
+        }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        {
+          "value": "pH and DO probes"
+        },
+        {
+          "value": "Buffer solutions"
+        },
+        {
+          "value": "Membrane refill kit"
+        },
+        {
+          "value": "Hard carrying case"
+        }
+      ]
+    }
+  ],
+  "id": "dpd10",
+  "sub_category_id": "portable-meters-multiple-parameter"
+}

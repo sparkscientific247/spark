@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "DPC100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPC100T Multi-Parameter Touch Screen Meter by Spark Scientific Pvt Ltd combines modern interface with precise analytical performance.",
+    "keywords": "DPC100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPC100T",
+  "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+  "overview": [
+    "Touch Screen (Multi Parameter) Benchtop Series signifies the future of laboratory analysis through multi-parameter testing and easy-to-use touch-screen control. This new multi parameter laboratory analyzer features an easy-to-use 7″ touch screen laboratory meter with a bright display. The SERIES is among the truly easy-to-use lab instruments available on the market due to its simple automatic calibration, logging data, and integrated magnetic stirrer. This multi-function benchtop meter will simplify complicated workflows, making it essential lab equipment for modern laboratories engaged in research work, quality control, and environmental testing, all while maintaining the highest level of efficiency and precision."
+  ],
+  "product_images": [
+    {
+      "src": "DPC100T.png",
+      "alt": "DPC100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive graphic and text navigation",
+        "User-friendly operating system",
+        "Easy multi-parameter management"
+      ]
+    },
+    {
+      "name": "Intelligent Measurement System",
+      "value": [
+        "Automatic calibration for all parameters",
+        "Automatic temperature compensation",
+        "Programmable timing data logger",
+        "Multi-point calibration (up to 5-point)"
+      ]
+    },
+    {
+      "name": "Comprehensive Data Management",
+      "value": [
+        "500 readings per parameter storage",
+        "Multiple data export options",
+        "Flash disk, PC, and wireless printer support",
+        "Flexible data handling system"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Integrated magnetic stirrer",
+        "Flexible probe holder system",
+        "Various electrode holders included",
+        "IP54 splash protection rating"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Display & Interface",
+      "value": [
+        {
+          "key": "Display",
+          "value": "7-inch high-resolution touch screen"
+        },
+        {
+          "key": "Navigation",
+          "value": "Graphic and text-based navigation"
+        },
+        {
+          "key": "Interface",
+          "value": "User-friendly interface design"
+        },
+        {
+          "key": "Display Capability",
+          "value": "Multi-parameter display capability"
+        }
+      ]
+    },
+    {
+      "name": "Measurement Performance",
+      "value": [
+        {
+          "key": "Calibration",
+          "value": "Automatic calibration system"
+        },
+        {
+          "key": "Temperature Compensation",
+          "value": "Automatic"
+        },
+        {
+          "key": "Calibration Points",
+          "value": "Up to 5-point calibration capability"
+        },
+        {
+          "key": "Logger",
+          "value": "Timing data logger function"
+        }
+      ]
+    },
+    {
+      "name": "Data Management",
+      "value": [
+        {
+          "key": "Storage",
+          "value": "500 readings per parameter"
+        },
+        {
+          "key": "Export Options",
+          "value": "Flash disk / PC / Wireless printer"
+        }
+      ]
+    },
+    {
+      "name": "Physical & Accessories",
+      "value": [
+        {
+          "key": "Protection",
+          "value": "IP54 splash protection"
+        },
+        {
+          "key": "Stirrer",
+          "value": "Integrated magnetic stirrer"
+        },
+        {
+          "key": "Probe Holder",
+          "value": "Flexible system with multiple holders"
+        },
+        {
+          "key": "Accessories",
+          "value": "Standard calibration solutions"
+        }
+      ]
+    }
+  ],
+  "id": "dpc100t",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

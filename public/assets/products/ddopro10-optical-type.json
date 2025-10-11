@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "DDOPRO10 (Optical Type) - Portable Meter | Spark Scientific Pvt Ltd",
+    "description": "DDOPRO10 Optical Dissolved Oxygen Meter from Spark Scientific Pvt Ltd ensures accurate DO readings with low maintenance optical sensors.",
+    "keywords": "DDOPRO10(Optical Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DDOPRO10 (Optical Type)",
+  "sub_heading": "Portable Optical Dissolved Oxygen Meter",
+  "overview": [
+    "The DDOPRO10 (Optical Type) embodies the highest level of optical dissolved oxygen sensing in Portable Meters (Single Parameter). This advanced handheld laboratory instrument utilizes optical technology to deliver better accuracy of ±0.20 mg/L, in addition to not requiring membrane changes or electrolyte refills. The DDOPRO10 is designed for reliability and a maintenance-free experience and is suitable for researchers, aquaculturists, and environmental monitoring professionals. This intelligent portable meter accounts for automatic temperature compensation and barometric pressure, features IP57 protection, and is rechargeable via USB-C. The DDOPRO10 has brought precision optical laboratory instruments into the field and is the smartest way to measure DO where conditions are challenging."
+  ],
+  "product_images": [
+    {
+      "src": "DDOPRO10.png",
+      "alt": "DDOPRO10"
+    },
+    {
+      "src": "DDOPRO10-2.png",
+      "alt": "DDOPRO10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Optical Sensing",
+      "value": [
+        "Optical DO technology",
+        "No membranes required",
+        "Minimal maintenance",
+        "Long-term stability"
+      ]
+    },
+    {
+      "name": "Precision Measurement",
+      "value": [
+        "High accuracy DO reading",
+        "Automatic pressure compensation",
+        "Temperature compensation",
+        "Salinity compensation"
+      ]
+    },
+    {
+      "name": "Smart Operation",
+      "value": [
+        "Large color display",
+        "Intuitive interface",
+        "Long battery life",
+        "Data storage capability"
+      ]
+    },
+    {
+      "name": "Professional Design",
+      "value": [
+        "IP57 protection rating",
+        "Type-C charging",
+        "Complete kit included",
+        "Field-ready construction"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "DO Performance",
+      "value": [
+        { "key": "Range", "value": "0.00~20.00 mg/L" },
+        { "key": "Accuracy", "value": "±0.20 mg/L" },
+        { "key": "Saturation", "value": "0.0~200.0%" },
+        { "value": "Optical sensing technology" }
+      ]
+    },
+    {
+      "name": "Compensation Systems",
+      "value": [
+        { "value": "Automatic pressure" },
+        { "value": "Automatic temperature" },
+        { "value": "Manual salinity" },
+        { "value": "Wide compensation range" }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        { "key": "Temperature range", "value": "0.0~100.0°C" },
+        { "value": "IP57 protection" },
+        { "value": "Type-C charging" },
+        { "value": "Rechargeable battery" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "Optical DO probe" },
+        { "value": "Charging cable" },
+        { "value": "Hard carrying case" },
+        { "value": "Complete documentation" }
+      ]
+    }
+  ],
+  "id": "ddopro10-optical",
+  "sub_category_id": "portable-meters-single-parameter"
+}

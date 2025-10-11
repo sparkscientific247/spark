@@ -11,7 +11,15 @@
   ],
   "product_images": [
     {
-      "src": "DEP-600.png",
+      "src": "DEP-600 (1).png",
+      "alt": "DEP-600"
+    },
+     {
+      "src": "DEP-600 (2).png",
+      "alt": "DEP-600"
+    },
+     {
+      "src": "DEP-600 (4).png",
       "alt": "DEP-600"
     }
   ],

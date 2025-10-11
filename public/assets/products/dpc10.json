@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "DPC10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPC10 Multi-Parameter Portable Meter by Spark Scientific Pvt Ltd measures multiple water parameters with high precision and digital display.",
+    "keywords": "DPC10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+  },
+  "heading": "DPC10",
+  "sub_heading": "Portable Multi-Parameter Meter",
+  "overview": [
+    "The DPC10 is a new level of field testing for the best in class Portable Multi-Parameter Meter, and is also a Single Device for high-precision pH, ORP, and conductivity measurement. This advanced Handheld multi-parameter tester combines high performance with ease of use, providing multiple levels of accuracy and precision with a resolution up to ±0.002 pH and conductivity measurement of up to 2000 mS/cm. Designed as a fully featured Water quality portable analyzer utilizing an Intelligent operating system, Auto timing data logger, and a robust, colorful 3.5\" display. Equipped with IP57 protection and USB-C charging. The DPC10 has all the benefits of a Multi-parameter testing capability wherever you need it."
+  ],
+  "product_images": [
+ {
+      "src": "DPC10.png",
+      "alt": "DPC10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Comprehensive Multi-Parameter Analysis",
+      "value": [
+        "Integrated pH, ORP, and conductivity",
+        "High-precision measurement",
+        "Wide parameter ranges",
+        "Professional water analysis"
+      ]
+    },
+    {
+      "name": "Advanced Intelligent Operation",
+      "value": [
+        "Intelligent operating system",
+        "Auto timing data logger",
+        "Multi-point calibration",
+        "Data management functions"
+      ]
+    },
+    {
+      "name": "User-Friendly Interface",
+      "value": [
+        "Large color display",
+        "Intuitive menu navigation",
+        "Easy calibration process",
+        "Simple parameter setting"
+      ]
+    },
+    {
+      "name": "Robust Field Design",
+      "value": [
+        "IP57 protection rating",
+        "Type-C charging",
+        "Long-life battery",
+        "Hard carrying case"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000~20.000 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/0.01/0.001"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "value": "3-point auto calibration"
+        }
+      ]
+    },
+    {
+      "name": "ORP & Conductivity Performance",
+      "value": [
+        {
+          "key": "ORP Range",
+          "value": "-1999.9~+1999.9 mV"
+        },
+        {
+          "key": "Conductivity",
+          "value": "0~2000.0 mS/cm"
+        },
+        {
+          "key": "TDS",
+          "value": "0~100.0 g/L"
+        },
+        {
+          "value": "High accuracy measurement"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Range",
+          "value": "0.0~100.0°C"
+        },
+        {
+          "value": "IP57 protection"
+        },
+        {
+          "value": "Type-C charging"
+        },
+        {
+          "value": "Rechargeable battery"
+        }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        {
+          "value": "pH and conductivity probes "
+        },
+        {
+          "value": "Buffer solutions "
+        },
+        {
+          "value": "Standard solutions"
+        },
+        {
+          "value": "Hard carrying case"
+        }
+      ]
+    }
+  ],
+
+  "id": "dpc10",
+  "sub_category_id": "portable-meters-multiple-parameter"
+}

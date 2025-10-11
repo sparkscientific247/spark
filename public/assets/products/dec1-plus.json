@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DEC1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DEC1+ Bluetooth Pocket Tester from Spark Scientific Pvt Ltd provides wireless conductivity and EC measurement for lab and field applications.",
+    "keywords": "DEC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DEC1+",
+  "sub_heading": "Bluetooth Pocket Tester",
+  "overview": [
+    "Introducing the DEC1+, the smart Portable water tester designed to accurately measure conductivity, TDS, salinity and resistivity. This advanced Pocket Tester (Bluetooth) combines tough hardware with smart connectivity and will provide you with the accuracy of laboratory equipment directly to the field site. The DEC1+ also uses a robust Replaceable probe tester system. It is ultimately designed toward professionals engaged in water quality, hydroponics or environmental monitoring. With built-in Bluetooth, your data seamlessly syncs to your mobile device to enable features like timing datalogging, sample ID classification and various display modes. It is the modern connected multi-parameter tester of professionals in laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "DEC1+.png",
+      "alt": "DEC1+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Connected Performance",
+      "value": [
+        "Bluetooth mobile app connectivity",
+        "Multiple data display modes",
+        "Timing datalogging capability",
+        "Sample ID classification system"
+      ]
+    },
+    {
+      "name": "Advanced Conductivity Measurement",
+      "value": [
+        "High accuracy conductivity testing",
+        "Wide TDS and salinity range",
+        "Automatic Temperature Compensation",
+        "Calibration reminder function"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear operation guider",
+        "Replaceable probe design",
+        "Long-lasting battery life",
+        "Simple one-hand operation"
+      ]
+    },
+    {
+      "name": "Complete Field Solution",
+      "value": [
+        "IP67 waterproof protection",
+        "Hard carrying case included",
+        "Standard conductivity solution",
+        "Ready for immediate use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        { "key": "Range", "value": "0-19.99 mS/cm (Auto-ranging)" },
+        { "key": "TDS", "value": "0.0 mg/L - 10.0 g/L" },
+        { "key": "Salinity", "value": "0-10 ppt" },
+        { "key": "Accuracy", "value": "±1.0% F.S." }
+      ]
+    },
+    {
+      "name": "Temperature & Smart Features",
+      "value": [
+        { "key": "Range", "value": "0-60°C (32-140°F)" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Automatic data logging" },
+        { "value": "Sample ID classification" }
+      ]
+    },
+    {
+      "name": "General Operation",
+      "value": [
+        { "value": "Calibration reminder" },
+        { "value": "Various display modes" },
+        { "value": "Operation guider" },
+        { "value": "Bluetooth connectivity" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "DEC1-S conductivity probe" },
+        { "value": "Standard conductivity solution" },
+        { "value": "Sample vials and lanyard" },
+        { "value": "Hard carrying case" }
+      ]
+    }
+  ],
+  "id": "dec1-plus",
+  "sub_category_id": "pocket-testers-bluetooth"
+}

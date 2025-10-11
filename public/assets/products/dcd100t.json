@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "DCD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DCD100T Multi-Parameter Touch Meter by Spark Scientific Pvt Ltd provides advanced measurement accuracy with intuitive touch operation.",
+    "keywords": "DCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DCD100T",
+  "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+  "overview": [
+    "The DCD100T BENCHTOP - Touch screen (Multi parameter) meter provides the utmost accuracy for complete water assessment. This high-tech multi-parameter benchtop analyzer is designed for professional conductivity measurements (TDS, Salinity, Resistivity) and dissolved oxygen tests. Featuring a bright laboratory meter with a 7″ touch screen, it offers an exceptionally friendly experience for lab equipment. It has many features to improve work flow, including automatic calibration, data logging with memory, and an integrated magnetic stirrer for up to 99 samples! The DCD100T is essential lab equipment where dependability is crucial, such as for water quality monitoring, aquaculture studies, and waste water treatment."
+  ],
+  "product_images": [
+    {
+      "src": "DCD100T.png",
+      "alt": "DCD100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive graphic user interface",
+        "Simple parameter management",
+        "Easy data visualization"
+      ]
+    },
+    {
+      "name": "Dual-Parameter Precision",
+      "value": [
+        "Professional conductivity analysis",
+        "Accurate dissolved oxygen measurement",
+        "Auto-ranging conductivity capability",
+        "Multiple derived parameters"
+      ]
+    },
+    {
+      "name": "Intelligent Operation",
+      "value": [
+        "Automatic one-point calibration",
+        "Advanced ATC compensation",
+        "Automatic DO compensation",
+        "Integrated data logging"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Built-in magnetic stirrer",
+        "Glass conductivity probe",
+        "Polarographic DO probe",
+        "Complete accessory kit"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-2000.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5% F.S."
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.001"
+        }
+      ]
+    },
+    {
+      "name": "DO Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00-20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0-200.0%"
+        },
+        {
+          "key": "Pressure Compensation",
+          "value": "0-200.0 kPa"
+        }
+      ]
+    },
+    {
+      "name": "Derived Parameters",
+      "value": [
+        {
+          "key": "TDS",
+          "value": "0-100.0 g/L (adjustable)"
+        },
+        {
+          "key": "Salinity",
+          "value": "0-100 ppt"
+        },
+        {
+          "key": "Resistivity",
+          "value": "5.000Ω·cm-100.0MΩ·cm"
+        },
+        {
+          "key": "Temperature ATC",
+          "value": "0.0-50.0°C"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Protection",
+          "value": "IP54 rating"
+        }
+      ]
+    }
+  ],
+  "id": "dcd100t",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

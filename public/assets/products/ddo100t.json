@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "DDO100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DDO100T Touch Screen DO Meter from Spark Scientific Pvt Ltd ensures reliable oxygen measurements with intuitive operation.",
+    "keywords": "DDO100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DDO100T",
+  "sub_heading": "Benchtop Touch Screen Dissolved Oxygen Meter",
+  "overview": [
+    "The DDO100T Benchtop Touch Screen Meter offers the highest level of accuracy in dissolved oxygen testing. This advanced single parameter benchtop analyzer has a colorful 7″ touch screen laboratory meter that serves as an innovative lab instrument. It makes DO measurement simple through automatic calibration, in addition to features such as automatic pressure and temperature compensation. As a multi-function benchtop meter that features data logging and an integrated magnetic stirrer, it brings efficiency to your entire process. The DDO100T achieves high performance that is necessary laboratory equipment, and serves as the ideal laboratory instrument for key applications like aquaculture, wastewater testing, and biological studies."
+  ],
+  "product_images": [
+    {
+      "src": "DDO100T.png",
+      "alt": "DDO100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Screen Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive graphic user interface",
+        "Simple gesture-based operation",
+        "Easy data visualization and access"
+      ]
+    },
+    {
+      "name": "High-Precision DO Analysis",
+      "value": [
+        "Accurate dissolved oxygen measurement",
+        "Wide range (0.00-20.00 mg/L)",
+        "Percent saturation measurement (0.0-200.0%)",
+        "Automatic pressure & temperature compensation"
+      ]
+    },
+    {
+      "name": "Intelligent Operation",
+      "value": [
+        "Automatic calibration system",
+        "Manual salinity compensation (0-45 ppt)",
+        "Integrated timing data logger",
+        "User-configurable parameter settings"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Integrated magnetic stirrer",
+        "Polarographic DO probe with 2m cable",
+        "Complete membrane maintenance kit",
+        "Multiple data export options"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Dissolved Oxygen Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00-20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0-200.0%"
+        },
+        {
+          "value": "Automatic calibration"
+        }
+      ]
+    },
+    {
+      "name": "Compensation Features",
+      "value": [
+        {
+          "key": "Pressure Compensation",
+          "value": "0-200.0 kPa"
+        },
+        {
+          "key": "Temperature ATC",
+          "value": "0.0-50.0°C"
+        },
+        {
+          "key": "Salinity Compensation",
+          "value": "0-45 ppt (Manual)"
+        },
+        {
+          "value": "Comprehensive accuracy control"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0-100.0°C / 32.0-212.0°F"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "value": "Wide measurement capability"
+        },
+        {
+          "value": "Dual unit support"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Display",
+          "value": "7-inch touch screen"
+        },
+        {
+          "key": "Accessories",
+          "value": "Full maintenance kit included"
+        }
+      ]
+    }
+  ],
+  "id": "ddo100t",
+  "sub_category_id": "benchtop-touch-screen-single-parameter"
+}

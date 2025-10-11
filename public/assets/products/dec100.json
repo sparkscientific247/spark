@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "title": "DEC100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DEC100 Benchtop Conductivity Meter by Spark Scientific Pvt Ltd provides accurate EC readings for research and industrial applications.",
+    "keywords": "DEC100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+  },
+  "heading": "DEC100",
+  "sub_heading": "Benchtop Single Parameter Meter",
+  "overview": [
+    "The DEC100 Benchtop Single Parameter Meter is a fundamental instrument for precise conductivity measurements. The DEC100 is an important member of our Classical series of single parameter readouts that measures Conductivity, TDS, Salinity and Resistivity. It has been designed for simplicity and accurate detail in measurement - automatic calibration, with a clear device indication on the calibration process - the DEC100 also has ATC (Automatic Temperature Compensation) rated. Fast, and stable readings for quality control and laboratory work standards, every laboratory really should own one. It combines performance and ease of operation and is a very valuable general laboratory instrument for quality control, research or education programs."
+  ],
+  "product_images": [
+         {
+      "src": "DEC100.png",
+      "alt": "DEC100"
+    },
+         {
+      "src": "DEC1001.png",
+      "alt": "DEC100"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Conductivity Measurement",
+      "value": [
+        "All-in-one Cond, TDS, Salinity, and Resistivity",
+        "High-accuracy measurement with auto-ranging",
+        "Automatic Temperature Compensation (ATC)",
+        "Stable reading indicator"
+      ]
+    },
+    {
+      "name": "Streamlined Operation",
+      "value": [
+        "1-point automatic calibration",
+        "Clear calibration confirmation",
+        "Data export via USB flash drive",
+        "Simple, intuitive user interface"
+      ]
+    },
+    {
+      "name": "Robust Benchtop Design",
+      "value": [
+        "Classical series laboratory construction",
+        "Flexible probe holder included",
+        "Dedicated conductivity probe",
+        "Stable measurement readings"
+      ]
+    },
+    {
+      "name": "Complete Ready-to-Use Kit",
+      "value": [
+        "Meter is fully equipped and ready to operate",
+        "Includes ATC conductivity probe and standards",
+        "DC 12V power adaptor provided",
+        "All essential laboratory accessories included"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-200.0 mS/cm (Auto-ranging)"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±1.0% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "Derived Parameters",
+      "value": [
+        {
+          "key": "TDS Range",
+          "value": "0-100.0 g/L"
+        },
+        {
+          "key": "Resistivity Range",
+          "value": "5.00 Ω·cm - 100.0 MΩ·cm"
+        },
+        {
+          "key": "Salinity Range",
+          "value": "0-100 ppt"
+        },
+        {
+          "key": "Auto-ranging",
+          "value": "6 ranges for precise measurement"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0-100.0°C / 32.0-212.0°F"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "ATC Range",
+          "value": "0.0-50.0°C / 32.0-122.0°F"
+        },
+        {
+          "value": "Automatic compensation for accuracy"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk / Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Probe",
+          "value": "Plastic ATC Cond Probe DCON201T (K=1.0)"
+        },
+        {
+          "key": "Standards",
+          "value": "84μs, 1413μs, 12.88mS/cm solutions"
+        }
+      ]
+    }
+  ],
+  "id": "dec100",
+  "sub_category_id": "benchtop-classical-series-single-parameter"
+}

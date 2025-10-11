@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "DORP10 - Portable Meter (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DORP10 Portable ORP Meter by Spark Scientific Pvt Ltd delivers reliable on-site oxidation-reduction readings for water quality monitoring.",
+    "keywords": "DORP10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DORP10",
+  "sub_heading": "Portable ORP Meter",
+  "overview": [
+    "The DORP10 establishes the benchmark for Portable Meters (Single-Parameter), providing exceptional accuracy in Oxidation-Reduction Potential (ORP) measurement. This state-of-the-art laboratory meter is designed for the professional community with critical performance in water quality, environmental testing, and industrial processes. As a single-parameter meter, the DORP10 can deliver exceptional accuracy of ±0.03% and has a measurement range of -1999.9 to +1999.9 mV. Equipped with IP57 protection, USB-C charging, and an exceptional build, the DORP10 is the best in intelligent portable meters, offering lab-precision in the field with unrivalled reliability."
+  ],
+  "product_images": [
+    {
+      "src": "DORP10.png",
+      "alt": "DORP10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Ultra-Precision ORP Measurement",
+      "value": [
+        "High-accuracy ORP measurement",
+        "Wide measurement range",
+        "Excellent resolution",
+        "Professional-grade performance"
+      ]
+    },
+    {
+      "name": "Advanced User Interface",
+      "value": [
+        "Large color display",
+        "Intuitive operation",
+        "Easy data reading",
+        "Simple calibration"
+      ]
+    },
+    {
+      "name": "Smart System Management",
+      "value": [
+        "Type-C charging",
+        "Rechargeable battery",
+        "Data storage capability",
+        "Automatic features"
+      ]
+    },
+    {
+      "name": "Professional Construction",
+      "value": [
+        "IP57 protection rating",
+        "Complete accessory set",
+        "Hard carrying case",
+        "Field-ready design"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "ORP Performance",
+      "value": [
+        { "key": "Range", "value": "-1999.9~+1999.9 mV" },
+        { "key": "Resolution", "value": "0.1/1" },
+        { "key": "Accuracy", "value": "±0.03% F.S." },
+        { "value": "High-precision measurement" }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        { "key": "Range", "value": "0.0~100.0°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Wide operating range" },
+        { "value": "Precise monitoring" }
+      ]
+    },
+    {
+      "name": "Power & Protection",
+      "value": [
+        { "value": "Type-C charging" },
+        { "value": "Rechargeable battery" },
+        { "value": "IP57 rating" },
+        { "value": "Robust construction" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "Plastic ORP probe" },
+        { "value": "Temperature probe" },
+        { "value": "Standard solution" },
+        { "value": "Hard carrying case" }
+      ]
+    }
+  ],
+  "id": "dorp10",
+  "sub_category_id": "portable-meters-single-parameter"
+}

@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "DPO10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPO10 Portable Multi-Parameter Meter from Spark Scientific Pvt Ltd offers reliable readings for pH, ORP, DO, and conductivity.",
+    "keywords": "DPO10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
+  },
+  "heading": "DPO10",
+  "sub_heading": "Portable Multi-Parameter Meter",
+  "overview": [
+    "The DPO10 sets a new benchmark in precision as a dedicated Portable Multi-Parameter Meter, measuring pH and ORP with ultra-precision. This handheld multi-parameter tester is designed for the most demanding lab applications, with ±0.002 pH accuracy and an ORP range of ±1999.9 mV. The DPO10 is ideal for critical applications in water treatment, labs, and environmental testing, offering a specialized portable Water quality analyzer approach. An Intelligent operating system, auto-timing data logger, and IP57 design provide the reliability of a lab Multi-parameter instrument in a portable design with USB-C charging."
+  ],
+  "product_images": [
+      {
+      "src": "DPO10.png",
+      "alt": "DPO10 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Ultra-Precision pH & ORP",
+      "value": [
+        "High-accuracy pH measurement",
+        "Wide-range ORP capability",
+        "Multi-point auto calibration",
+        "Automatic temperature compensation"
+      ]
+    },
+    {
+      "name": "Intelligent System Operation",
+      "value": [
+        "Intelligent operating system",
+        "Auto timing data logger",
+        "Data storage and management",
+        "User-friendly calibration"
+      ]
+    },
+    {
+      "name": "Professional User Interface",
+      "value": [
+        "Large color TFT display",
+        "Intuitive menu navigation",
+        "Easy operation design",
+        "Clear data visualization"
+      ]
+    },
+    {
+      "name": "Rugged Field Design",
+      "value": [
+        "IP57 protection rating",
+        "Type-C charging port",
+        "Rechargeable battery",
+        "Hard carrying case"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000~20.000 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/0.01/0.001"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "value": "3-point automatic calibration"
+        }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-1999.9~+1999.9 mV"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/1"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.03% F.S."
+        },
+        {
+          "value": "Wide measurement capability"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature range",
+          "value": "0.0~100.0°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "value": "IP57 protection rating"
+        },
+        {
+          "value": "Type-C charging"
+        }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        {
+          "value": "pH and ORP probes"
+        },
+        {
+          "value": "Temperature probe"
+        },
+        {
+          "value": "Buffer solutions"
+        },
+        {
+          "value": "Standard ORP solution"
+        }
+      ]
+    }
+  ],
+  "id": "dpo10",
+  "sub_category_id": "portable-meters-multiple-parameter"
+}

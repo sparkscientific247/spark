@@ -1,0 +1,145 @@
+{
+  "meta": {
+       "title": "DPD100 - Benchtop Classical (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPD100 Benchtop Multi-Parameter Meter from Spark Scientific Pvt Ltd ensures precision and consistency for multi-sample laboratory testing.",
+    "keywords": "DPD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+   },
+  "heading": "DPD100",
+  "sub_heading": "Benchtop Multi-Parameter Meter",
+  "overview": [
+    "The DPD100 from BENCHTOP-Classical series (Multi parameter) is a powerful tool for your analytical needs suitable for complete water quality testing. This advanced Classical series laboratory meter facilitates simultaneous measurement of pH, ORP, and Dissolved Oxygen (DO). It increases laboratory efficiency with its features like auto calibration, clear calibration indicator device, and integrated ATC measurement instrument for temperature stability. A dependable, laboratory benchtop pH meter and DO analyzer, provides stable reading indication, making this instrument a vital piece of laboratory equipment for environmental monitoring, aquaculture, and more advanced research based applications."
+  ],
+  "product_images": [
+       {
+      "src": "DPD100.png",
+      "alt": "DPD100 "
+    },
+    {
+      "src": "DPD1001.png",
+      "alt": "DPD100 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Multi-Parameter Testing",
+      "value": [
+        "Integrated pH, ORP, and DO analysis",
+        "Professional water quality assessment",
+        "High-precision measurement across parameters",
+        "Comprehensive laboratory data suite"
+      ]
+    },
+    {
+      "name": "Intelligent Calibration System",
+      "value": [
+        "Automatic calibration for all parameters",
+        "Clear on-screen calibration guidance",
+        "Multi-point pH calibration (1-3 points)",
+        "Simple user calibration processes"
+      ]
+    },
+    {
+      "name": "Advanced Compensation Technology",
+      "value": [
+        "Automatic Temperature Compensation (ATC)",
+        "Integrated barometric pressure compensation",
+        "Manual salinity compensation for DO",
+        "Enhanced measurement accuracy"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Package",
+      "value": [
+        "Includes pH and polarographic DO probes",
+        "Comprehensive buffer and maintenance solutions",
+        "Flexible probe holder for easy positioning",
+        "Ready-to-use professional test kit"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.00 to 20.00 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.01 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/0.01"
+        },
+        {
+          "key": "Calibration",
+          "value": "3-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.1% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/1"
+        },
+        {
+          "value": "Wide measurement capability"
+        }
+      ]
+    },
+    {
+      "name": "DO Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00–20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0–200.0%"
+        },
+        {
+          "value": "Automatic pressure compensation"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Temperature Range",
+          "value": "0.0–100.0°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "value": "Complete probe and solution kit"
+        }
+      ]
+    }
+  ],
+  "id": "dpd100",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

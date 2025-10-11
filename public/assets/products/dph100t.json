@@ -1,0 +1,143 @@
+{
+   "meta": {
+    "title": "DPH100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPH100T Touch Screen pH Meter from Spark Scientific Pvt Ltd features a digital display and high accuracy for professional lab use.",
+    "keywords": "DPH100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+
+  },
+  "heading": "DPH100T",
+  "sub_heading": "Benchtop Touch Screen pH/ORP Meter",
+  "overview": [
+    "The DPH100T Benchtop Touch Screen Meter changes the face of pH and ORP testing with ease and accuracy. The advanced single parameter benchtop analyzer features an innovative 7\" touch screen laboratory meter that makes easy operation a reality. This simple to operate lab instrument provides automatic calibration and accurate measurement resulting in better labor efficiency. This touch screen laboratory monitor is not just a pH meter—it is also a multifunction benchtop meter for data logging and export. DPH100T is a sophisticated piece of technology that will offer simple operation, raising the bar for laboratory equipment and a very high-quality lab instrument in research, quality control, and pharmaceutical uses."
+  ],
+  "product_images": [
+    {
+      "src": "dph100t.png",
+      "alt": "DPH100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Screen Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "User-friendly graphic interface",
+        "Intuitive gesture-based navigation",
+        "Easy parameter setup and viewing"
+      ]
+    },
+    {
+      "name": "High-Precision Measurement",
+      "value": [
+        "Exceptional pH accuracy (±0.002pH)",
+        "Wide pH measurement range (-2.000~20.000)",
+        "Advanced ORP measurement capability",
+        "Automatic Temperature Compensation"
+      ]
+    },
+    {
+      "name": "Intelligent Calibration System",
+      "value": [
+        "Up to 5-point automatic calibration",
+        "Smart calibration prompts",
+        "Flexible calibration options",
+        "Calibration data storage"
+      ]
+    },
+    {
+      "name": "Complete Laboratory Solution",
+      "value": [
+        "Integrated magnetic stirrer",
+        "Refillable glass pH electrode",
+        "Multiple data export options",
+        "Professional probe holder included"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000 to 20.000 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.01/0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "5-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.03% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/1"
+        },
+        {
+          "value": "Wide measurement capability"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0-100.0°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "ATC Range",
+          "value": "0.0-100.0°C"
+        },
+        {
+          "value": "Dual unit display"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Display",
+          "value": "7-inch touch screen"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Accessories",
+          "value": "Complete professional kit"
+        }
+      ]
+    }
+  ],
+  "id": "dph100t",
+  "sub_category_id":"benchtop-touch-screen-single-parameter"
+}

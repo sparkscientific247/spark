@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "DORP1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DORP1+ Bluetooth Pocket Tester by Spark Scientific Pvt Ltd offers smart ORP testing with Bluetooth connectivity for efficient field analysis.",
+    "keywords": "DPH1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DORP1+",
+  "sub_heading": "Pocket Tester with Bluetooth",
+  "overview": [
+    "Introducing the DORP1+, the smart Portable water tester dedicated to accurate Oxidation-Reduction Potential (ORP) measurement. The DORP1+ pocket tester (Bluetooth) is designed with robust hardware and smart connectivity to bring you the same accuracy as traditional laboratory equipment in your field site. The DORP1+ has a reliable replaceable probe tester system and was designed to be used by professionals in water quality, aquaculture, and environmental monitoring. The DORP1+ has built-in Bluetooth allowing it to sync data to your mobile device, providing functionality like timing datalogging, classifying sample IDs, and switching between different display modes. It's the new connected modern instrument among laboratory instruments."
+  ],
+  "product_images": [
+    {
+      "src": "DORP1+ (1).png",
+      "alt": "DORP1+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Connected Performance",
+      "value": [
+        "Bluetooth mobile app connectivity",
+        "Multiple data display modes",
+        "Timing datalogging capability",
+        "Sample ID classification system"
+      ]
+    },
+    {
+      "name": "Advanced ORP Measurement",
+      "value": [
+        "High accuracy ORP testing",
+        "Wide ORP measurement range",
+        "Automatic Temperature Compensation",
+        "Calibration reminder function"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear operation guider",
+        "Replaceable probe design",
+        "Long-lasting battery life",
+        "Simple one-hand operation"
+      ]
+    },
+    {
+      "name": "Complete Field Solution",
+      "value": [
+        "IP67 waterproof protection",
+        "Hard carrying case included",
+        "Standard ORP solution",
+        "Ready for immediate use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-1000.0 to +1000.0 mV"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/1 mV"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.1% F.S."
+        },
+        {
+          "value": "Wide measurement capability"
+        }
+      ]
+    },
+    {
+      "name": "Temperature & Smart Features",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-60°C (32-140°F)"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Automatic data logging"
+        },
+        {
+          "key": "Sample ID classification"
+        }
+      ]
+    },
+    {
+      "name": "General Operation",
+      "value": [
+        {
+          "value": "Calibration reminder"
+        },
+        {
+          "value": "Various display modes"
+        },
+        {
+          "value": "Operation guider"
+        },
+        {
+          "value": "Bluetooth connectivity"
+        }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        {
+          "value": "DORP1-S ORP probe"
+        },
+        {
+          "value": "Standard ORP solution (222 mV)"
+        },
+        {
+          "value": "KCl soaking solution"
+        },
+        {
+          "value": "Hard carrying case & vial"
+        }
+      ]
+    }
+  ],
+  "id": "dorp1-plus",
+  "sub_category_id": "pocket-testers-bluetooth"
+}

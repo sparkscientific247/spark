@@ -1157,14 +1157,24 @@
     "description": "The MS-H280-B1000 LCD Digital Magnetic Stirrer is a complete laboratory solution that presents "
   },
   {
+    "id": "ms-h280-100",
+    "name": "MS-H280-F100",
+    "sub_category_id": "magnetic-hotplate-stirrer",
+    "img_path": "MS-H280-F100.png",
+    "alt": "MS-H280-F100",
+    "keywords": "MS-H280-F100, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer,MS-H280-F100 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-F100 LCD Digital Magnetic Stirrer caters to the demands of a laboratory space by"
+  },
+  {
     "id": "ms-h280-f250",
     "name": "MS-H280-F250",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H280-F250.png",
     "alt": "MS-H280-F250",
-    "keywords": "MS-H280-F100, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer,MS-H280-F100 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
-    "description": "The MS-H280-F100 LCD Digital Magnetic Stirrer caters to the demands of a laboratory space"
+    "keywords": "MS-H280-F250, LCD Digital Magnetic Stirrer , Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F250 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-F250 LCD Digital Magnetic Stirrer offers professional functionality for laboratory "
   },
+
   {
     "id": "ms-h280-f500",
     "name": "MS-H280-F500",
@@ -1538,7 +1548,7 @@
     "id": "dep-600",
     "name": "DEP-600",
     "sub_category_id": "electrophoresis-power-supplies",
-    "img_path": "DEP-600.png",
+    "img_path": "DEP-600 (1).png",
     "alt": "DEP-600",
     "keywords": "DEP-600, DEP-600 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products",
     "description": "The DLAB DEP-600 Electrophoresis Power Supply is the top-of-the-line laboratory devices, "
@@ -1565,7 +1575,7 @@
     "id": "dl-mini01",
     "name": "DL-Mini01",
     "sub_category_id": "electrophoresis-tank",
-    "img_path": "DL-Mini01.png",
+    "img_path": "DL-MINI01.png",
     "alt": "DL-Mini01",
     "keywords": "DL-Mini01, DL-Mini01 Vertical electrophoresis tank (double plate), Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
     "description": "The DL-Mini01 Vertical Electrophoresis Tank (Double Plate) is a small, high-performance "
@@ -1573,8 +1583,8 @@
   {
     "id": "dl-mini04",
     "name": "L-Mini04",
-     "sub_category_id": "electrophoresis-tank",
-    "img_path": "L-Mini04.png",
+    "sub_category_id": "electrophoresis-tank",
+    "img_path": "DL-MINI04.png",
     "alt": "L-Mini04",
     "keywords": "DL-Mini04, DL-Mini04 Vertical electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
     "description": "The DL-Mini04 Vertical Electrophoresis Tank is an efficient, highly functional, and fully adjustable"
@@ -1582,7 +1592,7 @@
   {
     "id": "dl-zy02",
     "name": "DL-ZY02",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-ZY02.png",
     "alt": "DL-ZY02",
     "keywords": "DL-ZY02, DL-ZY02 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1591,7 +1601,7 @@
   {
     "id": "dl-zy03",
     "name": "DL-ZY03",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-ZY03.png",
     "alt": "DL-ZY03",
     "keywords": "DL-ZY03, DL-ZY03 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1600,7 +1610,7 @@
   {
     "id": "dl-zy04",
     "name": "DL-ZY04",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-ZY04.png",
     "alt": "DL-ZY04",
     "keywords": "DL-ZY04, DL-ZY04 Transfer electrophoresis tank, Vertical electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1609,7 +1619,7 @@
   {
     "id": "dl-sub01",
     "name": "DL-SUB01",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-SUB01.png",
     "alt": "DL-SUB01",
     "keywords": "DL-SUB01, DL-SUB01 Horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1618,7 +1628,7 @@
   {
     "id": "dl-sub02",
     "name": "DL-SUB02",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-SUB02.png",
     "alt": "DL-SUB02",
     "keywords": "DL-SUB02, DL-SUB02 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1627,7 +1637,7 @@
   {
     "id": "dl-sub03",
     "name": "DL-SUB03",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-SUB03.png",
     "alt": "DL-SUB03",
     "keywords": "DL-SUB03, DL-SUB03 Multi-functional horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
@@ -1636,10 +1646,298 @@
   {
     "id": "dl-sub03-plus",
     "name": "DL-SUB03+",
-      "sub_category_id": "electrophoresis-tank",
+    "sub_category_id": "electrophoresis-tank",
     "img_path": "DL-SUB03+.png",
     "alt": "DL-SUB03+",
     "keywords": "DL-SUB03+, DL-SUB03+ Multi-functional blue light integrated horizontal electrophoresis tank, Horizonta electrophoresis tank, Electrophoresis Tank, DLAB Electrophoresis Tank, electrophoresis apparatus, gel electrophoresis, electrophoresis system, electrophoresis cell, lab equipment, scientific instruments",
     "description": "The DL-SUB03+ Multi-functional Blue Light Integrated Horizontal Electrophoresis Tank from"
+  },
+  {
+    "id": "dph1",
+    "name": "DPH1",
+    "sub_category_id": "pocket-testers",
+    "img_path": "DPH1.png",
+    "alt": "DPH1",
+    "keywords": "DPH1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "Discover the next generation of Portable Water Testers, small yet powerful, perfect for real-time, "
+  },
+  {
+    "id": "dorp1",
+    "name": "DORP1",
+    "sub_category_id": "pocket-testers",
+    "img_path": "DORP1.png",
+    "alt": "DORP1",
+    "keywords": "DORP1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "The DORP1 Pocket Tester is a portable water tester developed for the precise measurement"
+  },
+  {
+    "id": "dec1",
+    "name": "Dec1",
+    "sub_category_id": "pocket-testers",
+    "img_path": "DEC1.png",
+    "alt": "Dec1",
+    "keywords": "Dec1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "The DEC 1 Pocket Tester is an adaptable portable water tester designed for accurate measurements"
+  },
+  {
+    "id": "dpc1",
+    "name": "DPC1",
+    "sub_category_id": "pocket-testers",
+    "img_path": "DPC1.png",
+    "alt": "DPC1",
+    "keywords": "DPC1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "The DPC1 sets a new standard for portable testing as the best multi-parameter tester. This "
+  },
+  {
+    "id": "dph1-plus",
+    "name": "DPH1+",
+    "sub_category_id": "pocket-testers-bluetooth",
+    "img_path": "DPH1+ (1).png",
+    "alt": "DPH1+",
+    "keywords": "DPH1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "Introducing the DPH1+, the smart pH pocket tester that combines Bluetooth connectivity with "
+  },
+  {
+    "id": "dorp1-plus",
+    "name": "DORP1+",
+    "sub_category_id": "pocket-testers-bluetooth",
+    "img_path": "DORP1+ (1).png",
+    "alt": "DORP1+",
+    "keywords": "DORP1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "Introducing the DORP1+, the smart Portable water tester dedicated to accurate "
+  },
+  {
+    "id": "dec1-plus",
+    "name": "DEC1 +",
+    "sub_category_id": "pocket-testers-bluetooth",
+    "img_path": "DEC1+.png",
+    "alt": "DEC1 +",
+    "keywords": "DEC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "Introducing the DEC1+, the smart Portable water tester designed to accurately measure "
+  },
+  {
+    "id": "dpc1-plus",
+    "name": "DPC1 +",
+    "sub_category_id": "pocket-testers-bluetooth",
+    "img_path": "DPC1+ (1).png",
+    "alt": "DPC1 +",
+    "keywords": "DPC1 +, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "description": "The DPC1+ signals a new era in portable analysis as the most intelligent multi-parameter tester "
+  },
+  {
+    "id": "dph10",
+    "name": "DPH10",
+    "sub_category_id": "portable-meters-single-parameter",
+    "img_path": "DPH10.png",
+    "alt": "DPH10",
+    "keywords": "DPH10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments",
+    "description": "The DPH10 establishes the industry benchmark for Portable Meters (Single Parameter). This"
+  },
+  {
+    "id": "dorp10",
+    "name": "DORP10",
+    "sub_category_id": "portable-meters-single-parameter",
+    "img_path": "DORP10.png",
+    "alt": "DORP10",
+    "keywords": "DORP10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments",
+    "description": "The DORP10 establishes the benchmark for Portable Meters (Single-Parameter), providing "
+  },
+  {
+    "id": "dec10",
+    "name": "DEC10",
+    "sub_category_id": "portable-meters-single-parameter",
+    "img_path": "DEC10.png",
+    "alt": "Dec10",
+    "keywords": "Dec10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments",
+    "description": "The DEC10 establishes a new accuracy level in Portable Meters (Single Parameter) and provides a "
+  },
+  {
+    "id": "ddo10-polarographic-type",
+    "name": "DDO10(Polarographic Type)",
+    "sub_category_id": "portable-meters-single-parameter",
+    "img_path": "DDO10.png",
+    "alt": "DDO10(Polarographic Type)",
+    "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments",
+    "description": "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter),"
+  },
+  {
+    "id": "ddopro10-optical-type",
+    "name": "DDOPRO10(Optical Type)",
+    "sub_category_id": "portable-meters-single-parameter",
+    "img_path": "DDOPRO10.png",
+    "alt": "DDOPRO10(Optical Type)",
+    "keywords": "DDOPRO10(Optical Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments",
+    "description": "The DDOPRO10 (Optical Type) embodies the highest level of optical dissolved oxygen sensing in "
+  },
+  {
+    "id": "dpc10",
+    "name": "DPC10",
+    "sub_category_id": "portable-meters-multiple-parameter",
+    "img_path": "DPC10.png",
+    "alt": "DPC10",
+    "keywords": "DPC10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument",
+    "description": "The DPC10 is a new level of field testing for the best in class Portable Multi-Parameter Meter, and "
+  },
+  {
+    "id": "dpd10",
+    "name": "DPD10",
+    "sub_category_id": "portable-meters-multiple-parameter",
+    "img_path": "DPD10.png",
+    "alt": "DPD10",
+    "keywords": "DPD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument",
+    "description": "The DPD10 raises field testing to a new level as the Ultimate Portable Multi-Parameter Meter "
+  },
+  {
+    "id": "dcd10",
+    "name": "DCD10",
+    "sub_category_id": "portable-meters-multiple-parameter",
+    "img_path": "DCD10.png",
+    "alt": "DCD10",
+    "keywords": "DCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument",
+    "description": "The DCD10 is the ultimate in field testing as a superior Portable Multi-Parameter Meter that"
+  },
+  {
+    "id": "dpo10",
+    "name": "DPO10",
+    "sub_category_id": "portable-meters-multiple-parameter",
+    "img_path": "DPO10.png",
+    "alt": "DPO10",
+    "keywords": "DPO10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument",
+    "description": "The DPO10 sets a new benchmark in precision as a dedicated Portable Multi-Parameter Meter, "
+  },
+  {
+    "id": "dpcd10",
+    "name": "DPCD10",
+    "sub_category_id": "portable-meters-multiple-parameter",
+    "img_path": "DPCD10.png",
+    "alt": "DPCD10",
+    "keywords": "DPCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument",
+    "description": "The DPCD10 is the most advanced water testing technology available in an all-in-one Portable  "
+  },
+  {
+    "id": "dph100",
+    "name": "DPH100",
+    "sub_category_id": "benchtop-classical-series-single-parameter",
+    "img_path": "DDO100.png",
+    "alt": "DPH100",
+    "keywords": "DPH100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DPH100 Benchtop Single Parameter Meter exemplifies laboratory measurement reliability and "
+  },
+  {
+    "id": "dec100",
+    "name": "DEC100",
+    "sub_category_id": "benchtop-classical-series-single-parameter",
+    "img_path": "DEC100.png",
+    "alt": "DEC100",
+    "keywords": "DEC100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "TThe DEC100 Benchtop Single Parameter Meter is a fundamental instrument for precise "
+  },
+  {
+    "id": "ddo100",
+    "name": "DDO100",
+    "sub_category_id": "benchtop-classical-series-single-parameter",
+    "img_path": "DPH100.png",
+    "alt": "DDO100",
+    "keywords": "DDO100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DDO100 Benchtop Single Parameter Meter is a high-quality instrument for analyzing "
+  },
+  {
+    "id": "dpc100",
+    "name": "DPC100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter",
+    "img_path": "DPC100.png",
+    "alt": "DPC100",
+    "keywords": "DPC100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DPC100 from our BENCHTOP-Classical range is a flexible multi-parameter meter for "
+  },
+  {
+    "id": "dpd100",
+    "name": "DPD100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter",
+    "img_path": "DPD100.png",
+    "alt": "DPD100",
+    "keywords": "DPD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DPD100 from BENCHTOP-Classical series (Multi parameter) is a powerful tool for your "
+  },
+  {
+    "id": "dcd100",
+    "name": "DCD100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter",
+    "img_path": "DCD100.png",
+    "alt": "DCD100",
+    "keywords": "DCD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DCD100, rated to the BENCHTOP-Classical (Multi parameter) series, is the ultimate unit "
+  },
+  {
+    "id": "dpcd100",
+    "name": "DPCD100",
+    "sub_category_id": "benchtop-classical-series-multi-parameter",
+    "img_path": "DPCD100.png",
+    "alt": "DPCD100",
+    "keywords": "DPCD100, BENCHTOP-Classical series（Multi parameter）, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments",
+    "description": "The DPCD100 signifies the highest model in the BENCHTOP-Classical (Multi parameter) series, "
+  },
+  {
+    "id": "dph100t",
+    "name": "DPH100T",
+    "sub_category_id": "benchtop-touch-screen-single-parameter",
+    "img_path": "dph100t.png",
+    "alt": "DPH100T",
+    "keywords": "DPH100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "The DPH100T Benchtop Touch Screen Meter changes the face of pH and ORP testing with ease "
+  },
+  {
+    "id": "dec100t",
+    "name": "DEC100T",
+    "sub_category_id": "benchtop-touch-screen-single-parameter",
+    "img_path": "DEC100T.png",
+    "alt": "DEC100T",
+    "keywords": "DEC100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "With the DEC100T Benchtop Touch Screen Meter, you will set yourself for a new standard in"
+  },
+  {
+    "id": "ddo100t",
+    "name": "DDO100T",
+    "sub_category_id": "benchtop-touch-screen-single-parameter",
+    "img_path": "DDO100T.png",
+    "alt": "DDO100T",
+    "keywords": "DDO100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "The DDO100T Benchtop Touch Screen Meter offers the highest level of accuracy in dissolved "
+  },
+  {
+    "id": "dpc100t",
+    "name": "DPC100T",
+    "sub_category_id": "benchtop-touch-screen-multi-parameter",
+    "img_path": "DPC100T.png",
+    "alt": "DPC100T",
+    "keywords": "DPC100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "Touch Screen (Multi Parameter) Benchtop Series signifies the future of laboratory analysis through "
+  },
+  {
+    "id": "dpd100t",
+    "name": "DPD100T",
+    "sub_category_id": "benchtop-touch-screen-multi-parameter",
+    "img_path": "DPD100T.png",
+    "alt": "DPD100T",
+    "keywords": "DPD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "The DPD100T from our BENCHTOP - Touch screen (Multi parameter) series is the ultimate "
+  },
+  {
+    "id": "dcd100t",
+    "name": "DCD100T",
+    "sub_category_id": "benchtop-touch-screen-multi-parameter",
+    "img_path": "DCD100T.png",
+    "alt": "DCD100T",
+    "keywords": "DCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "The DCD100T BENCHTOP - Touch screen (Multi parameter) meter provides the utmost accuracy "
+  },
+  {
+    "id": "dpcd100t",
+    "name": "DPCD100T",
+    "sub_category_id": "benchtop-touch-screen-multi-parameter",
+    "img_path": "DPCD100T.png",
+    "alt": "DPCD100T",
+    "keywords": "DPCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments",
+    "description": "The DPCD100T is the flagship model in the BENCHTOP - Touch screen (multi parameter) series. It "
   }
 ]

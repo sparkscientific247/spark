@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "DPH1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DPH1+ Bluetooth Pocket Tester from Spark Scientific Pvt Ltd enables wireless data logging and accurate pH measurement with mobile app connectivity.",
+    "keywords": "DPH1+, Pocket Testers(Bluetooth), Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    },
+
+    "heading": "DPH1+",
+  "sub_heading": "Bluetooth Pocket Tester",
+  "overview": [
+    "Introducing the DPH1+, the smart pH pocket tester that combines Bluetooth connectivity with lab-class accuracy. This advanced portable water tester is designed for professionals who need precise pH and ORP values. As a dedicated multi-parameter acidity and oxidation reduction potential tester with a replaceable probe system, the DPH1+ delivers reliable lab-level performance in the field, featuring calibration reminders, sample ID classifications, and timing datalogging. With seamless Bluetooth connectivity, your mobile device becomes a smart data hub, making the DPH1+ the most connected tool for modern laboratory and field applications."
+  ],
+  "product_images": [
+    {
+      "src": "DPH1+ (1).png",
+      "alt": "DPH1+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Connected Performance",
+      "value": [
+        "Bluetooth mobile app connectivity",
+        "Multiple data display modes",
+        "Timing datalogging capability",
+        "Sample ID classification system"
+      ]
+    },
+    {
+      "name": "Advanced pH & ORP Measurement",
+      "value": [
+        "High accuracy pH testing",
+        "Wide ORP measurement range",
+        "Automatic Temperature Compensation",
+        "Multi-point automatic calibration"
+      ]
+    },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Clear operation guider",
+        "Calibration reminder function",
+        "Replaceable probe design",
+        "Long-lasting battery life"
+      ]
+    },
+    {
+      "name": "Complete Field Solution",
+      "value": [
+        "IP67 waterproof protection",
+        "Hard carrying case included",
+        "Full calibration solutions",
+        "Ready for immediate use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        { "key": "Range", "value": "-2.00 to 16.00 pH" },
+        { "key": "Resolution", "value": "0.1/0.01 pH" },
+        { "key": "Accuracy", "value": "±0.01 pH" },
+        { "value": "3-point automatic calibration" }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
+        { "key": "Resolution", "value": "0.1/1 mV" },
+        { "key": "Accuracy", "value": "±0.1% F.S." },
+        { "value": "Wide measurement capability" }
+      ]
+    },
+    {
+      "name": "Temperature & Smart Features",
+      "value": [
+        { "key": "Range", "value": "0-60°C (32-140°F)" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "value": "Automatic Data Logging" },
+        { "value": "Sample ID Classification" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "DPH1-S pH/ORP probe" },
+        { "value": "pH buffer solutions (4.00/7.00/10.01)" },
+        { "value": " KCl soaking solution" },
+        { "value": "Hard carrying case & vials" }
+      ]
+    }
+  ],
+  "id": "dph1-plus",
+  "sub_category_id": "pocket-testers-bluetooth"
+}

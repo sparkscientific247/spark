@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "DPC1 - Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "DPC1 Pocket Tester by Spark Scientific Pvt Ltd delivers precise ion measurement for portable, on-site testing.",
+    "keywords": "DPC1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPC1",
+  "sub_heading": "Pocket Tester",
+  "overview": [
+    "The DPC1 sets a new standard for portable testing as the best multi-parameter tester. This innovative portable water tester has an interchangeable smart probe, so it works as a pH pocket tester, conductivity tester, and TDS tester all in one small, rugged device. The DPC1 provides the accuracy for which laboratory instruments are known, in a piece of equipment you can bring anywhere. It provides a definitive response for professionals in the fields of water treatment, aquaculture, or research, who demand systematic and reliable data in the palm of their hand, and on location at their field site. It provides proof that the power of laboratory instruments can go anywhere."
+  ],
+  "product_images": [
+    {
+      "src": "DPC1.png",
+      "alt": "DPC1"
+    },
+    {
+      "src": "DPC1 (1).png",
+      "alt": "DPC1"
+    }
+  ],
+  "features": [
+    {
+      "name": "Unmatched Multi-Parameter Testing",
+      "value": [
+        "All-in-one pH, ORP, Conductivity, TDS tester",
+        "High accuracy across all parameters",
+        "Automatic Temperature Compensation (ATC)",
+        "Auto-ranging and auto-calibration"
+      ]
+    },
+    {
+      "name": "User-Centric Intelligent Design",
+      "value": [
+        "Easy probe replacement system",
+        "Simple, intuitive one-button operation",
+        "Clear backlit LCD display",
+        "Automatic power-off function"
+      ]
+    },
+    {
+      "name": "Rugged & Portable Protection",
+      "value": [
+        "Compact, pocket-sized design",
+        "IP67 rated waterproof body",
+        "Protective hard carrying case",
+        "Integrated field-ready lanyard"
+      ]
+    },
+    {
+      "name": "Complete Ready-to-Use Kit",
+      "value": [
+        "Pre-installed DPC1-S probe",
+        "Full set of calibration solutions",
+        "Pre-loaded batteries",
+        "Comprehensive accessory set"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH & ORP Performance",
+      "value": [
+        { "key": "pH Range", "value": "-2.00 to 16.00 pH" },
+        { "key": "ORP Range", "value": "-1000.0 to +1000.0 mV" },
+        { "key": "High pH Accuracy", "value": "±0.01 pH" },
+        { "value": "Multi-point automatic calibration" }
+      ]
+    },
+    {
+      "name": "Conductivity & TDS Performance",
+      "value": [
+        { "key": "Conductivity Range", "value": "0-19.99 mS/cm" },
+        { "key": "TDS Range", "value": "0.0 mg/L-10.0 g/L" },
+        { "key": "Salinity Measurement", "value": "0-10 ppt" },
+        { "value": "Auto-ranging capability" }
+      ]
+    },
+    {
+      "name": "Temperature & General Specs",
+      "value": [
+        { "value": "Wide temperature 0-60°C" },
+        { "value": "High temperature Accuracy ±0.2°C" },
+        { "value": "Automatic compensation" },
+        { "value": "Battery Life long" }
+      ]
+    },
+    {
+      "name": "Included Accessories",
+      "value": [
+        { "value": "DPC1-S multi-parameter probe" },
+        { "value": "pH buffer solutions (4.00/7.00)" },
+        { "value": "KCl soaking solution" },
+        { "value": "Hard carrying case & vials" }
+      ]
+    }
+  ],
+  "id": "dpc1",
+  "sub_category_id": "pocket-testers"
+}

@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "DPCD100T - Benchtop Touch Screen (Multi Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPCD100T Benchtop Touch Screen Meter from Spark Scientific Pvt Ltd ensures comprehensive lab analysis with precision and efficiency.",
+    "keywords": "DPCD100T, BENCHTOP - Touch screen, BENCHTOP - Touch screen （Multi parameter）, Multi parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPCD100T",
+  "sub_heading": "Benchtop Touch Screen Multi-Parameter Meter",
+  "overview": [
+    "The DPCD100T is the flagship model in the BENCHTOP - Touch screen (multi parameter) series. It provides the most complete all-in-one water quality analysis platform. This ultimate multi parameter benchtop analyzer includes high quality pH, ORP, conductivity (TDS, Salinity, Resistivity), and dissolved oxygen measurement. The 7″ brilliant touch screen laboratory meter provides the easiest lab instrument experience and will streamline even the most complex testing procedures. Fully automatic calibration, data logging, and a built-in magnetic stirrer deliver maximum efficiency for this multi-function benchtop meter. The DPCD100T is the ultimate laboratory instrument for the most demanding pharmaceuticals, environmental, and industrial research."
+  ],
+  "product_images": [
+    {
+      "src": "DPCD100T.png",
+      "alt": "DPCD100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive multi-parameter management",
+        "User-friendly graphic interface",
+        "Easy data visualization and navigation"
+      ]
+    },
+    {
+      "name": "Complete Multi-Parameter Analysis",
+      "value": [
+        "All-in-one pH, ORP, Conductivity & DO",
+        "Ultra-precise pH measurement (±0.002pH)",
+        "Wide conductivity range (0-2000 mS/cm)",
+        "Professional dissolved oxygen analysis"
+      ]
+    },
+    {
+      "name": "Intelligent Operation System",
+      "value": [
+        "Up to 5-point automatic pH calibration",
+        "1-point automatic conductivity calibration",
+        "Advanced automatic DO compensation",
+        "Integrated data logging and storage"
+      ]
+    },
+    {
+      "name": "Professional Laboratory Suite",
+      "value": [
+        "Integrated magnetic stirrer",
+        "Complete professional probe set",
+        "Comprehensive calibration solutions",
+        "Multiple data export capabilities"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.000 to 20.000 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.002 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.01/0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "5-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-2000.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "DO Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.00-20.00 mg/L"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.30 mg/L"
+        },
+        {
+          "key": "Saturation",
+          "value": "0.0-200.0%"
+        },
+        {
+          "key": "Automatic Pressure Compensation",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "ORP Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "Temperature Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        }
+      ]
+    }
+  ],
+  "id": "dpcd100t",
+  "sub_category_id": "benchtop-classical-series-multi-parameter"
+}

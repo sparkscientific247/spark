@@ -1,0 +1,142 @@
+{
+   "meta": {
+    "title": "DEC100T - Benchtop Touch Screen (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DEC100T Conductivity Meter by Spark Scientific Pvt Ltd offers a smart touch interface with fast and precise EC readings.",
+    "keywords": "DEC100T, Benchtop Touch Screen Meter, Single parameter benchtop analyzer, 7″ touch screen laboratory meter, User-friendly lab instrument, Automatic calibration meter, Multi-function benchtop meter, laboratory equipment, laboratory instruments"
+ },
+  "heading": "DEC100T",
+  "sub_heading": "Benchtop Touch Screen Conductivity Meter",
+  "overview": [
+    "With the DEC100T Benchtop Touch Screen Meter, you will set yourself for a new standard in conductivity analysis. The advanced single parameter benchtop analyzer consists of a user-responsive 7″ touch screen laboratory meter, thereby allowing for complex measurements to be made in the utmost straightforward ideal. As a true user-friendly laboratorial instrument, the DEC100T offers automatic calibration, taking the additional hassle of ensuring your laboratory readings of Conductivity, TDS, Salinity, and Resistivity are accurate and reliable. Furthermore, the DEC100T offers multi-function benchtop meter capabilities, including data logging and an integrated magnetic stirrer, streamlining your laboratory people's workflow. The DEC100T is a fundamental part of modern laboratory equipment, offering high reliability and efficiency for any laboratory environment."
+  ],
+  "product_images": [
+    {
+      "src": "DEC100T.png",
+      "alt": "DEC100T"
+    }
+  ],
+  "features": [
+    {
+      "name": "Advanced Touch Interface",
+      "value": [
+        "7-inch high-resolution touch screen",
+        "Intuitive graphic user interface",
+        "Simple gesture-based navigation",
+        "Easy parameter selection and setup"
+      ]
+    },
+    {
+      "name": "High-Precision Conductivity",
+      "value": [
+        "Wide measurement range (0-2000 mS/cm)",
+        "High accuracy (±0.5% F.S.)",
+        "Auto-ranging across multiple scales",
+        "Adjustable TDS factor"
+      ]
+    },
+    {
+      "name": "Intelligent Operation",
+      "value": [
+        "Automatic one-point calibration",
+        "Automatic Temperature Compensation",
+        "Integrated data logging function",
+        "Multi-parameter measurement"
+      ]
+    },
+    {
+      "name": "Complete Lab Solution",
+      "value": [
+        "Built-in magnetic stirrer",
+        "Glass ATC conductivity probe",
+        "Multiple data export options",
+        "Complete calibration solutions set"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Conductivity Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0-2000.0 mS/cm"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.5% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.001"
+        },
+        {
+          "key": "Calibration",
+          "value": "1-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "Derived Parameters",
+      "value": [
+        {
+          "key": "TDS Range",
+          "value": "0-100.0 g/L"
+        },
+        {
+          "key": "Salinity Range",
+          "value": "0-100 ppt"
+        },
+        {
+          "key": "Resistivity",
+          "value": "5.000Ω·cm-100.0MΩ·cm"
+        },
+        {
+          "value": "Auto-ranging capability"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0-100.0°C"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "ATC Range",
+          "value": "0.0-50.0°C"
+        },
+        {
+          "value": "Wide operating range"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk/PC/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Display",
+          "value": "7-inch touch screen"
+        },
+        {
+          "key": "Probe",
+          "value": "Glass ATC Conductivity Probe"
+        }
+      ]
+    }
+  ],
+  "id": "dec100t",
+  "sub_category_id": "benchtop-touch-screen-single-parameter"
+}

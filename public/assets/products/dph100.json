@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "DPH100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
+    "description": "DPH100 Benchtop pH Meter from Spark Scientific Pvt Ltd ensures precise lab measurements with easy calibration and stable readings.",
+    "keywords": "DPH100, Benchtop Single Parameter Meter, Classical series laboratory meter,Automatic calibration meter, ATC measurement instrument, Calibration indication device, Stable reading indication meter, Laboratory benchtop pH meter,laboratory equipment, laboratory instruments"
+  },
+  "heading": "DPH100",
+  "sub_heading": "Benchtop Single Parameter Meter",
+  "overview": [
+    "The DPH100 Benchtop Single Parameter Meter exemplifies laboratory measurement reliability and user-friendliness. As one of the instruments in our Classical series, it is designed for accurate pH, ORP, and temperature measurements. It is designed to facilitate your workflow with automatic calibration and a clear calibration indicator. The DPH100, in addition to integrated ATC (Automatic Temperature Compensation), will quickly provide a steady reading that you can rely on. This laboratory benchtop pH meter is the ideal combination of advanced technology and simple usage, making it an essential laboratory item for any setting whether it is research, QA/QC, or education."
+  ],
+  "product_images": [
+     {
+      "src": "DDO100.png",
+      "alt": "DPH100 "
+    },
+    {
+      "src": "DDO1001.png",
+      "alt": "DPH100 "
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision Measurement",
+      "value": [
+        "High-accuracy pH and ORP measurement",
+        "Automatic Temperature Compensation (ATC)",
+        "Stable reading indicator",
+        "Clear calibration confirmation"
+      ]
+    },
+    {
+      "name": "Efficient Operation",
+      "value": [
+        "1 to 3-point automatic calibration",
+        "Simultaneous parameter and temperature display",
+        "Data export via USB flash drive",
+        "Simple, intuitive keypad operation"
+      ]
+    },
+    {
+      "name": "Benchtop Design",
+      "value": [
+        "Classical series laboratory construction",
+        "Flexible probe holder included",
+        "Clear calibration status indication",
+        "Stable measurement readings"
+      ]
+    },
+    {
+      "name": "Complete Package",
+      "value": [
+        "Ready-to-use out of the box",
+        "Includes ATC pH probe and solutions",
+        "DC 12V power adaptor included",
+        "All essential lab accessories provided"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "pH Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "-2.00 to 20.00 pH"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.01 pH"
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/0.01"
+        },
+        {
+          "key": "Calibration",
+          "value": "1,2,3-point automatic"
+        }
+      ]
+    },
+    {
+      "name": "ORP Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "±1999.9 mV"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.1% F.S."
+        },
+        {
+          "key": "Resolution",
+          "value": "0.1/1"
+        },
+        {
+          "value": "Wide measurement capability"
+        }
+      ]
+    },
+    {
+      "name": "Temperature Performance",
+      "value": [
+        {
+          "key": "Range",
+          "value": "0.0-100.0°C (32.0-212.0°F)"
+        },
+        {
+          "key": "Accuracy",
+          "value": "±0.2°C"
+        },
+        {
+          "key": "ATC Range",
+          "value": "0.0-100.0°C"
+        },
+        {
+          "value": "Dual unit display"
+        }
+      ]
+    },
+    {
+      "name": "General Specifications",
+      "value": [
+        {
+          "key": "Data Export",
+          "value": "Flash disk/Printer"
+        },
+        {
+          "key": "Power Supply",
+          "value": "DC 12V"
+        },
+        {
+          "key": "Probe",
+          "value": "Plastic ATC pH probe D201T"
+        },
+        {
+          "key": "Solutions",
+          "value": "pH 4.00, 7.00, 10.01 buffers"
+        }
+      ]
+    }
+  ],
+  "id": "dph100",
+  "sub_category_id": "benchtop-classical-series-single-parameter"
+}
