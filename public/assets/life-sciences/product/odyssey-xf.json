@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Odyssey XF | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Discover the Odyssey XF Imaging System from Spark Scientific Pvt Ltd – advanced fluorescence and chemiluminescence imaging for high-resolution Western blot and gel analysis with unmatched precision.",
+    "keywords": "Odyssey XF, Odyssey XF Imaging System, LICORbio Odyssey XF, Near-Infrared (NIR) imaging, Chemiluminescent detection, FieldBrite™ technology, two-channel multiplex fluorescence, Chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels, Image Studio™ Software, Empiria Studio® Software, LI-COR® Acquisition Software, Workflow-driven image acquisition & analysis"
+  },
+  "heading": "Odyssey XF",
+  "sub_heading": "Life Sciences",
+  "overview": [
+    "The Odyssey XF Imaging System from LICORbio is the most flexible imaging system on the market for sophisticated imaging tasks.  It has built-in Near-Infrared (NIR) imaging, chemiluminescent sensing, and patented FieldBrite™ technology that make it more sensitive, evenly lit, and able to see a wide variety of colors.  Researchers can clearly and consistently image chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels.  The system's two-channel multiplex fluorescence makes it possible to find numerous targets on the same blot, which speeds up workflows.  It uses Image Studio™ Software, Empiria Studio® Software, and LI-COR® Acquisition Software to make sure that image acquisition and analysis are done in a way that is driven by workflow, which leads to dependable, publication-quality results.  The Odyssey XF Imaging System sets a new standard for excellence in life science research by providing findings you can trust every time."
+  ],
+  "product_images": [
+    {
+      "src": "Odyssey-xf.webp",
+      "alt": "Odyssey XF"
+    }
+  ],
+  "features": [
+    {
+    "name": "Applications",
+    "value": [
+      "Glycoprotein Staining",
+      "Nucleic Acid Gel Imaging",
+      "Fluorescent Gel Staining",
+      "Quantitative Western Blots",
+      "Chemiluminescent Western Blots",
+      "Protein Arrays",
+      "Fluorescent Proteins"
+    ]
+  }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "12 cm W x 10 cm D (4.7” W x 3.9” D)"
+        },
+        {
+          "key": "XF Imaging Tray Inside Dimensions",
+          "value": "14 cm W x 12 cm D (5.5” W x 4.7” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "125 μm"
+        },
+        {
+          "key": "Dynamic Range",
+          "value": "> 6 logs (in a single acquisition)"
+        },
+        {
+          "key": "Detectors",
+          "value": "Low-noise CCD, thermoelectrically cooled (CCD pixel size: 6.45 μm)"
+        },
+        {
+          "key": "Light Sources",
+          "value": "525 nm LED; solid-state diode lasers at 685 nm & 785 nm"
+        },
+        {
+          "key": "Laser Lifetime",
+          "value": "20,000 hours"
+        },
+        {
+          "key": "Safety",
+          "value": "Class 1 Laser Product"
+        },
+        {
+          "key": "Uniformity",
+          "value": "Patented FieldBrite™ XT2 Technology, co-efficient of variation (CV) < 3% across field"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "41.4 cm W x 47.0 cm D x 67.3 cm H (16.3” W x 18.5” D x 26.5” H)"
+        },
+        {
+          "key": "Depth with Imaging Drawer Open",
+          "value": "59.7 cm (23.5”)"
+        },
+        {
+          "key": "Weight",
+          "value": "27 kg (60 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "*Dynamic range is obtained in a single acquisition. Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "odyssey-xf",
+  "sub_category_id": "life-sciences-page"
+}

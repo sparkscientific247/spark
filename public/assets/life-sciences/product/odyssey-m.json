@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Odyssey M | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The Odyssey M Imaging System from LI-COR is a high-performance multimodal imager designed for speed, versatility, and reliable imaging with advanced sCMOS sensor technology and onboard chemiluminescence capabilities.",
+    "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
+  },
+  "heading": "Odyssey M",
+  "sub_heading": "Imaging System",
+  "overview": [
+    "The Odyssey M Imaging System, produced by LI-COR, is capable of handling high-performance applications and is an advanced Odyssey M multimodal imager. Featuring a powerful sCMOS image sensor with 5-micron resolution, the Odyssey M can provide precise measurement capabilities with true six-log dynamic range for reproducing detection in all conditions. This 19-channel multimodal imager features line-scanning technology for rapid, accurate acquisition and an onboard chemiluminescence module for live imaging of western blots. The Odyssey M Imaging System supports multiplex fluorescence imaging across both visible and NIR wavelengths, allowing for a wide variety of assays and imaging applications. The Odyssey M is specially designed for easy integration with Image Studio™ Software, Empiria Studio® Software, and LICORbio Odyssey M Acquisition Software for rapid, efficient, workflow-driven image analysis. This Imaging System is perfect for leading and innovative core and research labs requiring speed, versatility, and reliability."
+  ],
+  "product_images": [
+    {
+      "src": "Odyssey-m.png",
+      "alt": "Odyssey M Imaging System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Applications",
+      "value": [
+        "EMSA / Gel Shift Assay",
+        "Glycoprotein Staining",
+        "In-Gel Western",
+        "Nucleic Acid Gel Imaging",
+        "Fluorescent Gel Staining",
+        "Quantitative Western Blots",
+        "Chemiluminescent Western Blots",
+        "Gene Knockdown / Knockout",
+        "Protein Arrays",
+        "ELISA",
+        "In-Cell Western™ Assay",
+        "On-Cell Western Assay",
+        "Protein Estimation Assays",
+        "RNAi Analysis",
+        "Fluorescent Proteins",
+        "Cell Health Assays",
+        "Virology",
+        "Tissue Section Imaging",
+        "Whole Slide Imaging (WSI)"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "25 cm W × 18 cm D (9.8” W × 7.1” D)"
+        },
+        {
+          "key": "Scan Area (Chemi)",
+          "value": "15 cm W × 11 cm D (5.9” W × 4.3” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "5, 10, 20, 50, or 100 µm"
+        },
+        {
+          "key": "Dynamic Range*",
+          "value": ">6 logs for chemiluminescence (optional) and fluorescence"
+        },
+        {
+          "key": "Detectors",
+          "value": "sCMOS image sensor; CCD sensor for chemiluminescence"
+        },
+        {
+          "key": "Laser Lifetime",
+          "value": "685 & 785 nm: 20,000 hrs; 488 & 520 nm: 40,000 hrs"
+        },
+        {
+          "key": "Safety",
+          "value": "Class 1 Laser Product"
+        },
+        {
+          "key": "Light Sources",
+          "value": "RGB LED (trans-illumination); RGB LED (reflective illumination); Solid-state diode lasers at 488, 520, 685, 785 nm"
+        },
+        {
+          "key": "Focusing",
+          "value": "Microscope adjustable -1 to 5 mm above scan bed for optimal signal-to-noise ratio"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "61 cm W × 76 cm D × 38 cm H (24” W × 30” D × 15” H)"
+        },
+        {
+          "key": "Height with Lid Open",
+          "value": "71 cm (28”)"
+        },
+        {
+          "key": "Weight",
+          "value": "55 kg (121 lbs) with chemiluminescence module; 52 kg (115 lbs) without module"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "*Dynamic range obtained in a single acquisition. Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "odyssey-m",
+  "sub_category_id": "life-sciences-page"
+}

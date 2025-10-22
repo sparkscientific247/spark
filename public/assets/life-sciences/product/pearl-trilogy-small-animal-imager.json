@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Pearl Trilogy Small Animal Imager | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The Pearl Trilogy Small Animal Imager from LICORbio is a powerful in‑vivo imaging system supporting dual‑channel NIR fluorescence and bioluminescence detection with >6‑log dynamic range, low‑noise CCD, and workflow‑driven software for small animal research.",
+    "keywords": "Pearl Trilogy, Pearl Trilogy Small Animal Imager, Small Animal Imager, LICORbio Pearl Trilogy, in vivo imaging system, small animal NIR imager, 2‑color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6‑log dynamic range, low‑noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI‑COR Acquisition Software, Empiria Studio® Software, workflow‑based acquisition and analysis tools"
+  },
+  "heading": "Pearl Trilogy Small Animal Imager",
+  "sub_heading": "Small Animal Imager",
+  "overview": [
+    "The Pearl Trilogy Small Animal Imager from LICORbio, which Spark Scientific supplies, is a sophisticated in‑vivo imaging system that is perfect for small‑animal research needing very high sensitivity and flexibility. This compact imager supports dual‑channel near‑infrared fluorescence and bioluminescence detection, enabling multiple targets to be visualized clearly. FieldBrite XT² uniform illumination, a low‑noise thermoelectrically‑cooled CCD detector and a >6‑log dynamic range ensure reproducible, high‑quality data. With its compact footprint and advanced software (Image Studio™, LI‑COR Acquisition, Empiria Studio®) for workflow‑based acquisition and analysis, the Pearl Trilogy brings high‑end imaging into modern research and teaching labs."
+  ],
+  "product_images": [
+    {
+      "src": "pearl-trilogy-small-animal-imager.webp",
+      "alt": "Pearl Trilogy Small Animal Imager"
+    }
+  ],
+  "features": [
+    {
+      "name": "Applications",
+      "value": [
+        "Biodistribution and Clearance",
+        "Bioluminescence Imaging",
+        "Bone Imaging",
+        "Fluorescent Protein Detection",
+        "Target Specificity",
+        "Therapeutic Delivery",
+        "Therapeutic Response",
+        "Vascular and Lymphatic Imaging"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "11.2 cm W × 8.4 cm D (4.4” W × 3.3” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "85, 170, or 255 µm"
+        },
+        {
+          "key": "Dynamic Range*",
+          "value": ">6 logs"
+        },
+        {
+          "key": "Detectors",
+          "value": "Low‑noise CCD, thermoelectrically cooled"
+        },
+        {
+          "key": "Acquisition Times",
+          "value": "500 ms to 60 s (depending on camera settings)"
+        },
+        {
+          "key": "Laser Lifetime",
+          "value": "20,000 hours of operation (Class 1 Laser Product)"
+        },
+        {
+          "key": "700 Channel Laser Source",
+          "value": "Excitation: 685 nm / Emission: 720 nm"
+        },
+        {
+          "key": "800 Channel Laser Source",
+          "value": "Excitation: 785 nm / Emission: 820 nm"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "41 cm W × 41 cm D × 66 cm H (16” W × 16” D × 26” H)"
+        },
+        {
+          "key": "Depth (Imaging Drawer Open)",
+          "value": "63.5 cm (25”)"
+        },
+        {
+          "key": "Weight",
+          "value": "25 kg (55 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Software Specifications",
+      "value": [
+        {
+          "key": "Image Studio™ Software v6.0",
+          "value": "Acquisition & Analysis (Windows 10/11, 64‑bit)"
+        },
+        {
+          "key": "LI‑COR® Acquisition Software v2.2",
+          "value": "Acquisition (Windows 10/11, 64‑bit)"
+        },
+        {
+          "key": "Empiria Studio® Software v3.2",
+          "value": "Analysis (Windows 10/11, 64‑bit)"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "*Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "pearl-trilogy-small-animal-imager",
+  "sub_category_id": "life‑sciences‑page"
+}

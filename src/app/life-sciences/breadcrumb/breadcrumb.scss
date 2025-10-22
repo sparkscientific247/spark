@@ -1,0 +1,44 @@
+:host {
+    .breadcrumb {
+        background-color: transparent;
+        justify-content: center;
+        margin-bottom: 15px;
+
+        .breadcrumb-item+.breadcrumb-item::before {
+            content: none !important; // Remove Bootstrap default slash
+        }
+
+        .breadcrumb-item a {
+            position: relative;
+            color: #ffffff;
+            text-decoration: none;
+            padding-right: 16px;
+            font-size: 16px;
+            line-height: 25px;
+
+            &::before {
+                position: absolute;
+                content: "\f105"; // Font Awesome right arrow
+                font-family: "Font Awesome 5 Free"; // For Free version
+                font-weight: 900; // For Free version, required
+                top: -1px;
+                right: 0;
+            }
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        .breadcrumb-item.active a::before {
+            content: none !important;
+        }
+
+        .breadcrumb-item.active {
+            color: #ffffff;
+            // font-weight: 600;
+            font-size: 18px;
+            line-height: 25px;
+        }
+    }
+}

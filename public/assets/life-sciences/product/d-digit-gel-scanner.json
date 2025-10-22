@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "D-DiGit Gel Scanner | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The D-DiGit Gel Scanner from LICORbio is a UV-free, compact DNA gel imager offering blue LED illumination, high-sensitivity CCD detection, and easy gel documentation with safe-stain compatibility.",
+    "keywords": "D-DiGit Gel Scanner, LICORbio D-DiGit, D-DiGit DNA Gel Scanner, Safe DNA gel imager, UV-free LED gel imaging, Blue LED illumination, High-sensitivity CCD detection, Safe-stain compatible scanner, Compact flatbed gel scanner, Benchtop gel imager, D-DiGit Acquisition Software, Image Studio™ Software, Empiria Studio® compatibility, USB 2.0 interface, Grayscale TIFF/JPEG outputs"
+  },
+  "heading": "D-DiGit® Gel Scanner",
+  "sub_heading": "Imaging System",
+  "overview": [
+    "The D-DiGit Gel Scanner from LICORbio D-DiGit, which you can get from Spark Scientific, is a safe DNA gel imager that can take accurate and dependable pictures of nucleic acids. This D-DiGit DNA Gel Scanner gives clear, repeatable findings thanks to its UV-free LED gel imaging, blue LED lighting, and high-sensitivity CCD detection. The compact flatbed gel scanner and tabletop gel imager design make the lab more efficient, and the safe-stain-compatible scanner works with a lot of different fluorescent dyes. This system works perfectly with D-DiGit Acquisition Software, Image Studio™ Software, and Empiria Studio®. It has a USB 2.0 interface and outputs grayscale TIFF/JPEG files. It makes gel documentation and analysis easier, making it the perfect choice for current research and educational labs."
+  ],
+  "product_images": [
+    {
+      "src": "d-digit-gel-scanner.webp",
+      "alt": "D-DiGit Gel Scanner"
+    }
+  ],
+  "features": [
+    {
+      "name": "Applications",
+      "value": [
+        "DNA gel imaging",
+        "Nucleic acid gel analysis documentation",
+        "Detection and gel extraction of DNA and RNA stained with fluorescent safe stains",
+        "Visualizing sample migration",
+        "Gel excision without contamination or gel transfer",
+        "Safe imaging without UV hazard exposure",
+        "Compatibility with SYBR Safe, GelGreen, GelRed stains"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "12.7 cm W × 17.8 cm D (5” W × 7” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "150, 300, or 600 dpi"
+        },
+        {
+          "key": "Image Generation and Format",
+          "value": "JPG (8 bit), TIFF (8 or 16 bit)"
+        },
+        {
+          "key": "Detectors",
+          "value": "CCD"
+        },
+        {
+          "key": "Light Source",
+          "value": "Blue LED"
+        },
+        {
+          "key": "Excitation",
+          "value": "475 nm (± 15 nm)"
+        },
+        {
+          "key": "Emission",
+          "value": "≥ 520 nm"
+        },
+        {
+          "key": "Sensitivity",
+          "value": "0.04 ng per band"
+        },
+        {
+          "value": "Specifications subject to change without notice"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "30.48 cm W × 30.48 cm D × 12.70 cm H (12” W × 12” D × 5” H)"
+        },
+        {
+          "key": "Weight without viewing shield",
+          "value": "4.8 kg (10.56 lbs)"
+        },
+        {
+          "key": "Weight with viewing shield",
+          "value": "5 kg (11 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Software Specifications",
+      "value": [
+        {
+          "key": "Operating System",
+          "value": "Microsoft Windows 7, 8, 10, or 11"
+        },
+        {
+          "key": "Hardware",
+          "value": "512 MB RAM or above; Pentium IV PC; 300 MB HDD or above"
+        }
+      ]
+    }
+  ],
+  "id": "d-digit-gel-scanner",
+  "sub_category_id": "life-sciences-page"
+}

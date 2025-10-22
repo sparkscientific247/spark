@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "C-DiGit Blot Scanner | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Discover the C-DiGit Blot Scanner by LICORbio – a cost-effective digital chemiluminescent imaging system for fast, accurate Western blot and gel imaging. Ideal for teaching and research labs.",
+    "keywords": "C-DiGit Blot Scanner, LICORbio C-DiGit, C-DiGit Gel Scanner, C-DiGit Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
+  },
+  "heading": "C-DiGit Blot Scanner",
+  "sub_heading": "Imaging System",
+  "overview": [
+    "The C-DiGit Blot Scanner is made for labs who want to be efficient and stay within their budget. It lets you do advanced digital chemiluminescent blot imaging. The LICORbio C-DiGit system makes your digital blot-to-report workflow easier by giving you clear, high-quality Western blot data with a low-noise CCD detector that you can trust. Use it with the C-DiGit Gel Scanner to take pictures of protein blots and nucleic acid gels in a flexible way. The C-DiGit Western blot scanner works with Image Studio™, LI-COR Acquisition Software, and Empiria Studio® Software. It makes sure that every time you use it, you get accurate, publication-ready photos. This powerful, easy-to-use imaging solution from LICORbio will modernize your lab, give new users more power, and help you save money on lab expenditures. It's perfect for teaching labs, research groups, and any lab that needs reliable findings quickly and efficiently. Get digital blot imaging technology within reach today."
+  ],
+  "product_images": [
+    {
+      "src": "c-digit-blot-scanner.webp",
+      "alt": "C-DiGit Blot Scanner"
+    }
+  ],
+  "features": [
+    {
+      "name": "Applications",
+      "value": [
+        "Digital Western blot imaging",
+        "Chemiluminescent blot imaging",
+        "Budget-friendly imaging for labs",
+        "Combined imaging of protein blots and nucleic acid gels (with DiGit Duo)",
+        "Streamlined blot-to-report workflow",
+        "Suitable for teaching and research labs"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "10.0 cm W × 8.5 cm D (3.9” W × 3.3” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "196 µm × 196 µm"
+        },
+        {
+          "key": "Image Generation and Format",
+          "value": "16-bit floating point TIFFs"
+        },
+        {
+          "key": "Detectors",
+          "value": "Low-noise CCD"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "22.23 cm W × 27.94 cm D × 7.30 cm H (8.75” W × 11” D × 2.875” H)"
+        },
+        {
+          "key": "Weight",
+          "value": "2.18 kg (4.8 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Software",
+      "value": [
+        {
+          "key": "Image Studio™ Software v6.0",
+          "value": "Acquisition & Analysis (Windows 10/11, 64-bit, Min 8 GB RAM)"
+        },
+        {
+          "key": "LI-COR® Acquisition Software v2.2",
+          "value": "Acquisition (Windows 10/11, 64-bit, Min 16 GB RAM, SSD)"
+        },
+        {
+          "key": "Empiria Studio® Software v3.2",
+          "value": "Analysis (Windows 10/11, 64-bit, Min 8 GB RAM)"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "c-digit-blot-scanner",
+  "sub_category_id": "life-sciences-page"
+}

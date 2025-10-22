@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "title": "Odyssey F | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The Odyssey F Imaging System from LICORbio offers advanced fluorescent imaging with near-infrared and visible fluorescence lasers, high dynamic range, and versatility for quantitative Western blots, slide imaging, and high-throughput assays.",
+    "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
+  },
+  "heading": "Odyssey F",
+  "sub_heading": "Imaging System",
+  "overview": [
+    "The Odyssey F Imaging System from LICORbio is a state-of-the-art fluorescent imaging system that is built for advanced research and offers speed, sensitivity, and versatility. It has near-infrared (NIR) lasers and visible fluorescence lasers, which ensure accurate identification across a wide range of applications. Odyssey F comes in both 10-channel and 3-channel model versions, enabling its use for quantitative Western blots, plate-based assays, slide imaging, tissue section imaging, and protein gels. Its excellent optics and high dynamic range support precise multiplex analysis, delivering dependable multiplex fluorescence results. Designed for efficiency, Odyssey F supports high-throughput imaging, providing reproducible, publication-quality data to help researchers achieve more in every experiment."
+  ],
+  "product_images": [
+    {
+      "src": "Odyssey-f.webp",
+      "alt": "Odyssey F Imaging System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Applications",
+      "value": [
+        "EMSA/Gel Shift Assay",
+        "Glycoprotein Staining",
+        "In-Gel Western",
+        "Nucleic Acid Gel Imaging",
+        "Fluorescent Gel Staining",
+        "Near-Infrared Fluorescent Western Blot",
+        "Visible Fluorescent Western Blot",
+        "Protein Arrays",
+        "In-Cell Western™ Assay",
+        "On-Cell Western Assay",
+        "RNAi Analysis",
+        "Fluorescent Proteins",
+        "Cell Health Assays",
+        "Virology",
+        "Tissue Section Imaging",
+        "Protein Arrays",
+        "Fluorescent Proteins"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "25 cm W × 18 cm D (9.8” W × 7.1” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "21–337 µm"
+        },
+        {
+          "key": "Dynamic Range",
+          "value": "Auto: >6 logs*"
+        },
+        {
+          "key": "Detectors",
+          "value": "Silicon avalanche photodiodes"
+        },
+        {
+          "key": "Laser Lifetime",
+          "value": "40,000 hours of operation"
+        },
+        {
+          "key": "Class",
+          "value": "Class 1 Laser Product"
+        },
+        {
+          "key": "Light Sources",
+          "value": "488 nm diode laser (4 channels, 10-channel model only); 520 nm diode laser (3 channels, 10-channel model only); 685 nm diode laser (2 channels); 785 nm diode laser"
+        },
+        {
+          "key": "Focusing",
+          "value": "Microscope adjustable -1 to 5 mm above scan bed for best signal-to-noise ratio"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "53 cm W × 62 cm D × 37 cm H (21\" W × 24.5\" D × 15\" H)"
+        },
+        {
+          "key": "Height with lid fully open",
+          "value": "74 cm (29\")"
+        },
+        {
+          "key": "Weight",
+          "value": "32 kg (70 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "*Dynamic range is obtained in a single acquisition. Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "odyssey-f",
+  "sub_category_id": "life-sciences-page"
+}

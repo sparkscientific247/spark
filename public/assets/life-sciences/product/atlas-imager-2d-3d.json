@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Atlas Imager | 2D/3D Cell Imager | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Discover the Atlas Imager from LICORbio – a high‑throughput 2D/3D cell imaging platform for multiplexed fluorescence, Z‑stack and whole‑plate imaging, enabling spatial biology and advanced cellular screening workflows.",
+    "keywords": "Atlas Imaging System, LICORbio Atlas, 2D and 3D cell imaging, High‑throughput cell imaging, Multiplexed fluorescence imaging, Z‑stack imaging system, Whole‑plate imaging, Spatial biology imaging, Cell‑based screening instrument"
+  },
+  "heading": "Atlas Imager",
+  "sub_heading": "2D / 3D Cell Imager",
+  "overview": [
+    "Experience the evolution in cellular analysis with the Atlas Imager, the leading 2D and 3D cell imaging platform. Whether carried out as multiplexed fluorescence imaging or more exhaustive Z‑stack imaging, this Atlas Imaging System from LICORbio delivers multi‑dimensional cellular information. Perform high‑speed whole‑plate imaging, accelerating screening workflows for cell‑based experiments. The Atlas Imaging System is a high‑throughput instrument for imaging spatial biology, providing greater insights into cellular mechanisms of interest. Empower your research with the precision and throughput required for a new era of scientific discovery."
+  ],
+  "product_images": [
+    {
+      "src": "atlas-imager-licorbio.webp",
+      "alt": "Atlas Imager 2D/3D Cell Imaging System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Optical System",
+      "value": [
+        "Image Field Size: 25 cm W × 18 cm D (9.8” W × 7.1” D)",
+        "Scan Area (Luminescence): 15 cm W × 11 cm D (5.9” W × 4.3” D)",
+        "Resolution: 5, 10, 20, 50, or 100 µm",
+        "Dynamic Range: >6 logs",
+        "Detectors: Imaging – sCMOS image sensor; Luminescence – CCD sensor",
+        "Light Sources: RGB LED (Trans & Reflective) and Solid‑State Lasers (375 nm, 488 nm, 520 nm, 640 nm, 685 nm, 785 nm)",
+        "Z‑Axis Range: ‑1.00 mm to +5.00 mm, Adjustment Increment: 0.01 mm",
+        "Instrument (W × D × H): 61 cm × 76 cm × 38 cm, Lid Open Height: 71 cm (28”)"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Applications",
+      "value": [
+        "Monitor 3D Cell Culture",
+        "Single Well Imaging in Brightfield",
+        "Single Well Imaging in True RGB",
+        "Z‑Stack and 2D Projections",
+        "Fluorescent Proteins Analysis",
+        "2D Fluorescence Imaging",
+        "Immunocytochemistry (ICC)",
+        "Cell Health Assays",
+        "Tissue Section Imaging",
+        "Tissue Section Analysis",
+        "Virology Research"
+      ]
+    }
+  ],
+  "id": "atlas-imager-2d-3d",
+  "sub_category_id": "life‑sciences‑page"
+}
