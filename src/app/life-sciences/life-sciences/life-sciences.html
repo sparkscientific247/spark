@@ -1,0 +1,69 @@
+<div class="life-sciences-page">
+  <div class="container-fluid">
+    <!-- Banner -->
+    <div class="life-sciences-banner position-relative">
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Life Sciences Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <!-- Content Container -->
+    <div class="container text-center my-5">
+      <!-- Section Title -->
+      <h2 class="h2_28">
+        <span class="text-dark">Our</span>
+        <span class="fw-bold"> Brands</span>
+      </h2>
+
+      <!-- Section Description -->
+      <p class="mb-4" data-aos="zoom-in" data-aos-delay="500">
+        Spark Scientific delivers trusted life science solutions with advanced
+        instruments for accurate and efficient research
+      </p>
+
+      <!-- Dynamic Brand Cards -->
+      <div class="row justify-content-center mb-5">
+        <div
+          class="col-12 col-sm-4 col-md-3 mb-4"
+          *ngFor="let brand of brands"
+          style="cursor: pointer"
+        >
+          <div
+            class="card h-100"
+            data-aos="zoom-in"
+            data-aos-delay="600"
+            (click)="navigateToBrand(brand)"
+          >
+            <img [src]="brand.image" class="card-img-top p-3" [alt]="brand.title" />
+            <div class="card-body">
+              <h5 class="card-title h6_20">{{ brand.title }}</h5>
+              <p class="card-text">{{ brand.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Section Content -->
+      <div class="text-center" *ngIf="sectionContent">
+        <h2 class="fs_20 fw-bold" data-aos="zoom-in" data-aos-delay="300">
+          {{ sectionContent.heading }}
+        </h2>
+
+        <p
+          *ngFor="let para of sectionContent.paragraphs; let i = index"
+          [attr.data-aos-delay]="500 + i * 100"
+          data-aos="zoom-in"
+          class="mt-3"
+          style="text-align: justify"
+        >
+          {{ para }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -34,10 +34,14 @@ import { BlogDetail } from './blog-detail/blog-detail';
 import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
-import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
-import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
-import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
+import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
+import { LifeSciencesPage } from './life-sciences/life-sciences-page/life-sciences-page';
+import { Breadcrumb } from './life-sciences/breadcrumb/breadcrumb';
+import { Specifications } from './life-sciences/specifications/specifications';
+import { OurProducts } from './life-sciences/our-products/our-products';
+import { ProductApplications } from './life-sciences/product-applications/product-applications';
+import { ProductSliders } from './life-sciences/product-sliders/product-sliders';
+import { Productdata } from './life-sciences/productdata/productdata';
 
 @NgModule({
   declarations: [
@@ -45,10 +49,7 @@ import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
     Home,
     About,
     ColumnsConsumables,
-    LifeSciencesPage,
     LifeSciences,
-    OdysseyXf,
-    XRad320,
     ContactUs,
     NewsAndEvents,
     Blog,
@@ -69,7 +70,14 @@ import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
     ProductRelatedCategories,
     BlogDetail,
     EnquiryForm,
-    CompanyDetail
+    CompanyDetail,
+    LifeSciencesPage,
+    Breadcrumb,
+    Specifications,
+    OurProducts,
+    ProductApplications,
+    ProductSliders,
+    Productdata
   ],
   imports: [
     BrowserModule,

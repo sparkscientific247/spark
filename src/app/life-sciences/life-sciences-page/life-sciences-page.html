@@ -1,0 +1,107 @@
+<div class="life-sciences">
+  <div class="container-fluid">
+    <div class="life-sciences-banner position-relative mb-4">
+      <img
+        src="/images/vertical/vertical-laboratory-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Laboratory Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="life-sciences-wrapper container">
+      <div class="row">
+        <!-- Sidebar -->
+        <div class="col-lg-3 col-md-12 col-sm-12 sidebar-side">
+          <div class="sidebar">
+            <div *ngFor="let brand of products">
+              <h6
+                (click)="toggleBrand(brand.brand)"
+              class="d-flex lh_30 justify-content-between align-items-center cursor-pointer active-brand"
+                [class.active-brand]="expandedBrand === brand.brand"
+              >
+                {{ brand.brand }}
+
+                <span
+                  class="arrow"
+                  [class.rotate]="expandedBrand === brand.brand"
+                >
+                  <img
+                    src="images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+                    alt=""
+                  />
+                </span>
+              </h6>
+
+              <ul
+                class="list-unstyled"
+                *ngIf="expandedBrand === brand.brand"
+              >
+                <li
+                  class="mb-2 li-dot"
+                  *ngFor="let product of brand.items"
+                  [class.active]="activeProduct === product.id"
+                >
+                  <a
+                    href="javascript:void(0)"
+                    (click)="scrollToProduct(product.id)"
+                    class="text-dark text-decoration-none"
+                  >
+                    <span class="dot me-2"></span> {{ product.name }}
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-lg-9 col-md-12 col-sm-12 content-side">
+          <div *ngIf="expandedBrand === 'LI-COR'" class="mt-2">
+            <h3 class="h4_20">LI-COR</h3>
+            <p>
+              LI-COR delivers cutting-edge solutions for environmental and
+              biological research with unmatched accuracy.
+            </p>
+          </div>
+
+          <div *ngIf="expandedBrand === 'PRECISION'" class="mt-2">
+            <h3 class="h4_20">PRECISION</h3>
+            <p>
+              Precision offers high-performance scientific instruments designed
+              for reliable and consistent results.
+            </p>
+          </div>
+
+          <div *ngFor="let brand of products">
+            <div class="row" [id]="brand.brand + '-row'">
+              <div
+                class="col-lg-3 col-md-6 col-sm-12 mb-4"
+                *ngFor="let product of brand.items"
+                [id]="product.id"
+              >
+                <!-- Make entire card clickable if product.link exists -->
+                <div
+                  [routerLink]="product.link ? product.link : null"
+                  class="product-box h-100 p-3 rounded-4 cursor-pointer"
+                  [class.active-product]="activeProduct === product.id"
+                  (click)="!product.link ? scrollToProduct(product.id) : null"
+                >
+                  <img
+                    [src]="product.image"
+                    alt="{{ product.name }}"
+                    class="img-fluid card-img-top mb-3 rounded-3"
+                  />
+                  <h5 class="h5_20 mb-1">{{ product.name }}</h5>
+                  <p class="mb-0">{{ product.description }}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

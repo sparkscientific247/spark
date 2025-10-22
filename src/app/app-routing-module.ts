@@ -12,10 +12,8 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciencesPage } from './life-sciences-page/life-sciences-page';
-import { LifeSciences } from './life-sciences-page/life-sciences/life-sciences';
-import { OdysseyXf } from './life-sciences-page/life-sciences/odyssey-xf/odyssey-xf';
-import { XRad320 } from './life-sciences-page/life-sciences/x-rad320/x-rad320';
+import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
+import { LifeSciencesPage } from './life-sciences/life-sciences-page/life-sciences-page';
 
 const routes: Routes = [
   {
@@ -31,28 +29,14 @@ const routes: Routes = [
     component: NewsAndEvents,
   },
   {
-    path: 'verticals',
-    loadChildren: () =>
-      import('./verticals/verticals-module').then((m) => m.VerticalsModule),
+    path: 'life-sciences',
+    component: LifeSciences,
   },
   {
     path: 'life-sciences-page',
     component: LifeSciencesPage,
   },
 
-  {
-    path: 'life-sciences-page/life-sciences/:brand',
-    component: LifeSciences,
-  },
-
-  {
-    path: 'life-sciences-page/life-sciences/li-cor/odyssey-xf',
-    component: OdysseyXf,
-  },
-  {
-    path: 'life-sciences-page/life-sciences/precision/x-rad320',
-    component: XRad320,
-  },
   {
     path: 'columns-consumables',
     component: ColumnsConsumables,
@@ -87,6 +71,10 @@ const routes: Routes = [
   },
   {
     path: ':subcategory/:product',
+    component: SlugResolver,
+  },
+  {
+    path: 'life-sciences-page/:product', // Route for individual product pages
     component: SlugResolver,
   },
   {
