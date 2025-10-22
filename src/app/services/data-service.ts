@@ -4,15 +4,14 @@ import { Meta, Title } from '@angular/platform-browser';
 import { forkJoin, map, switchMap } from 'rxjs';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
 export class DataService {
-
   constructor(
     private http: HttpClient,
     private metaService: Meta,
     private titleService: Title
-  ) { }
+  ) {}
 
   getCategories() {
     return this.http.get<any>('assets/categories.json');
@@ -29,26 +28,42 @@ export class DataService {
   getAllProducts() {
     return this.http.get<any>('assets/pages.json');
   }
-
-  getCompanyDetails(companyFileName: string) {
-    return this.http.get<any>(`assets/columns-consumables/${companyFileName}.json`);
+  // lifescience brnds
+  getBrands() {
+    return this.http.get<any>('assets/life-sciences/brands.json');
   }
 
+  // lifescience page inner page brnds
+  getLifeScience() {
+    return this.http.get<any>('assets/life-sciences/life-sciences.json');
+  }
+  getCompanyDetails(companyFileName: string) {
+    return this.http.get<any>(
+      `assets/columns-consumables/${companyFileName}.json`
+    );
+  }
 
   getSubCategoryProducts(sub_category_id: string) {
     return this.http.get<any>('assets/products.json').pipe(
       map((products: any[]) => {
-        return products.filter(product => product.sub_category_id == sub_category_id);
-      }));
+        return products.filter(
+          (product) => product.sub_category_id == sub_category_id
+        );
+      })
+    );
   }
 
   getBreadCumbs(id: string) {
     return this.getSubCategories().pipe(
       switchMap((subcategories: any[]) => {
-        const subCategory = subcategories.find(subcategory => subcategory.id == id);
+        const subCategory = subcategories.find(
+          (subcategory) => subcategory.id == id
+        );
         return this.getCategories().pipe(
-          map(categories => {
-            const category = categories.find((category: any) => category.id == subCategory.category_id);
+          map((categories) => {
+            const category = categories.find(
+              (category: any) => category.id == subCategory.category_id
+            );
             return [
               { id: '/home', name: 'Home' },
               { id: `/${category.type_id}`, name: category.type },
@@ -56,7 +71,7 @@ export class DataService {
               { id: null, name: subCategory.name },
             ];
           })
-        )
+        );
       })
     );
   }
@@ -64,28 +79,33 @@ export class DataService {
   getProductBreadCumbs(id: string) {
     return this.getProducts().pipe(
       switchMap((products: any[]) => {
-        const product = products.find(product => product.id == id);
+        const product = products.find((product) => product.id == id);
         return this.getSubCategories().pipe(
-          map(sub_categories => {
-            const subCategory = sub_categories.find((category: any) => category.id == product.sub_category_id);
+          map((sub_categories) => {
+            const subCategory = sub_categories.find(
+              (category: any) => category.id == product.sub_category_id
+            );
             return [
               { id: `/${subCategory.id}`, name: subCategory.name },
               { id: null, name: product.name },
             ];
           })
-        )
+        );
       })
     );
   }
 
-
   getProductRelatedCategories(sub_category_id: string) {
     return this.getSubCategories().pipe(
       switchMap((subcategories: any[]) => {
-        const subCategory = subcategories.find(subcategory => subcategory.id == sub_category_id);
+        const subCategory = subcategories.find(
+          (subcategory) => subcategory.id == sub_category_id
+        );
         return this.getCategories().pipe(
-          map(categories => {
-            return categories.filter((category: any) => category.id !== subCategory.category_id);
+          map((categories) => {
+            return categories.filter(
+              (category: any) => category.id !== subCategory.category_id
+            );
           })
         );
       })
@@ -93,14 +113,28 @@ export class DataService {
   }
 
   getSubCategoryDetails(subCategoryFilePath: string) {
-    return this.http.get<any>(`${'assets/subcategories/' + subCategoryFilePath + '.json'}`);
+    return this.http.get<any>(
+      `${'assets/subcategories/' + subCategoryFilePath + '.json'}`
+    );
   }
-
 
   getProductDetails(productFileName: string) {
-    return this.http.get<any>(`${'assets/products/' + productFileName + '.json'}`);
+    return this.http.get<any>(
+      `${'assets/products/' + productFileName + '.json'}`
+    );
   }
 
+ getLifeScienceProductDetails(productFileName: string) {
+    return this.http.get<any>(
+      `${'assets/life-sciences/product/' + productFileName + '.json'}`
+    );
+  }
+  isLifeSciencesProduct(productSlug: string) {
+  return this.getLifeScienceProductDetails(productSlug).pipe(
+    map(productData => !!productData),  // return true if product data found
+             // return false if an error occurs (e.g., 404)
+  );
+}
   // isSubCategory(slug: string) {
   //   return forkJoin({
   //     subCategories: this.getSubCategories(),
@@ -141,10 +175,17 @@ export class DataService {
     return Injector.create({
       providers: [
         { provide: 'subCategory', useValue: subCategory },
-        { provide: 'productId', useValue: productId }
-      ]
+        { provide: 'productId', useValue: productId },
+      ],
     });
   }
+  createLifeSciencesInjector(productSlug: string): Injector {
+  return Injector.create({
+    providers: [
+      { provide: 'productSlug', useValue: productSlug }
+    ]
+  });
+}
 
 
   updatemeta(title: string, description: string, keywords: string) {
@@ -153,14 +194,13 @@ export class DataService {
     // ✅ Update meta description
     this.metaService.updateTag({
       name: 'description',
-      content: description
+      content: description,
     });
 
     // ✅ Update meta keywords
     this.metaService.updateTag({
       name: 'keywords',
-      content: keywords
+      content: keywords,
     });
   }
-
 }
