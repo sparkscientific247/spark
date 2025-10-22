@@ -12,8 +12,7 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
-import { LifeSciencesPage } from './life-sciences/life-sciences-page/life-sciences-page';
+
 
 const routes: Routes = [
   {
@@ -29,14 +28,10 @@ const routes: Routes = [
     component: NewsAndEvents,
   },
   {
-    path: 'life-sciences',
-    component: LifeSciences,
-  },
-  {
-    path: 'life-sciences-page',
-    component: LifeSciencesPage,
-  },
+    path: 'verticals',
+   loadChildren: () => import('./verticals/verticals-module').then(m => m.VerticalsModule)
 
+  },
   {
     path: 'columns-consumables',
     component: ColumnsConsumables,
@@ -73,10 +68,7 @@ const routes: Routes = [
     path: ':subcategory/:product',
     component: SlugResolver,
   },
-  {
-    path: 'life-sciences-page/:product', // Route for individual product pages
-    component: SlugResolver,
-  },
+
   {
     path: '',
     redirectTo: 'home',

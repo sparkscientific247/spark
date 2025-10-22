@@ -34,14 +34,6 @@ import { BlogDetail } from './blog-detail/blog-detail';
 import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
-import { LifeSciencesPage } from './life-sciences/life-sciences-page/life-sciences-page';
-import { Breadcrumb } from './life-sciences/breadcrumb/breadcrumb';
-import { Specifications } from './life-sciences/specifications/specifications';
-import { OurProducts } from './life-sciences/our-products/our-products';
-import { ProductApplications } from './life-sciences/product-applications/product-applications';
-import { ProductSliders } from './life-sciences/product-sliders/product-sliders';
-import { Productdata } from './life-sciences/productdata/productdata';
 
 @NgModule({
   declarations: [
@@ -49,7 +41,6 @@ import { Productdata } from './life-sciences/productdata/productdata';
     Home,
     About,
     ColumnsConsumables,
-    LifeSciences,
     ContactUs,
     NewsAndEvents,
     Blog,
@@ -70,14 +61,7 @@ import { Productdata } from './life-sciences/productdata/productdata';
     ProductRelatedCategories,
     BlogDetail,
     EnquiryForm,
-    CompanyDetail,
-    LifeSciencesPage,
-    Breadcrumb,
-    Specifications,
-    OurProducts,
-    ProductApplications,
-    ProductSliders,
-    Productdata
+    CompanyDetail
   ],
   imports: [
     BrowserModule,
