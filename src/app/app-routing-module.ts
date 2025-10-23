@@ -12,7 +12,8 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-
+import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
+import { LifeScience } from './life-sciences/life-science/life-science';
 
 const routes: Routes = [
   {
@@ -29,8 +30,16 @@ const routes: Routes = [
   },
   {
     path: 'verticals',
-   loadChildren: () => import('./verticals/verticals-module').then(m => m.VerticalsModule)
-
+    loadChildren: () =>
+      import('./verticals/verticals-module').then((m) => m.VerticalsModule),
+  },
+  {
+    path: 'life-sciences',
+    component: LifeSciences,
+  },
+   {
+    path: 'life-science',
+    component: LifeScience,
   },
   {
     path: 'columns-consumables',

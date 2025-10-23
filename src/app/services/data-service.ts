@@ -29,7 +29,7 @@ export class DataService {
     return this.http.get<any>('assets/pages.json');
   }
   // lifescience brnds
-  getBrands() {
+  getLifeSciences() {
     return this.http.get<any>('assets/life-sciences/brands.json');
   }
 

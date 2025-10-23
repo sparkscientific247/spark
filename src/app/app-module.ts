@@ -34,6 +34,8 @@ import { BlogDetail } from './blog-detail/blog-detail';
 import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
+import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
+import { LifeScience } from './life-sciences/life-science/life-science';
 
 @NgModule({
   declarations: [
@@ -61,7 +63,9 @@ import { CompanyDetail } from './company-detail/company-detail';
     ProductRelatedCategories,
     BlogDetail,
     EnquiryForm,
-    CompanyDetail
+    CompanyDetail,
+    LifeSciences,
+    LifeScience
   ],
   imports: [
     BrowserModule,
