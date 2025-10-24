@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "X-Rad320 - Precision X-Ray Irradiators | Spark Scientific Pvt. Ltd.",
+    "description": "Explore the X-Rad320 biological irradiator from Precision X-Ray, delivering high homogeneity X-ray beams with OptiMAX imaging module for precise pre-clinical research.",
+    "keywords": "X-Rad 320 X-Ray Irradiator, Precision X-Ray X-Rad 320, 320 kV biological irradiator, OptiMAX imaging module, homogenous X-ray"
+  },
+  "heading": "X-Rad320",
+  "sub_heading": "X-Rad Systems",
+  "overview": [
+    "The X-Rad320 from Precision X-Ray is a leading 320 kV biological irradiator for advanced biological research. It delivers highly homogeneous X-ray beams for accurate, reproducible in-vivo results.",
+    "Equipped with the OptiMAX imaging module for cone-beam CT (CBCT) imaging, the X-Rad320 ensures precise localization and targeted irradiation of tissues while sparing healthy areas. It integrates advanced irradiation and imaging technologies, making it ideal for cancer therapy, immunology, and genetics research."
+  ],
+  "product_images": [
+    {
+      "src": "X-Rad320.png",
+      "alt": "X-Rad320"
+    }
+  ],
+  "features": [
+    {
+      "name": "Primary Application",
+      "value": [
+        "All cell, tissue, and small animal irradiation studies"
+      ]
+    },
+    {
+      "name": "Key Feature",
+      "value": [
+        "Self-contained cabinet system delivering a precise, highly homogenous X-ray beam"
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": [
+        "TouchRad multi-user, password-protected touchscreen interface"
+      ]
+    },
+    {
+      "name": "User Management",
+      "value": [
+        "Supports up to 9999 individual user accounts; exposure history logged to a downloadable database"
+      ]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": [
+        "Metal Ceramic, Fixed Anode, Oil Cooled; Max. 320kV / 12.5mA; 4000W power; 8mm² focal spot"
+      ]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": [
+        "Maximum Output: 130kV / 5mA"
+      ]
+    },
+    {
+      "name": "Dose Output (at 50cm SSD)",
+      "value": [
+        ">15 Gy/min (No Filter); 3 Gy/min (HVL=1mm Cu); 1 Gy/min (HVL=4mm Cu)"
+      ]
+    },
+    {
+      "name": "Dosimetry Control",
+      "value": [
+        "Programmable settings for kV, mA, and time; Thousands of parameter recall locations"
+      ]
+    },
+    {
+      "name": "Beam Conditioning",
+      "value": [
+        "Beam hardening filter holder; 2 changeable filter slides supplied"
+      ]
+    },
+    {
+      "name": "Specimen Positioning",
+      "value": [
+        "Adjustable shelf with 20cm - 90cm Source-to-Surface Distance (SSD)"
+      ]
+    },
+    {
+      "name": "Monitoring",
+      "value": [
+        "Interior light and camera for real-time specimen viewing and image capture"
+      ]
+    },
+    {
+      "name": "Cabinet Port",
+      "value": [
+        "For introducing small tubing and cables into the irradiation chamber"
+      ]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": [
+        "Self-contained; requires no additional shielding; complies with US and international cabinet X-ray regulations"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Dimensions & Weight",
+      "value": [
+        {
+          "key": "Overall",
+          "value": "95cm x 105cm x 195cm (38\" x 42\" x 78\")"
+        },
+        {
+          "key": "Chamber",
+          "value": "75cm x 86cm x 102cm (30\" x 34.5\" x 41\")"
+        },
+        {
+          "key": "Weight",
+          "value": "2500 kg (5500 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Power Requirements",
+      "value": [
+        {
+          "value": "230VAC, 50A, 12.5 KVA"
+        }
+      ]
+    }
+  ],
+  "applications": [
+    "Cell Irradiation Studies",
+    "Tissue Irradiation Studies",
+    "Small Animal Irradiation Studies",
+    "Radiation Therapy Research",
+    "Radiobiology Research"
+  ],
+  "id": "x-rad320",
+   "sub_category_id": "life-sciences-page"
+}

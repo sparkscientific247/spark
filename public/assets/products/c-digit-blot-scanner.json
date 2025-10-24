@@ -18,6 +18,10 @@
   "features": [
     {
       "name": "Applications",
+      "image": {
+      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+      "alt": "Applications Image"
+    },
       "value": [
         "Digital Western blot imaging",
         "Chemiluminescent blot imaging",

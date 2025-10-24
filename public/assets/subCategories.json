@@ -274,20 +274,25 @@
   {
     "id": "benchtop-classical-series-multi-parameter",
     "name": "BENCHTOP-Classical series（Multi parameter）",
-     "category_id": "benchtop-analyser",
+    "category_id": "benchtop-analyser",
     "category_name": "Benchtop Analyser"
   },
   {
     "id": "benchtop-touch-screen-single-parameter",
     "name": "BENCHTOP - Touch screen（Single parameter）",
-     "category_id": "benchtop-analyser",
+    "category_id": "benchtop-analyser",
     "category_name": "Benchtop Analyser"
   },
   {
     "id": "benchtop-touch-screen-multi-parameter",
     "name": "BENCHTOP - Touch screen（Multi parameter）",
-   "category_id": "benchtop-analyser",
+    "category_id": "benchtop-analyser",
     "category_name": "Benchtop Analyser"
+  },
+  {
+    "id": "life-science-page",
+    "name": "Life Sciences",
+    "category_id": "life-science",
+    "category_name": "life science"
   }
-
 ]

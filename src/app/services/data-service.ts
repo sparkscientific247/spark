@@ -135,7 +135,9 @@ export class DataService {
              // return false if an error occurs (e.g., 404)
   );
 }
-  // isSubCategory(slug: string) {
+
+
+// isSubCategory(slug: string) {
   //   return forkJoin({
   //     subCategories: this.getSubCategories(),
   //     products: this.getProducts()

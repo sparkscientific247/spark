@@ -16,8 +16,12 @@
     }
   ],
   "features": [
-    {
+  {
     "name": "Applications",
+    "image": {
+      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+      "alt": "Applications Image"
+    },
     "value": [
       "Glycoprotein Staining",
       "Nucleic Acid Gel Imaging",
@@ -28,17 +32,17 @@
       "Fluorescent Proteins"
     ]
   }
-  ],
+],
   "specifications": [
     {
       "name": "Optical System",
       "value": [
         {
           "key": "Image Field Size",
-          "value": "12 cm W x 10 cm D (4.7” W x 3.9” D)"
+          "value": "12 cm W × 10 cm D (4.7” W × 3.9” D)"
         },
         {
-          "key": "XF Imaging Tray Inside Dimensions",
+          "key": "XF Imaging Tray (Inside Dimensions)",
           "value": "14 cm W x 12 cm D (5.5” W x 4.7” D)"
         },
         {

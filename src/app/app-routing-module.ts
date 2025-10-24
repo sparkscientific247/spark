@@ -12,8 +12,9 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
-import { LifeScience } from './life-sciences/life-science/life-science';
+import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
+// import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
+// import { LifeScience } from './life-sciences/life-science/life-science';
 
 const routes: Routes = [
   {
@@ -33,14 +34,14 @@ const routes: Routes = [
     loadChildren: () =>
       import('./verticals/verticals-module').then((m) => m.VerticalsModule),
   },
-  {
-    path: 'life-sciences',
-    component: LifeSciences,
-  },
-   {
-    path: 'life-science',
-    component: LifeScience,
-  },
+  // {
+  //   path: 'life-sciences',
+  //   component: LifeSciences,
+  // },
+  //  {
+  //   path: 'life-science',
+  //   component: LifeScience,
+  // },
   {
     path: 'columns-consumables',
     component: ColumnsConsumables,
@@ -65,6 +66,11 @@ const routes: Routes = [
     path: 'general-lab-instruments',
     component: GeneralLaboratoryInstruments,
   },
+   {
+    path: 'life-sciences',
+    component: LifeSciences,
+  },
+
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug

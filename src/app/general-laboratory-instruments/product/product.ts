@@ -28,6 +28,7 @@ export class Product implements OnInit, AfterViewInit {
   breadCumbs: any[] = [];
   product_related_categories: any[] = [];
   modalTitle: string = 'Enquire Now';
+isLifeSciencePage: boolean = false;
 
   constructor(
     private router: Router,
@@ -50,6 +51,7 @@ export class Product implements OnInit, AfterViewInit {
       this.getProductDetails();
       this.getProductRelatedCategories();
     }
+     this.isLifeSciencePage = this.router.url.startsWith('/life-science-page');
   }
 
   ngAfterViewInit(): void {
@@ -88,6 +90,10 @@ export class Product implements OnInit, AfterViewInit {
     });
   }
 
+
+hasApplicationsFeature(): boolean {
+  return this.productData?.features?.some((feature: any) => feature.name === 'Applications') ?? false;
+}
 
 
   initializeSliders() {

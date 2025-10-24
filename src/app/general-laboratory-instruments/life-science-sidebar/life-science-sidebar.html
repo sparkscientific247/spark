@@ -1,0 +1,22 @@
+<div class="sidebar">
+  <div *ngFor="let brand of brands" class="brand-section">
+    <div
+      class="brand-header"
+      (click)="toggleBrand(brand.title)"
+      [class.active]="activeBrand === brand.title"
+    >
+      <strong>{{ brand.title }}</strong>
+      <span class="arrow" [class.open]="activeBrand === brand.title">▼</span>
+    </div>
+
+    <ul *ngIf="activeBrand === brand.title" class="product-list">
+      <li
+        *ngFor="let product of productsByBrand(brand.title)"
+        (click)="onProductClick(product.id)"
+        [class.active]="activeProductId === product.id"
+      >
+        {{ product.name }}
+      </li>
+    </ul>
+  </div>
+</div>

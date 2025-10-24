@@ -14,7 +14,10 @@ import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
-import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import {
+  provideHttpClient,
+  withInterceptorsFromDi,
+} from '@angular/common/http';
 import { SubCategory } from './general-laboratory-instruments/sub-category/sub-category';
 import { SlugResolver } from './slug-resolver/slug-resolver';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
@@ -34,9 +37,9 @@ import { BlogDetail } from './blog-detail/blog-detail';
 import { EnquiryForm } from './dialog/enquiry-form/enquiry-form';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
-import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
-import { LifeScience } from './life-sciences/life-science/life-science';
-
+import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
+import { ProductApplications } from './general-laboratory-instruments/product-applications/product-applications';
+import { LifeScienceSidebar } from './general-laboratory-instruments/life-science-sidebar/life-science-sidebar';
 @NgModule({
   declarations: [
     App,
@@ -65,7 +68,8 @@ import { LifeScience } from './life-sciences/life-science/life-science';
     EnquiryForm,
     CompanyDetail,
     LifeSciences,
-    LifeScience
+    ProductApplications,
+    LifeScienceSidebar
   ],
   imports: [
     BrowserModule,
@@ -77,9 +81,9 @@ import { LifeScience } from './life-sciences/life-science/life-science';
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideHttpClient(withInterceptorsFromDi())
+    provideHttpClient(withInterceptorsFromDi()),
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   bootstrap: [App],
 })
-export class AppModule { }
+export class AppModule {}

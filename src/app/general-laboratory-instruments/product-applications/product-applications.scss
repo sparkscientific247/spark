@@ -1,0 +1,28 @@
+  .applications-specs {
+    background-color: #fff;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    .row{
+      margin: 0 50px;
+    }
+
+    .applications-list {
+      list-style: none; /* or circle / none if you want custom */
+      padding-left: 20%;
+      // margin-top: 20px;
+
+      li {
+        color: #333;
+          font-family: "Open Sans", sans-serif;
+        font-weight: 800;
+        margin-bottom: 10px;
+        font-size: 16px; /* adjust if needed */
+      }
+    }
+    .applications-list li::before {
+      content: "➤";
+      color: #333;
+      margin-right: 10px;
+    }
+  }

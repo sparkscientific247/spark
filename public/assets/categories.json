@@ -30,7 +30,7 @@
     {
         "id": "thermal-control",
         "name": "Thermal Control",
-        "img_path": "Thermal%20Control.svg",
+        "img_path": "Thermal-Control.svg",
         "type": "General Lab Instruments",
         "type_id": "general-lab-instruments"
     },

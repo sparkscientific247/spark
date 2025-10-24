@@ -18,6 +18,10 @@
   "features": [
     {
       "name": "Optical System",
+      "image": {
+      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+      "alt": "Applications Image"
+    },
       "value": [
         "Image Field Size: 25 cm W × 18 cm D (9.8” W × 7.1” D)",
         "Scan Area (Luminescence): 15 cm W × 11 cm D (5.9” W × 4.3” D)",

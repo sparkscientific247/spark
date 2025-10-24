@@ -28,6 +28,10 @@
   "specifications": [
     {
       "name": "Applications",
+      "image": {
+      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+      "alt": "Applications Image"
+    },
       "value": [
         "Gel and Fluorescent‑Gel Staining",
         "Protein Ladders for Western Blots",

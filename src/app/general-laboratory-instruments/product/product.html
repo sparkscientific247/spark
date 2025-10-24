@@ -139,27 +139,48 @@
         </div>
       </div>
       <!-- . key features -->
-      @if(productData?.features) {
+      <!-- @if(productData?.features) {
       <div id="features">
         <app-product-features
           [features]="productData.features"
         ></app-product-features>
       </div>
-      }
+      } -->
+            <!-- . key features -->
+    <div id="features" *ngIf="productData?.features?.length">
+
+  <!-- Show product applications component if Applications feature exists -->
+  <app-product-applications *ngIf="hasApplicationsFeature()" [product]="productData"></app-product-applications>
+
+  <!-- Otherwise show generic features component -->
+  <app-product-features *ngIf="!hasApplicationsFeature()" [features]="productData.features"></app-product-features>
+
+</div>
       <!--  technical specs -->
-      @if(productData?.specifications) {
+        <app-product-specs [specifications]="productData?.specifications"></app-product-specs>
+
+      <!-- @if(productData?.specifications) {
       <div id="specifications">
         <app-product-specs
           [specifications]="productData.specifications"
         ></app-product-specs>
       </div>
-      }
+      } -->
+
+
       <!-- our product-->
-      @if(product_related_categories.length){
+      <!-- @if(product_related_categories.length){
       <app-product-related-categories
         [categories]="product_related_categories"
       ></app-product-related-categories>
-      }
+      } -->
+      @if(product_related_categories.length) {
+  <app-product-related-categories
+    [categories]="product_related_categories"
+    [isLifeSciencePage]="isLifeSciencePage"
+  ></app-product-related-categories>
+}
+
     </div>
   </div>
 </div>

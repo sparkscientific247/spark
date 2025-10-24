@@ -1,4 +1,4 @@
-<div class="life-sciences">
+<!-- <div class="life-sciences">
   <div class="container-fluid">
     <div class="life-sciences-banner position-relative mb-4">
       <img
@@ -13,7 +13,7 @@
 
     <div class="life-sciences-wrapper container">
       <div class="row">
-        <!-- Sidebar -->
+
         <div class="col-lg-3 col-md-12 col-sm-12 sidebar-side">
           <div class="sidebar">
             <div *ngFor="let brand of products">
@@ -57,7 +57,7 @@
           </div>
         </div>
 
-        <!-- Main Content -->
+
         <div class="col-lg-9 col-md-12 col-sm-12 content-side">
           <div *ngIf="expandedBrand === 'LI-COR'" class="mt-2">
             <h3 class="h4_20">LI-COR</h3>
@@ -82,7 +82,7 @@
                 *ngFor="let product of brand.items"
                 [id]="product.id"
               >
-                <!-- Make entire card clickable if product.link exists -->
+
                 <div
                   [routerLink]="product.link ? product.link : null"
                   class="product-box h-100 p-3 rounded-4 cursor-pointer"
@@ -104,4 +104,4 @@
       </div>
     </div>
   </div>
-</div>
+</div> -->

@@ -1,5 +1,7 @@
-import { AfterViewInit, Component, Input } from '@angular/core';
-import { Router } from '@angular/router';
+import { AfterViewInit, Component, Input, OnChanges, SimpleChanges } from '@angular/core';
+import { ActivatedRoute,Router } from '@angular/router';
+import { DataService } from '../../services/data-service';
+
 
 declare var $: any;
 @Component({
@@ -10,20 +12,40 @@ declare var $: any;
 })
 export class ProductRelatedCategories implements AfterViewInit {
   @Input() categories: any[] = [];
+  @Input() isLifeSciencePage: boolean = false;
+  lifeScienceProducts: any[] = [];
 
-  constructor(private router: Router) { }
+  constructor(private router: Router, private route: ActivatedRoute, private dataService: DataService) { }
 
+  ngOnChanges(changes: SimpleChanges) {
+    if (changes['isLifeSciencePage'] && this.isLifeSciencePage) {
+      // Load Life Science products
+      this.loadLifeScienceProducts();
+    }
+  }
+
+  loadLifeScienceProducts() {
+    this.dataService.getProducts().subscribe((allProducts: any[]) => {
+      this.lifeScienceProducts = allProducts.filter(p => p.sub_category_id === 'life-science-page');
+      // After data is loaded, initialize slider again
+      setTimeout(() => this.initSlider(), 0);
+    });
+  }
 
   ngAfterViewInit(): void {
-    // Our Products section slider
+    if (!this.isLifeSciencePage) {
+      this.initSlider();
+    }
+  }
+
+  initSlider() {
     $('.product-slider').slick({
       slidesToShow: 4,
       slidesToScroll: 3,
       autoplay: true,
-      autoplaySpeed: 3000, // wait 3 seconds before sliding
-      speed: 1000, // animation takes 1 second
+      autoplaySpeed: 3000,
+      speed: 1000,
       arrows: true,
-      // dots: true,
       prevArrow: '<button class="slick-prev slick-arrow"><</button>',
       nextArrow: '<button class="slick-next slick-arrow">></button>',
       responsive: [
@@ -33,11 +55,12 @@ export class ProductRelatedCategories implements AfterViewInit {
       ],
     });
   }
+
   navigateToCategory(category: any) {
-    this.router.navigate([category.type_id], {
-      state: { category: category },
-      skipLocationChange: false
-    });
+    this.router.navigate([category.type_id], { state: { category }, skipLocationChange: false });
   }
 
+  navigateToProduct(product: any) {
+    this.router.navigate(['/life-science-page', product.slug]);
+  }
 }
