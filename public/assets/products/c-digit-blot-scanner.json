@@ -15,7 +15,7 @@
       "alt": "C-DiGit Blot Scanner"
     }
   ],
-  "features": [
+  "aplications": [
     {
       "name": "Applications",
       "image": {
@@ -94,5 +94,5 @@
     }
   ],
   "id": "c-digit-blot-scanner",
-  "sub_category_id": "life-sciences-page"
+   "sub_category_id": "li-cor-bio"
 }

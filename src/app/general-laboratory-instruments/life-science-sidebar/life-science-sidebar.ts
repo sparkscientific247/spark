@@ -1,30 +1,79 @@
-import { Component, Input, Output, EventEmitter } from '@angular/core';
+import { Component, OnInit, Input, Output, EventEmitter } from '@angular/core';
+import { DataService } from '../../services/data-service';
+import { ActivatedRoute } from '@angular/router';
+interface Product {
+  id: string;
+  active?: boolean;
+  name?: string;
+  sub_category_id?: string;
+  // add other fields as needed
+}
 
 @Component({
   selector: 'app-life-science-sidebar',
   standalone: false,
   templateUrl: './life-science-sidebar.html',
-  styleUrl: './life-science-sidebar.scss'
+  styleUrl: './life-science-sidebar.scss',
 })
-export class LifeScienceSidebar {
-  @Input() brands: any[] = [];
-  @Input() products: any[] = [];
-  @Input() activeProductId: string = '';
-  @Input() activeBrand: string = '';
+export class LifeScienceSidebar implements OnInit {
+  lifeScienceBrands: any[] = [];
+    @Output() brandExpanded = new EventEmitter<string>();
 
-  @Output() productClick = new EventEmitter<string>();
-  @Output() brandClick = new EventEmitter<string>();
 
-  toggleBrand(brandTitle: string) {
-    const newBrand = this.activeBrand === brandTitle ? '' : brandTitle;
-    this.brandClick.emit(newBrand);
+  @Input() selectedBrand: string | null = null;
+  @Output() productSelected = new EventEmitter<string>();
+
+  constructor(private dataService: DataService) {}
+
+  ngOnInit(): void {
+    // Check if a brand was passed via router state
+    const stateBrand = history.state.selectedBrand;
+    if (stateBrand) {
+      this.selectedBrand = stateBrand;
+    }
+    this.loadLifeScienceBrands();
   }
 
-  productsByBrand(brandTitle: string) {
-    return this.products?.filter(p => p.brand === brandTitle) || [];
+  loadLifeScienceBrands() {
+    this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
+      const allBrands = subCategories.filter(
+        (item) => item.category_id === 'instruments'
+      );
+
+      this.dataService.getProducts().subscribe((allProducts: any[]) => {
+        const normalize = (str: string) =>
+          str?.toLowerCase().replace(/[\s-]+/g, '');
+        this.lifeScienceBrands = allBrands.map((brand) => {
+          const products = allProducts.filter(
+            (p) => normalize(p.sub_category_id) === normalize(brand.id)
+          );
+          const isOpen =
+            this.selectedBrand &&
+            normalize(this.selectedBrand) === normalize(brand.id);
+          return { ...brand, products, open: isOpen || false };
+        });
+      });
+    });
   }
 
-  onProductClick(productId: string) {
-    this.productClick.emit(productId);
+  toggleBrand(selectedBrand: any) {
+  this.lifeScienceBrands.forEach(brand => {
+    brand.open = brand === selectedBrand ? !brand.open : false;
+  });
+    // Emit the expanded brand name (or empty string if collapsed)
+  const expanded = selectedBrand.open ? selectedBrand.name : '';
+  this.brandExpanded.emit(expanded);
+}
+
+
+  goToProduct(productId: string, event?: Event) {
+    if (event) event.stopPropagation(); // prevent collapsing
+    this.lifeScienceBrands.forEach((brand) => {
+      brand.products.forEach((p: Product) => (p.active = p.id === productId));
+    });
+    this.productSelected.emit(productId);
+  }
+  expandBrand(brand: string) {
+    this.brandExpanded.emit(brand); //  send brand name up
   }
 }

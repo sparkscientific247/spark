@@ -24,13 +24,25 @@ export class ProductRelatedCategories implements AfterViewInit {
     }
   }
 
-  loadLifeScienceProducts() {
+ loadLifeScienceProducts() {
+  this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
+    // Step 1: Get all subcategories under 'instruments'
+    const instrumentSubCategories = subCategories
+      .filter(s => s.category_id === 'instruments')
+      .map(s => s.id.toLowerCase().replace(/[\s-]+/g, ''));
+
+    // Step 2: Now get all products and filter by those subcategory IDs
     this.dataService.getProducts().subscribe((allProducts: any[]) => {
-      this.lifeScienceProducts = allProducts.filter(p => p.sub_category_id === 'life-science-page');
-      // After data is loaded, initialize slider again
+      this.lifeScienceProducts = allProducts.filter(p =>
+        instrumentSubCategories.includes(
+          p.sub_category_id?.toLowerCase().replace(/[\s-]+/g, '')
+        )
+      );
       setTimeout(() => this.initSlider(), 0);
     });
-  }
+  });
+}
+
 
   ngAfterViewInit(): void {
     if (!this.isLifeSciencePage) {
@@ -60,7 +72,12 @@ export class ProductRelatedCategories implements AfterViewInit {
     this.router.navigate([category.type_id], { state: { category }, skipLocationChange: false });
   }
 
-  navigateToProduct(product: any) {
-    this.router.navigate(['/life-science-page', product.slug]);
-  }
+ navigateToProduct(product: any) {
+  this.router.navigate(['/instruments', product.slug]);
+}
+
+navigateToLifeScienceProduct(product: any) {
+  this.router.navigate(['/instruments'], { queryParams: { brand: product.slug } });
+}
+
 }

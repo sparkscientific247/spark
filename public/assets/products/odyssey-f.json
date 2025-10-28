@@ -15,7 +15,7 @@
       "alt": "Odyssey F Imaging System"
     }
   ],
-  "features": [
+  "aplications": [
     {
       "name": "Applications",
       "image": {
@@ -108,5 +108,6 @@
     }
   ],
   "id": "odyssey-f",
-  "sub_category_id": "life-sciences-page"
+  "sub_category_id": "li-cor-bio",
+  "category_id": "instruments"
 }

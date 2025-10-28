@@ -53,7 +53,7 @@
                     [class.active]="activeTab === 'features'"
                     (click)="scrollTo('features')"
                   >
-                    Features
+                    {{ hasApplicationsFeature() ? 'Applications' : 'Features' }}
                   </button>
 
                   <button
@@ -76,36 +76,36 @@
                   </p>
                   }
                 </div>
-                 <div class="button-group mt-2 d-flex flex-wrap gap-3">
-              <button
-                class="btn px-4 py-2"
-                [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-                (click)=" setActiveBtn('demo');"
-              >
-                Request Demo
-              </button>
+                <div class="button-group mt-2 d-flex flex-wrap gap-3">
+                  <button
+                    class="btn px-4 py-2"
+                    [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                    (click)=" setActiveBtn('demo');"
+                  >
+                    Request Demo
+                  </button>
 
-              <button
-                class="btn px-4 py-2"
-                [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
-                (click)="setActiveBtn('pricing')"
-              >
-                Get Pricing
-              </button>
-              <button
-                class="btn px-4 py-2"
-                [ngClass]="{ 'active-red': activeBtn === 'download' }"
-                (click)="setActiveBtn('download')"
-              >
-                Download Brochure
-              </button>
+                  <button
+                    class="btn px-4 py-2"
+                    [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                    (click)="setActiveBtn('pricing')"
+                  >
+                    Get Pricing
+                  </button>
+                  <button
+                    class="btn px-4 py-2"
+                    [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                    (click)="setActiveBtn('download')"
+                  >
+                    Download Brochure
+                  </button>
 
-              <!-- <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                  <!-- <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'download' }"
 
                                 >
                                 Download Brochure
                             </button> -->
-            </div>
+                </div>
               </div>
             </div>
             <div class="col-12 col-md-6">
@@ -133,8 +133,6 @@
                                 }
                             </div> -->
             </div>
-
-
           </div>
         </div>
       </div>
@@ -146,18 +144,32 @@
         ></app-product-features>
       </div>
       } -->
-            <!-- . key features -->
-    <div id="features" *ngIf="productData?.features?.length">
-
-  <!-- Show product applications component if Applications feature exists -->
-  <app-product-applications *ngIf="hasApplicationsFeature()" [product]="productData"></app-product-applications>
-
-  <!-- Otherwise show generic features component -->
-  <app-product-features *ngIf="!hasApplicationsFeature()" [features]="productData.features"></app-product-features>
-
-</div>
+      <!-- . key features -->
+      <div
+        id="features"
+        *ngIf="productData?.features?.length || productData?.aplications?.length"
+      >
+        <!-- Show product applications component if Applications feature exists -->
+        <app-product-applications
+          *ngIf="hasApplicationsFeature()"
+          [product]="productData"
+        >
+        </app-product-applications>
+        <!-- Otherwise show generic features component -->
+        <app-product-features
+          *ngIf="!hasApplicationsFeature()"
+          [features]="productData.features"
+        >
+        </app-product-features>
+      </div>
       <!--  technical specs -->
-        <app-product-specs [specifications]="productData?.specifications"></app-product-specs>
+     <div id="specifications" *ngIf="productData?.specifications?.length">
+  <app-product-specs
+    [specifications]="productData.specifications"
+    [subCategoryId]="productData.sub_category_id">
+  </app-product-specs>
+</div>
+
 
       <!-- @if(productData?.specifications) {
       <div id="specifications">
@@ -167,7 +179,6 @@
       </div>
       } -->
 
-
       <!-- our product-->
       <!-- @if(product_related_categories.length){
       <app-product-related-categories
@@ -175,12 +186,11 @@
       ></app-product-related-categories>
       } -->
       @if(product_related_categories.length) {
-  <app-product-related-categories
-    [categories]="product_related_categories"
-    [isLifeSciencePage]="isLifeSciencePage"
-  ></app-product-related-categories>
-}
-
+      <app-product-related-categories
+        [categories]="product_related_categories"
+        [isLifeSciencePage]="isLifeSciencePage"
+      ></app-product-related-categories>
+      }
     </div>
   </div>
 </div>

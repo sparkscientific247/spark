@@ -1,40 +1,108 @@
 .sidebar {
   background: #fff;
-  border-radius: 10px;
-  box-shadow: 0 0 10px #eee;
-  width: 250px;
-  padding: 15px;
-}
+  border-radius: 12px;
+  position: sticky;
+  top: 100px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 
-.brand-header {
-  display: flex;
-  justify-content: space-between;
-  cursor: pointer;
-  padding: 12px;
-  border-bottom: 1px solid #eee;
-  font-weight: bold;
-  color: #222;
-}
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
 
-.brand-header.active {
-  color: #d80000; /* red */
-}
+    li {
+      cursor: pointer;
 
-.arrow {
-  transition: transform 0.3s ease;
-}
+      .brand-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 6px 0;
+        color: #000;
+        margin-bottom: 7px;
+        transition: color 0.2s;
+      }
 
-.arrow.open {
-  transform: rotate(180deg);
-}
+      .arrow {
+        display: inline-block;
+        transition: transform 0.3s ease;
+        font-size: 26px;
 
-.product-list {
-  list-style-type: disc;
-  margin-left: 20px;
-  padding: 10px 0;
-}
+      }
 
-.product-list li {
-  margin-bottom: 6px;
+      .rotate {
+        transform: rotate(90deg);
+        filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+          saturate(7465%) hue-rotate(358deg) brightness(101%) contrast(119%);
+        color: #ff0000;
+      }
+
+      ul {
+        padding-left: 15px;
+        margin-top: 5px;
+
+        li.brand-product {
+          a {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            padding: 4px 6px;
+            margin-bottom: 9px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+            color: #333;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 25px;
+            text-decoration: none;
+
+            &::before {
+              content: "•";
+              font-size: 27px;
+              color: #333;
+              margin-right: 5px;
+              transition: color 0.2s ease;
+            }
+
+            &:hover {
+              color: #ff0000 !important;
+              background-color: #fdecec;
+              text-decoration: underline;
+            }
+
+            &:hover::before {
+              color: #ff0000;
+            }
+          }
+
+          &.active a {
+            color: #ff0000;
+            background-color: #fdecec;
+          }
+        }
+      }
+
+      &.active-brand .brand-title {
+        color: #ff0000;
+        font-weight: 700;
+      }
+    }
+  }
+}
+h6 {
   font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+}
+.active {
+  font-weight: 600;
+  color: #0056b3;
+}
+.active-brand {
+  color: red;
+  font-weight: bold;
 }

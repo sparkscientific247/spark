@@ -11,6 +11,48 @@ import { DataService } from '../../services/data-service';
 })
 export class SubCategory implements OnInit {
   @ViewChildren('productCard') productCards!: QueryList<ElementRef>;
+    expandedBrand: string = '';
+
+
+   brandDescriptions: Record<string, { title: string; description: string }> = {
+    LICORBIO: {
+      title: 'LI-COR Bio',
+      description:
+        'LI-COR delivers cutting-edge solutions for environmental and biological research with unmatched accuracy.',
+    },
+    PRECISIONXRAY: {
+      title: 'Precision X-Ray',
+      description:
+        'Precision offers high-performance scientific instruments designed for reliable and consistent results.',
+    },
+    IKA: {
+      title: 'IKA',
+      description:
+        'IKA provides reliable lab equipment for mixing, heating, and measuring with German engineering quality.',
+    },
+    THERMOFISHERSCIENTIFIC: {
+      title: 'Thermo Fisher Scientific',
+      description:
+        'Thermo Fisher delivers advanced instruments and consumables for every research and industrial need.',
+    },
+    EPPENDORF: {
+      title: 'Eppendorf',
+      description:
+        'Eppendorf specializes in premium-quality lab equipment trusted by scientists worldwide.',
+    },
+    AGILENTTECHNOLOGIES: {
+      title: 'Agilent Technologies',
+      description:
+        'Agilent provides analytical instruments and software trusted for precision and reliability.',
+    },
+    SHIMADZU: {
+      title: 'Shimadzu',
+      description:
+        'Shimadzu designs innovative analytical and measuring instruments for scientific advancement.',
+    },
+  };
+
+
 
   activeProductId: string = '';
   activeProductName: string = 'All Products';
@@ -19,6 +61,8 @@ export class SubCategory implements OnInit {
   subCategoryName: any;
   description: any;
   sub_title: any;
+  activeBrand: string = '';
+
 
   constructor(
     private router: Router,
@@ -36,6 +80,12 @@ export class SubCategory implements OnInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
+//  Check if a brand was passed
+const navState = history.state;
+if (navState.selectedBrand) {
+  this.activeBrand = navState.selectedBrand;
+  this.expandedBrand = navState.selectedBrand;
+}
 
     if (this.slug) {
       this.getBreadCumbs();
@@ -62,15 +112,31 @@ export class SubCategory implements OnInit {
     })
   }
 
-  getSubCategoryProducts() {
-    this.dataService.getSubCategoryProducts(this.slug).subscribe({
-      next: (res) => {
-        this.products = res;
-      },
-      error: (error) => { },
-      complete: () => { }
-    });
-  }
+getSubCategoryProducts() {
+  this.dataService.getProducts().subscribe({
+    next: (allProducts: any[]) => {
+      if (this.slug === 'instruments') {
+        //  Load all subcategories (brands) under 'instruments'
+        this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
+          const instrumentBrands = subCategories
+            .filter(s => s.category_id === 'instruments')
+            .map(s => s.id.toLowerCase().replace(/[\s-]+/g, ''));
+
+          //  Filter all products belonging to those brands
+          this.products = allProducts.filter(p =>
+            instrumentBrands.includes(p.sub_category_id?.toLowerCase().replace(/[\s-]+/g, ''))
+          );
+        });
+      } else {
+        //  Regular pages
+        this.products = allProducts.filter(p => p.sub_category_id === this.slug);
+      }
+    },
+    error: (error) => {},
+    complete: () => {}
+  });
+}
+
 
   getSubCategoryDetails() {
     this.dataService.getSubCategoryDetails(this.slug).subscribe({
@@ -97,18 +163,27 @@ export class SubCategory implements OnInit {
     this.activeProductName = product ? product.name : 'All Products';
   }
 
-  goToProductHighlight(productId: string) {
-    this.activeProductId = productId;
-    this.setActiveProduct();
-    // Scroll to product card
-    setTimeout(() => {
-      const productCard = this.productCards.find((card, index) => this.products[index].id === productId);
-      let offset = 100;
-      if (window.innerWidth > 1200) {
-        offset = 180;
-      }
-      const top = productCard?.nativeElement.getBoundingClientRect().top + window.scrollY - offset;
-      window.scrollTo({ top, behavior: 'smooth' });
-    }, 100);
-  }
+ goToProductHighlight(productId: string) {
+  this.activeProductId = productId;
+  this.setActiveProduct();
+  // Scroll to product card
+  setTimeout(() => {
+    const productCard = this.productCards.find(
+      (card, index) => this.products[index].id === productId
+    );
+    let offset = 100;
+    if (window.innerWidth > 1200) {
+      offset = 180;
+    }
+    const top = productCard?.nativeElement.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }, 100);
+}
+// Helper: normalize brand keys
+get normalizedBrand(): string {
+  return this.expandedBrand
+    ?.toUpperCase()
+    .replace(/[\s-]+/g, '') || '';
+}
+
 }

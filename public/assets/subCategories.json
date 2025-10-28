@@ -289,10 +289,70 @@
     "category_id": "benchtop-analyser",
     "category_name": "Benchtop Analyser"
   },
-  {
-    "id": "life-science-page",
-    "name": "Life Sciences",
+ {
+    "id": "instruments",
+    "name": "Instruments",
     "category_id": "life-science",
-    "category_name": "life science"
+    "category_name": "Life Science"
+  },
+  {
+    "id": "LI-COR Bio",
+    "name": "LI-COR Bio",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "Precision X-Ray",
+    "name": "Precision X-Ray",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "MI Labs",
+    "name": "MI Labs",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "Lambert Instruments",
+    "name": "Lambert Instruments",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "RWD Life Science",
+    "name": "RWD Life Science",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "Huayon Biotech",
+    "name": "Huayon Biotech",
+    "category_id": "instruments",
+    "category_name": "Instruments"
+  },
+  {
+    "id": "ServiceBio",
+    "name": "ServiceBio",
+    "category_id": "instruments",
+  "category_name": "instruments"
+  },
+  {
+    "id": "Zybio",
+    "name": "Zybio",
+    "category_id": "instruments",
+  "category_name": "instruments"
+  },
+  {
+    "id": "Rayto",
+    "name": "Rayto",
+    "category_id": "instruments",
+  "category_name": "instruments"
+  },
+  {
+    "id": "Boditech Med",
+    "name": "Boditech Med",
+    "category_id": "instruments",
+  "category_name": "instruments"
   }
 ]

@@ -1,4 +1,5 @@
 {
+
   "meta": {
     "title": "Odyssey XF | Life Sciences | Spark Scientific Pvt Ltd",
     "description": "Discover the Odyssey XF Imaging System from Spark Scientific Pvt Ltd – advanced fluorescence and chemiluminescence imaging for high-resolution Western blot and gel analysis with unmatched precision.",
@@ -15,7 +16,7 @@
       "alt": "Odyssey XF"
     }
   ],
-  "features": [
+  "aplications": [
   {
     "name": "Applications",
     "image": {
@@ -33,45 +34,50 @@
     ]
   }
 ],
-  "specifications": [
+ "specifications": [
     {
       "name": "Optical System",
       "value": [
         {
           "key": "Image Field Size",
-          "value": "12 cm W × 10 cm D (4.7” W × 3.9” D)"
+          "value": "25 cm W × 18 cm D (9.8” W × 7.1” D)"
         },
         {
-          "key": "XF Imaging Tray (Inside Dimensions)",
-          "value": "14 cm W x 12 cm D (5.5” W x 4.7” D)"
+          "key": "Scan Area (Chemi)",
+          "value": "15 cm W × 11 cm D (5.9” W × 4.3” D)"
         },
         {
           "key": "Resolution",
-          "value": "125 μm"
+          "value": "5, 10, 20, 50, or 100 µm"
         },
         {
-          "key": "Dynamic Range",
-          "value": "> 6 logs (in a single acquisition)"
+          "key": "Dynamic Range*",
+          "value": ">6 logs for chemiluminescence (optional) and fluorescence"
         },
         {
           "key": "Detectors",
-          "value": "Low-noise CCD, thermoelectrically cooled (CCD pixel size: 6.45 μm)"
+          "value": "sCMOS image sensor; CCD sensor for chemiluminescence"
         },
         {
-          "key": "Light Sources",
-          "value": "525 nm LED; solid-state diode lasers at 685 nm & 785 nm"
-        },
+          "key": "Focusing",
+          "value": "Microscope adjustable -1 to 5 mm above scan bed for optimal signal-to-noise ratio"
+        }
+      ]
+    },
+    {
+      "name": "Laser & Light Sources",
+      "value": [
         {
           "key": "Laser Lifetime",
-          "value": "20,000 hours"
+          "value": "685 & 785 nm: 20,000 hrs; 488 & 520 nm: 40,000 hrs"
         },
         {
           "key": "Safety",
           "value": "Class 1 Laser Product"
         },
         {
-          "key": "Uniformity",
-          "value": "Patented FieldBrite™ XT2 Technology, co-efficient of variation (CV) < 3% across field"
+          "key": "Light Sources",
+          "value": "RGB LED (trans-illumination); RGB LED (reflective illumination); Solid-state diode lasers at 488, 520, 685, 785 nm"
         }
       ]
     },
@@ -80,15 +86,15 @@
       "value": [
         {
           "key": "Dimensions (Instrument Only)",
-          "value": "41.4 cm W x 47.0 cm D x 67.3 cm H (16.3” W x 18.5” D x 26.5” H)"
+          "value": "61 cm W × 76 cm D × 38 cm H (24” W × 30” D × 15” H)"
         },
         {
-          "key": "Depth with Imaging Drawer Open",
-          "value": "59.7 cm (23.5”)"
+          "key": "Height with Lid Open",
+          "value": "71 cm (28”)"
         },
         {
           "key": "Weight",
-          "value": "27 kg (60 lbs)"
+          "value": "55 kg (121 lbs) with chemiluminescence module; 52 kg (115 lbs) without module"
         }
       ]
     },
@@ -96,11 +102,11 @@
       "name": "Note",
       "value": [
         {
-          "value": "*Dynamic range is obtained in a single acquisition. Specifications subject to change without notice."
+          "value": "*Dynamic range obtained in a single acquisition. Specifications subject to change without notice."
         }
       ]
     }
   ],
   "id": "odyssey-xf",
-  "sub_category_id": "life-sciences-page"
+  "sub_category_id": "li-cor-bio"
 }

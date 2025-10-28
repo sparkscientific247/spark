@@ -15,20 +15,45 @@ export class ProductCard {
 
   }
 
+  // goToProduct(product: any, event?: MouseEvent) {
+  //   const url = `/${product.sub_category_id}/${product.id}`;
+  //   if (event?.ctrlKey || event?.metaKey) {
+  //     // Ctrl (Windows/Linux) or Cmd (Mac) pressed – open in new tab
+  //     window.open(url, '_blank');
+  //   } else {
+  //     // Navigate and scroll to top
+  //     if (this.router.url === url) {
+  //       this.router.navigateByUrl('/', { skipLocationChange: true }).then(() => {
+  //         this.router.navigateByUrl(url);
+  //       });
+  //     } else {
+  //       this.router.navigateByUrl(url);
+  //     }
+  //   }
+  // }
   goToProduct(product: any, event?: MouseEvent) {
-    const url = `/${product.sub_category_id}/${product.id}`;
-    if (event?.ctrlKey || event?.metaKey) {
-      // Ctrl (Windows/Linux) or Cmd (Mac) pressed – open in new tab
-      window.open(url, '_blank');
-    } else {
-      // Navigate and scroll to top
-      if (this.router.url === url) {
-        this.router.navigateByUrl('/', { skipLocationChange: true }).then(() => {
-          this.router.navigateByUrl(url);
-        });
-      } else {
+  // Build the URL
+  let url = `/${product.sub_category_id}/${product.id}`;
+
+  // If product is in "instruments" category, maybe navigate differently
+  if (product.sub_category_id === 'instruments') {
+    url = `/instruments/${product.id}`;
+    // You could add any extra logic for instruments here
+  }
+
+  if (event?.ctrlKey || event?.metaKey) {
+    // Ctrl (Windows/Linux) or Cmd (Mac) pressed – open in new tab
+    window.open(url, '_blank');
+  } else {
+    // Navigate and scroll to top
+    if (this.router.url === url) {
+      this.router.navigateByUrl('/', { skipLocationChange: true }).then(() => {
         this.router.navigateByUrl(url);
-      }
+      });
+    } else {
+      this.router.navigateByUrl(url);
     }
   }
+}
+
 }

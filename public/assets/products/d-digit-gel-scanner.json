@@ -15,7 +15,7 @@
       "alt": "D-DiGit Gel Scanner"
     }
   ],
-  "features": [
+  "aplications": [
     {
       "name": "Applications",
       "image": {
@@ -106,5 +106,5 @@
     }
   ],
   "id": "d-digit-gel-scanner",
-  "sub_category_id": "life-sciences-page"
+  "sub_category_id": "li-cor-bio"
 }

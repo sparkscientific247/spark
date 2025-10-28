@@ -124,17 +124,17 @@ export class DataService {
     );
   }
 
- getLifeScienceProductDetails(productFileName: string) {
-    return this.http.get<any>(
-      `${'assets/life-sciences/product/' + productFileName + '.json'}`
-    );
-  }
-  isLifeSciencesProduct(productSlug: string) {
-  return this.getLifeScienceProductDetails(productSlug).pipe(
-    map(productData => !!productData),  // return true if product data found
-             // return false if an error occurs (e.g., 404)
-  );
-}
+//  getLifeScienceProductDetails(productFileName: string) {
+//     return this.http.get<any>(
+//       `${'assets/life-sciences/product/' + productFileName + '.json'}`
+//     );
+//   }
+//   isLifeSciencesProduct(productSlug: string) {
+//   return this.getLifeScienceProductDetails(productSlug).pipe(
+//     map(productData => !!productData),  // return true if product data found
+//              // return false if an error occurs (e.g., 404)
+//   );
+// }
 
 
 // isSubCategory(slug: string) {

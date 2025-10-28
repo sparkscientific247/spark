@@ -15,7 +15,7 @@
       "alt": "Odyssey M Imaging System"
     }
   ],
-  "features": [
+  "aplications": [
     {
       "name": "Applications",
       "image": {
@@ -114,5 +114,5 @@
     }
   ],
   "id": "odyssey-m",
-  "sub_category_id": "life-sciences-page"
+"sub_category_id": "li-cor-bio"
 }

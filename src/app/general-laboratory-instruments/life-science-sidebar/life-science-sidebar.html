@@ -1,22 +1,25 @@
 <div class="sidebar">
-  <div *ngFor="let brand of brands" class="brand-section">
-    <div
-      class="brand-header"
-      (click)="toggleBrand(brand.title)"
-      [class.active]="activeBrand === brand.title"
-    >
-      <strong>{{ brand.title }}</strong>
-      <span class="arrow" [class.open]="activeBrand === brand.title">▼</span>
-    </div>
+  <ul class="list-unstyled">
+    <li *ngFor="let brand of lifeScienceBrands" [ngClass]="{'active-brand': brand.open}">
+      <div class="brand-title" (click)="toggleBrand(brand)">
+        <h6 class="m-0" >{{ brand.name }}</h6>
+        <img *ngIf="brand.products?.length"
+             src="images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+             alt="arrow"
+             class="arrow"
+             [ngClass]="{ rotate: brand.open }" />
+      </div>
 
-    <ul *ngIf="activeBrand === brand.title" class="product-list">
-      <li
-        *ngFor="let product of productsByBrand(brand.title)"
-        (click)="onProductClick(product.id)"
-        [class.active]="activeProductId === product.id"
-      >
-        {{ product.name }}
-      </li>
-    </ul>
-  </div>
+      <ul *ngIf="brand.open">
+        <li *ngFor="let product of brand.products"
+            class="brand-product"
+            [ngClass]="{ active: product.active }"
+            (click)="goToProduct(product.id, $event)">
+          <a href="javascript:void(0)" class="text-dark text-decoration-none">
+            {{ product.name }}
+          </a>
+        </li>
+      </ul>
+    </li>
+  </ul>
 </div>

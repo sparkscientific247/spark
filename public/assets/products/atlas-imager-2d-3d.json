@@ -15,9 +15,9 @@
       "alt": "Atlas Imager 2D/3D Cell Imaging System"
     }
   ],
-  "features": [
+  "aplications": [
     {
-      "name": "Optical System",
+     "name": "Applications",
       "image": {
       "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
       "alt": "Applications Image"
@@ -36,7 +36,7 @@
   ],
   "specifications": [
     {
-      "name": "Applications",
+      "name": "Optical System",
       "value": [
         "Monitor 3D Cell Culture",
         "Single Well Imaging in Brightfield",
@@ -53,5 +53,5 @@
     }
   ],
   "id": "atlas-imager-2d-3d",
-  "sub_category_id": "life‑sciences‑page"
+   "sub_category_id": "li-cor-bio"
 }

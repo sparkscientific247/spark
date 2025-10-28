@@ -7,11 +7,33 @@ import { Component, Input } from '@angular/core';
   styleUrl: './product-specs.scss'
 })
 export class ProductSpecs {
- @Input() specifications: any[] = [];
+  @Input() specifications: any[] = [];
+  @Input() subCategoryId: string = '';
 
-  // Split values if needed (e.g. multi-line separated by semicolon or newline)
+  get isLifeSciences(): boolean {
+    return this.subCategoryId === 'li-cor-bio';
+  }
+
+  // Safely get the "Note" text from specifications
+  get noteText(): string | null {
+    const note = this.specifications?.find(s => s.name?.toLowerCase() === 'note');
+    return note?.value?.[0]?.value || null;
+  }
+
   splitValue(value: string): string[] {
     if (!value) return [];
     return value.split(/;|\r?\n/).map(v => v.trim()).filter(v => v.length > 0);
   }
+  splitValueToColumns(specValue: any[]): string[] {
+  if (!specValue) return [];
+  return specValue.map(v => {
+    if (v.key && v.value) {
+      return `${v.key}: ${v.value}`;
+    } else if (v.value) {
+      return v.value;
+    }
+    return '';
+  }).filter(v => v.length > 0);
+}
+
 }

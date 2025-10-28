@@ -27,7 +27,8 @@
           style="cursor: pointer"
         >
           <div class="card h-100" data-aos="zoom-in" data-aos-delay="600">
-            <a [routerLink]="['/life-science-page']" >
+            <a (click)="goToInstruments(brand.title)"
+  style="cursor: pointer">
               <img
                 [src]="brand.image"
                 class="card-img-top p-3"

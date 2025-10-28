@@ -100,4 +100,10 @@ selectBrand(brandTitle: string) {
       Aos.refresh();
     }, 100);
   }
+  goToInstruments(brandTitle: string) {
+  this.router.navigate(['/instruments'], {
+    state: { selectedBrand: brandTitle }
+  });
+}
+
 }
