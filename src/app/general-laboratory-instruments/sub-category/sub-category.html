@@ -3,32 +3,17 @@
     <!-- Banner -->
     <div class="verticals-banner position-relative">
       <!-- Desktop & Tablet image -->
-      <img
-        src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner.webp"
-        width="100%"
-        class="rounded-4 d-none d-sm-block"
-        alt=""
-        data-aos="zoom-in"
-        data-aos-delay="300"
-      />
+      <img src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner.webp" width="100%"
+        class="rounded-4 d-none d-sm-block" alt="" data-aos="zoom-in" data-aos-delay="300" />
 
       <!-- Mobile image -->
-      <img
-        src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner-mobile.webp"
-        width="100%"
-        class="rounded-4 d-block d-sm-none"
-        alt=""
-        data-aos="zoom-in"
-        data-aos-delay="300"
-      />
+      <img src="/images/magnetic-hotplate-stirrer/magnetic-hotplate-stirrer-banner-mobile.webp" width="100%"
+        class="rounded-4 d-block d-sm-none" alt="" data-aos="zoom-in" data-aos-delay="300" />
 
       <!-- Text Overlay -->
       <div class="banner-text">
         @if(breadCumbs?.length > 0) {
-        <app-breadcumb
-          [breadCumbs]="breadCumbs"
-          [subCategoryName]="subCategoryName"
-        ></app-breadcumb>
+        <app-breadcumb [breadCumbs]="breadCumbs" [subCategoryName]="subCategoryName"></app-breadcumb>
         }
       </div>
     </div>
@@ -60,31 +45,19 @@
 
           <div class="col-lg-3 col-md-12 mb-4">
             <!--  Show Life Science (Instruments) Sidebar -->
-           <app-life-science-sidebar
-  *ngIf="slug === 'instruments'"
-  [activeBrand]="activeBrand"
-  (brandExpanded)="expandedBrand = $event"
-  (productSelected)="goToProductHighlight($event)">
-</app-life-science-sidebar>
+            <app-life-science-sidebar *ngIf="slug === 'instruments'" [activeBrand]="activeBrand"
+              (brandExpanded)="expandedBrand = $event" (productSelected)="goToProductHighlight($event)">
+            </app-life-science-sidebar>
 
 
             <!--  Show default product list sidebar for other categories only -->
-            <div
-              class="sidebar p-3 rounded-4 mt-4"
-              *ngIf="slug !== 'instruments'"
-            >
+            <div class="sidebar p-3 rounded-4 mt-4" *ngIf="slug !== 'instruments'">
               <h4 class="h4_20 lh_30">{{ subCategoryName }}</h4>
               <ul class="list-unstyled">
                 @for (product of products; track product) {
-                <li
-                  class="mb-2 li-dot"
-                  [ngClass]="{'active-sidebar': activeProductId === product.id}"
-                >
-                  <a
-                    class="text-dark text-decoration-none"
-                    (click)="goToProductHighlight(product.id)"
-                    style="cursor: pointer"
-                  >
+                <li class="mb-2 li-dot" [ngClass]="{'active-sidebar': activeProductId === product.id}">
+                  <a class="text-dark text-decoration-none" (click)="goToProductHighlight(product.id)"
+                    style="cursor: pointer">
                     {{ product.name }}
                   </a>
                 </li>
@@ -96,26 +69,23 @@
           <!-- Product Cards -->
           <div class="col-lg-9 col-md-12">
             <!-- Instruments Page: Show Brand Description -->
-  <div *ngIf="slug === 'instruments' && brandDescriptions[normalizedBrand]" class="mt-2">
-  <h3 class="h4_20">{{ brandDescriptions[normalizedBrand].title }}</h3>
-  <p>{{ brandDescriptions[normalizedBrand].description }}</p>
-</div>
+            <div *ngIf="slug === 'instruments' && brandDescriptions[normalizedBrand]" class="mt-2">
+              <h3 class="h4_20">{{ brandDescriptions[normalizedBrand].title }}</h3>
+              <p>{{ brandDescriptions[normalizedBrand].description }}</p>
+            </div>
 
 
             <!-- Normal Category Header -->
-           <h3 class="h4_20" *ngIf="slug !== 'instruments' || !expandedBrand">
-  {{ activeProductName }}
-</h3>
-<p *ngIf="slug !== 'instruments' || !expandedBrand">{{ sub_title }}</p>
+            <h3 class="h4_20" *ngIf="slug !== 'instruments' || !expandedBrand">
+              {{ activeProductName }}
+            </h3>
+            <p *ngIf="slug !== 'instruments' || !expandedBrand">{{ sub_title }}</p>
 
 
             <div class="row g-3 mt-4">
               @for(product of products; track product) {
               <div class="col-lg-3 col-md-4 col-sm-12" #productCard>
-                <app-product-card
-                  [product]="product"
-                  [activeProductId]="activeProductId"
-                ></app-product-card>
+                <app-product-card [product]="product" [activeProductId]="activeProductId"></app-product-card>
               </div>
               }
               <!-- No Results Message -->
@@ -126,9 +96,7 @@
                             </div> -->
 
               @if(description) {
-              <app-sub-category-content
-                [description]="description"
-              ></app-sub-category-content>
+              <app-sub-category-content [description]="description"></app-sub-category-content>
               }
             </div>
           </div>

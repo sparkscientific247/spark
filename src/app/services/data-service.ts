@@ -11,7 +11,7 @@ export class DataService {
     private http: HttpClient,
     private metaService: Meta,
     private titleService: Title
-  ) {}
+  ) { }
 
   getCategories() {
     return this.http.get<any>('assets/categories.json');
@@ -64,6 +64,14 @@ export class DataService {
             const category = categories.find(
               (category: any) => category.id == subCategory.category_id
             );
+            if (id == 'instruments' && category.type_id === 'life-sciences') {
+              return [
+                { id: '/home', name: 'Home' },
+                { id: `/${category.type_id}`, name: category.type },
+                // { id: `/${category.type_id}`, name: category.name },
+                { id: null, name: subCategory.name },
+              ];
+            }
             return [
               { id: '/home', name: 'Home' },
               { id: `/${category.type_id}`, name: category.type },
@@ -86,7 +94,7 @@ export class DataService {
               (category: any) => category.id == product.sub_category_id
             );
             return [
-              { id: `/${subCategory.id}`, name: subCategory.name },
+              { id: subCategory.category_id == 'instruments' ? `/${subCategory.category_id}` :`/${subCategory.id}`, name: subCategory.name },
               { id: null, name: product.name },
             ];
           })
@@ -124,20 +132,20 @@ export class DataService {
     );
   }
 
-//  getLifeScienceProductDetails(productFileName: string) {
-//     return this.http.get<any>(
-//       `${'assets/life-sciences/product/' + productFileName + '.json'}`
-//     );
-//   }
-//   isLifeSciencesProduct(productSlug: string) {
-//   return this.getLifeScienceProductDetails(productSlug).pipe(
-//     map(productData => !!productData),  // return true if product data found
-//              // return false if an error occurs (e.g., 404)
-//   );
-// }
+  //  getLifeScienceProductDetails(productFileName: string) {
+  //     return this.http.get<any>(
+  //       `${'assets/life-sciences/product/' + productFileName + '.json'}`
+  //     );
+  //   }
+  //   isLifeSciencesProduct(productSlug: string) {
+  //   return this.getLifeScienceProductDetails(productSlug).pipe(
+  //     map(productData => !!productData),  // return true if product data found
+  //              // return false if an error occurs (e.g., 404)
+  //   );
+  // }
 
 
-// isSubCategory(slug: string) {
+  // isSubCategory(slug: string) {
   //   return forkJoin({
   //     subCategories: this.getSubCategories(),
   //     products: this.getProducts()
@@ -182,12 +190,12 @@ export class DataService {
     });
   }
   createLifeSciencesInjector(productSlug: string): Injector {
-  return Injector.create({
-    providers: [
-      { provide: 'productSlug', useValue: productSlug }
-    ]
-  });
-}
+    return Injector.create({
+      providers: [
+        { provide: 'productSlug', useValue: productSlug }
+      ]
+    });
+  }
 
 
   updatemeta(title: string, description: string, keywords: string) {

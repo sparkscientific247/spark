@@ -17,17 +17,17 @@
       </div>
     </ng-container>
 
-<ng-container *ngIf="isLifeSciencePage">
-    <div *ngFor="let product of lifeScienceProducts" class="slider-item">
-      <div class="card-box p-3 d-flex flex-column" (click)="navigateToLifeScienceProduct(product)">
-        <div class="d-flex align-items-center">
-          <div class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3">
-            <img [src]="'/images/vertical/icons/LI-COR/' + product.name + '.svg'" alt="{{product.name}}" />
+    <ng-container *ngIf="isLifeSciencePage && lifeScienceProducts?.length">
+      <div *ngFor="let product of lifeScienceProducts" class="slider-item">
+        <div class="card-box p-3 d-flex flex-column" (click)="navigateToLifeScienceProduct(product)">
+          <div class="d-flex align-items-center">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center me-3">
+              <img [src]="'/images/vertical/icons/LI-COR/' + product.name + '.svg'" alt="{{product.name}}" />
+            </div>
+            <h3 class="h5_20 mb-0">{{product.name}}</h3>
           </div>
-          <h3 class="h5_20 mb-0">{{product.name}}</h3>
         </div>
       </div>
-    </div>
-</ng-container>
+    </ng-container>
   </div>
 </div>

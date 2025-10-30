@@ -17,13 +17,13 @@ interface Product {
 })
 export class LifeScienceSidebar implements OnInit {
   lifeScienceBrands: any[] = [];
-    @Output() brandExpanded = new EventEmitter<string>();
+  @Output() brandExpanded = new EventEmitter<string>();
 
 
   @Input() selectedBrand: string | null = null;
   @Output() productSelected = new EventEmitter<string>();
 
-  constructor(private dataService: DataService) {}
+  constructor(private dataService: DataService) { }
 
   ngOnInit(): void {
     // Check if a brand was passed via router state
@@ -37,12 +37,11 @@ export class LifeScienceSidebar implements OnInit {
   loadLifeScienceBrands() {
     this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
       const allBrands = subCategories.filter(
-        (item) => item.category_id === 'instruments'
+        (item) => item.category_id === 'instruments' && item.id !== 'instruments'
       );
 
       this.dataService.getProducts().subscribe((allProducts: any[]) => {
-        const normalize = (str: string) =>
-          str?.toLowerCase().replace(/[\s-]+/g, '');
+        const normalize = (str: string) => str?.toLowerCase().replace(/[\s-]+/g, '');
         this.lifeScienceBrands = allBrands.map((brand) => {
           const products = allProducts.filter(
             (p) => normalize(p.sub_category_id) === normalize(brand.id)
@@ -57,13 +56,13 @@ export class LifeScienceSidebar implements OnInit {
   }
 
   toggleBrand(selectedBrand: any) {
-  this.lifeScienceBrands.forEach(brand => {
-    brand.open = brand === selectedBrand ? !brand.open : false;
-  });
+    this.lifeScienceBrands.forEach(brand => {
+      brand.open = brand === selectedBrand ? !brand.open : false;
+    });
     // Emit the expanded brand name (or empty string if collapsed)
-  const expanded = selectedBrand.open ? selectedBrand.name : '';
-  this.brandExpanded.emit(expanded);
-}
+    const expanded = selectedBrand.open ? selectedBrand.name : '';
+    this.brandExpanded.emit(expanded);
+  }
 
 
   goToProduct(productId: string, event?: Event) {

@@ -78,7 +78,7 @@ export class GeneralLaboratoryInstruments {
   getCategories() {
     this.dataService.getCategories().subscribe((categories) => {
       if (categories.length > 0) {
-        this.categories = categories;
+        this.categories = categories.filter((cat:any) => cat.type_id === 'general-lab-instruments');
         this.cdr.detectChanges(); // Ensure view updates with new categories
       }
     });

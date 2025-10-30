@@ -292,11 +292,11 @@
  {
     "id": "instruments",
     "name": "Instruments",
-    "category_id": "life-science",
-    "category_name": "Life Science"
+    "category_id": "instruments",
+    "category_name": "instruments"
   },
   {
-    "id": "LI-COR Bio",
+    "id": "li-cor-bio",
     "name": "LI-COR Bio",
     "category_id": "instruments",
     "category_name": "Instruments"

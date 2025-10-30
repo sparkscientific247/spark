@@ -82,5 +82,12 @@
     "img_path": "Benchtop-Analyser.svg",
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
+  },
+ {
+    "id": "instruments",
+    "name": "Instruments",
+    "img_path": "",
+    "type": "Life Science",
+    "type_id": "life-sciences"
   }
 ]

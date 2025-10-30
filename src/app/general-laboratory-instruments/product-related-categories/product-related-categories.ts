@@ -1,5 +1,5 @@
 import { AfterViewInit, Component, Input, OnChanges, SimpleChanges } from '@angular/core';
-import { ActivatedRoute,Router } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { DataService } from '../../services/data-service';
 
 
@@ -24,24 +24,24 @@ export class ProductRelatedCategories implements AfterViewInit {
     }
   }
 
- loadLifeScienceProducts() {
-  this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
-    // Step 1: Get all subcategories under 'instruments'
-    const instrumentSubCategories = subCategories
-      .filter(s => s.category_id === 'instruments')
-      .map(s => s.id.toLowerCase().replace(/[\s-]+/g, ''));
+  loadLifeScienceProducts() {
+    this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
+      // Step 1: Get all subcategories under 'instruments'
+      const instrumentSubCategories = subCategories
+        .filter(s => s.category_id === 'instruments')
+        .map(s => s.id.toLowerCase().replace(/[\s-]+/g, ''));
 
-    // Step 2: Now get all products and filter by those subcategory IDs
-    this.dataService.getProducts().subscribe((allProducts: any[]) => {
-      this.lifeScienceProducts = allProducts.filter(p =>
-        instrumentSubCategories.includes(
-          p.sub_category_id?.toLowerCase().replace(/[\s-]+/g, '')
-        )
-      );
-      setTimeout(() => this.initSlider(), 0);
+      // Step 2: Now get all products and filter by those subcategory IDs
+      this.dataService.getProducts().subscribe((allProducts: any[]) => {
+        this.lifeScienceProducts = allProducts.filter(p =>
+          instrumentSubCategories.includes(
+            p.sub_category_id?.toLowerCase().replace(/[\s-]+/g, '')
+          )
+        );
+        setTimeout(() => this.initSlider(), 100);
+      });
     });
-  });
-}
+  }
 
 
   ngAfterViewInit(): void {
@@ -72,12 +72,12 @@ export class ProductRelatedCategories implements AfterViewInit {
     this.router.navigate([category.type_id], { state: { category }, skipLocationChange: false });
   }
 
- navigateToProduct(product: any) {
-  this.router.navigate(['/instruments', product.slug]);
-}
+  navigateToProduct(product: any) {
+    this.router.navigate(['/instruments', product.slug]);
+  }
 
-navigateToLifeScienceProduct(product: any) {
-  this.router.navigate(['/instruments'], { queryParams: { brand: product.slug } });
-}
+  navigateToLifeScienceProduct(product: any) {
+    this.router.navigate(['/instruments'], { queryParams: { brand: product.slug } });
+  }
 
 }
