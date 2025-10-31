@@ -35,5 +35,26 @@ export class ProductSpecs {
     return '';
   }).filter(v => v.length > 0);
 }
+getColClass(): string {
+  if (!this.specifications) return 'col-lg-3 col-12';
 
+  const specsCount = this.specifications.length;
+
+  if (specsCount <= 3) {
+    return 'col-lg-4 col-12'; // 3 columns per row
+  } else {
+    return 'col-lg-3 col-12'; // 4 columns per row
+  }
+}
+// gettoColClass():string {
+//   if (!this.specifications) return 'col-lg-3 col-12';
+
+//   const specsCount = this.specifications.length;
+
+//   if (specsCount <= 3) {
+//     return 'col-lg-4 col-12'; // 3 columns per row
+//   } else {
+//     return 'col-lg-3 col-12'; // 4 columns per row
+//   }
+// }
 }

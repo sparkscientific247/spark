@@ -5,7 +5,7 @@
   top: 100px;
   padding: 20px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
-
+  font-family: "Open Sans", sans-serif;
   ul {
     list-style: none;
     padding-left: 0;
@@ -30,7 +30,6 @@
         display: inline-block;
         transition: transform 0.3s ease;
         font-size: 26px;
-
       }
 
       .rotate {
@@ -53,6 +52,8 @@
             margin-bottom: 9px;
             border-radius: 8px;
             cursor: pointer;
+            font-family: Roboto, "Helvetica Neue", sans-serif;
+
             transition: background 0.2s ease, color 0.2s ease;
             color: #333;
             font-weight: 500;
@@ -68,6 +69,7 @@
               transition: color 0.2s ease;
             }
 
+            // Hover styles
             &:hover {
               color: #ff0000 !important;
               background-color: #fdecec;
@@ -79,9 +81,14 @@
             }
           }
 
+          // Active styles (include bullet)
           &.active a {
-            color: #ff0000;
+            color: #ff0000 !important;
             background-color: #fdecec;
+          }
+
+          &.active a::before {
+            color: #ff0000;
           }
         }
       }

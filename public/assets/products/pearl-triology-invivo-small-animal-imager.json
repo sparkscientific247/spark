@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "title": "PEARL TRIOLOGY - INVIVO SMALL ANIMAL IMAGER | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the Pearl Trilogy Small Animal Imager – a high-resolution in vivo imaging system for fluorescence and bioluminescence studies in advanced life science research.",
+    "keywords": ""
+  },
+  "heading": "Pearl Trilogy - Invivo Small Animal Imager",
+  "sub_heading": "",
+  "overview": [
+    "The Pearl Trilogy Small Animal Imager from LICORbio Pearl Trilogy, which Spark Scientific sells, is a sophisticated in vivo imaging system that is perfect for small animal research that needs to be very accurate and sensitive.  This compact animal NIR imager can detect bioluminescence and NIR fluorescence in two colors, which makes it possible to see several targets clearly.  The FieldBrite XT²'s uniform illumination, >6-log dynamic range, and low-noise CCD with thermoelectrically cooled detector make sure that the results are clear and can be repeated.  The small size makes it useful for several things, such as biodistribution, therapeutic response, and target specificity.  It works perfectly with Image Studio™ Software, LI-COR Acquisition Software, and Empiria Studio® Software to give you tools for acquisition and analysis based on your workflow. This makes research easier.  The Pearl Trilogy is the best example of sophisticated imaging for small animal investigations."
+  ],
+  "product_images": [
+    {
+      "src": "pearl-trilogy.png",
+      "alt": "Pearl Trilogy Small Animal Imager"
+    }
+  ],
+  "aplications": [
+    {
+      "name": "Applications",
+      "image": {
+        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+        "alt": "Applications Image"
+      },
+      "value": [
+        "Biodistribution and Clearance",
+        "Bioluminescence Imaging",
+        "Bone Imaging",
+        "Fluorescent Protein Detection",
+        "Target Specificity",
+        "Therapeutic Delivery",
+        "Therapeutic Response",
+        "Vascular and Lymphatic Imaging"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "11.2 cm W × 8.4 cm D (4.4” W × 3.3” D) at surface of imaging bed"
+        },
+        {
+          "key": "Resolution",
+          "value": "85, 170, or 255 µm"
+        },
+        {
+          "key": "Dynamic Range*",
+          "value": ">6 logs"
+        },
+        {
+          "key": "Detectors",
+          "value": "Low-noise CCD, thermoelectrically cooled"
+        },
+        {
+          "key": "Acquisition Times",
+          "value": "500 ms to 60 s (depending on camera settings)"
+        },
+        {
+          "key": "Laser Lifetime",
+          "value": "20,000 hours of operation (Class 1 Laser Product)"
+        },
+        {
+          "key": "White Channel Laser Source",
+          "value": "Excitation: White / Emission: N/A"
+        },
+        {
+          "key": "Bioluminescence Channel",
+          "value": "Excitation: N/A / Emission: 450–650 nm"
+        },
+        {
+          "key": "700 Channel Laser Source",
+          "value": "Excitation: 685 nm / Emission: 720 nm"
+        },
+        {
+          "key": "800 Channel Laser Source",
+          "value": "Excitation: 785 nm / Emission: 820 nm"
+        },
+        {
+          "key": "Image Display Options",
+          "value": "Heat map, grayscale, single color (red, green, or blue), or dual color with overlap displayed as third color"
+        },
+        {
+          "key": "Capacity",
+          "value": "One animal with linked look-up tables for image normalization"
+        },
+        {
+          "key": "Gas Anesthesia",
+          "value": "Inlet and outlet ports with nose cone in imaging drawer; rotameter included for flow rate control"
+        }
+      ]
+    },
+    {
+      "name": "Size & Weight",
+      "value": [
+        {
+          "key": "Dimensions (Instrument Only)",
+          "value": "41 cm W × 41 cm D × 66 cm H (16” W × 16” D × 26” H)"
+        },
+        {
+          "key": "Depth (Imaging Drawer Open)",
+          "value": "63.5 cm (25”)"
+        },
+        {
+          "key": "Imaging Drawer",
+          "value": "16.8 cm W × 12 cm D (6.6” W × 4.75” D)"
+        },
+        {
+          "key": "Vertical Clearance (Top of Drawer)",
+          "value": "7.5 cm (3”)"
+        },
+        {
+          "key": "Field of View",
+          "value": "11.2 cm W × 8.4 cm D (4.4” W × 3.3” D)"
+        },
+        {
+          "key": "Weight",
+          "value": "25 kg (55 lbs)"
+        }
+      ]
+    },
+    {
+      "name": "Software Specifications",
+      "value": [
+        {
+          "key": "Image Studio™ Software v6.0",
+          "value": "Acquisition & Analysis"
+        },
+        {
+          "key": "Supported OS",
+          "value": "Windows 10/11 (64-bit), macOS Ventura & Sonoma (Intel and Apple Silicon)"
+        },
+        {
+          "key": "Memory",
+          "value": "Minimum 8 GB"
+        },
+        {
+          "key": "LI-COR® Acquisition Software v2.2",
+          "value": "Acquisition"
+        },
+        {
+          "key": "Supported OS",
+          "value": "Windows 10/11 (64-bit)"
+        },
+        {
+          "key": "Memory",
+          "value": "Minimum 16 GB"
+        },
+        {
+          "key": "Hard Drive",
+          "value": "Solid State"
+        },
+        {
+          "key": "Empiria Studio® Software v3.2",
+          "value": "Analysis"
+        },
+        {
+          "key": "Supported OS",
+          "value": "Windows 10/11 (64-bit), macOS Ventura & Sonoma (Intel and Apple Silicon)"
+        },
+        {
+          "key": "Memory",
+          "value": "Minimum 8 GB"
+        }
+      ]
+    },
+    {
+      "name": "Note",
+      "value": [
+        {
+          "value": "*Specifications subject to change without notice."
+        }
+      ]
+    }
+  ],
+  "id": "pearl-trilogy",
+  "sub_category_id": "li-cor-bio"
+}

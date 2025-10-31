@@ -1,4 +1,11 @@
-import { Component, ElementRef, QueryList, ViewChildren, OnInit, Inject } from '@angular/core';
+import {
+  Component,
+  ElementRef,
+  QueryList,
+  ViewChildren,
+  OnInit,
+  Inject,
+} from '@angular/core';
 import { Router } from '@angular/router';
 import Aos from 'aos';
 import { DataService } from '../../services/data-service';
@@ -7,14 +14,13 @@ import { DataService } from '../../services/data-service';
   selector: 'app-sub-category',
   standalone: false,
   templateUrl: './sub-category.html',
-  styleUrl: './sub-category.scss'
+  styleUrl: './sub-category.scss',
 })
 export class SubCategory implements OnInit {
   @ViewChildren('productCard') productCards!: QueryList<ElementRef>;
-    expandedBrand: string = '';
+  expandedBrand: string = '';
 
-
-   brandDescriptions: Record<string, { title: string; description: string }> = {
+  brandDescriptions: Record<string, { title: string; description: string }> = {
     LICORBIO: {
       title: 'LI-COR Bio',
       description:
@@ -52,8 +58,6 @@ export class SubCategory implements OnInit {
     },
   };
 
-
-
   activeProductId: string = '';
   activeProductName: string = 'All Products';
   products: any;
@@ -63,7 +67,6 @@ export class SubCategory implements OnInit {
   sub_title: any;
   activeBrand: string = '';
 
-
   constructor(
     private router: Router,
     private dataService: DataService,
@@ -72,7 +75,6 @@ export class SubCategory implements OnInit {
     // console.log('SubCategory initialized with slug:', slug);
   }
 
-
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
@@ -80,12 +82,17 @@ export class SubCategory implements OnInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-//  Check if a brand was passed
-const navState = history.state;
-if (navState.selectedBrand) {
-  this.activeBrand = navState.selectedBrand;
-  this.expandedBrand = navState.selectedBrand;
-}
+  const navState = history.state;
+
+  // Detect navigation from "Our Products"
+  if (navState.selectedBrand) {
+    this.activeBrand = navState.selectedBrand;
+    this.expandedBrand = navState.selectedBrand;
+  }
+
+  if (navState.highlightProductId) {
+    this.activeProductId = navState.highlightProductId;
+  }
 
     if (this.slug) {
       this.getBreadCumbs();
@@ -103,40 +110,48 @@ if (navState.selectedBrand) {
     }, 100);
   }
 
-
   getBreadCumbs() {
     this.dataService.getBreadCumbs(this.slug).subscribe({
       next: (breadcumbs) => {
         this.breadCumbs = breadcumbs;
-      }
-    })
+      },
+    });
   }
 
-getSubCategoryProducts() {
-  this.dataService.getProducts().subscribe({
-    next: (allProducts: any[]) => {
-      if (this.slug === 'instruments') {
-        //  Load all subcategories (brands) under 'instruments'
-        this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
-          const instrumentBrands = subCategories
-            .filter(s => s.category_id === 'instruments')
-            .map(s => s.id.toLowerCase().replace(/[\s-]+/g, ''));
+  getSubCategoryProducts() {
+    this.dataService.getProducts().subscribe({
+      next: (allProducts: any[]) => {
+        if (this.slug === 'instruments') {
+          //  Load all subcategories (brands) under 'instruments'
+          this.dataService
+            .getSubCategories()
+            .subscribe((subCategories: any[]) => {
+              const instrumentBrands = subCategories
+                .filter((s) => s.category_id === 'instruments')
+                .map((s) => s.id.toLowerCase());
 
-          //  Filter all products belonging to those brands
-          this.products = allProducts.filter(p =>
-            instrumentBrands.includes(p.sub_category_id?.toLowerCase().replace(/[\s-]+/g, ''))
-          );
+              //  Filter all products belonging to those brands
+              this.products = allProducts.filter((p) =>
+                instrumentBrands.includes(p.sub_category_id?.toLowerCase())
+              );
+               setTimeout(() => {
+            if (this.activeProductId) {
+              this.goToProductHighlight(this.activeProductId);
+            }
+          }, 500);
         });
-      } else {
-        //  Regular pages
-        this.products = allProducts.filter(p => p.sub_category_id === this.slug);
-      }
-    },
-    error: (error) => {},
-    complete: () => {}
-  });
-}
 
+        } else {
+          //  Regular pages
+          this.products = allProducts.filter(
+            (p) => p.sub_category_id === this.slug
+          );
+        }
+      },
+      error: (error) => {},
+      complete: () => {},
+    });
+  }
 
   getSubCategoryDetails() {
     this.dataService.getSubCategoryDetails(this.slug).subscribe({
@@ -145,13 +160,13 @@ getSubCategoryProducts() {
         this.subCategoryName = res.name;
         this.description = res.description;
         this.dataService.updatemeta(
-          res.meta?.title || "",
+          res.meta?.title || '',
           res.meta?.description || '',
           res.meta?.keywords || ''
         );
       },
-      error: (error) => { },
-      complete: () => { }
+      error: (error) => {},
+      complete: () => {},
     });
   }
 
@@ -159,31 +174,33 @@ getSubCategoryProducts() {
     if (!this.activeProductId) {
       this.activeProductName = 'All Products';
     }
-    const product = this.products.find((p: any) => p.id === this.activeProductId);
+    const product = this.products.find(
+      (p: any) => p.id === this.activeProductId
+    );
     this.activeProductName = product ? product.name : 'All Products';
   }
 
- goToProductHighlight(productId: string) {
-  this.activeProductId = productId;
-  this.setActiveProduct();
-  // Scroll to product card
-  setTimeout(() => {
-    const productCard = this.productCards.find(
-      (card, index) => this.products[index].id === productId
-    );
-    let offset = 100;
-    if (window.innerWidth > 1200) {
-      offset = 180;
-    }
-    const top = productCard?.nativeElement.getBoundingClientRect().top + window.scrollY - offset;
-    window.scrollTo({ top, behavior: 'smooth' });
-  }, 100);
-}
-// Helper: normalize brand keys
-get normalizedBrand(): string {
-  return this.expandedBrand
-    ?.toUpperCase()
-    .replace(/[\s-]+/g, '') || '';
-}
-
+  goToProductHighlight(productId: string) {
+    this.activeProductId = productId;
+    this.setActiveProduct();
+    // Scroll to product card
+    setTimeout(() => {
+      const productCard = this.productCards.find(
+        (card, index) => this.products[index].id === productId
+      );
+      let offset = 100;
+      if (window.innerWidth > 1200) {
+        offset = 180;
+      }
+      const top =
+        productCard?.nativeElement.getBoundingClientRect().top +
+        window.scrollY -
+        offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }, 100);
+  }
+  // Helper: normalize brand keys
+  get normalizedBrand(): string {
+    return this.expandedBrand?.toUpperCase().replace(/[\s-]+/g, '') || '';
+  }
 }

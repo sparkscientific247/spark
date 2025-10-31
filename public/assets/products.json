@@ -1946,71 +1946,80 @@
     "sub_category_id": "li-cor-bio",
     "img_path": "Odyssey-xf.png",
     "alt": "Odyssey-xf",
-    "description": "Discover the Odyssey XF Imaging System from Spark Scientific Pvt Ltd – advanced fluorescence and chemiluminescence imaging for high-resolution Western blot and gel analysis with unmatched precision.",
+    "description": "The Odyssey XF Imaging System from LICORbio is the most imaging system that is",
     "keywords": "Odyssey XF, Odyssey XF Imaging System, LICORbio Odyssey XF, Near-Infrared (NIR) imaging, Chemiluminescent detection, FieldBrite™ technology, two-channel multiplex fluorescence, Chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels, Image Studio™ Software, Empiria Studio® Software, LI-COR® Acquisition Software, Workflow-driven image acquisition & analysis"
   },
   {
-    "id": "atlas-imager-2d-3d",
-    "name": "Atlas Imager",
+    "id": "odyssey-f",
+    "name": "Odyssey F",
     "sub_category_id": "li-cor-bio",
-    "img_path": "atlas-imager-2d-3d.png",
-    "alt": "Atlas Imager",
-    "description": "Discover the Atlas Imager from LICORbio – a high‑throughput 2D/3D cell imaging platform for multiplexed fluorescence, Z‑stack and whole‑plate imaging, enabling spatial biology and advanced cellular screening workflows.",
-    "keywords": "Atlas Imaging System, LICORbio Atlas, 2D and 3D cell imaging, High‑throughput cell imaging, Multiplexed fluorescence imaging, Z‑stack imaging system, Whole‑plate imaging, Spatial biology imaging, Cell‑based screening instrument"
+    "img_path": "Odyssey-f.png",
+    "alt": "Odyssey F",
+    "description": "The Odyssey F Imaging System from LICORbio is a state-of-the-art fluorescent",
+    "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
   },
   {
     "id": "c-digit-blot-scanner",
     "name": "C-DiGit Blot Scanner",
     "sub_category_id": "li-cor-bio",
-    "img_path": "C-DiGit Blot Scanner.webp",
+    "img_path": "c-digit-blot-scanner.png",
     "alt": "C-DiGit Blot Scanner",
-    "description": "Discover the C-DiGit Blot Scanner by LICORbio – a cost-effective digital chemiluminescent imaging system for fast, accurate Western blot and gel imaging. Ideal for teaching and research labs.",
+    "description": "The C-DiGit Blot Scanner is made for labs who want to be efficient and stay within",
     "keywords": "C-DiGit Blot Scanner, LICORbio C-DiGit, C-DiGit Gel Scanner, C-DiGit Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
   },
   {
     "id": "d-digit-gel-scanner",
     "name": "D-DiGit® Gel Scanner",
     "sub_category_id": "li-cor-bio",
-    "img_path": "d-digit-gel-scanner.webp",
+    "img_path": "d-digit-gel-scanner.png",
     "alt": "D-DiGit® Gel Scanner ",
-    "description": "The D-DiGit Gel Scanner from LICORbio is a UV-free, compact DNA gel imager offering blue LED illumination, high-sensitivity CCD detection, and easy gel documentation with safe-stain compatibility.",
+    "description": "The D-DiGit Gel Scanner from LICORbio D-DiGit, which you can get from Spark Scientific",
     "keywords": "D-DiGit Gel Scanner, LICORbio D-DiGit, D-DiGit DNA Gel Scanner, Safe DNA gel imager, UV-free LED gel imaging, Blue LED illumination, High-sensitivity CCD detection, Safe-stain compatible scanner, Compact flatbed gel scanner, Benchtop gel imager, D-DiGit Acquisition Software, Image Studio™ Software, Empiria Studio® compatibility, USB 2.0 interface, Grayscale TIFF/JPEG outputs"
-  },
-  {
-    "id": "licorbio-reagents-consumables",
-    "name": "Reagents, Antibodies & Consumables",
-    "sub_category_id": "li-cor-bio",
-    "img_path": "licorbio-reagents-consumables.webp",
-    "alt": "Reagents, Antibodies & Consumables",
-    "description": "The LICORbio Reagents Store offers a full line of high‑quality reagents tailored for Odyssey and Pearl imaging systems: antibody diluents, blocking buffers, In‑Cell Western Kits, IRDye infrared dyes, secondary antibodies, protein stains & ladders, chemiluminescent reagents and click chemistry reagents.",
-    "keywords": "Reagents, Reagents Store, LICORbio Reagents Store, LICORbio Reagents, imaging system reagents, reagents for Odyssey and Pearl imaging systems, Antibody Diluents, Blocking Buffers, In‑Cell Western Kits, IRDye Infrared Dyes, Secondary Antibodies, Protein Stains, Protein Ladders, Chemiluminescent Reagents, Click Chemistry Reagents"
-  },
-  {
-    "id": "odyssey-f",
-    "name": "Odyssey F",
-    "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-f.webp",
-    "alt": "Odyssey F",
-    "description": "The Odyssey F Imaging System from LICORbio offers advanced fluorescent imaging with near-infrared and visible fluorescence lasers, high dynamic range, and versatility for quantitative Western blots, slide imaging, and high-throughput assays.",
-    "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
   },
   {
     "id": "odyssey-m",
     "name": "Odyssey M",
     "sub_category_id": "li-cor-bio",
-    "img_path": "odyssey-m.webp",
+    "img_path": "Odyssey-m.png",
     "alt": "Odyssey M",
-    "description": "The Odyssey M Imaging System from LI-COR is a high-performance multimodal imager designed for speed, versatility, and reliable imaging with advanced sCMOS sensor technology and onboard chemiluminescence capabilities.",
+    "description": "The Odyssey M Imaging System, produced by LI-COR, is capable of handling ",
     "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
   },
-    {
+
+  {
+    "id": "pearl-triology-invivo-small-animal-imager",
+    "name": "Pearl Trilogy - Invivo Small Animal Imager",
+    "sub_category_id": "li-cor-bio",
+    "img_path": "pearl-trilogy.png",
+    "alt": "PEARL TRILOGY - INVIVO SMALL ANIMAL IMAGER",
+    "description": "The Pearl Trilogy Small Animal Imager from LICORbio Pearl Trilogy, which Spark Scientific sells",
+    "keywords": ""
+  },
+  {
+    "id": "licorbio-reagents-antibodies-consumables",
+    "name": "Licor Reagents, Antibodies & Consumables",
+    "sub_category_id": "li-cor-bio",
+    "img_path": "licorbio-reagents-consumables.png",
+    "alt": "Licor reagents, antibodies & consumables",
+    "description": "The LICORbio Reagents Store has a full line of high-quality reagents that will help you get the",
+    "keywords": ""
+  },
+  {
+    "id": "atlas-imager-2d-3d-cell-imager",
+    "name": "ATLAS IMAGER - 2D / 3D CELL IMAGER",
+    "sub_category_id": "li-cor-bio",
+    "img_path": "atlas-imager.png",
+    "alt": "Atlas Imager",
+    "description": "Experience the evolution in cellular analysis with the ATLAS IMAGER, the leading",
+    "keywords": ""
+  },
+  {
     "id": "x-rad320",
     "name": "X-Rad320",
     "sub_category_id": "precision-x-ray",
-    "img_path": "X-Rad320.png",
+    "img_path": "X-Rad-320.png",
     "alt": "X-Rad320",
-    "description": "Explore the Odyssey M Imaging System from LI-COR, a high-performance multimodal imager offering speed, versatility, and reliable imaging with advanced sCMOS sensor technology and onboard chemiluminescence capabilities.",
-    "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
+    "description": "",
+    "keywords": ""
   }
-
 ]

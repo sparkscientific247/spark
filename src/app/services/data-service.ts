@@ -132,6 +132,8 @@ export class DataService {
     );
   }
 
+
+
   //  getLifeScienceProductDetails(productFileName: string) {
   //     return this.http.get<any>(
   //       `${'assets/life-sciences/product/' + productFileName + '.json'}`

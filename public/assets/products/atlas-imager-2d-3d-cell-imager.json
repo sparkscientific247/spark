@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Atlas Imager | 2D/3D Cell Imager | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": " ",
+    "keywords": ""
+  },
+  "heading": "ATLAS IMAGER - 2D / 3D CELL IMAGER",
+  "sub_heading": "",
+  "overview": [
+    "Experience the evolution in cellular analysis with the ATLAS IMAGER, the leading 2D and 3D cell imaging platform. Settle in with the high-throughput cell imaging platform from Spark Scientific and LICORbio Atlas, and experience performance never achieved before in complex assays. Whether carried out as multiplexed fluorescence imaging or more exhaustive Z-stack imaging, gather multi-dimensional cellular information. The Atlas Imaging System performs high-speed whole-plate imaging, speeding up your screening workflows for cell-based experiments. The Atlas Imaging System is a high strength instrument for imaging spatial biology, providing greater insights into cellular mechanisms of interest. Empower your research with the precision and throughput required for a new era of scientific discovery."
+  ],
+  "product_images": [
+    {
+      "src": "atlas-imager.png",
+      "alt": "ATLAS IMAGER"
+    }
+  ],
+  "aplications": [
+    {
+      "name": "Applications",
+      "image": {
+        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+        "alt": "Applications Image"
+      },
+      "value": [
+        "Monitor 3D Cell Culture",
+        "Single Well Imaging in Brightfield",
+        "Single Well Imaging in True RGB",
+        "Z-Stack and 2D Projections",
+        "Fluorescent Proteins Analysis",
+        "2D Fluorescence Imaging",
+        "Immunocytochemistry (ICC)",
+        "Cell Health Assays",
+        "Tissue Section Imaging",
+        "Tissue Section Analysis",
+        "Virology Research"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "25 cm W × 18 cm D (9.8” W × 7.1” D)"
+        },
+        {
+          "key": "Scan Area (Luminescence)",
+          "value": "15 cm W × 11 cm D (5.9” W × 4.3” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "5, 10, 20, 50, or 100 µm"
+        },
+        {
+          "key": "Dynamic Range",
+          "value": ">6 logs"
+        },
+        {
+          "key": "Detectors"
+        },
+        {
+          "key": "Imaging",
+          "value": "sCMOS image sensor"
+        },
+        {
+          "key": "Luminescence",
+          "value": "CCD sensor"
+        }
+      ]
+    },
+    {
+      "name": "Focusing",
+      "value": [
+        {
+          "key": "Z-Axis Range",
+          "value": "-1.00 mm to +5.00 mm"
+        },
+        {
+          "key": "Adjustment Increment",
+          "value": "0.01 mm"
+        }
+      ]
+    },
+    {
+      "name": "Physical Dimension",
+      "value": [
+        {
+          "key": "Instrument (W x D x H)",
+          "value": "61 cm × 76 cm × 38 cm"
+        },
+        {
+          "key": "Height (Lid Open)",
+          "value": "71 cm (28”) "
+        }
+      ]
+    }
+  ],
+  "id": "atlas-imager-2d-3d-cell-imager",
+  "sub_category_id": "li-cor-bio"
+}

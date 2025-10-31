@@ -1,27 +1,27 @@
 {
   "meta": {
-    "title": "Odyssey F | Life Sciences | Spark Scientific Pvt Ltd",
-    "description": "The Odyssey F Imaging System from LICORbio offers advanced fluorescent imaging with near-infrared and visible fluorescence lasers, high dynamic range, and versatility for quantitative Western blots, slide imaging, and high-throughput assays.",
+    "title": "ODYSSEY F | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd presents the Odyssey F Imaging System – designed for fast, reliable fluorescence imaging of blots and gels with outstanding sensitivity and reproducibility.",
     "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
   },
   "heading": "Odyssey F",
   "sub_heading": "Imaging System",
   "overview": [
-    "The Odyssey F Imaging System from LICORbio is a state-of-the-art fluorescent imaging system that is built for advanced research and offers speed, sensitivity, and versatility. It has near-infrared (NIR) lasers and visible fluorescence lasers, which ensure accurate identification across a wide range of applications. Odyssey F comes in both 10-channel and 3-channel model versions, enabling its use for quantitative Western blots, plate-based assays, slide imaging, tissue section imaging, and protein gels. Its excellent optics and high dynamic range support precise multiplex analysis, delivering dependable multiplex fluorescence results. Designed for efficiency, Odyssey F supports high-throughput imaging, providing reproducible, publication-quality data to help researchers achieve more in every experiment."
+    "The Odyssey F Imaging System from LICORbio is a state-of-the-art fluorescent imaging system that is built for advanced research and offers speed, sensitivity, and versatility.  It has near-infrared (NIR) lasers and visible fluorescence lasers, which make sure that it can accurately identify things in a wide range of situations.  Odyssey F comes in both 10-channel imager and 3-channel model versions. This means it may be used for a wide range of investigations, such as quantitative Western blots, plate-based assays, slide imaging, tissue section imaging, and protein gels.  Its excellent optics and high dynamic range make it possible to do exact multiplex analysis, which gives dependable multiplex fluorescence results.  Odyssey F is designed to be as efficient as possible and also supports high-throughput imaging, which gives researchers data that can be reproduced and published, allowing them to do more in every process."
   ],
   "product_images": [
     {
-      "src": "Odyssey-f.webp",
-      "alt": "Odyssey F Imaging System"
+      "src": "Odyssey-f.png",
+      "alt": "Odyssey F"
     }
   ],
   "aplications": [
     {
       "name": "Applications",
       "image": {
-      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-      "alt": "Applications Image"
-    },
+        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+        "alt": "Applications Image"
+      },
       "value": [
         "EMSA/Gel Shift Assay",
         "Glycoprotein Staining",
@@ -56,13 +56,18 @@
           "value": "21–337 µm"
         },
         {
-          "key": "Dynamic Range",
-          "value": "Auto: >6 logs*"
+          "key": "Dynamic Range*",
+          "value": "Auto: >6 logs"
         },
         {
           "key": "Detectors",
           "value": "Silicon avalanche photodiodes"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Laser & Light Sources",
+      "value": [
         {
           "key": "Laser Lifetime",
           "value": "40,000 hours of operation"
@@ -108,6 +113,5 @@
     }
   ],
   "id": "odyssey-f",
-  "sub_category_id": "li-cor-bio",
-  "category_id": "instruments"
+  "sub_category_id": "li-cor-bio"
 }

@@ -45,7 +45,9 @@
     <div class="container">
       <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
       <div class="row justify-content-center text-start">
-        <div class="col-12 col-lg-3" *ngFor="let spec of specifications">
+        <div  class="mb-4"
+    *ngFor="let spec of specifications"
+    [ngClass]="getColClass()">
           <h3 class="h4_20 mb-3"><span>•</span> {{ spec.name }}</h3>
           <ul class="spec-list">
             <li *ngFor="let v of spec.value">

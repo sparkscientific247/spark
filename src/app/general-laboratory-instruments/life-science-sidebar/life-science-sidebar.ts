@@ -25,35 +25,52 @@ export class LifeScienceSidebar implements OnInit {
 
   constructor(private dataService: DataService) { }
 
-  ngOnInit(): void {
-    // Check if a brand was passed via router state
-    const stateBrand = history.state.selectedBrand;
-    if (stateBrand) {
-      this.selectedBrand = stateBrand;
-    }
-    this.loadLifeScienceBrands();
+ ngOnInit(): void {
+  const stateBrand = history.state.selectedBrand;
+  const highlightProductId = history.state.highlightProductId; // 👈 new
+
+  if (stateBrand) {
+    this.selectedBrand = stateBrand;
   }
 
-  loadLifeScienceBrands() {
-    this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
-      const allBrands = subCategories.filter(
-        (item) => item.category_id === 'instruments' && item.id !== 'instruments'
-      );
+  this.loadLifeScienceBrands(highlightProductId);
+}
 
-      this.dataService.getProducts().subscribe((allProducts: any[]) => {
-        const normalize = (str: string) => str?.toLowerCase().replace(/[\s-]+/g, '');
-        this.lifeScienceBrands = allBrands.map((brand) => {
-          const products = allProducts.filter(
-            (p) => normalize(p.sub_category_id) === normalize(brand.id)
-          );
-          const isOpen =
-            this.selectedBrand &&
-            normalize(this.selectedBrand) === normalize(brand.id);
-          return { ...brand, products, open: isOpen || false };
-        });
+loadLifeScienceBrands(highlightProductId?: string) {
+  this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
+    const allBrands = subCategories.filter(
+      (item) => item.category_id === 'instruments' && item.id !== 'instruments'
+    );
+
+    this.dataService.getProducts().subscribe((allProducts: any[]) => {
+      const normalize = (str: string) => str?.toLowerCase().replace(/[\s-]+/g, '');
+
+      this.lifeScienceBrands = allBrands.map((brand) => {
+        const products = allProducts.filter(
+          (p) => normalize(p.sub_category_id) === normalize(brand.id)
+        );
+
+        const isOpen =
+          this.selectedBrand &&
+          normalize(this.selectedBrand) === normalize(brand.id);
+
+        // ✅ highlight product and emit it immediately
+        if (highlightProductId) {
+          products.forEach(p => p.active = p.id === highlightProductId);
+
+          // ✅ emit the highlighted product to parent (SubCategory)
+          const highlighted = products.find(p => p.id === highlightProductId);
+          if (highlighted) {
+            setTimeout(() => this.productSelected.emit(highlighted.id), 0);
+          }
+        }
+
+        return { ...brand, products, open: isOpen };
       });
     });
-  }
+  });
+}
+
 
   toggleBrand(selectedBrand: any) {
     this.lifeScienceBrands.forEach(brand => {

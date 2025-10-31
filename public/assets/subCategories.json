@@ -302,55 +302,55 @@
     "category_name": "Instruments"
   },
   {
-    "id": "Precision X-Ray",
+    "id": "precision-x-ray",
     "name": "Precision X-Ray",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "MI Labs",
+    "id": "mi-labs",
     "name": "MI Labs",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "Lambert Instruments",
+    "id": "lambert-instruments",
     "name": "Lambert Instruments",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "RWD Life Science",
+    "id": "rwd-life-science",
     "name": "RWD Life Science",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "Huayon Biotech",
+    "id": "huayon-biotech",
     "name": "Huayon Biotech",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "ServiceBio",
+    "id": "service-bio",
     "name": "ServiceBio",
     "category_id": "instruments",
   "category_name": "instruments"
   },
   {
-    "id": "Zybio",
+    "id": "zybio",
     "name": "Zybio",
     "category_id": "instruments",
   "category_name": "instruments"
   },
   {
-    "id": "Rayto",
+    "id": "rayto",
     "name": "Rayto",
     "category_id": "instruments",
   "category_name": "instruments"
   },
   {
-    "id": "Boditech Med",
+    "id": "boditech-med",
     "name": "Boditech Med",
     "category_id": "instruments",
   "category_name": "instruments"

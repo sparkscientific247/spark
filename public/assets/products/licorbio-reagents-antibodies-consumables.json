@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "LICOR REAGENTS, ANTIBODIES & CONSUMABLES | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Explore premium LI-COR reagents, antibodies, and consumables from Spark Scientific Pvt Ltd – delivering consistency, reproducibility, and trusted performance in every research workflow.",
+    "keywords": ""
+  },
+  "heading": "Licor Reagents, Antibodies & Consumables",
+  "sub_heading": "Reagents & Consumables",
+  "overview": [
+    "The LICORbio Reagents Store has a full line of high-quality reagents that will help you get the best results from your Odyssey and Pearl imaging systems. The LICORbio Reagents collection makes sure that every experiment is accurate and consistent, whether you need Antibody Diluents, Blocking Buffers, or In-Cell Western Kits. Use IRDye Infrared Dyes, Secondary Antibodies, Protein Stains, and Protein Ladders made for dependable imaging to make your work easier. For more advanced uses, look into Chemiluminescent Reagents and Click Chemistry Reagents. These let you find things with great accuracy and make assays that are easy to change. Life science researchers throughout the world trust LICORbio's imaging system reagents because they give consistent findings. Go to the Reagents Store today to get supplies that will help you make new discoveries and speed up your digital imaging workflow."
+  ],
+  "product_images": [
+    {
+      "src": "licorbio-reagents-consumables.png",
+      "alt": "LICOR REAGENTS, ANTIBODIES & CONSUMABLES"
+    }
+  ],
+  "aplications": [
+    {
+      "name": "Applications",
+      "image": {
+        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+        "alt": "Applications Image"
+      },
+      "value": [
+        "Reagents",
+        "Reagents Store",
+        "LICORbio Reagents Store",
+        "LICORbio Reagents",
+        "imaging system reagents",
+        "reagents for Odyssey and Pearl imaging systems",
+        "Antibody Diluents",
+        "Blocking Buffers",
+        "In-Cell Western Kits",
+        "IRDye Infrared Dyes",
+        "Secondary Antibodies",
+        "Protein Stains",
+        "Protein Ladders",
+        "Chemiluminescent Reagents",
+        "Click Chemistry Reagents"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "IRDye Secondary Antibodies",
+      "value": [
+        {
+          "value": "• Highly cross-adsorbed NIR fluorescent secondaries for Odyssey-type imagers"
+        },
+        {
+          "key": "• Form",
+          "value": "Lyophilized in PBS, pH ~7.4 "
+        },
+        {
+          "key": "• Storage",
+          "value": "Protect from light; store at 4 °C before reconstitution"
+        }
+      ]
+    },
+    {
+      "name": "In-Cell Western Assay Kits & Reagents",
+      "value": [
+        {
+          "value": "• Designed for quantitative immunofluorescence in 96- or 384-well formats "
+        },
+        {
+          "value": "• Whole-well fluorescence quantification (no separation by gel/blot)"
+        }
+
+      ]
+    },
+    {
+      "name": "Blocking Buffers, Antibody Diluents, Protein Ladders, IRDye Infrared Dyes etc.",
+      "value": [
+        {
+          "value": "• Pack inserts and detailed reagent data (form, storage, usage notes) available via the Reagents Technical Support section; specifics vary by reagent type."
+        }
+      ]
+    }
+
+  ],
+  "id": "licorbio-reagents-antibodies-consumables",
+  "sub_category_id": "life‑sciences‑page"
+}

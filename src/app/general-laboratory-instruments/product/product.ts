@@ -42,7 +42,9 @@ export class Product implements OnInit, AfterViewInit {
       this.getProductDetails();
       this.getProductRelatedCategories();
     }
-    this.isLifeSciencePage = this.router.url.startsWith('/li-cor-bio');
+this.isLifeSciencePage =
+  this.router.url.startsWith('/li-cor-bio') ||
+  this.router.url.startsWith('/precision-x-ray');
   }
 
   ngAfterViewInit(): void {
