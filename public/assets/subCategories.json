@@ -335,24 +335,24 @@
     "id": "service-bio",
     "name": "ServiceBio",
     "category_id": "instruments",
-  "category_name": "instruments"
+  "category_name": "Instruments"
   },
   {
     "id": "zybio",
     "name": "Zybio",
     "category_id": "instruments",
-  "category_name": "nstruments"
+  "category_name": "Instruments"
   },
   {
     "id": "rayto",
     "name": "Rayto",
     "category_id": "instruments",
-  "category_name": "instruments"
+  "category_name": "Instruments"
   },
   {
     "id": "boditech-med",
     "name": "Boditech Med",
     "category_id": "instruments",
-  "category_name": "instruments"
+  "category_name": "Instruments"
   }
 ]

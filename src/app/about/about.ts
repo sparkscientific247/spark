@@ -119,8 +119,9 @@ export class About implements OnInit, AfterViewInit {
   }
 
   ngAfterViewInit(): void {
-    setTimeout(() => {
-      Aos.refresh(); // Ensure AOS recalculates positions after view loads
-    }, 100);
-  }
+         setTimeout(() => {
+           window.scrollTo({ top: 0, behavior: 'smooth' });
+           Aos.refresh(); // Ensure AOS recalculates positions after view loads
+         }, 100);
+       }
 }
