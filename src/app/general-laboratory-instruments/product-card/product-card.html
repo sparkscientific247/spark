@@ -2,9 +2,11 @@
     (click)="goToProduct(product, $event)" style="cursor: pointer">
     <img [src]="'images/products/'+ product.id + '/' +product.img_path" [alt]="product.alt"
         class="card-img-top mb-3 rounded-3" />
+         <div class="text-content">
     <h5 class="h5_20 mb-0">{{ product.name }}</h5>
     <p [innerHTML]="(product.description | slice:0:60) + '...'"></p>
     <p class="underline"></p>
     <a class="text-decoration-none mt-2" (click)="goToProduct(product, $event); $event.stopPropagation();"
         style="cursor: pointer">Learn More</a>
+</div>
 </div>

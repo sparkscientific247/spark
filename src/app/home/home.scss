@@ -53,6 +53,9 @@
       padding-right: 38px;
       text-align: justify;
       color: #333;
+      p{
+        color: #333;
+      }
       .shadow p {
         text-align: justify;
       }
@@ -65,7 +68,7 @@
         border-radius: 16px;
 
         h2 {
-          font-family: "Arial", sans-serif;
+
           font-size: 50px;
           font-weight: 500;
           color: transparent !important;
@@ -85,6 +88,7 @@
   p.lead {
     text-align: center;
     font-weight: 600;
+    color: #333;
   }
   .product-slider-wrapper {
     position: relative;
@@ -255,6 +259,9 @@
     .contact-us-text {
       display: flex;
       justify-content: space-around;
+      p{
+        color: #fff;
+      }
     }
     .content {
       // margin-top: 40px;
@@ -299,7 +306,7 @@
     }
 
     .card-title {
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 600;
       color: #fff;
       margin-bottom: 10px;
@@ -309,6 +316,7 @@
     .card-text {
       font-size: 14px;
       margin: 0;
+      color: #fff;
       // text-align: left;
     }
 

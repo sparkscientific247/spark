@@ -57,7 +57,7 @@ export class SlugResolver implements OnInit {
         });
 
         // set styles for bg for non product page
-        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
+        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/general-lab-instruments-banner.png")');
         this.renderer.setStyle(document.body, 'background-size', 'cover');
         this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
         this.renderer.setStyle(document.body, 'background-position', 'center');
@@ -79,26 +79,16 @@ export class SlugResolver implements OnInit {
           complete: () => { }
         });
 
-          // ✅ Special background rule
-  const currentUrl = `/${subcategory}/${product}`;
 
-  if (currentUrl === '/magnetic-hotplate-stirrer/ms-h-proa') {
-    // White background only for this specific page
-    this.renderer.setStyle(document.body, 'background-image', 'none');
-    this.renderer.setStyle(document.body, 'background-color', '#fff');
-    this.renderer.removeStyle(document.body, 'background-size');
-    this.renderer.removeStyle(document.body, 'background-repeat');
-    this.renderer.removeStyle(document.body, 'background-position');
-    this.renderer.removeStyle(document.body, 'background-attachment');
-  } else {
         // set styles for bg for product page
-        this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-page-bg.jpeg")');
+                this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/general-lab-instruments-banner.png")');
+        // this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/product-page-bg.jpeg")');
         this.renderer.setStyle(document.body, 'background-size', 'cover');
         this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
         this.renderer.setStyle(document.body, 'background-position', 'center');
         this.renderer.setStyle(document.body, 'background-attachment', 'fixed');
         this.renderer.setStyle(document.body, 'background-color', 'transparent');
-      }
+
     }
     });
   }

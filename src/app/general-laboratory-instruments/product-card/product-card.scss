@@ -1,6 +1,7 @@
 :host {
   .product-card {
-    background: #ffffff;
+    // background: #ffffff;
+    background-color: #f9f9f9 !important;
     border-radius: 12px;
     border: 1px solid #eee;
     padding: 20px;
@@ -10,7 +11,8 @@
     scroll-margin-top: 140px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    // justify-content: space-between;
+    // justify-content: baseline;
     height: 100%;
 
     &:hover {
@@ -26,7 +28,7 @@
     }
 
     img {
-      width: 100%;
+      width: 100%; /* or any fixed size */
       height: auto;
       object-fit: cover;
     }

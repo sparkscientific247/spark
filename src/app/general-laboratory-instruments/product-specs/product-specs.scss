@@ -1,39 +1,40 @@
 :host {
-    .technical-specs {
-        background-color: #fff;
-        margin-top: 30px;
-        border-radius: 12px;
-        box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  .technical-specs {
+    // background-color: #fff;
+    background-color: #f9f9f9;
+    margin-top: 30px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    // box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
 
-
-        h3 {
-            color: #ff0020;
-            font-weight: 800;
-        }
-
-        .spec-list {
-            list-style: none;
-            padding-left: 20px;
-
-            li {
-                margin-bottom: 6px;
-                color: #333;
-                font-size: 16px;
-                font-family: "Open Sans", sans-serif;
-
-                strong {
-                    color: #333;
-                }
-            }
-        }
+    h3 {
+      color: #ff0020;
+      font-weight: 800;
     }
-    .specifications-section {
+
+    .spec-list {
+      list-style: none;
+      padding-left: 20px;
+
+      li {
+        margin-bottom: 6px;
+        color: #333;
+        font-size: 16px;
+        font-family: "Inter", sans-serif;
+
+        strong {
+          color: #333;
+        }
+      }
+    }
+  }
+  .specifications-section {
     background-color: #fff;
     margin-top: 30px;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
-     .row{
-          margin: 0 50px;
-        }
+    .row {
+      margin: 0 50px;
+    }
 
     h5 {
       margin-bottom: 1rem;
@@ -45,14 +46,13 @@
         font-size: 20px;
       }
     }
-.note{
-  color: #ff0020;
-  font-size: 16px;
-}
+    .note {
+      color: #ff0020;
+      font-size: 16px;
+    }
     .specifications-list {
       list-style: none;
       padding-left: 0;
-
 
       li::before {
         content: "\2022";
@@ -65,7 +65,7 @@
       li {
         margin-bottom: 6px;
         color: #333;
-        font-family: "Open Sans", sans-serif;
+        font-family: "Inter", sans-serif;
         font-size: 16px;
         ::marker {
           content: none;
@@ -74,10 +74,10 @@
     }
   }
 
-    @media screen and (max-width: 768px) {
-  .technical-specs h2{
-    margin-bottom: 20px !important;
-    font-size: 25px;
+  @media screen and (max-width: 768px) {
+    .technical-specs h2 {
+      margin-bottom: 20px !important;
+      font-size: 25px;
+    }
   }
-}
 }

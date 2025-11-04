@@ -293,7 +293,7 @@
     "id": "instruments",
     "name": "Instruments",
     "category_id": "instruments",
-    "category_name": "instruments"
+    "category_name": "Instruments"
   },
   {
     "id": "li-cor-bio",
@@ -341,7 +341,7 @@
     "id": "zybio",
     "name": "Zybio",
     "category_id": "instruments",
-  "category_name": "instruments"
+  "category_name": "nstruments"
   },
   {
     "id": "rayto",

@@ -51,7 +51,7 @@ constructor(private router: Router, private renderer: Renderer2) {
       }
       else if (showImageRoutes.includes(url)) {
         setTimeout(() => {
-          this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
+          this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/general-lab-instruments-banner.png")');
           this.renderer.setStyle(document.body, 'background-size', 'cover');
           this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
           this.renderer.setStyle(document.body, 'background-position', 'center');
@@ -70,7 +70,8 @@ constructor(private router: Router, private renderer: Renderer2) {
         });
       }
       else {
-         this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
+                 this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/general-lab-instruments-banner.png")');
+        //  this.renderer.setStyle(document.body, 'background-image', 'url("/images/vertical/vertical-bg-1.jpeg")');
           this.renderer.setStyle(document.body, 'background-size', 'cover');
           this.renderer.setStyle(document.body, 'background-repeat', 'no-repeat');
           this.renderer.setStyle(document.body, 'background-position', 'center');

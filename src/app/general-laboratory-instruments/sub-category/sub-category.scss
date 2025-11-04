@@ -44,10 +44,14 @@
     .magnetic-hotplate-stirrer-page {
         // background-color: #f8f9fa;
         margin-top: 10px;
+        p{
+          color: #333;
+        }
 
         .sidebar {
-            background: #fff;
+            background: #f9f9f9;
             border-radius: 12px;
+            border: 1px solid #eee;
             position: sticky;
             top: 100px;
             padding: 20px;

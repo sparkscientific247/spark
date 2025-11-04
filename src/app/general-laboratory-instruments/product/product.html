@@ -39,6 +39,7 @@
                   <span>{{productData?.sub_heading}}</span>
                 </h1>
                 <!-- Tabs -->
+                <ng-container *ngIf="productData?.type_id === 'general-lab-instruments'">
                 <div class="nav mt-5 mb-5">
                   <button
                     class="btn me-2"
@@ -64,8 +65,13 @@
                     Specifications
                   </button>
                 </div>
+              </ng-container>
+
                 <div id="overview" class="overview section mb-2">
-                  <h2 class="h5_22 mb-3 text-start">Product Overview</h2>
+                 <h2 *ngIf="productData?.id !== 'ms-h-proa'" class="h5_22 mb-3 text-start">
+    Product Overview
+  </h2>
+
                   @for(overview of productData?.overview; track overview;) {
                   <p
                     data-aos="zoom-in"
@@ -76,36 +82,37 @@
                   </p>
                   }
                 </div>
-                <div class="button-group mt-2 d-flex flex-wrap gap-3">
-                  <button
-                    class="btn px-4 py-2"
-                    [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-                    (click)=" setActiveBtn('demo');"
-                  >
-                    Request Demo
-                  </button>
+               <div class="button-group mt-2 d-flex flex-wrap gap-3">
+  <!-- Only show these buttons if product type is NOT general-lab-instruments -->
+<ng-container *ngIf="productData?.type_id === 'general-lab-instruments'">
 
-                  <button
-                    class="btn px-4 py-2"
-                    [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
-                    (click)="setActiveBtn('pricing')"
-                  >
-                    Get Pricing
-                  </button>
-                  <button
-                    class="btn px-4 py-2"
-                    [ngClass]="{ 'active-red': activeBtn === 'download' }"
-                    (click)="setActiveBtn('download')"
-                  >
-                    Download Brochure
-                  </button>
+    <button
+      class="btn px-4 py-2"
+      [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+      (click)=" setActiveBtn('demo');"
+    >
+      Request Demo
+    </button>
 
-                  <!-- <button class="btn px-4 py-2" [ngClass]="{ 'active-red': activeBtn === 'download' }"
+    <button
+      class="btn px-4 py-2"
+      [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+      (click)="setActiveBtn('pricing')"
+    >
+      Get Pricing
+    </button>
+  </ng-container>
 
-                                >
-                                Download Brochure
-                            </button> -->
-                </div>
+  <!-- Download Brochure button visible for all products -->
+  <button
+    class="btn px-4 py-2"
+    [ngClass]="{ 'active-red': activeBtn === 'download' }"
+    (click)="setActiveBtn('download')"
+  >
+    Download Brochure
+  </button>
+</div>
+
               </div>
             </div>
             <div class="col-12 col-md-6">

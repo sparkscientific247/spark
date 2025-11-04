@@ -19,55 +19,33 @@
     </div>
 
     <!-- Page Content -->
-    <div class="magnetic-hotplate-stirrer-page rounded-4 py-4">
-      <div class="container">
-        <div class="row">
-          <!-- Sidebar -->
-          <!-- <div class="col-lg-3 col-md-12 mb-4">
-                        <app-life-science-sidebar></app-life-science-sidebar>
-
-                        <div class="sidebar p-3 rounded-4">
-                            <h4 class="h4_20 lh_30">{{subCategoryName}}</h4>
-
-                             Filtered Sidebar List
-                            <ul class="list-unstyled">
-                                @for(product of products; track product) {
-                                <li class="mb-2 li-dot" [ngClass]="{'active-sidebar': activeProductId === product.id}">
-                                    <a class="text-dark text-decoration-none" (click)="goToProductHighlight(product.id)"
-                                        style="cursor: pointer">
-                                        {{ product.name }}
-                                    </a>
-                                </li>
-                                }
-                            </ul>
-                        </div>
-                    </div> -->
-
-          <div class="col-lg-3 col-md-12 mb-4">
-            <!--  Show Life Science (Instruments) Sidebar -->
-            <app-life-science-sidebar *ngIf="slug === 'instruments'" [activeBrand]="activeBrand"
-              (brandExpanded)="expandedBrand = $event" (productSelected)="goToProductHighlight($event)">
-            </app-life-science-sidebar>
 
 
-            <!--  Show default product list sidebar for other categories only -->
-            <div class="sidebar p-3 rounded-4 mt-4" *ngIf="slug !== 'instruments'">
-              <h4 class="h4_20 lh_30">{{ subCategoryName }}</h4>
-              <ul class="list-unstyled">
-                @for (product of products; track product) {
-                <li class="mb-2 li-dot" [ngClass]="{'active-sidebar': activeProductId === product.id}">
-                  <a class="text-dark text-decoration-none" (click)="goToProductHighlight(product.id)"
-                    style="cursor: pointer">
-                    {{ product.name }}
-                  </a>
-                </li>
-                }
-              </ul>
-            </div>
-          </div>
+<div class="magnetic-hotplate-stirrer-page rounded-4">
+
+ <!-- Always add container-fluid -->
+  <div class="container-fluid">
+    <!-- Conditionally add container class if slug === 'instruments' -->
+    <div [ngClass]="slug === 'instruments' ? 'container' : ''">
+  <div class="row">
+    <!-- Sidebar (only for instruments) -->
+    <div class="col-lg-3 col-md-12 mb-4" *ngIf="slug === 'instruments'">
+      <app-life-science-sidebar
+        [activeBrand]="activeBrand"
+        (brandExpanded)="expandedBrand = $event"
+        (productSelected)="goToProductHighlight($event)"
+      >
+      </app-life-science-sidebar>
+    </div>
+
 
           <!-- Product Cards -->
-          <div class="col-lg-9 col-md-12">
+         <div
+  [ngClass]="{
+    'col-lg-9 col-md-12': slug === 'instruments',
+    'col-12': type_id === 'general-lab-instruments'
+  }"
+>
             <!-- Instruments Page: Show Brand Description -->
             <div *ngIf="slug === 'instruments' && brandDescriptions[normalizedBrand]" class="mt-2">
               <h3 class="h4_20">{{ brandDescriptions[normalizedBrand].title }}</h3>
@@ -103,5 +81,5 @@
         </div>
       </div>
     </div>
-  </div>
+    </div>
 </div>

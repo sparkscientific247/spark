@@ -19,6 +19,7 @@ import { DataService } from '../../services/data-service';
 export class SubCategory implements OnInit {
   @ViewChildren('productCard') productCards!: QueryList<ElementRef>;
   expandedBrand: string = '';
+  type_id: string = '';
 
   brandDescriptions: Record<string, { title: string; description: string }> = {
     LICORBIO: {
