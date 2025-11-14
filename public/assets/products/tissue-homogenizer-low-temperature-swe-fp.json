@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Tissue Homogenizer Low Temperature (SWE-FP) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Tissue Homogenizer Low Temperature (SWE-FP) preserves sample integrity during extraction. Ideal for RNA/DNA workflows. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "tissue homogenizer, low temperature homogenization, SWE-FP, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Tissue Homogenizer Low Temperature (SWE-FP)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "The ServiceBio SWE-FP Tissue Homogenizer, a discrete device for low temperature homogenization, will keep your most sensitive samples intact. The SWE-FP, available with Spark Scientific, lets you homogenize your samples at a sub-zero temperature of -50°C throughout processing—effectively keeping proteins and RNA intact! The SWE-FP homogenizes your samples using a high-speed vertical shaking motion, which allows you to homogenize up to 192 samples at once! To store samples, this powerful tissue homogenizer uses a built-in freezing chamber and features a number of different adapters. This is the instrument you need for high yield, high-quality extractions for your genomics, proteomics, and molecular biology workflows."
+  ],
+  "product_images": [
+    {
+      "src": "tissue-homogenizer-low-temperature-swe-fp.png",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Gel Casting Stand (BVE-4-ZJ)"
+      }
+    }
+  ],
+  "id": "tissue-homogenizer-low-temperature-swe-fp",
+  "sub_category_id": "service-bio"
+}

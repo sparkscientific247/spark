@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Transfer Electrophoresis System (SVT- 4) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "Transfer Electrophoresis System (SVT-4) by SERVICE BIO supports reliable Western blotting applications. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "transfer electrophoresis, SVT-4, 4-membrane transfer electrophoresis, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Transfer Electrophoresis System (SVT-4)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Complete your Western blotting workflow with the ServiceBio SVT-4 Transfer Electrophoresis System from Spark Scientific. Designed for high-throughput applications, the SVT-4 can process up to four membranes simultaneously, completing gel-to-membrane transfers in just 20-40 minutes. Compatible with SVE-4 and SVE-2H vertical systems, it ensures reliable and consistent transfer of proteins and nucleic acids. The system features a corrosion-resistant, high-clarity polycarbonate tank and easy-to-use clamps with handles for convenient setup. Its sturdy design supports ice-bath cooling to prevent heat-induced damage, ensuring reproducible, high-quality results. The SVT-4 provides an efficient, dependable solution for demanding life sciences research and rigorous downstream analysis."
+  ],
+  "product_images": [
+    {
+      "src": "transfer-electrophoresis-system-svt-4.png",
+      "alt": "Transfer Electrophoresis System (SVT-4)"
+    },
+    {
+      "src": "transfer-electrophoresis-system-svt-4-2.png",
+      "alt": "Transfer Electrophoresis System (SVT-4)"
+    },
+     {
+      "src": "transfer-electrophoresis-system-svt-4-3.png",
+      "alt": "Transfer Electrophoresis System (SVT-4)"
+    },
+     {
+      "src": "transfer-electrophoresis-system-svt-4-4.png",
+      "alt": "Transfer Electrophoresis System (SVT-4)"
+    },
+       {
+      "src": "transfer-electrophoresis-system-svt-4-5.png",
+      "alt": "Transfer Electrophoresis System (SVT-4)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Transfer Electrophoresis System (SVT-4)"
+      }
+    }
+  ],
+  "id": "transfer-electrophoresis-system-svt-4",
+  "sub_category_id": "service-bio"
+}

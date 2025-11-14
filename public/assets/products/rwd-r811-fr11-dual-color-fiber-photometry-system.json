@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "R811 /FR-11 Dual Color Multichannel Fiber Photometry System | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD R811 / FR-11 Dual Color Multichannel Fiber Photometry System for simultaneous neural signal detection. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System, dual color fiber photometry system, R811 fiber photometry, multichannel fiber photometry, in vivo fluorescence recording system, neural activity fiber photometry, dual wavelength photometry, buy fiber photometry system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System",
+  "sub_heading": "",
+  "overview": [
+    "The R811/FR-11 Dual Color Multichannel Fiber Photometry System from Spark Scientific Pvt Ltd is a next-generation in vivo fluorescence recording platform designed for complex research in neuroscience. This dual color fiber photometry system is able to record precise, referenced neural activity using both 410 nm and 470 nm excitation wavelengths at the same time. The R811 fiber photometry system can be expanded to 9 total channels and can be used in parallel experiments with multiple subjects or brain regions while allowing free movement in live subjects during the data collection process. The system comes equipped with professional, user-friendly software with no need for MATLAB code, flexible acquisition modes, a DeltaF/F real-time display, and a seamless interface for optogenetics. This multichannel fiber photometry system is an ideal solution for studying neural circuits, neurodynamics, and the pathology of neurological diseases."
+  ],
+  "product_images": [
+    {
+      "src": "R811-FR11-Dual-Color-Fiber-Photometry-System.png",
+      "alt": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System"
+    }
+  ],
+  "features": [
+
+    {
+      "name": "Wavelength of Excitation Light",
+      "value": ["410 nm, 470 nm"]
+    },
+    {
+      "name": "Power",
+      "value": ["Min 0 µW, Max ≥ 100 µW, adjustable with an accuracy of 0.1 µW"]
+    },
+    {
+      "name": "Number of Channels",
+      "value": ["9"]
+    },
+    {
+      "name": "Frame Rate of Fluorescent Sampling",
+      "value": ["Max 250 fps"]
+    },
+    {
+      "name": "Digital Signal Interface",
+      "value": ["4 Input and 4 Output"]
+    },
+    {
+      "name": "Signal Output",
+      "value": ["Output frequency 0–500 Hz, adjustable output pulse width and duration"]
+    },
+    {
+      "name": "Marking",
+      "value": ["Manual marking (10), automatic marking (4), ROI marking (9)"]
+    },
+    {
+      "name": "Behavior Camera",
+      "value": ["1920×1080 (30 fps), 1280×720 (60 fps); switchable among multiple frame rates and resolutions"]
+    },
+    {
+      "name": "Compatibility",
+      "value": ["Compatible with optogenetics for recording and stimulation at the same site"]
+    }
+  ],
+  "specifications": [
+    { "value": ["Ca2+ and neurotransmitter signal detection"] },
+    { "value": ["Study the function of neural circuits"] },
+    { "value": ["Explore the mechanisms of neurological diseases"] },
+    { "value": ["Develop new fluorescent sensor probe"] },
+    { "value": ["Experiment of optical principle"] }
+  ],
+  "id": "r811-fr11-dual-color-fiber-photometry-system",
+  "sub_category_id": "rwd"
+}

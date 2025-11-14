@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "MM-500 Motorized Micromanipulator | RWD | Spark Scientific Pvt Ltd",
+    "description": "MM-500 Motorized Micromanipulator by RWD | Ultra-Stable Motorized Positioning System for Electrophysiology | Available at Spark Scientific Pvt Ltd",
+    "keywords": "MM-500 Motorized Micromanipulator, motorized micromanipulator, MM-500 micromanipulator, precision micromanipulator system, micropositioning device for neuroscience, electrophysiology micromanipulator, motor-driven micromanipulator, 3-axis micromanipulator, lab micromanipulation equipment, Spark Scientific Pvt Ltd"
+  },
+  "heading": "MM-500 Motorized Micromanipulator",
+  "sub_heading": "",
+  "overview": [
+    "The MM-500 Motorized Micromanipulator from Spark Scientific Pvt Ltd is a state-of-the-art precision micromanipulator system designed for the most demanding laboratory applications. This advanced motor-driven micromanipulator offers exceptional stability and control, making it an ideal micropositioning device for neuroscience and electrophysiology micromanipulator tasks. The MM-500 micromanipulator features versatile operation modes, including continuous and step movement with coarse and fine adjustments, enabling effortless and precise probe or pipette positioning for in vivo and in vitro experiments. As a robust 3-axis micromanipulator capable of holding instruments up to 500g, it is an essential piece of lab micromanipulation equipment for electrophysiology, microinjection, and other intricate procedures."
+  ],
+  "product_images": [
+    {
+      "src": "mm-500-motorized-micromanipulator.png",
+      "alt": "MM-500 Motorized Micromanipulator"
+    }
+  ],
+  "features": [
+    { "name": "Maximum Speed", "value": ["2.9 mm/s"] },
+    { "name": "Long Term Stability", "value": ["10 nm/h at 24°C"] },
+    { "name": "Resolution", "value": ["0.132 μm / 0.033 μm"] },
+    { "name": "Travel Range", "value": ["25 mm on all four axes"] },
+    {
+      "name": "Repeated Positioning Accuracy",
+      "value": ["Single axis ≤ 1 μm, Three axis ≤ 2 μm"]
+    },
+    { "name": "Controller Size (LxWxH)", "value": ["20.4 x 17 x 14 cm"] },
+    { "name": "Controller Weight", "value": ["1.8 kg"] },
+    {
+      "name": "Micromanipulator Size (LxWxH)",
+      "value": ["14 x 14.8 x 14.8 cm"]
+    },
+    { "name": "Micromanipulator Weight", "value": ["1.6 kg"] },
+    {
+      "name": "Rotary Optical Encoder Size (LxWxH)",
+      "value": ["15.3 x 12.3 x 8.7 cm"]
+    },
+    { "name": "Rotary Optical Encoder Weight", "value": ["1.1 kg"] },
+    { "name": "Electrical Input", "value": ["100-240 VAC, 50/60 Hz"] }
+  ],
+  "specifications": [
+    { "value": ["In Vitro Electrophysiology"] },
+    { "value": ["In Vivo Electrophysiology"] },
+    { "value": ["Cellular Microinjection"] },
+    { "value": ["Intracellular Dye/Label Injection"] },
+    { "value": ["IVF and Cell Manipulation"] }
+  ],
+  "id": "mm-500-motorized-micromanipulator",
+  "sub_category_id": "rwd"
+}

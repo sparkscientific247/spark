@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "Transfer Electrophoresis System (SVT- 2) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Transfer Electrophoresis System (SVT-2) for fast and efficient protein blotting. Available through Spark Scientific Pvt Ltd.",
+    "keywords": "transfer electrophoresis, SVT-2, 2-membrane transfer electrophoresis, compact transfer system,,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Transfer Electrophoresis System (SVT-2)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Complete your Western blotting workflow with the ServiceBio SVT-2 Transfer Electrophoresis System from Spark Scientific. This compact system is designed for efficient 2-membrane transfer electrophoresis, moving proteins or nucleic acids from gel to membrane in just 20-40 minutes. Compatible with SVE-2 vertical systems, it ensures consistent and reliable transfers. The SVT-2 features high-grade, high-clarity polycarbonate chambers and sturdy transfer clips with handles for easy use. It also supports ice-bath cooling to prevent overheating, guaranteeing reproducible, high-quality results. With its compact footprint and robust performance, the SVT-2 is suitable for core facilities and individual researchers seeking efficient, reliable, and space-saving electrophoresis solutions."
+  ],
+  "product_images": [
+    {
+      "src": "transfer-electrophoresis-system-svt-2.png",
+      "alt": "Transfer Electrophoresis System (SVT-2)"
+    },
+    {
+      "src": "transfer-electrophoresis-system-svt-2-2.png",
+      "alt": "Transfer Electrophoresis System (SVT-2)"
+    },
+    {
+      "src": "transfer-electrophoresis-system-svt-2-3.png",
+      "alt": "Transfer Electrophoresis System (SVT-2)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Transfer Electrophoresis System (SVT-2)"
+    }
+  }
+  ],
+  "id": "transfer-electrophoresis-system-svt-2",
+  "sub_category_id": "service-bio"
+}

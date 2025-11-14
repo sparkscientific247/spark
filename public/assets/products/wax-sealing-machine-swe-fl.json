@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Wax Sealing Machine (SWE-FL) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SWE-FL wax sealing machine designed for histology tissue block embedding workflows. Available at Spark Scientific Pvt Ltd.",
+    "keywords": "Wax Sealing Machine (SWE-FL) wax sealing machine, SWE-FL, sample sealing, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Wax Sealing Machine (SWE-FL)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+    "The ServiceBio ZY-A100 Slide Marking System uses advanced laser technology to change how microscope slides are labeled. Designed for both single slide or batch slide processing, the system provides high-volume, error-free marking—replacing the outdated methods of silk-screen printing. The ServiceBio SWE-FL Wax Sealing Machine is a necessary piece of specialized apparatus for securing biological, pathological, and research specimens. Using a modern approach to hot wax, it enables even, protective sealing for your samples, isolating air and moisture to prevent oxidation, fading and deformation to preserve your specimens’ long-term quality and amenability for your observation and study.  Built for trustworthiness and simplicity of use, the SWE-FL wax sealing machine features a high-brightness display indicating both set and real-time values, precise temperature control (≤±0.3°C), and metal modules to resist contamination. With easy programmable timers and audible completion notifications, this small, powerful unit manufactured by Spark Scientific is a useful tool for making quick, reliable, and consistent wax seals for your laboratory samples. "
+  ],
+  "product_images": [
+    {
+      "src": "wax-sealing-machine-swe-fl.png",
+      "alt": "Wax Sealing Machine SWE-FL"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Wax Sealing Machine (SWE-FL)"
+      }
+    }
+  ],
+  "id": "wax-sealing-machine-swe-fl",
+  "sub_category_id": "service-bio"
+}

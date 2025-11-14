@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Smart + IB | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd provides the SmART+ IB, a high-precision image-guided irradiator that delivers targeted X-ray therapy with integrated imaging for advanced biological research.",
+    "keywords": "Smart+IB, Precision X-Ray Smart+IB, small animal irradiation system, x-ray + CBCT imaging, translational radiobiology equipment, FLASH radiation research system, animal radiotherapy imaging system, imaging and treatment planning, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Smart+IB",
+  "sub_heading": "Precision X-Ray Systems",
+  "overview": [
+    "The Smart+IB is a systems advancement in translational radiobiology equipment from Spark Scientific in partnership with Precision X-Ray. This dynamic animal radiotherapy system combines high-performance imaging through CBCT technology with x-ray irradiation on a single platform. The Smart+IB animal radiotherapy imaging system introduces advanced imaging and treatment planning, to potentially a superb isolation of the tumors while sparing the nearby healthy tissue. It introduces unique beamline integration for side by side comparisons of conventional and FLASH radiation research. The Smart+IB small animal irradiation system introduces near-reality in clinical radiotherapy to enhance the degree of dose conformity that encourages and enables pre-clinical research to compare photon vs. particle therapy while linking the ''bench' (laboratory research) to the 'bedside' (clinical research)."
+  ],
+  "product_images": [
+    {
+      "src": "Smart-IB.png",
+      "alt": "Smart+IB"
+    }
+  ],
+  "features": [
+    {
+      "name": "Combined CBCT & X-Ray Irradiation",
+      "value": [
+        "Merges high-resolution imaging and precise radiation delivery on one platform"
+      ]
+    },
+    {
+      "name": "Rotational Gantry",
+      "value": [
+        "Simulates clinical radiotherapy systems to create realistic treatment geometries"
+      ]
+    },
+    {
+      "name": "Beamline Integration Window",
+      "value": [
+        "Allows visual comparisons of conventional and FLASH radiation modalities"
+      ]
+    },
+    {
+      "name": "Advanced Treatment Planning",
+      "value": [
+        "Allows precision targeting of tumors while sparing healthy tissue"
+      ]
+    },
+    {
+      "name": "Conformal Dose Delivery",
+      "value": [
+        "Increases dose conformity and simplifies integral dose to the specimen"
+      ]
+    },
+    {
+      "name": "Clinical Radiotherapy Mimicry",
+      "value": [
+        "Bridges the gap between laboratory-based research and clinical applications"
+      ]
+    }
+  ],
+
+ "specifications": [
+  { "value": ["Comparative Therapy Research"] },
+  { "value": ["FLASH Research"] },
+  { "value": ["Preclinical Radiotherapy Research"] },
+  { "value": ["Translational Radiobiology"] },
+  { "value": ["Hypofractionation / Treatment Planning Development"] },
+  { "value": ["Tumor Targeting Research"] },
+  { "value": ["Image‑Guided Radiation Therapy"] }
+],
+  "id": "smart-ib",
+  "sub_category_id": "precision-x-ray"
+}

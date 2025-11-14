@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Multi-functional Imaging System (SCG-W5000 PLUS) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Multi-functional Imaging System (SCG-W5000 PLUS) with high-resolution digital capture. Ideal for research documentation. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "multi-functional imaging system, SCG-W5000 PLUS, gel imaging, chemiluminescence, fluorescence imaging, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Multi-functional Imaging System (SCG-W5000 PLUS)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "The ServiceBio SCG-W5000 PLUS Multi-functional Imaging System from Spark Scientific is a versatile, high-throughput imaging solution for modern laboratories. It combines high-sensitivity chemiluminescence and robust fluorescence imaging capabilities in a single system. Equipped with a cooled 9-megapixel camera, the SCG-W5000 PLUS delivers exceptional image quality for Western blots and protein or nucleic acid gels. Capable of imaging more than 10 membranes simultaneously, it enhances laboratory efficiency, while real-time exposure control ensures consistent, publication-ready results. With its multi-modal design, this system streamlines workflows, allowing researchers to capture high-quality, reproducible data with flexibility and reliability in demanding life sciences applications."
+  ],
+  "product_images": [
+    {
+      "src": "multi-functional-imaging-system-scg-w5000-plus.png",
+      "alt": "Multi-functional Imaging System (SCG-W5000 PLUS)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Multi-functional Imaging System (SCG-W5000 PLUS)"
+      }
+    }
+  ],
+  "id": "multi-functional-imaging-system-scg-w5000-plus",
+  "sub_category_id": "service-bio"
+}

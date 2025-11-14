@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "VECTor: simultaneous PET-SPECT (Same) | MILab | Spark Scientific Pvt Ltd",
+    "description": "Explore MILab’s VECTor system delivering simultaneous PET-SPECT imaging for true multimodal research accuracy, represented by Spark Scientific Pvt Ltd in India.",
+    "keywords": "VECTor PET-SPECT system, Simultaneous PET-SPECT imaging, Integrated PET/SPECT platform, Sub-millimeter PET/SPECT imaging, U-PET upgradeable to VECTor, Multi-modal molecular imaging system, High-resolution PET-SPECT scanner, PET/SPECT hybrid imaging, Spark Scientific Pvt Ltd"
+  },
+  "heading": "VECTor: Simultaneous PET-SPECT",
+  "sub_heading": "",
+  "overview": [
+    "The VECTor PET-SPECT system, developed by MILabs and exclusively available from Spark Scientific Pvt Ltd, is an achievement in integrated PET/SPECT platform technology. This multi-modal molecular imaging system provides the highest level of PET and SPECT tracers simultaneously with a resolution of less than 1 mm, achieving 0.25 mm in vivo. Stationary detectors deliver fast PET and SPECT imaging in both dedicated and whole-body modes. VECTor is the only platform capable of co-injected tracer imaging and perfectly registered in space and time data. The U-PET system is upgradeable to the full VECTor system, safeguarding your investment. This hybrid imaging system consists of sub-mm high-energy theranostic imaging that quantitatively targets isotopes, such as ¹³¹I and ²²⁵Ac; part of the new radiotheranostic imaging capabilities with MILabs innovation, earned WMIS 2018 Innovation of the Year. "
+ ],
+  "product_images": [
+    {
+      "src": "VECTor-Simultaneous PET-SPECT.png",
+      "alt": "VECTor PET-SPECT System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Imaging Capabilities",
+      "value": ["Simultaneous PET, SPECT, and CT imaging"]
+    },
+    {
+      "name": "PET Resolution",
+      "value": ["< 0.6 mm (F-18); < 0.75 mm (Zr-89, I-124)"]
+    },
+    {
+      "name": "SPECT Resolution",
+      "value": ["0.25 mm in vivo; 0.12 mm ex vivo (with EXIRAD-3D option)"]
+    },
+    {
+      "name": "Sensitivity",
+      "value": ["17% for both PET and SPECT"]
+    },
+    {
+      "name": "Energy Range",
+      "value": ["Up to 1 MeV for SPECT (covers all major theranostic isotopes)"]
+    },
+    {
+      "name": "Temporal Resolution",
+      "value": ["Organ: < 1 second; Whole-Body: < 8 seconds"]
+    },
+    {
+      "name": "Upgrade Path",
+      "value": ["U-PET and U-SPECT systems are field-upgradeable to the full VECTor platform."]
+    }
+  ],
+  "specifications": [
+   { "value": ["Simultaneous PET-SPECT Imaging"] },
+    { "value": ["Sub-Millimeter Resolution"] },
+    { "value": ["Unmatched Theranostic Imaging"] },
+    { "value": ["Modular & Upgradeable Platform"] },
+    { "value": ["High-Definition PET (HD-PET)"] },
+    { "value": ["Fast Dynamic Imaging"] },
+    { "value": ["High Sensitivity"] },
+    { "value": ["Integrated Diagnostic CT"] },
+    { "value": ["Award-Winning Innovation"] }
+  ],
+
+  "id": "vector-simultaneous-pet-spect",
+  "sub_category_id": "mi-labs"
+}

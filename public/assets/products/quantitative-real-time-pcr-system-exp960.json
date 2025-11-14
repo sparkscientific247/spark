@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Quantitative real-time PCR system EXP 960  | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Advanced high-capacity real-time PCR system EXP 960 by ZYBIO for molecular biology, diagnostics, and research use. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "Quantitative real-time PCR system EXP 960 , EXP960, quantitative real-time PCR system, high throughput real-time PCR, molecular diagnostics, nucleic acid testing, quantitative and qualitative detection,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Quantitative real-time PCR system EXP 960",
+  "sub_heading": "",
+  "overview": [
+    "The Zybio EXP 960 Real-Time PCR System offers high-performance molecular diagnostics with high throughput and versatility. The system has a unique configuration for high-volume environments where you are working with greater than 95 samples, since it allows you to process the samples in multiples of 96. The EXP 960 has six independent fluorescent channels (FAM, VIC/HEX, CY3, ROX, CY5, CY5.5) allowing you to use almost any commercial quantitative PCR qPCR kit while achieving reliable LED-based detection that is stable and sensitive.  The EXP 960 is designed for efficiency, with rapid thermal cycling with heating rates of minimal average of 6.5 °C/s; therefore, it allows you to speed the processing of your samples. It is lightweight (20kg) and compact (uses <0.2m²), making it ideal for any setting including clinical laboratories, research labs, veterinary clinics, or disease control facilities. With Spark Scientific, you can trust that you are getting a practical, high-throughput PCR system with precise and quantitative and qualitative detection for your nucleic acid testing solutions. "
+  ],
+  "product_images": [
+    {
+      "src": "quantitative-real-time-pcr-system-exp960.png",
+      "alt": "Quantitative real-time PCR system EXP 960"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["96 wells"]
+    },
+    {
+      "name": "Process Volume",
+      "value": ["10 – 100 μL"]
+    },
+    {
+      "name": "Fluorescent Channels",
+      "value": ["6"]
+    },
+    {
+      "name": "Average Heating Rate",
+      "value": ["≥ 6.5 ℃/s"]
+    },
+    {
+      "name": "Average Cooling Rate",
+      "value": ["≥ 3.5 ℃/s"]
+    },
+    {
+      "name": "Dynamic Range",
+      "value": ["10⁰ - 10¹⁰"]
+    },
+    {
+      "name": "Excitation Light Source",
+      "value": ["High-efficiency LEDs"]
+    },
+    {
+      "name": "Dimensions (mm)",
+      "value": ["500 x 350 x 250"]
+    },
+    {
+      "name": "Weight",
+      "value": ["20 kg"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Clinical Diagnostics",
+      "value": [
+        "High-volume pathogen detection, genetic disease screening, and oncology testing in hospital and reference laboratories."
+      ]
+    },
+    {
+      "name": "Veterinary Medicine",
+      "value": [
+        "Comprehensive pathogen screening in pet clinics and large-scale disease monitoring on farms."
+      ]
+    },
+    {
+      "name": "Public Health & Disease Control",
+      "value": [
+        "Large-scale surveillance and outbreak investigation for epidemic preparedness at centers for disease control."
+      ]
+    },
+    {
+      "name": "Life Science Research",
+      "value": [
+        "Gene expression analysis, genotyping, and mutation detection in academic and pharmaceutical research institutions."
+      ]
+    },
+    {
+      "name": "Food Safety & Quality Control",
+      "value": [
+        "Simultaneous detection of multiple pathogens or GMOs in food and environmental samples."
+      ]
+    }
+  ],
+  "id": "quantitative-real-time-pcr-system-exp960",
+  "sub_category_id": "zybio"
+}

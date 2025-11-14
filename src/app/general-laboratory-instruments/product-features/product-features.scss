@@ -19,7 +19,8 @@
 
         .feature-list {
             // list-style: none;
-            padding-left: 16px;
+            padding-left: 0px;
+             list-style: none;
 
             // li::before {
             //     content: "\2022";
@@ -33,9 +34,43 @@
                 margin-bottom: 6px;
                 color: #333;
                 font-family: 'Inter', sans-serif;
-                font-size: 15px;
+            font-size: 16px;
             }
         }
+        .features-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Arial, sans-serif;
+
+  th,
+  td {
+    border: 1px solid #333;
+    padding: 8px;
+    vertical-align: middle;
+    background-color: #f9f9f9;
+  }
+
+  th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+  }
+
+  td[rowspan],
+  th[rowspan] {
+    vertical-align: middle;
+  }
+
+  tbody {
+    tr {
+      td[colspan="4"] {
+        height: 5px;
+        border: none;
+      }
+    }
+  }
+}
+
     }
 
 @media screen and (max-width: 768px) {

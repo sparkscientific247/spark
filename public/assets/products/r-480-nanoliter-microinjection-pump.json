@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "R-480 Nanoliter Microinjection Pump | RWD | Spark Scientific Pvt Ltd",
+    "description": "R-480 Nanoliter Microinjection Pump by RWD | Ultra-Precise Microinjection System for Neuroscience & Gene Delivery Studies | Available from Spark Scientific Pvt Ltd",
+    "keywords": "R-480 Nanoliter Microinjection Pump, nanoliter microinjection pump, R-480 microinjection system, precision microinjection pump, micropipette injection device, microinjection for small animals, buy microinjection pump, Spark Scientific Pvt Ltd"
+  },
+  "heading": "R-480 Nanoliter Microinjection Pump",
+  "sub_heading": "",
+  "overview": [
+    "The R-480 Nanoliter Microinjection Pump from Spark Scientific Pvt Ltd is an advanced precision microinjection pump designed for life science research. The R-480 microinjection system is designed with outstanding accuracy for microinjection for small animals, with fine glass capillaries serving as the micropipette injection device to administer volumes as low as nanoliters. The innovative seal ring design provides higher air-tightness for more reliable, reproducible results. The R-480 Nanoliter Microinjection Pump is critical to performing stereotaxic brain injections in rodents, embryo manipulation in zebrafish, and genetic manipulation studies in insects. Contact Spark Scientific Pvt Ltd today to order and buy a microinjection pump that ensures precision for the most stringent applications."
+   ],
+  "product_images": [
+    {
+      "src": "r-480-nanoliter-microinjection-pump.png",
+      "alt": "R-480 Nanoliter Microinjection Pump"
+    }
+  ],
+  "features": [
+    {
+      "name": "Physical Dimensions",
+      "value": [
+        "Control Unit Size : 170 × 120 × 45 mm",
+        "Injection Unit Length : 20 cm",
+        "Connection Cable (to Control Unit) : 100 cm",
+        "Footswitch Cable (Optional) : 200 cm"
+      ]
+    },
+    {
+      "name": "Display & Interface",
+      "value": [
+        "Screen : 5.0 inch Capacitive Touch Screen",
+        "Resolution :  800 × 480 pixels"
+      ]
+    },
+    {
+      "name": "Weight",
+      "value": [
+        "Control Unit : 0.8 kg",
+        "Injection Unit : 0.2 kg",
+        "Footswitch : 1.5 kg"
+      ]
+    },
+    {
+      "name": "Injection Performance",
+      "value": [
+        "Minimum Injection Rate : 0.02 nl/s (1.20 nl/min)",
+        "Maximum Injection Rate : 200 nl/s (12000 nl/min)",
+        "Rate Resolution : 0.01 nl/s (0.1 nl/min)"
+      ]
+    },
+    {
+      "name": "Volume Control",
+      "value": [
+        "Minimum Injection Volume : 0.6 nl",
+        "Maximum Injection Volume : 5000.0 nl",
+        "Volume Resolution : 0.1 nl"
+      ]
+    },
+    {
+      "name": "Mechanical Specs",
+      "value": [
+        "Plunger Travel Distance : 28 mm",
+        "Cycle Settings : 1 - 8000",
+        "Delay Settings : 1 - 999 s"
+      ]
+    },
+    {
+      "name": "Compatibility",
+      "value": [
+        "Glass Electrode Dimension : O.D. 1.14 mm, I.D. 0.53 mm"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Rodent Brain Research"] },
+    { "value": ["Fish and Frog Embryology"] },
+    { "value": ["Insect and Nematode Studies"] }
+  ],
+  "id": "r-480-nanoliter-microinjection-pump",
+  "sub_category_id": "microinjection"
+}

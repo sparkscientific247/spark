@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Grip Strength Meter | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Grip Strength Meter by Huayon Biotech | Quantitative Muscle Strength Assessment for Rodents | Available from Spark Scientific Pvt Ltd",
+    "keywords": "Grip Strength Meter, grip strength meter, rodent grip strength meter, mouse grip strength meter, rat grip strength meter, animal grip strength tester, rodent muscle strength analyzer, digital grip strength meter, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Grip Strength Meter",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Spark Scientific Pvt Ltd Digital Grip Strength Meter provides accurate measurement of muscle function in rodents. This rodent grip strength meter has specialized grip plates for testing forelimbs, hindlimbs, or all four limbs at the same time. The system utilizes the rodent instinct to grasp and pull backward to standardize grip strength measures. Since it is an animal grip strength tester which is non-invasive, the performance of longitudinal studies without injuring the animal or causing habituation is possible. The versatility of the mouse grip strength meter and rat grip strength meter configuration provide important longitudinal quantitative data for preclinical research and is an invaluable instrument to accurately measure neuromuscular function."
+],
+  "product_images": [
+    {
+      "src": "Grip-Strength-Meter.png",
+      "alt": "Grip Strength Meter"
+    }
+  ],
+  "features": [
+    {
+      "name": "Multi-Limb Testing",
+      "value": [
+        "Versatile design allows measurement of forelimb, hindlimb, or all four limbs."
+      ]
+    },
+    {
+      "name": "Instinct-Based Method",
+      "value": [
+        "Leverages rodents' natural grasping instinct for consistent and reliable results."
+      ]
+    },
+    {
+      "name": "Non-Invasive Design",
+      "value": [
+        "Enables repeated testing over time without injury or habituation."
+      ]
+    },
+    {
+      "name": "Digital Precision",
+      "value": [
+        "Provides accurate, quantitative data for skeletal muscle function."
+      ]
+    },
+    {
+      "name": "Species-Specific Configurations",
+      "value": [
+        "Available as both mouse grip strength meter and rat grip strength meter variants."
+      ]
+    },
+    {
+      "name": "Longitudinal Study Ready",
+      "value": ["Ideal for tracking changes in muscle strength over time."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Monitoring muscle weakness in disease models"] },
+    { "value": ["Assessing drug efficacy in preclinical trials"] },
+    { "value": ["Evaluating age-related neuromuscular decline"] },
+    { "value": ["Studying neurotoxicity and muscle disorders"] },
+    { "value": ["Tracking recovery in injury models"] }
+  ],
+  "id": "grip-strength-meter",
+  "sub_category_id": "huayon-biotech"
+}

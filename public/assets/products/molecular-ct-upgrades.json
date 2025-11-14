@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Molecular CT upgrades | MILab | Spark Scientific Pvt Ltd",
+    "description": "combine MILab optical imaging with PET/SPECT to enhance multimodal probe studies. Distributed in India by Spark Scientific Pvt Ltd.",
+    "keywords": "Molecular CT upgrades, Standard E-Class CTSD, High-Resolution U-CTHR, Ultra-High Resolution U-CTUHR, Extra-Ultra-High Resolution U-CTXUHR, Micro-CT resolution down to 2.4 μm, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Molecular CT Upgrades",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd provides a robust option for a Molecular CT upgrade with its adaptable U-CT platform. This platform is available as a stand-alone diagnostic CT or completely integrated with MILab's PET, SPECT, and Optical imaging modules. This unique integration allows seamless multimodal studies without sacrificing any of the diagnostic CT capabilities to perform research applications beyond what is available with standard hybrid systems. Choose from four performance tiers ( 1 Standard E-Class CTSD, 2 High-Resolution U-CTHR, 3 Ultra-High Resolution U-CTUHR, and 4 Extra-Ultra-High Resolution U-CTXUHR) that can be selected to achieve micro-CT resolution down to 2.4 μm and fit to your research needs as they develop."
+   ],
+  "product_images": [
+    {
+      "src": "Molecular-CT-Upgrades.png",
+      "alt": "Molecular CT Upgrades U-CT System"
+    }
+  ],
+  "features": [
+    { "value": ["Seamless integration with PET, SPECT, and Optical modules"] },
+    { "value": ["Four scalable resolution tiers, from 30 μm down to 2.4 μm"] },
+    { "value": ["Maintains full diagnostic CT performance in hybrid mode"] },
+    { "value": ["Future-proof platform for expanding research applications"] }
+  ],
+  "specifications": [
+    { "value": ["Truly simultaneous, quantitatively accurate PET/CT and SPECT/CT"] },
+    { "value": ["Anatomical correlation for molecular imaging studies"] },
+    { "value": ["High-resolution phenotyping and longitudinal disease monitoring"] },
+    { "value": ["Advanced theranostics research with precise anatomical localization"] }
+  ],
+  "id": "molecular-ct-upgrades",
+  "sub_category_id": "mi-labs"
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Vertical Electrophoresis System (BVE - 4) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO vertical electrophoresis system for accurate DNA and protein separation. Ideal for molecular biology labs. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "Vertical Electrophoresis System (BVE - 4), vertical electrophoresis system, 4-gel vertical electrophoresis, BVE-4, ServiceBio, gel separation, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Vertical Electrophoresis System (BVE-4)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Discover the Servicebio BVE-4 Vertical Electrophoresis System, a high-capacity 4-gel vertical electrophoresis system from Spark Scientific. Designed for consistent, high-quality protein analysis, the BVE-4 allows your lab to run up to four gels simultaneously, significantly improving productivity. It accommodates multiple thicknesses of glass plates and sample combs (1.5mm, 1mm, 0.75mm), providing flexibility for experimental design. The separate gel preparation frame saves bench space and ensures steady, reliable gel casting for both hand-cast and prefabricated gels. Ideal for polypeptides, nucleic acids, and enzyme analysis, the BVE-4 works seamlessly with BVT series transfer instruments, offering a complete workflow solution for life sciences research in demanding lab environments."
+  ],
+  "product_images": [
+    {
+      "src": "vertical-electrophoresis-system-bve-4.png",
+      "alt": "Vertical Electrophoresis System (BVE-4)"
+    },
+    {
+      "src": "vertical-electrophoresis-system-bve-4-2.png",
+      "alt": "Vertical Electrophoresis System (BVE-4)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Vertical Electrophoresis System (BVE-4)"
+      }
+    }
+  ],
+  "id": "vertical-electrophoresis-system-bve-4",
+  "sub_category_id": "service-bio"
+}

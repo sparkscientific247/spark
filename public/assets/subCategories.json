@@ -314,14 +314,14 @@
     "category_name": "Instruments"
   },
   {
-    "id": "lambert-instruments",
-    "name": "Lambert Instruments",
+    "id": "lambert",
+    "name": "Lambert",
     "category_id": "instruments",
     "category_name": "Instruments"
   },
   {
-    "id": "rwd-life-science",
-    "name": "RWD Life Science",
+    "id": "rwd",
+    "name": "RWD",
     "category_id": "instruments",
     "category_name": "Instruments"
   },

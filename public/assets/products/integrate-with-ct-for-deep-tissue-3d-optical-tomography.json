@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Integrate with CT for deep-tissue 3D Optical Tomography | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab optical imaging integrates with CT for deep-tissue 3D tomography. Spark Scientific Pvt Ltd provides complete multimodal imaging solutions.",
+    "keywords": "Integrate with CT for deep-tissue 3D Optical Tomography, Optical tomography system, 3D/4D Fluorescence Tomography (FLT), Bioluminescence Tomography (BLT), Integrated optical and CT imaging, Deep-tissue optical imaging, U-CT integrated imaging, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Integrate with CT for Deep-Tissue 3D Optical Tomography",
+  "sub_heading": "",
+  "overview": [
+    "Explore MILabs' integrated optical tomography system from Spark Scientific Pvt Ltd for a glimpse into the future of molecular imaging. By marrying our innovative optical imaging with U-CT integrated imaging, we provide advanced deep-tissue optical imaging capabilities. This unique platform for integrated optical and CT imaging performs accurate 3D/4D Fluorescence Tomography (FLT) and Bioluminescence Tomography (BLT) to give you new biological discoveries. Our system is the first in the field to incorporate segmented X-ray CT information for 3D/4D optical image reconstruction for quantitative imaging, resulting in the highest level of accuracy and detail. With our unique technology researchers are empowered to undertake non-invasive imaging deep within the tissue while retaining higher spatial resolution. See for yourself the tremendous potential of true deep-tissue optical imaging with MILabs' new platform; advance your preclinical research to a new frontier of research and discovery."],
+  "product_images": [
+    {
+      "src": "integrate-with-ct-for-deep.png",
+      "alt": "Integrate with CT for Deep-Tissue 3D Optical Tomography System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Imaging Capabilities",
+      "value": [
+        "3D/4D Fluorescence Tomography (FLT)",
+        "3D/4D Bioluminescence Tomography (BLT)",
+        "CT-guided quantitative optical reconstruction",
+        "Multi-spectral imaging with narrow band-pass filters"
+      ]
+    },
+    {
+      "name": "CT Integration",
+      "value": [
+        "Segmented X-ray CT data guides optical reconstruction",
+        "Perspective MIP imaging for 2D optical/3D CT fusion",
+        "Diagnostic-quality CT with contrast-enhanced capabilities",
+        "Attenuation correction using CT-priors for accurate quantification"
+      ]
+    },
+    {
+      "name": "System Configuration",
+      "value": [
+        "Ultra-sensitive 1MP/4MP cameras",
+        "Computer-controlled filter wheel",
+        "Optional NIR laser scanning for FLT",
+        "Deep-tissue imaging up to 1.5 mm resolution"
+      ]
+    },
+    {
+      "name": "Software & Analysis",
+      "value": [
+        "Imalytics Preclinical for segmentation and analysis",
+        "CT-prior guided reconstruction",
+        "Spectral unmixing for multiple probes",
+        "Real-time biodistribution quantification"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Imaging of deep tissue tumors with assessment of hypoxia and vascularity"] },
+    { "value": ["Longitudinal monitoring of treatment response via bioluminescence and fluorescence"] },
+    { "value": ["Biodistribution analysis in tissues such as heart, liver and kidney"] },
+    { "value": ["Multi-modal fusion PET/SPECT molecular imaging"] },
+    { "value": ["Dynamic contrast enhanced CT and optical tomography"] }
+  ],
+  "id": "integrate-with-ct-for-deep-tissue-3d-optical-tomography",
+  "sub_category_id": "mi-labs"
+}

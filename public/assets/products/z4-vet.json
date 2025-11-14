@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Z4 VET | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Compact veterinary diagnostic analyzer Z4 VET by ZYBIO for fast and accurate animal health testing. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "Z4 VET, veterinary diagnostic analyzer, animal health lab instrument, veterinary chemistry / immunoassay, Zybio VET series,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Z4 VET",
+  "sub_heading": "",
+  "overview": [
+    "The Z4 VET from Zybio represents a cutting-edge advance in veterinary diagnostic testing by offering an analysis of blood samples at a laboratory level for the purpose of animal health. This sophisticated 4-part differential hematology analyzer has been designed to fulfill the varied requirements of veterinary hospitals, clinics, and research institutions as it provides detailed blood cell analysis with exceptional precision. The Z4 VET comes with specialized algorithms for over 10 animal species including cat, dog, cow and exotic pets to ensure species-specific accuracy of each test. The Z4 VET has been robustly designed for reliability and utilizes ease of operation, making it suitable for clinical practices where fast-paced environments are prevalent, with reliable CBC (complete blood count) results that inform diagnostic decisions with confidence. The Z4 VET is trusted instrument in the Zybio VET series that integrates new technology with serviceability, thus definitively establishing a new settlement for hematology testing for veterinary medicine. Trust Spark Scientific for advanced diagnostic solutions that promote improved animal health care outcomes."
+  ],
+  "product_images": [
+    {
+      "src": "z4-vet.png",
+      "alt": "Z4 VET"
+    }
+  ],
+  "features": [
+    {
+      "name": "Four-Part Differential Analysis",
+      "value": [
+        "Offers in-depth white blood cell differentiation to provide a thorough evaluation of the complete blood count (CBC)."
+      ]
+    },
+    {
+      "name": "Species-Specific Software Algorithms",
+      "value": [
+        "Contains pre-loaded software with species specific profiles for over 10 species of animals, such as canine, feline, equine, bovine, and exotic pets."
+      ]
+    },
+    {
+      "name": "High-Throughput Functionality",
+      "value": [
+        "Designed high-throughput capability for busy veterinarians in practice and clinical situations."
+      ]
+    },
+    {
+      "name": "Easy to Operate",
+      "value": [
+        "Intuitive software and automation allows for easy operation of the system with little training."
+      ]
+    },
+    {
+      "name": "Compact & Sturdily Built",
+      "value": [
+        "Takes up limited countertop space but is durable enough for everyday use in clinical practice."
+      ]
+    },
+    {
+      "name": "Accurate Diagnostic Testing",
+      "value": [
+        "Provides reliable and accurate results for complete blood counts (CBC) to allow for confident clinical decision-making."
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Veterinary Hospitals & Clinics",
+      "value": [
+        "Routine health assessments, pre-surgical physical exam, and diagnostic evaluations for companion animals."
+      ]
+    },
+    {
+      "name": "Veterinary Research Institutes",
+      "value": [
+        "Hematology studies and clinical studies conducted on a variety of animal species."
+      ]
+    },
+    {
+      "name": "Large Animal Practice",
+      "value": [
+        "Conduct health checks and disease evaluations for production animals, such as cattle, sheep, and swine."
+      ]
+    },
+    {
+      "name": "Exotic Animal Medicine",
+      "value": [
+        "Bloodwork for rabbits, hamsters, guinea pigs, and exotic pets."
+      ]
+    },
+    {
+      "name": "Veterinary Teaching Hospitals",
+      "value": [
+        "Education site for students learning veterinary hematology and diagnostic procedures."
+      ]
+    }
+  ],
+  "id": "z4-vet",
+  "sub_category_id": "zybio"
+}

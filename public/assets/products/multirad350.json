@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "MultiRad350 | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd presents the MultiRad 350 X-ray irradiator – engineered for high-dose precision, offering advanced control for animal, cell, and tissue irradiation experiments.",
+    "keywords": "MultiRad 350 Irradiator, Precision X-Ray MultiRad 350, 350 kV cabinet irradiator, Maximum dose penetration, uniform depth irradiation, dense specimens, whole-body and targeted irradiation, industrial use"
+  },
+  "heading": "MultiRad350",
+  "sub_heading": "MultiRad Systems",
+  "overview": [
+   "The MultiRad 350 by Precision X-Ray is a powerful cabinet irradiator featuring 350 kV of energy capable of delivering the maximum dose penetration, while uniformly delivering depth of irradiation. The robust design of the station is appropriate for difficult applications with dense specimens suited for both advanced research and industrial use. It is particularly effective for precise whole-body and focal irradiation of large animal models and large in vitro samples. The Precision X-Ray MultiRad 350 unites incomparable power with a uniform beam, producing consistent and reproducible results with the most challenging specimens. The self-contained, radiation shielded cabinet offers numerous safety features while providing versatility establishing it as the best choice for high energy irradiation.."
+   ],
+  "product_images": [
+    {
+      "src": "MultiRad 350.png",
+      "alt": "MultiRad350"
+    }
+  ],
+  "features": [
+    {
+      "name": "Primary Application",
+      "value": [
+        "High-dose, uniform depth irradiation for dense biological specimens and a broad range of industrial applications."
+      ]
+    },
+    {
+      "name": "Key Feature",
+      "value": [
+        "Delivers the highest dose with the most uniform depth penetration in a compact, self-contained cabinet."
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": [
+        "Intuitive, password-protected touchscreen interface; requires no specialized x-ray knowledge to operate."
+      ]
+    },
+    {
+      "name": "Dosimetry",
+      "value": [
+        "Integrated dosimeter with advanced Automatic Dose Control (ADC) for exact dose setting."
+      ]
+    },
+    {
+      "name": "Uniform Dosing",
+      "value": [
+        "Electrically-operated turntable (2RPM) and programmable motorized shelf ensure uniform irradiation."
+      ]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": [
+        "Max. Output: 350kV / 11.4mA; 4000W power; 8mm focal spot; 3mm Beryllium inherent filtration."
+      ]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": ["Maximum Output: 350kV / 30mA."]
+    },
+    {
+      "name": "Dose Output",
+      "value": [
+        "Unfiltered: Up to 140 Gy/min at 225 kVp, 17.8 mA",
+        "Filtered: Up to 40 Gy/min (1.2 mm Cu HVL)",
+        "Up to 17 Gy/min (4.0 mm Cu HVL)."
+      ]
+    },
+    {
+      "name": "Beam Coverage",
+      "value": [
+        "Beam coverage range: 9 cm – 40 cm diameter; source to sample range: 13 cm – 65 cm."
+      ]
+    },
+    {
+      "name": "Beam Conditioning",
+      "value": [
+        "Interchangeable beam conditioning filters; options for automatic filter selection and adjustable beam collimator."
+      ]
+    },
+    {
+      "name": "Cooling System",
+      "value": [
+        "Fully integrated closed-loop heat exchanger for extended tube life."
+      ]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": [
+        "Self-shielded cabinet; requires no additional shielding; complies with US and international regulations."
+      ]
+    },
+    {
+      "name": "Remote Support",
+      "value": [
+        "Capable of remote diagnostics and web-based support from product specialists."
+      ]
+    },
+    {
+      "name": "Dimensions (W x D x H)",
+      "value": [
+        "Overall: 108cm x 88cm x 188cm (43\" x 35\" x 74\")",
+        "Chamber: 41cm x 43cm x 58cm (16\" x 17\" x 23\")"
+      ]
+    },
+    {
+      "name": "Weight",
+      "value": ["1575 kg (3470 lbs)"]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["220 VAC ±10%, 50/60Hz, single phase, 7.5 KVA."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Dense Biological Specimen Irradiation"] },
+    { "value": ["Whole-Body Animal Irradiation"] },
+    { "value": ["Targeted High-Energy Irradiation"] },
+    { "value": ["Industrial Materials Testing"] },
+    { "value": ["Polymer & Product Sterilization"] },
+    { "value": ["Radiation Hardness Testing"] }
+  ],
+  "id": "multirad350",
+  "sub_category_id": "precision-x-ray"
+}

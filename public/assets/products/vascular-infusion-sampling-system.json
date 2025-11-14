@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Vascular Infusion and Sampling System for Small Animals | RWD | Spark Scientific Pvt Ltd",
+    "description": "Vascular Infusion & Sampling System for Small Animals by RWD | Long-term Drug Delivery & Blood Sampling Research Platform | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Vascular Infusion and Sampling System for Small Animals, vascular infusion and sampling system, small animal blood sampling system, rodent infusion and sampling equipment, animal catheterization system, continuous blood sampling for small animals, intravenous infusion setup for lab animals, vascular access system for rodents, animal blood collection equipment, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Vascular Infusion and Sampling System for Small Animals",
+  "sub_heading": "",
+  "overview": [
+    "The RWD Vascular Infusion and Sampling System for Small Animals from Spark Scientific Pvt Ltd is an advanced vascular infusion and sampling system for multi-frequency and long-duration studies in laboratory animals. This full-featured rodent infusion and sampling system provides a complete intravenous infusion system for lab animals, allowing for continuous and precise repeatable blood sampling for small animals. The system consists of a flexible kit made up of nine component parts (catheters, an implant button, tether, swivel, and counter-balanced lever arm) that make up a reliable vascular access system for a rodent subject. As a top animal catheterization system and animal blood collection equipment, the system has the ability to reduce stress while providing maximum accuracy for your most demanding preclinical research applications."
+   ],
+  "product_images": [
+    {
+      "src": "vascular-infusion-sampling-system.png",
+      "alt": "Vascular Infusion and Sampling System for Small Animals"
+    }
+  ],
+  "features": [
+    {
+      "name": "Complete Kit",
+      "value": [
+        "Contains all the required components: catheter, implant button, tether, button cap, attachment accessories, swivel, multi-axis lever arm, handle and bile loop."
+      ]
+    },
+    {
+      "name": "Customizable Configuration",
+      "value": [
+        "All components are modular and can be mixed and matched for a wide variety of experiments and animal models."
+      ]
+    },
+    {
+      "name": "Reduced Stress",
+      "value": [
+        "Allows for multi-frequency, long period infusion and sampling across trials without repeated handling or anesthesia of the animal."
+      ]
+    },
+    {
+      "name": "Secured and Stable",
+      "value": [
+        "The implant button and tether system keeps vascular access stable and secure, allowing the animal freedom of movement with the swivel and balance arm."
+      ]
+    },
+    {
+      "name": "Multi-Use",
+      "value": [
+        "Appropriate for use in specific regions of various laboratory animals to access specific vascular systems."
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "name": "Applications",
+      "value": [
+        "Pharmacokinetic/Pharmacodynamic (PK/PD) Studies",
+        "Toxicology Studies",
+        "Monitoring Hormonal Levels",
+        "Studies with Long-Duration Infusion"
+      ]
+    }
+  ],
+  "id": "vascular-infusion-sampling-system",
+  "sub_category_id": "rwd"
+}

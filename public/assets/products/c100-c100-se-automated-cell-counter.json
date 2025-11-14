@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "C100/C100-SE Automated Cell Counter | RWD | Spark Scientific Pvt Ltd",
+    "description": "C100 / C100-SE Automated Cell Counter by RWD | Fast & Accurate Cell Counting Results for Routine Lab Use | Available from Spark Scientific Pvt Ltd",
+    "keywords": "C100/C100-SE Automated Cell Counter, C100/C100-SE, automated cell counter, C100 cell counter, cell counting instrument, automatic cell counting device, buy cell counter, Spark Scientific Pvt Ltd"
+  },
+  "heading": "C100/C100-SE Automated Cell Counter",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The C100/C100-SE Automated Cell Counter is a highly advanced automatic cell counter that will transform your lab's workflow. This sophisticated cell counting device provides accurate Brightfield (BF) and Fluorescence (FL) analysis in just 9 seconds, revolutionizing your research. The C100 cell counter combines intelligent software with excellent microscopy optics, relieving researchers from laborious manual counting while maintaining high accuracy. Two models are available to suit different cell culture needs. Increase your lab's productivity and precision by purchasing the C100/C100-SE automated cell counter from Spark Scientific Pvt Ltd."
+  ],
+   "product_images": [
+    {
+      "src": "C100.png",
+      "alt": "C100/C100-SE Automated Cell Counte"
+    }
+  ],
+  "features": [
+    { "name": "Parameter", "value": ["C100-SE", "C100"] },
+    { "name": "Fluorescence Application", "value": ["N/A", "Optional"] },
+    {
+      "name": "Amplification Factor",
+      "value": ["2.5×, 5.0 Megapixel", "2.5×, 5.0 Megapixel"]
+    },
+    {
+      "name": "Focus Method",
+      "value": ["Manual & Autofocusing", "Manual & Autofocusing"]
+    },
+    {
+      "name": "Counting Area",
+      "value": ["2.15 mm × 1.62 mm", "2.15 mm × 1.62 mm"]
+    },
+    {
+      "name": "Cell Type",
+      "value": [
+        "Cell lines, stem cells, primary cells, pollens, beer yeast",
+        "Cell lines, stem cells, primary cells, pollens, beer yeast"
+      ]
+    },
+    {
+      "name": "Cell Size Range",
+      "value": ["4-60 μm (Optimal: 7-60 μm)", "4-60 μm (Optimal: 7-60 μm)"]
+    },
+    {
+      "name": "Concentration Range",
+      "value": ["10⁴-10⁷ cells/mL", "10⁴-10⁷ cells/mL"]
+    },
+    { "name": "Counting Time", "value": ["< 9 seconds", "< 9 seconds"] },
+    {
+      "name": "Data Storage",
+      "value": ["Up to 1000 reports & images", "Up to 1000 reports & images"]
+    },
+    { "name": "Languages", "value": ["Chinese, English", "Chinese, English"] },
+    {
+      "name": "Dimensions (W×H×D)",
+      "value": ["212 × 264 × 165 mm", "212 × 264 × 165 mm"]
+    },
+    { "name": "Weight", "value": ["~3.0 kg", "~3.2 kg"] }
+  ],
+  "specifications": [
+    {
+      "value": [
+        "Tumor Research - Passage cell line, pre-detection of apoptosis"
+      ]
+    },
+    { "value": ["Immunological research - PBMCs, lymphocytes"] },
+    { "value": ["Cell Biology Research - Primary Cells"] },
+    { "value": ["Cell quality control - stem cells, CIK"] },
+    {
+      "value": [
+        "Cell expression level detection - fluorescent protein, transfection efficiency detection"
+      ]
+    }
+  ],
+  "id": "c100-c100-se-automated-cell-counter",
+  "sub_category_id": "rwd"
+}

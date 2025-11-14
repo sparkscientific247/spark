@@ -33,27 +33,41 @@
       object-fit: cover;
     }
 
-    h5 {
-      font-size: 1.1rem;
-      min-height: 20px;
-      font-weight: 600;
-    }
+    .product-content {
+      display: flex;
+      flex-direction: column;
 
-    p {
-      font-size: 0.9rem;
-      color: #333;
-      margin-top: 8px;
-    }
+      h5 {
+        min-height: 35px;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
 
-    p.underline {
-      border: 1px solid #eee;
-      margin: 0px;
-    }
+      p {
+        color: #333 !important;
+        min-height: 40px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-top: 5px;
+      }
 
+
+    }
+ .underline {
+        margin-top: 4px;
+        min-height: 1px;
+        color: #333;
+         border-top: 1px solid #b0b0b0;
+      }
     a {
       font-weight: 300;
       text-align: right;
       color: #ff0000;
+
       font-size: 15px;
 
       &:hover {

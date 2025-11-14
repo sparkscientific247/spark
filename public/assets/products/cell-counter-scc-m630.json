@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Cell Counter (SCC-M630) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Cell Counter (SCC-M630) automated cell counter ensures accurate cell concentration and viability readings. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "cell counter, SCC-M630, automated cell counting, ServiceBio, cell biology instrument,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Cell Counter (SCC-M630)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Enhance your cell culture process with the ServiceBio SCC-M630, a state-of-the-art cell counter supplied to you by Spark Scientific. This type of cell culture instrumentation provides fully automated cell counting with reliable data on cell density, viability and morphology in just one click. The SCC-M630 features an innovative 6-well high-throughput design, which dramatically improves efficiency as you can quickly process multiple samples at once. The sophisticated image recognition uses advanced algorithms to effectively identify cells, distinguish the cell clumps, and remove debris to ensure optimized accuracy and results. Automatic focusing required for accurate sample feeding, provides accurate and detailed reports, making the SCC-M630 cell counter the go-to for reliable and consistent results in the life sciences laboratory. "
+  ],
+  "product_images": [
+    {
+      "src": "cell-counter-scc-m630.png",
+      "alt": "Cell Counter (SCC-M630)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Cell Counter (SCC-M630)"
+      }
+    }
+  ],
+  "id": "cell-counter-scc-m630",
+  "sub_category_id": "service-bio"
+}

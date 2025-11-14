@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Vertical Electrophoresis System (SVE - 2) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "Vertical Electrophoresis System (SVE-2) by SERVICE BIO supports reliable Western blotting applications. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "vertical electrophoresis system, 2-gel vertical electrophoresis, SVE-2, compact vertical electrophoresis,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Vertical Electrophoresis System (SVE-2)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "The ServiceBio SVE-2 Vertical Electrophoresis System from Spark Scientific maximizes efficiency in a compact footprint. This small vertical electrophoresis unit allows for simultaneous 2-gel electrophoresis, improving workflow for protein and nucleic acid analysis. It features an in-situ gel preparation mode, enabling gel casting and running without disassembling the glass plates. The SVE-2 is versatile, accommodating multiple comb thicknesses (1.5mm, 1.0mm, 0.75mm) and prefabricated gels. With a low buffer requirement of only 300 mL, it is an ideal space-saving solution for consistent daily laboratory use. The SVE-2 combines reliability, efficiency, and compact design for demanding life sciences research applications."
+  ],
+  "product_images": [
+    {
+      "src": "vertical-electrophoresis-system-sve-2.png",
+      "alt": "Vertical Electrophoresis System (SVE-2)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Vertical Electrophoresis System (SVE-2)"
+      }
+    }
+  ],
+  "id": "vertical-electrophoresis-system-sve-2",
+  "sub_category_id": "service-bio"
+}

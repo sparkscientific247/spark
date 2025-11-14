@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Rat and Mouse Treadmill | HUAYON BIOTECHD | Spark Scientific Pvt Ltd",
+    "description": "Rat & Mouse Treadmill by Huayon Biotech | Exercise, Endurance & Fatigue Behavioral Research Equipment | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Rat and Mouse Treadmill, rodent treadmill, rat treadmill, mouse treadmill, animal treadmill, treadmill for rodents, small animal treadmill system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Rat and Mouse Treadmill",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Spark Scientific Pvt Ltd advanced Rat and Mouse Treadmill is designed for accurate data collection in preclinical studies. This specialized rodent treadmill can accurately quantify important variables such as endurance, running distance and speed. The small animal treadmill system can be utilized for a range of studies covering behavioral, physiological and molecular responses to exercise and is ideal for exercise stress on acute level or for chronic exercise training. This dependable animal treadmill measures performance, metabolic function and the efficacy of change therapies in rodent models and provides legitimate, reproducible data for quality research."
+  ],
+  "product_images": [
+    {
+      "src": "Rat-Mouse-Treadmill.webp",
+      "alt": "Rat and Mouse Treadmill"
+    }
+  ],
+  "features": [
+     {
+    "name": "Exact Performance Measures",
+    "value": ["Quantitatively assess key aspects such as endurance, distance running, and speed."]
+  },
+  {
+    "name": "Thorough Response Analysis",
+    "value": ["Created to investigate exercise-induced behavioral, physiological, biochemical, and molecular responses."]
+  },
+  {
+    "name": "Dynamic Training Protocols",
+    "value": ["Intended to be used for both acute exercise stress tests and chronic exercise training."]
+  },
+  {
+    "name": "Proven Design",
+    "value": ["Designed for repeated reliable use with animal models, including rats and mice."]
+  }
+  ],
+  "specifications": [
+    {
+    "name": "Endurance and Performance Assessment",
+    "value": ["Measure exercise ability and fatigue in rodents."]
+  },
+  {
+    "name": "Behavioral Studies",
+    "value": ["Explore physiological and biological response to exercise."]
+  },
+  {
+    "name": "Disease Model Studies",
+    "value": ["Investigate effects in models of cardiopulmonary disease, metabolic diseases and more."]
+  },
+  {
+    "name": "Drug Testing",
+    "value": ["Study effects of pharmacological agents on the physical performance and recovery outcomes."]
+  }
+  ],
+  "id": "rat-mouse-treadmill",
+  "sub_category_id": "huayon-biotech"
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Rota Rod | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Rota Rod System by Huayon Biotech | Motor Coordination & Balance Performance Measurement for Rodent Studies | Supplied by Spark Scientific Pvt Ltd",
+    "keywords": "Rota Rod, rotarod test, rota rod apparatus, mouse rotarod, rat rotarod test, rotarod equipment, motor coordination test for rodents, rodent balance test, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Rota Rod",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Rota Rod device from Spark Scientific Pvt Ltd is a basic device used to determine motor coordination, balance, and fatigue resistance in rodents. Specifically, the latency to fall from a rotating rod is recorded for a mouse or rat, yielding quantitative data related to motor function and endurance. These data are commonly utilized to also assess the effects of neurological diseases, brain or spinal cord injuries, pharmacological treatments, and genetically modified rodents. The device has many operational modes, including constant and accelerated speeds, for use with different experimental approaches. As a core equipment item for preclinical research, the Rota Rod provides reliable and reproducible data to study motor deficits and treatment effects in rodent models."
+  ],
+  "product_images": [
+    {
+      "src": "Rota-Rod.png",
+      "alt": "Rota Rod Apparatus"
+    }
+  ],
+  "features": [
+    {
+      "value": [
+        "Tests motor coordination and fatigue by measuring the time an animal remains on a rotating rod."
+      ]
+    },
+    {
+      "value": [
+        "Offers multiple operation modes: constant speed, accelerating, rocking, or custom acceleration/deceleration ramps."
+      ]
+    },
+    {
+      "value": ["Ideal for high-throughput screening in preclinical research."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Assessing the effects of pharmaceuticals on motor skills"] },
+    {
+      "value": ["Evaluating motor deficits in brain injury or disease models"]
+    },
+    { "value": ["Studying genetic influences on coordination and fatigue"] },
+    { "value": ["Testing neuromuscular function in preclinical research"] }
+  ],
+  "id": "rota-rod",
+  "sub_category_id": "huayon-biotech"
+}

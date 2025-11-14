@@ -1,19 +1,106 @@
-<div class="key-features-section rounded-4 py-4" data-aos="zoom-in" data-aos-delay="300">
-    <h2 class="text-center h2_20 mb-5">Key Features</h2>
-    <div class="container">
-        <div class="row text-start">
-            @if(features){
-                @for(feature of features; track feature;) {
-                    <div class="{{ features.length === 4 ? 'col-lg-3' : 'col-lg-4' }}">
-                        <h3 class="h4_20"><span>•</span> {{feature.name}}</h3>
-                        <ul class="feature-list">
-                            @for(v of feature.value; track v;) {
-                                <li>{{v}}</li>
-                            }
-                        </ul>
-                    </div>
-                }
-            }
+<div
+  class="key-features-section rounded-4 py-4"
+  data-aos="zoom-in"
+  data-aos-delay="300"
+>
+  <h2 class="text-center h2_20 mb-5">Key Features</h2>
+  <div class="container">
+    <div class="row text-start">
+      <ng-container *ngIf="features?.length">
+        <div
+          *ngFor="let feature of features"
+          class="{{ features.length === 4 ? 'col-lg-3' : 'col-lg-4' }}"
+        >
+          <!-- Check if feature has a name -->
+          <h3 *ngIf="feature.name" class="h4_20">{{ feature.name }}</h3>
+          <ul class="feature-list">
+            <li *ngFor="let v of feature.value">{{ v }}</li>
+          </ul>
         </div>
+      </ng-container>
     </div>
+
+    <!-- Show table ONLY for Taiji Small Animal Anesthesia Machine -->
+    <div *ngIf="isTaijiProduct" class="product-table-wrapper">
+      <table class="features-table table table-bordered">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Specification</th>
+            <th>TAIJI-IP</th>
+            <th>TAIJI-IE</th>
+            <th>TAIJI-SE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="1">Product Description</td>
+            <td></td>
+            <td>
+              Compact Small Animal Anesthesia Machine, Isoflurane, Pour Fill,
+              0-4L
+            </td>
+            <td>
+              Compact Small Animal Anesthesia Machine, Isoflurane, Easy Fill,
+              0-4L
+            </td>
+            <td>
+              Compact Small Animal Anesthesia Machine, Sevoflurane, Easy Fill,
+              0-4L
+            </td>
+          </tr>
+          <!-- <tr>
+            <td colspan="4"></td>
+          </tr> -->
+          <tr>
+            <td rowspan="1">Configuration</td>
+            <td>Channel Type</td>
+            <td>Single channel (quick switch between chamber and mask)</td>
+            <td>Dual-channel (independent mask and chamber channels)</td>
+            <td>Dual-channel (independent mask and chamber channels)</td>
+          </tr>
+
+          <tr>
+            <td rowspan="1">Technical Parameters</td>
+            <td>Flowmeter Range</td>
+            <td>0-4L/min</td>
+            <td>0-4L/min</td>
+            <td>0-4L/min</td>
+          </tr>
+          <tr>
+             <td rowspan="5"></td>
+            <td>Anesthetic Concentration Range</td>
+            <td>0-5% (Isoflurane)</td>
+            <td>0-5% (Isoflurane)</td>
+            <td>0-8% (Sevoflurane)</td>
+          </tr>
+          <tr>
+            <td>Concentration Output Accuracy</td>
+            <td>0.5±0.15% to 5.0±0.50%</td>
+            <td>0.5±0.15% to 5.0±0.50%</td>
+            <td>6.0±0.50% to 8.0±0.50%</td>
+          </tr>
+          <tr>
+            <td>Vaporizer Capacity</td>
+            <td>≥120ml</td>
+            <td>≥120ml</td>
+            <td>≥120ml</td>
+          </tr>
+          <tr>
+            <td>Weight</td>
+            <td>8.35kg</td>
+            <td>8.35kg</td>
+            <td>8.35kg</td>
+          </tr>
+          <tr>
+            <td>Dimensions</td>
+            <td>262×217.2×302.3mm</td>
+            <td>262×217.2×302.3mm</td>
+            <td>262×217.2×302.3mm</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
 </div>

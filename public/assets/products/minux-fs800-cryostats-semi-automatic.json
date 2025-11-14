@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Minux® FS800 Cryostats Semi-Automatic | RWD | Spark Scientific Pvt Ltd",
+    "description": "Minux® FS800 Semi-Automatic Cryostat by RWD | Efficient & Reproducible Frozen Tissue Sectioning System | Available via Spark Scientific Pvt Ltd",
+    "keywords": "Minux® FS800 Cryostats Semi-Automatic, semi-automatic cryostat, Minux FS800 cryostat, histology cryostat instrument, tissue cryosectioning system, lab cryostat for pathology, semi automatic frozen section cryostat, Minux cryostat semi automatic, buy FS800 cryostat, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Minux® FS800 Cryostats Semi-Automatic",
+  "sub_heading": "Minux Cryostat Systems",
+  "overview": [
+    "The Minux® FS800 Cryostats Semi-Automatic is an advanced semi-automatic cryostat designed for the precise cryosectioning of tissue specimens. This histology cryostat instrument provides reproducible, high-quality frozen sections at temperatures ranging down to -35°C, the optimal lab cryostat for pathology. Incorporating Advanced Cooling Technology, this semi automatic frozen section cryostat maintains temperature stability within ±2°C even when the window is open. The Minux cryostat semi automatic is available in two models: The UV model features UVC decontamination for safety, and the Specimen model has independent temperature controls. Order the FS800 cryostat from Spark Scientific Pvt Ltd today to increase reliable diagnostics laboratory performance and section quality."
+   ],
+  "product_images": [
+    {
+      "src": "Minux_FS800.png",
+      "alt": "Minux FS800 Cryostat Semi-Automatic"
+    }
+  ],
+  "features": [
+    {
+      "name": "Stable Temperature",
+      "value": [
+        "Advanced control system, compressor, and cooling circuit maintain ±2°C stability for consistent results."
+      ]
+    },
+    {
+      "name": "Stable Slice Quality",
+      "value": [
+        "Precision sampling system with high-precision cross rail, five-phase stepper motor, and aviation aluminum slider ensures uniform, high-quality slices."
+      ]
+    },
+    {
+      "name": "UVC Disinfection",
+      "value": [
+        "Low-temperature UVC technology kills bacteria and viruses on surfaces and in the air, reducing contamination risk."
+      ]
+    },
+    {
+      "name": "Waste Liquid Management",
+      "value": [
+        "Touchscreen displays waste levels with full-bottle alarm to prevent overflow and protect the lab environment."
+      ]
+    },
+    {
+      "name": "Efficient Operation",
+      "value": [
+        "Colorful touchscreen and intuitive joystick integrate coarse feeding, trimming, and slicing into a single workflow."
+      ]
+    },
+    {
+      "name": "Quick Positioning",
+      "value": [
+        "Visual pointer allows ±8° adjustment of the specimen clamp, minimizing trimming time and sample waste."
+      ]
+    },
+    {
+      "name": "Automatic Sleep/Wake",
+      "value": [
+        "Automatically manages power state to save energy, simplify operation, and reduce waiting time."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Pathological diagnosis"] },
+    { "value": ["Biological research"] },
+    { "value": ["Neuroanatomical research"] },
+    { "value": ["Pharmaceutical research"] },
+    { "value": ["Clinical cryo-sectioning"] }
+  ],
+  "id": "minux-fs800-cryostats-semi-automatic",
+  "sub_category_id": "rwd"
+}

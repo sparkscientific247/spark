@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Tissue Homogenizer (3D)  (SWE-D6) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SWE-D6 3D homogenizer ensures high-efficiency sample processing for research workflows. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "Tissue Homogenizer (3D) (SWE-D6), tissue homogenizer, 3D motion, SWE-D6, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Tissue Homogenizer (3D) (SWE-D6)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+    "The ServiceBio SWE-D6 3D Tissue Homogenizer delivers exceptional sample preparation using its unique '∞'-shaped 3D motion. Samples collide against grinding beads, achieving high shear and impact forces to fully homogenize even resilient tissues in as little as 15 seconds. Capable of processing up to 24 samples simultaneously, the pre-coolable adapter modules prevent biomolecule degradation. Compact yet powerful, the SWE-D6 from Spark Scientific provides a rapid, one-step homogenization workflow suitable for research and testing labs, offering high yield, reproducible results while maintaining sample integrity."
+  ],
+  "product_images": [
+    {
+      "src": "tissue-homogenizer-3d-swe-d6.png",
+      "alt": "Tissue Homogenizer (3D) (SWE-D6)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Tissue Homogenizer (3D) (SWE-D6)"
+      }
+    }
+  ],
+  "id": "tissue-homogenizer-3d-swe-d6",
+  "sub_category_id": "service-bio"
+}

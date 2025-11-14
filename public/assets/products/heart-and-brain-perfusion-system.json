@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Heart and Brain Perfusion System | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Heart & Brain Perfusion System by Huayon Biotech | Controlled Perfusion Setup for Neuro & Vascular Research Models | Supplied by Spark Scientific Pvt Ltd",
+    "keywords": "Heart and Brain Perfusion System, heart and brain perfusion system, rodent perfusion system, mouse perfusion apparatus, rat perfusion system, cardiac perfusion system, brain perfusion setup, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Heart and Brain Perfusion System",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Heart and Brain Perfusion System from Spark Scientific Pvt Ltd offers a complete, self-contained solution for cardiac perfusion and brain extraction in rodents. This integrated rodent perfusion system includes a gas anesthesia machine, surgical pad, and precision peristaltic pump. Key system features are accurate flow rate control, an ice bath for infusion solutions, and a switch valve for independent or mixed solution output. The entire system utilizes a sealed protective cover with integrated waste gas absorption to eliminate the need for fume hoods. There is a convenient waste liquid container located in the bottom, ensuring clean and efficient operation, making this mouse perfusion apparatus and rat perfusion system safe and easy to use."
+  ],
+  "product_images": [
+    {
+      "src": "Heart-and-Brain-Perfusion-System.webp",
+      "alt": "Heart and Brain Perfusion System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Complete Integrated System",
+      "value": [
+        "Includes gas anesthesia machine, surgical pad, and precision peristaltic pump."
+      ]
+    },
+    {
+      "name": "Precise Flow Control",
+      "value": ["Accurate flow rate adjustment for consistent perfusion."]
+    },
+    {
+      "name": "Flexible Solution Delivery",
+      "value": [
+        "Switch valve allows independent or mixed output of saline, PBS, or polyformaldehyde."
+      ]
+    },
+    {
+      "name": "Temperature-Controlled Infusion",
+      "value": ["Integrated ice bath maintains solution temperature."]
+    },
+    {
+      "name": "Closed-System Safety",
+      "value": [
+        "Sealed protective cover with waste gas absorption eliminates need for fume hoods."
+      ]
+    },
+    {
+      "name": "Efficient Waste Management",
+      "value": ["Removable waste liquid container for easy cleanup."]
+    },
+    {
+      "name": "Species-Specific Design",
+      "value": [
+        "Suitable for both mouse perfusion apparatus and rat perfusion system configurations."
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "value": ["Cardiac Perfusion"]
+    },
+    {
+      "value": ["Brain Extraction and Preservation"]
+    },
+    {
+      "value": ["Neuroscientific and Cardiovascular Research"]
+    },
+    {
+      "value": ["Histology and Pathology Sample Preparation"]
+    }
+  ],
+  "id": "heart-and-brain-perfusion-system",
+  "sub_category_id": "huayon-biotech"
+}

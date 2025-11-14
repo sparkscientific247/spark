@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "X-rad225 | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the X-RAD 225, a versatile X-ray irradiator designed for advanced life science research, providing accurate dose delivery for small animal and cell studies.",
+    "keywords": "X-Rad 225 X-Ray Irradiator, Precision X-Ray X-Rad 225XL, 225 kV cabinet irradiator, OptiMAX imaging module, Largest internal x-ray chamber, Full screen, real-time specimen viewing,optical + X-ray imaging, Large cell cultures, small animal irradiation"
+  },
+  "heading": "X-Rad225",
+  "sub_heading": "X-Rad Systems",
+  "overview": [
+   "The X-Rad 225XL from Precision X-Ray is the best 225 kV cabinet irradiator on the market. It is known for having the biggest internal x-ray chamber in its class.  This design is great for irradiating big cell cultures and for small animal irradiation investigations that need to be very accurate.  The integrated OptiMAX imaging module is a major new feature. It combines optical and X-ray imaging to let you see specimens in real time on a big screen.  This makes sure that targeting is very precise and that the dose is correct for cutting-edge research in immunotherapy and radiobiology.  The X-Rad 225 X-Ray Irradiator is a single, self-contained system that combines a huge sample capacity with cutting-edge imaging for unmatched experimental versatility."
+    ],
+  "product_images": [
+    {
+      "src": "X-Rad225.png",
+      "alt": "X-Rad225"
+    }
+  ],
+  "features": [
+    {
+      "name": "Primary Application",
+      "value": ["High and low dose rate irradiation studies for biological or small animal research"]
+    },
+    {
+      "name": "Key Feature",
+      "value": ["Mid-range energy system with the largest available irradiation chamber, maintaining a small laboratory footprint."]
+    },
+    {
+      "name": "Control System",
+      "value": ["TouchRad multi-user, password-protected touchscreen interface"]
+    },
+    {
+      "name": "User Management",
+      "value": ["Supports up to 9999 individual user accounts; exposure history logged to a downloadable database"]
+    },
+    {
+      "name": "Imaging Module",
+      "value": ["OptiMax Multimodal Imaging Module (combines optical + X-ray imaging)"]
+    },
+    {
+      "name": "Specimen Viewing",
+      "value": ["Full screen real-time specimen viewing and image capture via interior light and camera"]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": [
+        "Metal Ceramic, Fixed Anode, Water Cooled; Standard: 225kV / 13.3mA; High Power: 225kV / 17.8mA; 4000W power; Dual Focal Spot with OptiMax: 1mm & 5.5mm"
+      ]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": ["Maximum Output: 225kV / 30mA"]
+    },
+    {
+      "name": "Dose Output (at 30cm SSD)",
+      "value": [
+        "Raw Beam: >12 Gy/min",
+        "Filtered Beam (2mm Al): ~6.04 Gy/min",
+        "High Power (2mm Al): ~9.0 Gy/min"
+      ]
+    },
+    {
+      "name": "Chamber Capacity",
+      "value": [
+        "Largest internal 225kV chamber (64cm W x 69cm D x 106cm H) for increased throughput and multiple options"
+      ]
+    },
+    {
+      "name": "Beam Conditioning",
+      "value": ["Changeable beam conditioning filter slides; Filter recognition"]
+    },
+    {
+      "name": "Specimen Positioning",
+      "value": [
+        "Adjustable shelf with 15cm - 90cm SSD",
+        "Options: Programmable Motorized Rotating Shelf, Planetary Turntable, X/Y table"
+      ]
+    },
+    {
+      "name": "Additional Options",
+      "value": [
+        "Environmental Chamber (O₂, CO₂, heating)",
+        "Mouse Anesthesia Chamber"
+      ]
+    },
+    {
+      "name": "Cooling System",
+      "value": [
+        "Highest capacity external cooling system for continuous duty cycle and long tube life"
+      ]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": [
+        "Self-contained, fully shielded FDA-compliant cabinet; requires no additional shielding; complies with US and international regulations"
+      ]
+    },
+    {
+      "name": "Portability",
+      "value": [
+        "Wheeled transport allows it to pass through standard 32\" (81cm) doorways"
+      ]
+    },
+    {
+      "name": "Dimensions (W x D x H)",
+      "value": [
+        "Overall: 142cm x 78cm x 193cm (56\" x 31\" x 76\")",
+        "Chamber: 64cm x 69cm x 106cm (25\" x 27\" x 42\")"
+      ]
+    },
+    {
+      "name": "Weight",
+      "value": ["1497 kg (3300 lbs)"]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["230 VAC, 50 A, 50/60 Hz"]
+    }
+  ],
+  "specifications": [
+    { "value": ["Biological Research Irradiation"] },
+    { "value": ["Small Animal Research Irradiation"] },
+    { "value": ["High Dose Rate Irradiation Studies"] },
+    { "value": ["Low Dose Rate Irradiation Studies"] },
+    { "value": ["Large Cell Culture Irradiation"] },
+    { "value": ["Preclinical Radiation Therapy Research"] }
+  ],
+  "id": "x-rad225",
+  "sub_category_id": "precision-x-ray"
+}

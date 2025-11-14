@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "D165H CO2 Incubator | RWD | Spark Scientific Pvt Ltd",
+    "description": "D165H CO₂ Incubator by RWD | Stable & Controlled Environment for Cell Culture Growth in Research Labs | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "D165H CO2 incubator, CO2 incubator, cell culture CO2 incubator, laboratory incubator for cells, CO₂ incubator for mammalian cells, buy CO2 incubator, controlled environment incubator, Spark Scientific Pvt Ltd"
+  },
+  "heading": "D165H CO₂ Incubator",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The D165H CO2 Incubator was designed to provide an uncompromised environment for even the most sensitive cell cultures. All of the features included in this high-tech CO2 incubator provides maximum protection against unwanted and worrying microbes, while ensuring adequate decontamination through its 180°C high-temperature sterilization cycle—so that you can have confidence while working on your most important experiments. The goal of the D165H CO2 incubator is to be proactive and enhance cell viability by utilizing multi-level humidity adjustment to avoid condensation, as well as an optional three-partition inner door to further minimize climate disturbance when open. This controlled environment incubator additionally permits various sample storage options, and with the easy-to-clean state, there are not many CO₂ incubators on the market that will arguably do more in less time than the D165H for any mammalian cells. Keep your research on track. Trust in the D165H CO2 incubator from Spark Scientific Pvt Ltd to deliver reliable, contamination-free cell culture results. "
+  ],
+  "product_images": [
+    {
+      "src": "D165H.png",
+      "alt": "D165H CO₂ Incubator"
+    }
+  ],
+  "features": [
+    { "name": "Internal Volume", "value": ["170 L"] },
+    {
+      "name": "Internal Dimensions (W×D×H)",
+      "value": ["47.0 × 57.0 × 60.0 cm"]
+    },
+    {
+      "name": "External Dimensions (W×D×H)",
+      "value": ["69.0 × 87.0 × 93.0 cm"]
+    },
+    { "name": "Net Weight", "value": ["110 kg"] },
+    { "name": "Shelves (Standard / Max)", "value": ["3 / Up to 11"] },
+    { "name": "Shelf Dimensions", "value": ["41.8 × 46.5 cm"] },
+    { "name": "Shelf Surface Area", "value": ["1943.7 cm²"] },
+    { "name": "Shelf Load Bearing", "value": ["16 kg per sheet"] },
+    { "name": "Heating Method", "value": ["Gas jacket direct heating"] },
+    {
+      "name": "Temperature Sensor",
+      "value": ["Dual Pt1000 platinum thermistor"]
+    },
+    { "name": "Temperature Control", "value": ["PID controller"] },
+    {
+      "name": "Temperature Range & Accuracy",
+      "value": ["3°C – 55°C above ambient; ±0.1°C @37°C"]
+    },
+    { "name": "Temperature Uniformity", "value": ["±0.25°C @37°C"] },
+    {
+      "name": "CO₂ Sensor",
+      "value": ["190°C high-temperature infrared (IR) probe"]
+    },
+    { "name": "CO₂ Control & Range", "value": ["0 – 20%; ±0.1% @5%"] },
+    { "name": "CO₂ Input Pressure", "value": ["0.08 – 0.1 MPa (recommended)"] },
+    { "name": "CO₂ Uniformity", "value": ["±0.3%"] },
+    { "name": "CO₂ Readability/Setability", "value": ["0.1%"] },
+    { "name": "Humidification Mode", "value": ["Integrated reservoir"] },
+    { "name": "Relative Humidity", "value": ["≥93%"] },
+    { "name": "Water Reservoir Volume", "value": ["3.8 L"] },
+    { "name": "Water Level Display", "value": ["Yes"] },
+    {
+      "name": "Sterilization Temperature",
+      "value": ["180°C high-temperature dry heat"]
+    },
+    { "name": "Sterilization Time", "value": ["~12 hours"] },
+    {
+      "name": "Air Filtration",
+      "value": ["0.3 µm HEPA high-efficiency filter"]
+    },
+    {
+      "name": "Temperature Alarm",
+      "value": ["User-customizable upper/lower limits"]
+    },
+    { "name": "CO₂ Alarm", "value": ["User-customizable upper/lower limits"] },
+    { "name": "Humidity Alarm", "value": ["Low water level alert"] },
+    { "name": "Door Alarm", "value": ["Activates after 2 minutes"] },
+    {
+      "name": "Safety Door Lock",
+      "value": [
+        "Auto-locks when internal temperature >65°C during sterilization"
+      ]
+    },
+    { "name": "Display & Control", "value": ["High-definition touch screen"] },
+    {
+      "name": "Data Storage & Export",
+      "value": ["R-link IoT module; remote monitoring; 6-month data logging"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Mammalian Cell Culture",
+      "value": [
+        "Provides a stable, sterile environment with controlled temperature, CO₂, and humidity for the growth of mammalian cell lines."
+      ]
+    },
+    {
+      "name": "In-vitro Fertilization (IVF) and Embryology",
+      "value": [
+        "Maintains optimal conditions for gamete and embryo culture, ensuring a contamination-free environment."
+      ]
+    },
+    {
+      "name": "Stem Cell Research",
+      "value": [
+        "Supports the growth and maintenance of sensitive stem cells with precise and undisturbed environmental control."
+      ]
+    },
+    {
+      "name": "Cancer and Cell Biology Research",
+      "value": [
+        "Facilitates long-term experiments and drug sensitivity testing on cancer and primary cell lines."
+      ]
+    },
+    {
+      "name": "Drug Development and Toxicology Testing",
+      "value": [
+        "Used in pharmaceutical research for cell-based assays and compound screening."
+      ]
+    },
+    {
+      "name": "Tissue Engineering",
+      "value": [
+        "Provides the controlled atmosphere necessary for developing and maintaining 3D tissue models and constructs."
+      ]
+    }
+  ],
+  "id": "d165h-co2-incubator",
+  "sub_category_id": "rwd"
+}

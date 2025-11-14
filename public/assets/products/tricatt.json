@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "TRiCATT | LAMBERT | Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT TRiCATT provides high-efficiency illumination control for fluorescence and microscopy workflows. Available at Spark Scientific Pvt Ltd.",
+    "keywords": "TRiCATT, Compact lens-coupled image intensifier, TRiCATT Intensified Camera, Time-Resolved Image Intensifier, Modulated Intensifier Camera, Lambert Instruments TRiCATT, High-Speed Modulated Imaging, FLIM Image Intensifier, Spark Scientific Pvt Ltd"
+  },
+  "heading": "TRiCATT",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd presents the TRiCATT product line from Lambert Instruments, a compact lens-coupled image intensifier that features advanced time-resolved imaging. As a high-speed modulated imaging system, it turns regular cameras into effective scientific instruments for capturing ultra-fast, low-light events. The Lambert Instruments TRiCATT is an excellent example of a FLIM image intensifier with nanosecond gating and high modulation frequencies suitable for fluorescence lifetime measurements. With its flexible design to suit many different camera systems, researchers can use the TRiCATT image intensifier for biophotonics, material science, dynamic processes, and many other applications while outperforming other modulated light detectors for time-resolved measuring in experimental settings."
+  ],
+  "product_images": [
+    {
+      "src": "TRiCATT.png",
+      "alt": "TRiCATT"
+    }
+  ],
+  "features": [
+    {
+      "name": "Small Gate Widths",
+      "value": [
+        "Gate width down to less than 3 ns (FWHM) with minimal jitter for precise temporal resolution."
+      ]
+    },
+    {
+      "name": "High Gate Repetition Rates",
+      "value": [
+        "Supports up to 300 kHz standard, 2.5 MHz burst, with optional 1 MHz operation for fast repetitive measurements."
+      ]
+    },
+    {
+      "name": "Overexposure Protection",
+      "value": [
+        "User-definable current limitation and optional shutter prevent damage to the image intensifier."
+      ]
+    },
+    {
+      "name": "Easy Coupling",
+      "value": [
+        "Efficient lens coupling to any CCD or CMOS camera (up to 500 fps) using C-mount input/output interfaces."
+      ]
+    },
+    {
+      "name": "Relay Lens",
+      "value": [
+        "High-quality relay lens transfers the intensified image to the camera sensor efficiently without resolution loss. Optional 0.5x lens with 13 mm back focal distance available."
+      ]
+    },
+    {
+      "name": "Camera Options",
+      "value": [
+        "Various CCD and CMOS cameras are compatible with TRiCATT. An interactive calculator helps determine the best intensifier size and relay optics for existing cameras."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Time-resolved imaging and spectroscopy"] },
+    { "value": ["Particle Image Velocimetry (PIV)"] },
+    { "value": ["Laser Induced Fluorescence (LIF)"] },
+    { "value": ["Diffuse Optical Tomography (DOT)"] },
+    { "value": ["Time-gated luminescence"] },
+    { "value": ["Förster Resonance Energy Transfer (FRET)"] },
+    { "value": ["Oxygen imaging"] },
+    { "value": ["Viscosity imaging"] },
+    { "value": ["Single-molecule imaging"] },
+    { "value": ["Bio- and chemiluminescence imaging"] },
+    { "value": ["Solar PV and LED characterization"] },
+    { "value": ["Combustion research"] },
+    { "value": ["Time-gated Raman"] },
+    { "value": ["Plasma physics"] },
+    { "value": ["X-ray imaging"] },
+    { "value": ["Single-photon imaging"] }
+  ],
+  "id": "tricatt",
+  "sub_category_id": "lambert"
+}

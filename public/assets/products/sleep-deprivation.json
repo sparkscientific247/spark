@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Sleep Deprivation | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Sleep Deprivation System by Huayon Biotech | Behavioral Neurology Research Platform for Sleep Cycle Experiments | Available via Spark Scientific Pvt Ltd",
+    "keywords": "sleep deprivation system, automated sleep deprivation system, rodent sleep deprivation apparatus, mouse sleep deprivation system, rat sleep deprivation system, sleep fragmentation system, animal sleep deprivation equipment, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Sleep Deprivation",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "Spark Scientific Pvt Ltd has developed a one-of-a-kind Automated Sleep Deprivation System, eliminating the need for direct human involvement in behavior studies. This innovative rodent sleep deprivation device utilizes a rotating bar that is situated just above the floor of the cage, to softly constrain sleep by minimizing activity levels until the animal achieves wakefulness of its own accord. Featuring completely customizable parameters including speed, direction, experiment period, and intervention delay, this animal sleep deprivation system is designed to provide reproducible results, while also considering the unnecessary exercise burden, making it a valuable tool for the critical study of sleep in rats and mice."
+  ],
+  "product_images": [
+    {
+      "src": "Sleep-Deprivation.webp",
+      "alt": "Automated Sleep Deprivation System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Gentle Intervention Method",
+      "value": [
+        "Uses a rotating bar to gently nudge animals without forced exercise."
+      ]
+    },
+    {
+      "name": "Fully Automated Operation",
+      "value": ["Eliminates need for direct human intervention."]
+    },
+    {
+      "name": "Customizable Parameters",
+      "value": [
+        "Adjustable speed, direction, experiment duration, and intervention timing."
+      ]
+    },
+    {
+      "name": "Species-Specific Design",
+      "value": [
+        "Suitable for both mouse and rat sleep deprivation system configurations."
+      ]
+    },
+    {
+      "name": "Programmable Protocols",
+      "value": [
+        "Fully customizable settings to match specific experimental needs."
+      ]
+    },
+    {
+      "name": "Minimal Stress Design",
+      "value": [
+        "Promotes natural wakefulness maintenance with low activity levels."
+      ]
+    },
+    {
+      "name": "Consistent Performance",
+      "value": ["Ensures reproducible results across multiple subjects."]
+    }
+  ],
+  "specifications": [
+    {
+      "value": ["Sleep deprivation and fragmentation studies"]
+    },
+    {
+      "value": ["Circadian rhythm research"]
+    },
+    {
+      "value": ["Neurological disorder investigations"]
+    },
+    {
+      "value": ["Sleep-related cognitive function analysis"]
+    },
+    {
+      "value": ["Behavioral pharmacology studies"]
+    },
+    {
+      "value": ["Stress response evaluation"]
+    }
+  ],
+  "id": "sleep-deprivation",
+  "sub_category_id": "huayon-biotech"
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Beam Balance Test Device | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Beam Balance Test Device by Huayon Biotech | Motor Coordination, Balance & Neurological Function Testing in Rodents | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "beam balance test device, beam walking test, beam balance apparatus, rodent beam balance test, mouse beam walking assay, rat beam balance system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Beam Balance Test Device",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Beam Balance Test Device from Spark Scientific Pvt Ltd is a precision-engineered beam balance apparatus designed to assess fine motor coordination and balance in rodents. This rodent beam balance test system features an elevated narrow beam that challenges subjects to traverse to a safe platform. The apparatus provides reliable, quantitative data on motor skills through consistent, reproducible testing. With its adjustable design suitable for various rodent sizes, this beam walking test equipment enables researchers to obtain accurate behavioral data efficiently. Perfect for neurological and pharmacological research, this mouse beam walking assay and rat beam balance system delivers exceptional performance for all your preclinical studies."
+  ],
+  "product_images": [
+    {
+      "src": "Beam-Balance-Test-Device.png",
+      "alt": "Beam Balance Test Device"
+    }
+  ],
+  "features": [
+    {
+      "name": "Elevated Narrow Beam Design",
+      "value": ["Challenges rodents' balance and coordination."]
+    },
+    {
+      "name": "Species-Specific Configurations",
+      "value": [
+        "Available for both mouse beam walking assay and rat beam balance system applications."
+      ]
+    },
+    {
+      "name": "Adjustable Design",
+      "value": ["Accommodates various rodent sizes and research requirements."]
+    },
+    {
+      "name": "Safe Platform Destination",
+      "value": ["Encourages natural crossing behavior."]
+    },
+    {
+      "name": "Precision Engineering",
+      "value": ["Ensures consistent, reproducible results."]
+    },
+    {
+      "name": "Simple Operation",
+      "value": ["Easy to set up and use for behavioral studies."]
+    },
+    {
+      "name": "Durable Construction",
+      "value": ["Built for long-term laboratory use."]
+    },
+    {
+      "name": "Quantitative Assessment",
+      "value": ["Provides reliable data on motor skill deficits."]
+    }
+  ],
+  "specifications": [
+    {
+      "value": ["Assessment of motor coordination deficits"]
+    },
+    {
+      "value": ["Brain injury and trauma recovery studies"]
+    },
+    {
+      "value": ["Evaluation of genetic manipulation effects"]
+    },
+    {
+      "value": ["Pharmacological treatment efficacy testing"]
+    },
+    {
+      "value": ["Neurological disorder research"]
+    },
+    {
+      "value": ["Spinal cord injury rehabilitation studies"]
+    }
+  ],
+  "id": "beam-balance-test-device",
+  "sub_category_id": "huayon-biotech"
+}

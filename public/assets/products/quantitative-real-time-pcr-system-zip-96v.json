@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Quantitative real-time PCR system ZIP-96V  | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Accurate and reliable quantitative real-time PCR system ZIP-96V by ZYBIO for molecular diagnostics and research. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "Zybio molecular, ZIP-96V, quantitative real-time PCR, 96-well real-time thermal cycler, 4 fluorescent channels, pathogen detection, gene expression, genotyping, molecular diagnostics instrument,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Quantitative real-time PCR system ZIP-96V",
+  "sub_heading": "",
+  "overview": [
+    "The Zybio ZIP-96V Quantitative Real-Time PCR System is a powerful 96-well platform for precise molecular testing. It utilizes a state of the art Fresnel lens and time-resolved signal separation to provide highly accurate results for quantitative and qualitative nucleic acid testing. The ZIP-96V has four flexible fluorescent channels (FAM, VIC/HEX, ROX, CY5), and is adaptable for multiplex assays for long arrays of applications. Tests such as pathogenic detection, genotyping, gene expression studies, or development of therapeutic drugs are ideal for this platform in clinical and research laboratories. Spark Scientific is your source for state of the art technology for molecular diagnostics. With a compact design and weighing only 15kg, the ZIP-96V is a high throughput PCR platform with temperature stabilization for your modern laboratory."
+],
+  "product_images": [
+    {
+      "src": "quantitative-real-time-pcr-system-zip-96v.png",
+      "alt": "Quantitative real-time PCR system ZIP-96V"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["1–96 wells"]
+    },
+    {
+      "name": "Temperature Precision",
+      "value": ["≤ 0.5° C"]
+    },
+    {
+      "name": "Fluorescent Channels",
+      "value": ["4 (FAM, VIC/HEX, CY5, ROX)"]
+    },
+    {
+      "name": "Reaction Volume",
+      "value": ["20–120 μL"]
+    },
+    {
+      "name": "Excitation Light Source",
+      "value": ["High-efficiency LEDs"]
+    },
+    {
+      "name": "Fluorescence Repeatability",
+      "value": ["CV ≤ 2%"]
+    },
+    {
+      "name": "Heating Rate",
+      "value": ["≥ 2.5 °C/s"]
+    },
+    {
+      "name": "Cooling Rate",
+      "value": ["≥ 2.0 °C/s"]
+    },
+    {
+      "name": "Sample Repeatability",
+      "value": ["CV ≤ 3%"]
+    },
+    {
+      "name": "Fluorescence Linearity",
+      "value": ["r ≥ 0.99"]
+    },
+    {
+      "name": "Temperature Control Block",
+      "value": ["6 blocks"]
+    },
+    {
+      "name": "Temperature Range",
+      "value": ["30 ~ 99° C"]
+    },
+    {
+      "name": "Temperature Fluctuation",
+      "value": ["± 1° C"]
+    },
+    {
+      "name": "Weight",
+      "value": ["15 kg"]
+    },
+    {
+      "name": "Dimensions (W×D×H)",
+      "value": ["425 x 320 x 205 mm"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Pathogen Identification",
+      "value": [
+        "Rapidly and accurately identify bacteria, viruses, and other infectious organisms."
+      ]
+    },
+    {
+      "name": "Gene Expression Profiling",
+      "value": [
+        "Quantify the level of gene expression in different biological and clinical samples."
+      ]
+    },
+    {
+      "name": "Genotyping",
+      "value": [
+        "Accurately identify single nucleotide polymorphisms (SNPs) and genetic variations."
+      ]
+    },
+    {
+      "name": "Molecular Diagnostics",
+      "value": [
+        "Facilitate nucleic acid detection for clinical diagnostics and disease monitoring."
+      ]
+    },
+    {
+      "name": "Drug Discovery and Development",
+      "value": ["Assess gene therapy drugs and study molecular responses."]
+    },
+    {
+      "name": "Food Safety Testing",
+      "value": [
+        "Identify contamination and confirm food product quality using molecular assays."
+      ]
+    },
+    {
+      "name": "Environmental Testing",
+      "value": [
+        "Detect microbial contamination and identify genetic markers in environmental specimens."
+      ]
+    },
+    {
+      "name": "Forensic Biology",
+      "value": ["Assist in DNA profiling and genetic identification research."]
+    }
+  ],
+  "id": "quantitative-real-time-pcr-system-zip-96v",
+  "sub_category_id": "zybio"
+}

@@ -7,11 +7,11 @@
   "heading": "D-DiGit® Gel Scanner",
   "sub_heading": "Imaging System",
   "overview": [
-    "The D-DiGit Gel Scanner from LICORbio D-DiGit, which you can get from Spark Scientific, is a safe DNA gel imager that can take accurate and dependable pictures of nucleic acids. This D-DiGit DNA Gel Scanner gives clear, repeatable findings thanks to its UV-free LED gel imaging, blue LED lighting, and high-sensitivity CCD detection. The compact flatbed gel scanner and tabletop gel imager design make the lab more efficient, and the safe-stain-compatible scanner works with a lot of different fluorescent dyes. This system works perfectly with D-DiGit Acquisition Software, Image Studio™ Software, and Empiria Studio®. It has a USB 2.0 interface and outputs grayscale TIFF/JPEG files. It makes gel documentation and analysis easier, making it the perfect choice for current research and educational labs."
-  ],
+    "The D-DiGit® Gel Scanner from LICORbio™ D-DiGit®, which you can get from Spark Scientific, is a safe DNA gel imager that can take accurate and dependable pictures of nucleic acids.  This D-DiGit® DNA Gel Scanner gives clear, repeatable findings thanks to its UV-free LED gel imaging, blue LED lighting, and high-sensitivity CCD detection.  The compact flatbed gel scanner and tabletop gel imager design make the lab more efficient, and the safe-stain-compatible scanner works with a lot of different fluorescent dyes.  This system works perfectly with D-DiGit® Acquisition Software, Image Studio™ Software, and Empiria Studio®. It has a USB 2.0 interface and outputs grayscale TIFF/JPEG files. It makes gel documentation and analysis easier, making it the perfect choice for current research and educational labs."
+    ],
   "product_images": [
     {
-      "src": "d-digit-gel-scanner.png",
+      "src": "d-digit-gel-scanner.webp",
       "alt": "D-DiGit Gel Scanner"
     }
   ],
@@ -33,6 +33,7 @@
       ]
     }
   ],
+
   "specifications": [
     {
       "name": "Optical System",
@@ -70,7 +71,7 @@
           "value": "0.04 ng per band"
         },
         {
-          "value": "Specifications subject to change without notice"
+          "value": "Specifications subject to change without notice."
         }
       ]
     },

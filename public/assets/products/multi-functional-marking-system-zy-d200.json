@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Multi-functional Marking System (ZY-D200) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Multi-functional Marking System (ZY-D200) system for traceable, permanent lab sample identification. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "Multi-functional Marking System (ZY-D200), marking system, ZY-D200, multi-functional marking, slide labeling,Spark Scientific Pvt Ltd , ServiceBio"
+  },
+  "heading": "Multi-functional Marking System (ZY-D200)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+    "Transform your lab labeling with the ServiceBio ZY-D200 Multi-functional Marking System. This cutting-edge laser marking system removes any need for consumables like ribbons or inks, and provides a clean, convenient, and permanent coding process. This system is perfectly designed for accurate slide labeling and product identification.  Equipped with advanced CCD visual positioning, the ZY-D200 identifies the item automatically for accurate, hands-free marking. You can increase your throughput by manually entering the text, or bulk import datasheets via Excel. This ready-to-use addition to Spark Scientific's collection features a computer and large touchscreen. The ZY-D200 is a remarkable advancement in lab efficiency and repeatability in a compact, modern platform. "
+  ],
+  "product_images": [
+    {
+      "src": "multi-functional-marking-system-zy-d200.png",
+      "alt": "Multi-functional Marking System (ZY-D200)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Multi-functional Marking System (ZY-D200)"
+      }
+    }
+  ],
+  "id": "multi-functional-marking-system-zy-d200",
+  "sub_category_id": "service-bio"
+}

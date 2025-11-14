@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Adaptive diagnostic CT | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab adaptive diagnostic CT systems deliver precise anatomical imaging for research. Offered in India through Spark Scientific Pvt Ltd.",
+    "keywords": "Adaptive diagnostic CT, U-CT system, Adaptive diagnostic CT, Preclinical CT imaging, High-speed micro-CT scanner, Low-dose animal CT imaging, Small animal CT system, Whole-body CT for mice and rats, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Adaptive Diagnostic CT",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd presents the U-CT system, an adaptive diagnostic CT platform redefining preclinical CT imaging. This high-speed micro-CT scanner captures a whole-body mouse scan in just 5 seconds with an ultra-low dose of less than 2 mGy. It is a versatile small animal CT system, accommodating mice, rats, and optionally rabbits. With four configurable performance levels, it delivers isotropic voxel resolutions from 30 μm down to an exceptional 2.4 μm for ex vivo samples. Its advanced diagnostic capabilities, including DCE-CT, dual-energy scanning, and sensor-free gating, make it the most flexible and powerful tool for demanding in vivo research."
+  ],
+  "product_images": [
+    {
+      "src": "adaptive-diagnostic-ct.png",
+      "alt": "Adaptive Diagnostic CT U-CT System"
+    }
+  ],
+  "features": [
+    { "value": ["5-second whole-body mouse scan at <2 mGy dose"] },
+    { "value": ["Four configurable resolution levels, down to 2.4 μm"] },
+    { "value": ["Advanced DCE-CT and dual-energy scanning"] },
+    { "value": ["Sensor-free cardiac and respiratory gating for multi-animal imaging"] }
+  ],
+  "specifications": [
+    { "value": ["Longitudinal in vivo studies with minimal radiation burden"] },
+    { "value": ["High-resolution anatomical phenotyping and bone research"] },
+    { "value": ["Dynamic contrast-enhanced studies of tumor vasculature"] },
+    { "value": ["Cardiac and respiratory-gated 4D imaging"] }
+  ],
+  "id": "adaptive-diagnostic-ct",
+  "sub_category_id": "mi-labs"
+}

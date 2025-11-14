@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "SmART+ | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The SmART+ Precision X-ray System from Spark Scientific Pvt Ltd enables image-guided irradiation for small animals, integrating CT imaging and precise targeting for preclinical research.",
+    "keywords": "SmART+, Small Animal IGRT system, Small animal image-guided radiotherapy, Image SmART Plan SmART Treat SmART ,Precision X-Ray"
+   },
+  "heading": "SmART+",
+  "sub_heading": "Precision X-Ray Systems",
+  "overview": [
+    "The SmART+ by Precision X-Ray is the leading small animal IGRT system, and it will change the future of preclinical research. SmART+ is the only platform that truly delivers small animal image-guided radiotherapy comparable to imaging and delivery of radiotherapy in the clinic at that same precision. Features that characterize the SmART+ system is a high accuracy rotational gantry that can deliver conformal, arc, and even non-coplanar treatments. In addition, the SmART Plus System includes an integrated Image SmART Plan SmART Treat SmART workflow, with sophisticated software to automate imaging, while producing a bioluminescence image simultaneously, SmART+ provides excellent targeting. The Precision X-Ray SmART+ delivers an integrated system, with the capability to modify and expand, to conduct the most advanced translational studies, and directly provides clinical quality radiation treatment precision into preclinical lab space for best outcomes in research."
+   ],
+  "product_images": [
+    {
+      "src": "smartplus.png",
+      "alt": "SmART+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Primary Application",
+      "value": ["Advanced small animal image-guided radiotherapy (IGRT) mimicking clinical treatments."]
+    },
+    {
+      "name": "Key Feature",
+      "value": ["Fully integrated platform for imaging, planning, and treating with clinical-grade precision."]
+    },
+    {
+      "name": "Imaging Modalities",
+      "value": ["Cone-Beam CT (μCT) and fully integrated Bioluminescence imaging for multi-modal targeting."]
+    },
+    {
+      "name": "Targeting Precision",
+      "value": ["Image-guided targeting precision up to 0.05mm; Optical targeting accuracy <1 mm."]
+    },
+    {
+      "name": "Robotic Positioning",
+      "value": ["X-Y-Z animal stage with 150mm travel, ±2 micron repeatability, and 150 mm/sec velocity."]
+    },
+    {
+      "name": "Rotational Gantry",
+      "value": ["360° rotational gantry (0-3 RPM, 6 arc-minute repeatability) for dynamic, arc, and non-coplanar treatments."]
+    },
+    {
+      "name": "Treatment Planning",
+      "value": ["SmART Advanced Treatment Planning (ATP) with Monte Carlo algorithms for gold-standard dose calculation."]
+    },
+    {
+      "name": "Software Suite",
+      "value": ["Pilot® software (from Princess Margaret Cancer Centre) for image acquisition, reconstruction, 3D alignment, and targeting."]
+    },
+    {
+      "name": "Irradiation Performance",
+      "value": ["Energy: 10 - 225KVp; Dose Rate: 1 ->600 cGy/min; Conformal collimators from 1mm to 100mm."]
+    },
+    {
+      "name": "CT Imaging Performance",
+      "value": ["Volumetric resolution: 0.1mm; Field of view: 10cm x 10cm; Imaging dose: 0.1 cGy to 10 cGy."]
+    },
+    {
+      "name": "Cabinet",
+      "value": ["Self-shielded; Overall dimensions: 170cm W x 103cm D x 196cm H; Weight: 2300 kg (5060 lbs)."]
+    },
+    {
+      "name": "Compliance",
+      "value": ["Complies with US FDA regulation 21 CFR 1020.40 and international cabinet X-ray system regulations."]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["110/208VAC or 230/400VAC options available."]
+    }
+  ],
+
+  "specifications": [
+    { "value": ["Small Animal IGRT"] },
+    { "value": ["Image-Guided Targeting Precision up to 0.05mm"] },
+    { "value": ["Conformal, Arc, and Non-Coplanar Treatments"] },
+    { "value": ["Multi-Modal Imaging (CBCT + Bioluminescence)"] },
+    { "value": ["Advanced Treatment Planning with Monte Carlo Algorithms"] },
+    { "value": ["Robotic Precision Stage with ±2 Micron Repeatability"] }
+  ],
+  "id": "smart-plus",
+  "sub_category_id": "precision-x-ray"
+}

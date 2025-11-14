@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "MILabs’ stand-alone Optical Imaging units | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab stand-alone optical imaging systems offer reliable fluorescence and bioluminescence imaging, supplied in India by Spark Scientific Pvt Ltd.",
+    "keywords": "MILabs Optical Imaging system, MILabs’ stand-alone Optical Imaging units, U-OI module, Bioluminescence imaging system, Fluorescence imaging system, Cherenkov imaging system, Preclinical optical imaging, Spark Scientific Pvt Ltd"
+  },
+
+  "heading": "MILabs’ Stand-Alone Optical Imaging Units",
+  "sub_heading": "",
+  "overview": [
+    "Explore the MILabs Optical Imaging system, which offers an unrivaled level of flexibility through Spark Scientific Pvt Ltd. The Optical Imaging systems are stand-alone units featuring the high-performance U-OI module to support efficient bioluminescence imaging, fluorescence imaging, and Cherenkov imaging (high-performance U-OI module). Customization is possible either as 1 Mpx or 4 Mpx with as many as 48 emission filters specific to multispectral applications. Image up to 10 mice in vivo efficiently, and ex vivo tissues and micro-well plates. These preclinical optical imaging systems are equipped for a seamless future upgrade to integrated CT, PET, or SPECT, allowing investigation of larger muscles or tissue but still function as stand-alone systems (have stand-alone image excellence). MILabs Optical Imaging systems can facilitate a number of diverse research needs while still providing the reliability and precision to make them a perfect fit for your cutting-edge scientific discovery."
+  ],
+  "product_images": [
+    {
+      "src": "MILabs Stand-Alone Optical Imaging Units.png",
+      "alt": "MILabs Stand-Alone Optical Imaging Unit"
+    }
+  ],
+  "features": [
+    {
+      "name": "Imaging Capabilities",
+      "value": [
+        "Bioluminescence imaging",
+        "Fluorescence imaging",
+        "Cherenkov imaging",
+        "Multispectral applications"
+      ]
+    },
+    {
+      "name": "Hardware Configuration",
+      "value": [
+        "1 MP or 4 MP camera options",
+        "6–48 emission filter capacity",
+        "Computer-controlled filter wheel",
+        "Automatic focus system"
+      ]
+    },
+    {
+      "name": "Sample Handling",
+      "value": [
+        "Up to 10 mice in vivo",
+        "Ex vivo tissue imaging",
+        "Micro-well plate imaging",
+        "Bench docking station"
+      ]
+    },
+    {
+      "name": "System Flexibility",
+      "value": [
+        "Stand-alone operation",
+        "Upgradeable to CT, PET, SPECT",
+        "Maintains stand-alone capability when integrated"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Multi-Modal Investigation"] },
+    { "value": ["High-Throughput Imaging"] },
+    { "value": ["Therapeutic Assessment"] },
+    { "value": ["Molecular Imaging"] },
+    { "value": ["Drug Discovery"] }
+  ],
+  "id": "milabs-stand-alone-optical-imaging-units",
+  "sub_category_id": "mi-labs"
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Rodents Gait | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Rodent Gait Analysis System by Huayon Biotech | Accurate Locomotor Function & Behavioral Assessment Platform | Available via Spark Scientific Pvt Ltd",
+    "keywords": "Rodents Gait, rodent gait analysis system, mouse gait analysis, rat gait analysis, rodent locomotion analysis, automated gait analysis for rodents, small animal gait analysis, gait analysis equipment, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Rodent Gait Analysis System",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "Spark Scientific Pvt Ltd’s Rodent Gait Analysis System provides advanced automated gait assessment for rodents, accurate evaluations of motor coordination and walking gait patterns. The sophisticated gait analysis tool allows mice gait analysis and rat gait analysis using biomechanical and kinematic assessments. This is an essential preclinical research tool that reliably quantifies locomotion for studies of spinal cord injury, pain, inject osteoarthritis, and other neurological disorders. The rodent gait system is also essential to preclinical studies of drug efficacy/toxicology, motor studies, etc. This small animal gait analysis tool reliably and reproducibly provides investigators with the quantitative ability to measure therapeutic interventions in rodent locomotion. Reach new heights in rodent locomotion analysis with this professional gait analysis tool from Spark Scientific Pvt Ltd."
+  ],
+  "product_images": [
+    {
+      "src": "Rodent-Gait-Analysis-System.webp",
+      "alt": "Rodent Gait Analysis System"
+    }
+  ],
+  "features": [
+    {
+      "value": ["Automatically detects footprints for precise gait evaluation."]
+    },
+    {
+      "value": ["Measures multiple locomotor parameters for detailed analysis."]
+    },
+    {
+      "value": ["Captures movement in high resolution for accurate tracking."]
+    },
+    {
+      "value": ["Intuitive interface simplifies gait analysis workflow."]
+    },
+    {
+      "value": ["Ensures minimal stress to animals during experiments."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Neurological disorder research (Parkinson's, ALS)"] },
+    { "value": ["Spinal cord injury studies"] },
+    { "value": ["Arthritis and pain assessment"] },
+    { "value": ["Drug efficacy testing"] },
+    { "value": ["Genetic modification studies"] },
+    { "value": ["Motor function development research"] }
+  ],
+  "id": "rodent-gait-analysis-system",
+  "sub_category_id": "huayon-biotech"
+}

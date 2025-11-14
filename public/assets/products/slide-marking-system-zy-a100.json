@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Slide Marking System (ZY-A100) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO ZY-A100 slide marking solution for pathology and histology sample tracking. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "Slide Marking System (ZY-A100), slide marking system, ZY-A100, slide labeling, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Slide Marking System (ZY-A100)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+    "The system includes AI visual positioning technology for minimal manual use as well as three versatile modes for data input: manual entry, volume imports from an Excel spreadsheet, or scanning a barcode. The ZY-A100 has an easy to use touchscreen, USB support, and automatic logging to not only make label operations easier, but allow a consistently high-quality label.  This durable slide labeling system is great for labs that want to provide the highest degree of accuracy and productivity. The ZY-A100 from Spark Scientific is designed for reliability and the latest in modern technology to meet demands of contemporary research. "
+  ],
+  "product_images": [
+    {
+      "src": "slide-marking-system-zy-a100.png",
+      "alt": "Slide Marking System ZY-A100"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Slide Marking System (ZY-A100)"
+      }
+    }
+  ],
+  "id": "slide-marking-system-zy-a100",
+  "sub_category_id": "service-bio"
+}

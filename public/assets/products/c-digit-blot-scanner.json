@@ -7,11 +7,11 @@
   "heading": "C-DiGit Blot Scanner",
   "sub_heading": "Imaging System",
   "overview": [
-    "The C-DiGit Blot Scanner is made for labs who want to be efficient and stay within their budget. It lets you do advanced digital chemiluminescent blot imaging. The LICORbio C-DiGit system makes your digital blot-to-report workflow easier by giving you clear, high-quality Western blot data with a low-noise CCD detector that you can trust. Use it with the C-DiGit Gel Scanner to take pictures of protein blots and nucleic acid gels in a flexible way. The C-DiGit Western blot scanner works with Image Studio™, LI-COR Acquisition Software, and Empiria Studio® Software. It makes sure that every time you use it, you get accurate, publication-ready photos. This powerful, easy-to-use imaging solution from LICORbio will modernize your lab, give new users more power, and help you save money on lab expenditures. It's perfect for teaching labs, research groups, and any lab that needs reliable findings quickly and efficiently. Get digital blot imaging technology within reach today."
-  ],
+    "The C-DiGit® Blot Scanner is made for labs who want to be efficient and stay within their budget. It lets you do advanced digital chemiluminescent blot imaging. The LICORbio™  C-DiGit®  system makes your digital blot-to-report workflow easier by giving you clear, high-quality Western blot data with a low-noise CCD detector that you can trust. Use it with the C-DiGit® Gel Scanner to take pictures of protein blots and nucleic acid gels in a flexible way. The C-DiGit® Western blot scanner works with Image Studio™, LI-COR™ Acquisition Software, and Empiria Studio® Software. It makes sure that every time you use it, you get accurate, publication-ready photos. This powerful, easy-to-use imaging solution from LICORbio™ will modernize your lab, give new users more power, and help you save money on lab expenditures. It's perfect for teaching labs, research groups, and any lab that needs reliable findings quickly and efficiently. Get digital blot imaging technology within reach today."
+   ],
   "product_images": [
     {
-      "src": "c-digit-blot-scanner.png",
+      "src": "c-digit-blot-scanner.webp",
       "alt": "C-DiGit Blot Scanner"
     }
   ],
@@ -32,48 +32,30 @@
       ]
     }
   ],
+
   "specifications": [
-   {
-    "name": "Optical System",
-    "value": [
-      {
-        "key": "Image Field Size",
-        "value": "12.7 cm W × 17.8 cm D (5” W × 7” D)"
-      },
-      {
-        "key": "Resolution",
-        "value": "150, 300, or 600 dpi"
-      },
-      {
-        "key": "Image Generation and Format",
-        "value": "JPG (8 bit), TIFF (8 or 16 bit)"
-      },
-      {
-        "key": "Detectors",
-        "value": "CCD"
-      },
-      {
-        "key": "Light Source",
-        "value": "Blue LED"
-      },
-      {
-        "key": "Excitation",
-        "value": "475 nm (± 15 nm)"
-      },
-      {
-        "key": "Emission",
-        "value": "≥ 520 nm"
-      },
-      {
-        "key": "Sensitivity",
-        "value": "0.04 ng per band"
-      },
-      {
-        "value": " Specifications subject to change without notice"
-      }
-    ]
-  },
-  {
+    {
+      "name": "Optical System",
+      "value": [
+        {
+          "key": "Image Field Size",
+          "value": "10.0 cm W × 8.5 cm D (3.9” W × 3.3” D)"
+        },
+        {
+          "key": "Resolution",
+          "value": "196 µm × 196 µm"
+        },
+        {
+          "key": "Image Generation and Format",
+          "value": "16-bit floating point TIFFs"
+        },
+        {
+          "key": "Detectors",
+          "value": "Low-noise CCD"
+        }
+      ]
+    },
+    {
       "name": "Size & Weight",
       "value": [
         {
@@ -81,24 +63,25 @@
           "value": "22.23 cm W × 27.94 cm D × 7.30 cm H (8.75” W × 11” D × 2.875” H)"
         },
         {
-          "key": "Weight without viewing shield",
-          "value": "4.8 kg (10.56 lbs)"
-        },
-         {
-          "key": "Weight with viewing shield",
-          "value": "5 kg (11 lbs)"
+          "key": "Weight",
+          "value": "2.18 kg (4.8 lbs)"
         }
       ]
     },
     {
-      "name": "Software Specifications",
+      "name": "Software",
       "value": [
         {
-          "value": "Operating System: Microsoft Windows 7, 8, 10, or 11"
+          "key": "Image Studio™ Software v6.0",
+          "value": "Acquisition & Analysis (Windows 10/11, 64-bit, Min 8 GB RAM)"
         },
         {
-          "key": "Hardware",
-          "value": "512 MB RAM or above; Pentium IV PC; 300 MB HDD or above"
+          "key": "LI-COR® Acquisition Software v2.2",
+          "value": "Acquisition (Windows 10/11, 64-bit, Min 16 GB RAM, SSD)"
+        },
+        {
+          "key": "Empiria Studio® Software v3.2",
+          "value": "Analysis (Windows 10/11, 64-bit, Min 8 GB RAM)"
         }
       ]
     },
@@ -111,6 +94,7 @@
       ]
     }
   ],
+
   "id": "c-digit-blot-scanner",
    "sub_category_id": "li-cor-bio"
 }

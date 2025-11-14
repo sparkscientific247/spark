@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "title": "AFIAS-6 | BODITECH | Spark Scientific Pvt Ltd",
+    "description": "High-throughput AFIAS-6 immunoassay analyzer by BODITECH for efficient clinical diagnostics and lab research. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "AFIAS-6,six-channel immunoassay analyzer, six-channel immunoassay analyzer, multi-test simultaneous analysis, capillary blood/serum/plasma testing, Boditech,Spark Scientific Pvt Ltd"
+  },
+  "heading": "AFIAS-6",
+  "sub_heading": "",
+  "overview": [
+    "Boditech's AFIAS-6, which is sold by Spark Scientific, is a significant advancement in automated immunoassay testing. This sophisticated six-channel analyser provides the speed and efficiency needed in hectic clinical settings by running six distinct tests from a single sample at once. It guarantees great sensitivity and dependability on par with big laboratory systems by using fluorescence-based lateral flow technology and revolutionary all-in-one cartridges.  The AFIAS-6 facilitates testing using capillary blood, serum, or plasma samples, making it perfect for use in emergency departments, hospital central labs, and commercial reference laboratories. Fingertip blood collection is made easier by its patented C-tips, and workflow efficiency is increased by sequential result reporting. It satisfies strict quality criteria as a system with CE marking and US FDA 510(k) clearance. With this robust, adaptable platform, you can revolutionise your diagnostic capabilities and increase the efficiency of centralised testing in any environment. "
+  ],
+  "product_images": [
+    {
+      "src": "afias-6.jpg",
+      "alt": "AFIAS-6 Six-Channel Immunoassay Analyzer"
+    }
+  ],
+  "features": [
+    {
+      "value": [
+        "Workflow efficiency may be greatly increased using six-channel parallel testing, which can run six tests from a single sample at once."
+      ]
+    },
+    {
+      "name": "All-in-One Cartridge System",
+      "value": [
+        "Offers a completely integrated procedure that requires little human involvement from sample input to outcome."
+      ]
+    },
+    {
+      "value": [
+        "High sensitivity and accurate, dependable findings are achieved by the use of fluorescence-based lateral flow immunoassay in advanced detection technology."
+      ]
+    },
+    {
+      "name": "Automatic Sample-to-Answer Operation",
+      "value": [
+        "Offers a completely integrated procedure that requires little human involvement from sample input to outcome."
+      ]
+    },
+    {
+      "value": [
+        " A wide range of sample types are supported, including serum, plasma, and capillary blood (with special C-tips)."
+      ]
+    },
+    {
+      "name": "Sequential Result Reporting",
+      "value": [
+        "Facilitates quicker clinical decision-making by providing test findings as they are finished."
+      ]
+    },
+    {
+      "name": "Regulatory Approvals",
+      "value": [
+        "Contains CE marking, ANVISA approval, and US FDA 510(k) clearance, guaranteeing adherence to global standards."
+      ]
+    },
+    {
+      "name": "High-Throughput Architecture",
+      "value": [
+        "Perfect for hectic scientific environments, its design provides quick turnaround times without sacrificing precision."
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Hospital Central Laboratories",
+      "value": [
+        "Handles a wide range of tests for a lot of patients quickly and efficiently."
+      ]
+    },
+    {
+      "name": "Emergency Rooms",
+      "value": [
+        "Quickly and at the same time tests many parameters for diagnoses that are crucial and time-sensitive."
+      ]
+    },
+    {
+      "name": "Commercial Reference Laboratories",
+      "value": [
+        "Helps with large-scale testing by providing dependable, lab-quality data quickly."
+      ]
+    },
+    {
+      "name": "Small and Medium Hospitals",
+      "value": ["This system has all the features of a full-featured system in a small package, making it good for both regular and specialised testing."]
+    },
+    {
+      "name": "Private Clinics",
+      "value": [
+        "Allows for full in-house diagnostic testing, which makes it easier to handle and care for patients."
+      ]
+    },
+    {
+      "name": "Multi-Parameter Panels",
+      "value": [
+        "Great for doing tests that look for heart disease indicators, infectious disorders, inflammation, and hormones all at once."
+      ]
+    }
+  ],
+  "id": "afias-6",
+  "sub_category_id": "boditech-med"
+}

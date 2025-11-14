@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "RWD Olfactometer | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD Olfactometer | Controlled Odor Delivery System for Animal Behavior & Sensory Neuroscience Research | Available from Spark Scientific Pvt Ltd",
+    "keywords": "RWD Olfactometer, olfactometer system, RWD olfactometer, odor delivery system for animal studies, behavioral olfactory testing, buy olfactometer, Spark Scientific Pvt Ltd"
+  },
+  "heading": "RWD Olfactometer",
+  "sub_heading": "",
+  "overview": [
+    "The RWD Olfactometer is an advanced olfactometer system for behavioral olfactory testing in animals specifically. This sophisticated odor delivery system for animal studies pairs a specific odor stimulus with reward for a rapid, practical assessment of mouse cognitive and behavioral experiments. The RWD olfactometer is capable of high-throughput, simultaneous training of up to 8 mice, allowing researchers to assess olfactory sensory physiology and cognitive behavioral responses with high reliability. Its automated, intelligent design guarantees highly stable olfactory behavior training and is compatible with optogenetics and electrophysiology equipment. Researchers looking for an olfactometer that combines precision with expandability for intricacies of neuroscience, offer the product that meets this need - Spark Scientific Pvt Ltd."
+  ],
+  "product_images": [
+    {
+      "src": "rwd-olfactometer.png",
+      "alt": "RWD Olfactometer"
+    }
+  ],
+  "features": [
+    {
+      "name": "Training Channels",
+      "value": ["1, 4, or 8 mice simultaneously"]
+    },
+    {
+      "name": "Odor Vials",
+      "value": ["8 or 16 vials"]
+    },
+    {
+      "name": "Odor Response Time",
+      "value": ["Under 100 ms"]
+    },
+    {
+      "name": "Odor Elimination Time",
+      "value": ["Under 100 ms"]
+    },
+    {
+      "name": "Odor Flow Range",
+      "value": ["0 to 0.5 L/min"]
+    },
+    {
+      "name": "Air Flow Range",
+      "value": ["0 to 2 L/min"]
+    },
+    {
+      "name": "Liquid Reward Flow Range",
+      "value": ["0 to 20 μL"]
+    },
+    {
+      "name": "IR Camera Resolution",
+      "value": ["600 × 480 pixels"]
+    },
+    {
+      "name": "Camera Frame Rate",
+      "value": ["60 fps"]
+    },
+    {
+      "name": "High-throughput Training",
+      "value": ["Single workstation supports up to 8 mice simultaneous training"]
+    },
+    {
+      "name": "Automated Behavioral Training",
+      "value": ["Odor stimulation module associated with drinking water reward"]
+    },
+    {
+      "name": "Response Sensitivity",
+      "value": ["Quick odor pulse switch-over with accurate lick counting"]
+    },
+    {
+      "name": "Software Capabilities",
+      "value": ["Flexible programming with built-in Go/No-Go, DNMS, DPA paradigms"]
+    },
+    {
+      "name": "Synchronization Features",
+      "value": ["TTL signal transmission for optogenetics and electrophysiology"]
+    },
+    {
+      "name": "Video Recording",
+      "value": ["IR camera for real-time licking behavior monitoring"]
+    },
+    {
+      "name": "Gated Image Intensifier",
+      "value": ["Equipped with an integrated timing pulse generator and gate unit capable of generating gate pulses down to < 3 ns for precise time-resolved imaging."]
+    },
+    {
+      "name": "Low-Light Imaging",
+      "value": ["Built-in image intensifier amplifies incoming light, enabling detailed imaging under extremely low-light conditions."]
+    },
+    {
+      "name": "Fiber-Optically Coupled",
+      "value": ["Sensor coupled to the image intensifier using a fiber-optic plate, providing 10–20× higher light efficiency by transferring light directly through millions of optical fibers."]
+    },
+    {
+      "name": "Ultra-Short Gating",
+      "value": ["The image intensifier acts as an ultra-fast electronic shutter, allowing gate control in nanoseconds for motion blur elimination and time-resolved profiling with picosecond precision."]
+    },
+    {
+      "name": "Optimised for Your Application",
+      "value": ["Configurable with a range of image intensifiers covering the full visible and near-infrared spectrum."]
+    },
+    {
+      "name": "High-Resolution Sensor",
+      "value": ["Features a 1920 × 1200 pixel CMOS sensor that delivers exceptionally detailed and sharp images."]
+    },
+    {
+      "name": "160 fps High-Speed Capture",
+      "value": ["Records smooth slow-motion footage at up to 160 frames per second, even under low-light conditions."]
+    },
+    {
+      "name": "Global Shutter",
+      "value": ["Utilizes global shutter readout to eliminate rolling shutter distortions for clear, distortion-free images."]
+    },
+    {
+      "name": "Primary Application",
+      "value": ["High-dose, uniform depth irradiation for dense biological specimens and a broad range of industrial applications."]
+    },
+    {
+      "name": "Key Feature",
+      "value": ["Delivers the highest dose with the most uniform depth penetration in a compact, self-contained cabinet."]
+    },
+    {
+      "name": "Control System",
+      "value": ["Intuitive, password-protected touchscreen interface; requires no specialized x-ray knowledge to operate."]
+    },
+    {
+      "name": "Dosimetry",
+      "value": ["Integrated dosimeter with advanced Automatic Dose Control (ADC) for exact dose setting."]
+    },
+    {
+      "name": "Uniform Dosing",
+      "value": ["Electrically-operated turntable (2RPM) and programmable motorized shelf ensure uniform irradiation."]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": ["Max. Output: 350kV / 11.4mA; 4000W power; 8mm focal spot; 3mm Beryllium inherent filtration."]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": ["Maximum Output: 350kV / 30mA."]
+    },
+    {
+      "name": "Dose Output",
+      "value": [
+        "Unfiltered: Up to 140 Gy/min at 225 kVp, 17.8 mA",
+        "Filtered: Up to 40 Gy/min (1.2 mm Cu HVL)",
+        "Up to 17 Gy/min (4.0 mm Cu HVL)."
+      ]
+    },
+    {
+      "name": "Beam Coverage",
+      "value": ["Beam coverage range: 9 cm – 40 cm diameter; source to sample range: 13 cm – 65 cm."]
+    },
+    {
+      "name": "Beam Conditioning",
+      "value": ["Interchangeable beam conditioning filters; options for automatic filter selection and adjustable beam collimator."]
+    },
+    {
+      "name": "Cooling System",
+      "value": ["Fully integrated closed-loop heat exchanger for extended tube life."]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": ["Self-shielded cabinet; requires no additional shielding; complies with US and international regulations."]
+    },
+    {
+      "name": "Remote Support",
+      "value": ["Capable of remote diagnostics and web-based support from product specialists."]
+    },
+    {
+      "name": "Dimensions (W x D x H)",
+      "value": [
+        "Overall: 108cm x 88cm x 188cm (43\" x 35\" x 74\")",
+        "Chamber: 41cm x 43cm x 58cm (16\" x 17\" x 23\")"
+      ]
+    },
+    {
+      "name": "Weight",
+      "value": ["1575 kg (3470 lbs)"]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["220 VAC ±10%, 50/60Hz, single phase, 7.5 KVA."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Used for cognitive and memory training in mice"] },
+    {
+      "value": [
+        "Establishes a cognitive learning paradigm by associating olfactory stimulation with drinking water reward feedback"
+      ]
+    },
+    {
+      "value": [
+        "Enables experimental tasks such as odor stimulation, olfactory discrimination, and cognitive training"
+      ]
+    },
+    {
+      "value": [
+        "Supports research on Neurological Diseases, Cognitive Learning mechanisms, and olfactory neural circuits"
+      ]
+    }
+  ],
+
+  "id": "rwd-olfactometer",
+  "sub_category_id": "rwd"
+}

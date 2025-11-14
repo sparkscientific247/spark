@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Gel Imaging System (SCG-W1000 PLUS) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Gel Imaging System (SCG-W1000 PLUS) for fluorescent and visible gels. User-friendly software. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "gel imaging system, SCG-W1000 PLUS, gel documentation, UV/white light imaging, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Gel Imaging System (SCG-W1000 PLUS)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Capture accurate results with the ServiceBio SCG-W1000 PLUS Gel Imaging System, available from Spark Scientific. This high-end gel documentation workstation ensures proper UV/white light imaging of nucleic acid and protein gels. The SCG-W1000 PLUS is equipped with three, high-intensity (310nm, 254nm, and 365nm) LED light sources for even illumination and superior image quality. The technology allows for easy gel excision with the built-in UV protective shield, which also permits image capture with high-resolution, color, and monochrome camera settings. The SCG-W1000 PLUS gel imaging system is clearly a dedicated gel imaging system that simply provides the reliability, versatility, and image quality needed for fast results in molecular biology laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "gel-imaging-system-scg-w1000-plus.png",
+      "alt": "Gel Imaging System (SCG-W1000 PLUS)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Gel Imaging System (SCG-W1000 PLUS)"
+      }
+    }
+  ],
+  "id": "gel-imaging-system-scg-w1000-plus",
+  "sub_category_id": "service-bio"
+}

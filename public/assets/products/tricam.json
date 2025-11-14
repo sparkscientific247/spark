@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "TRiCAM | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "",
+    "keywords": "TRiCAM, Intensified low-light imaging CMOS camera with ultra-short gating, TRiCAM Modulated Camera, Time-Resolved Imaging Camera, Compact FLIM Camera, Modulated Light Imaging, Lambert Instruments TRiCAM, Scientific Modulation Camera, Spark Scientific Pvt Ltd"
+  },
+  "heading": "TRiCAM",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd introduces the TRiCAM from Lambert Instruments, an intensified CMOS camera for advanced low-light and time-resolved imaging applications. The Lambert Instruments TRiCAM has very high sensitivity and ultra-short gating, making it an ideal compact FLIM camera and a powerful system for modulated light imaging. This scientific modulation camera performs exceptionally well in applications with strict timing requirements, including fluorescence lifetime measurements and dynamic biological processes. The advanced technology enables researchers to appropriately measure exquisitely low-light events, including a broad-spectrum of measurements in the most demanding fields of scientific research in biophotonics and materials science."
+  ],
+  "product_images": [
+    {
+      "src": "TRiCAM.png",
+      "alt": "TRiCAM"
+    }
+  ],
+  "features": [
+    {
+      "name": "Gated Image Intensifier",
+      "value": [
+        "Equipped with an integrated timing pulse generator and gate unit capable of generating gate pulses down to < 3 ns for precise time-resolved imaging."
+      ]
+    },
+    {
+      "name": "Low-Light Imaging",
+      "value": [
+        "Built-in image intensifier amplifies incoming light, enabling detailed imaging under extremely low-light conditions."
+      ]
+    },
+    {
+      "name": "Fiber-Optically Coupled",
+      "value": [
+        "Sensor coupled to the image intensifier using a fiber-optic plate, providing 10–20× higher light efficiency by transferring light directly through millions of optical fibers."
+      ]
+    },
+    {
+      "name": "Ultra-Short Gating",
+      "value": [
+        "The image intensifier acts as an ultra-fast electronic shutter, allowing gate control in nanoseconds for motion blur elimination and time-resolved profiling with picosecond precision."
+      ]
+    },
+    {
+      "name": "Optimised for Your Application",
+      "value": [
+        "Configurable with a range of image intensifiers covering the full visible and near-infrared spectrum."
+      ]
+    },
+    {
+      "name": "High-Resolution Sensor",
+      "value": [
+        "Features a 1920 × 1200 pixel CMOS sensor that delivers exceptionally detailed and sharp images."
+      ]
+    },
+    {
+      "name": "160 fps High-Speed Capture",
+      "value": [
+        "Records smooth slow-motion footage at up to 160 frames per second, even under low-light conditions."
+      ]
+    },
+    {
+      "name": "Global Shutter",
+      "value": [
+        "Utilizes global shutter readout to eliminate rolling shutter distortions for clear, distortion-free images."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Laser Induced Fluorescence (LIF)"] },
+    { "value": ["Time-gated luminescence"] },
+    { "value": ["Bio- and chemiluminescence imaging"] },
+    { "value": ["Plasma physics"] },
+    { "value": ["Single-photon imaging"] },
+    { "value": ["Particle Image Velocimetry (PIV)"] },
+    { "value": ["Solar PV and LED characterization"] },
+    { "value": ["Combustion research"] },
+    { "value": ["Single-molecule imaging"] },
+    { "value": ["Fluorescence Lifetime Imaging Microscopy (FLIM)"] },
+    { "value": ["Förster Resonance Energy Transfer (FRET)"] },
+    { "value": ["Time-gated Raman / Laser-Induced Breakdown Spectroscopy (LIBS)"] },
+    { "value": ["Time-resolved imaging & spectroscopy"] },
+    { "value": ["Diffuse Optical Tomography (DOT)"] },
+    { "value": ["High voltage Partial Breakdown (Partial Discharge)"] }
+  ],
+  "id": "tricam",
+  "sub_category_id": "lambert"
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Voluntary Running Wheel | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Voluntary Running Wheel by Huayon Biotech | Free Activity & Exercise Monitoring for Rodent Behavioral Studies | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Voluntary Running Wheel, rodent running wheel, mouse running wheel, rat running wheel, animal activity wheel, voluntary running wheel, rodent exercise wheel, laboratory running wheel, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Voluntary Running Wheel",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Voluntary Running Wheel is a high-throughput laboratory running wheel for measuring spontaneous motor activity, developed by Spark Scientific Pvt Ltd. This running wheel for rodents is designed for long-term use in the home cage, and has a 7-inch touch screen display that will show the total rotations. It is possible to measure data from 12 mouse running wheel units or rat running wheel units at once, allowing for the monitoring of animal activities continuously and efficiently. This animal activity wheel is a simple means of measuring spontaneous voluntary running behaviors without any stressors, and is an important measurement tool for longitudinal studies involving rodent exercise wheels."
+  ],
+  "product_images": [
+    {
+      "src": "Voluntary-Running-Wheel.png",
+      "alt": "Voluntary Running Wheel"
+    }
+  ],
+  "features": [
+    {
+      "name": "High-Throughput Design",
+      "value": ["Collect data from up to 12 wheels simultaneously."]
+    },
+    {
+      "name": "Home Cage Integration",
+      "value": ["Designed for long-term use in natural habitat environment."]
+    },
+    {
+      "name": "7-Inch Touch Screen",
+      "value": ["Real-time display of rotation counts and activity data."]
+    },
+    {
+      "name": "Species-Specific Models",
+      "value": [
+        "Available as both mouse running wheel and rat running wheel variants."
+      ]
+    },
+    {
+      "name": "Continuous Monitoring",
+      "value": ["Enables uninterrupted data collection over extended periods."]
+    },
+    {
+      "name": "Non-Stressful Design",
+      "value": ["Allows voluntary exercise without external forcing."]
+    },
+    {
+      "name": "Advanced Data Collection",
+      "value": ["Tracks spontaneous motor activity patterns accurately."]
+    }
+  ],
+  "specifications": [
+    {
+      "value": ["Circadian Rhythm Research"]
+    },
+    {
+      "value": ["Phenotyping and Genetic Studies"]
+    },
+    {
+      "value": ["Drug Testing and Efficacy Studies"]
+    },
+    {
+      "value": ["Motor Function and Aging Research"]
+    },
+    {
+      "value": ["Energy Balance and Obesity Studies"]
+    },
+    {
+      "value": ["Pain-Related Exercise and Recovery Monitoring"]
+    }
+  ],
+  "id": "voluntary-running-wheel",
+  "sub_category_id": "huayon-biotech"
+}

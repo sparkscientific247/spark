@@ -39,38 +39,45 @@
                   <span>{{productData?.sub_heading}}</span>
                 </h1>
                 <!-- Tabs -->
-                <ng-container *ngIf="productData?.type_id === 'general-lab-instruments'">
-                <div class="nav mt-5 mb-5">
-                  <button
-                    class="btn me-2"
-                    [class.active]="activeTab === 'overview'"
-                    (click)="scrollTo('overview')"
-                  >
-                    Overview
-                  </button>
 
-                  <button
-                    class="btn me-2"
-                    [class.active]="activeTab === 'features'"
-                    (click)="scrollTo('features')"
-                  >
-                    {{ hasApplicationsFeature() ? 'Applications' : 'Features' }}
-                  </button>
+                <ng-container
+                  *ngIf="productData?.type_id === 'general-lab-instruments'"
+                >
+                  <div class="nav mt-5 mb-5">
+                    <button
+                      class="btn me-2"
+                      [class.active]="activeTab === 'overview'"
+                      (click)="scrollTo('overview')"
+                    >
+                      Overview
+                    </button>
 
-                  <button
-                    class="btn me-2"
-                    [class.active]="activeTab === 'specifications'"
-                    (click)="scrollTo('specifications')"
-                  >
-                    Specifications
-                  </button>
-                </div>
-              </ng-container>
+                    <button
+                      class="btn me-2"
+                      [class.active]="activeTab === 'features'"
+                      (click)="scrollTo('features')"
+                    >
+                      {{ hasApplicationsFeature() ? 'Applications' : 'Features'
+                      }}
+                    </button>
+
+                    <button
+                      class="btn me-2"
+                      [class.active]="activeTab === 'specifications'"
+                      (click)="scrollTo('specifications')"
+                    >
+                      Specifications
+                    </button>
+                  </div>
+                </ng-container>
 
                 <div id="overview" class="overview section mb-2">
-                 <h2 *ngIf="productData?.id !== 'ms-h-proa'" class="h5_22 mb-3 text-start">
-    Product Overview
-  </h2>
+                  <h2
+                    *ngIf="productData?.category_id === 'instruments'"
+                    class="h5_22 mb-3 text-start"
+                  >
+                    Product Overview
+                  </h2>
 
                   @for(overview of productData?.overview; track overview;) {
                   <p
@@ -82,14 +89,21 @@
                   </p>
                   }
                 </div>
-               <div class="button-group mt-5 d-flex flex-wrap gap-3">
-  <!-- Only show these buttons if product type is NOT general-lab-instruments -->
-<ng-container *ngIf="productData?.type_id === 'general-lab-instruments'">
-
+                <div class="button-group mt-5 d-flex flex-wrap gap-3">
+  <!-- Show these buttons only if product type is NOT general-lab-instruments OR specific sub_category_ids -->
+  <ng-container
+    *ngIf="
+      productData?.type_id === 'general-lab-instruments' ||
+      productData?.sub_category_id === 'boditech-med' ||
+      productData?.sub_category_id === 'rwd' ||
+      productData?.sub_category_id === 'huayon-biotech'
+    "
+  >
     <button
       class="btn px-4 py-2"
       [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-      (click)=" setActiveBtn('demo');"
+      (click)="setActiveBtn('demo');"
+      *ngIf="productData?.type_id === 'general-lab-instruments'"
     >
       Request Demo
     </button>
@@ -99,12 +113,17 @@
       [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
       (click)="setActiveBtn('pricing')"
     >
-      Get Pricing
+     Enquire
     </button>
   </ng-container>
 
-  <!-- Download Brochure button visible for all products -->
+  <!-- Download Brochure button is removed for specific sub_category_ids -->
   <button
+    *ngIf="
+      productData?.sub_category_id !== 'boditech-med' &&
+      productData?.sub_category_id !== 'rwd' &&
+      productData?.sub_category_id !== 'huayon-biotech'
+    "
     class="btn px-4 py-2"
     [ngClass]="{ 'active-red': activeBtn === 'download' }"
     (click)="setActiveBtn('download')"
@@ -113,6 +132,37 @@
   </button>
 </div>
 
+                <!-- <div class="button-group mt-5 d-flex flex-wrap gap-3">
+
+                  <ng-container
+                    *ngIf="productData?.type_id === 'general-lab-instruments'"
+                  >
+                    <button
+                      class="btn px-4 py-2"
+                      [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                      (click)=" setActiveBtn('demo');"
+                    >
+                      Request Demo
+                    </button>
+
+                    <button
+                      class="btn px-4 py-2"
+                      [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                      (click)="setActiveBtn('pricing')"
+                    >
+                      Get Pricing
+                    </button>
+                  </ng-container>
+
+
+                  <button
+                    class="btn px-4 py-2"
+                    [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                    (click)="setActiveBtn('download')"
+                  >
+                    Download Brochure
+                  </button>
+                </div> -->
               </div>
             </div>
             <div class="col-12 col-md-6">
@@ -152,31 +202,34 @@
       </div>
       } -->
       <!-- . key features -->
-      <div
-        id="features"
-        *ngIf="productData?.features?.length || productData?.aplications?.length"
-      >
-        <!-- Show product applications component if Applications feature exists -->
-        <app-product-applications
-          *ngIf="hasApplicationsFeature()"
-          [product]="productData"
+      <!-- ✅ KEY FEATURES SECTION -->
+      <div id="features">
+        <div
+          *ngIf="productData?.features?.length || productData?.aplications?.length"
         >
-        </app-product-applications>
-        <!-- Otherwise show generic features component -->
-        <app-product-features
-          *ngIf="!hasApplicationsFeature()"
-          [features]="productData.features"
-        >
-        </app-product-features>
-      </div>
-      <!--  technical specs -->
-     <div id="specifications" *ngIf="productData?.specifications?.length">
-  <app-product-specs
-    [specifications]="productData.specifications"
-    [subCategoryId]="productData.sub_category_id">
-  </app-product-specs>
-</div>
+          <app-product-applications
+            *ngIf="hasApplicationsFeature()"
+            [product]="productData"
+          ></app-product-applications>
 
+          <!-- <app-product-features
+            *ngIf="!hasApplicationsFeature()"
+            [features]="productData.features"
+          ></app-product-features> -->
+       <app-product-features
+  *ngIf="!hasApplicationsFeature()"
+  [features]="productData.features"
+  [isTaijiProduct]="isTaijiProduct"
+></app-product-features>
+      </div>
+
+      <!-- ✅ TECHNICAL SPECIFICATIONS SECTION -->
+      <div id="specifications">
+        <app-product-specs
+          [specifications]="productData?.specifications || []"
+          [subCategoryId]="productData?.sub_category_id"
+        ></app-product-specs>
+      </div>
 
       <!-- @if(productData?.specifications) {
       <div id="specifications">

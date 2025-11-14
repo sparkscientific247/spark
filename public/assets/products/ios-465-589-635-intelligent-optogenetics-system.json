@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "IOS-465/589/635 Intelligent Optogenetics System | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD IOS-465/589/635 Intelligent Optogenetics System platform with multi-wavelength stimulation control. Distributed in India by Spark Scientific Pvt Ltd.",
+    "keywords": "IOS-465/589/635 Intelligent Optogenetics System, intelligent optogenetics system, IOS-465 optogenetics, multi-wavelength optogenetics stimulation, optogenetics hardware for neuroscience, in vivo optogenetic stimulation system, buy optogenetics equipment , Spark Scientific Pvt Ltd"
+  },
+  "heading": "IOS-465/589/635 Intelligent Optogenetics System",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd introduces the IOS-465/589/635 Intelligent Optogenetics System, a sophisticated platform for advanced neuroscience applications. This multi-wavelength optogenetics stimulation system is an integrated laser and waveform generating system that delivers remote control functionality and three signal triggering modes of operation, thus removing all user-limited experimentation possibilities. The IOS-465 optogenetics system allows researchers to manipulate neural activity throughout the various wavelengths (465nm, 589nm, and 635nm) with extreme spatiotemporal precision in which cellular populations may be activated. Targeted to reduce the subjective human element in behavior experiments, this intelligent optogenetics system means a radical advancement for research in neural circuits, learning and memory, addiction, and neurological disorders, and it gives researchers a powerful means to examine complex biological systems."
+  ],
+  "product_images": [
+    {
+      "src": "IOS-465-589-635-Intelligent-Optogenetics-System.png",
+      "alt": "IOS-465/589/635 Intelligent Optogenetics System"
+    }
+  ],
+
+  "features": [
+    { "name": "Power", "value": ["0–100 mW (IOS-635: 1–60 mW adjustable), 1 mW resolution"] },
+    { "name": "Stability", "value": ["< 1%"] },
+    { "name": "Remote Control", "value": ["10 m"] },
+    { "name": "Input", "value": ["2 V – 10 V"] },
+    { "name": "Output", "value": ["10 mV – 5 V"] },
+    { "name": "Trigger Mode", "value": ["Edge / Real-Time / Gate"] },
+    { "name": "Edge Mode", "value": ["When trigger voltage ≥ set value, the program runs. Trigger has only the “on” function; program duration depends on set duration."] },
+    { "name": "Real-Time Mode", "value": ["When trigger voltage ≥ set value, program runs; when < set value, program stops. Trigger has both “on/off” functions; duration depends on trigger duration."] },
+    { "name": "Gate Mode", "value": ["Running power is defined by the first selected subprogram; other parameters controlled by external device. Responds only to square waves ≤ 500 Hz."] },
+    { "name": "Safety", "value": ["Password protection, high-temperature alarm, program run prompt"] },
+    { "name": "Storage", "value": ["Internal memory / USB flash disk"] },
+    { "name": "Wavelength", "value": ["450, 465, 532, 589, 630, and 635 nm (One wavelength selectable per instrument)"] }
+  ],
+  "specifications": [
+    { "value": ["High Stability"] },
+    { "value": ["Remote Control"] },
+    { "value": ["Fast Response"] },
+    { "value": ["Multiple Trigger Modes"] }
+  ],
+  "id": "ios-465-589-635-intelligent-optogenetics-system",
+  "sub_category_id": "rwd"
+}

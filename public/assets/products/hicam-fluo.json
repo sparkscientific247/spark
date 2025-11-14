@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "HiCAM Fluo | LAMBERT | Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT HiCAM Fluo provides high-sensitivity fluorescence imaging for cellular and molecular research. Offered by Spark Scientific Pvt Ltd.",
+    "keywords": "HiCAM Fluo, Cooled High-speed Camera for Fluorescence Imaging, HiCAM Fluo Camera, High-Speed Fluorescence Imaging, Fluorescence Lifetime Camera, High-Speed FLIM Camera, Lambert Instruments HiCAM Fluo, Time-Resolved Fluorescence Imaging, Spark Scientific Pvt Ltd"
+  },
+  "heading": "HiCAM Fluo",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    ""
+   ],
+  "product_images": [
+    {
+      "src": "hicam-fluo.png",
+      "alt": "HiCAM Fluo"
+    }
+  ],
+  "features": [
+    {
+      "name": "Fiber-optically Coupled Intensifier",
+      "value": [
+        "Offers a unique combination of high-speed imaging and increased light sensitivity down to the single-photon level."
+      ]
+    },
+    {
+      "name": "CoaXPress",
+      "value": [
+        "Transfers all high-resolution image data through a CoaXPress (CXP) interface. Features four CXP connectors supporting up to 6.25 Gbit/s (CXP-6) each, with CXP-12 compatibility for higher bandwidth, ensuring optimal performance for demanding imaging applications."
+      ]
+    },
+    {
+      "name": "Ultra-Short Gating",
+      "value": [
+        "The gated image intensifier allows exposure times as short as 10 ns (FWHM), extending the usable light range, eliminating motion blur, and enabling precise time-resolved filtering."
+      ]
+    },
+    {
+      "name": "Cooled Image Intensifier",
+      "value": [
+        "A fanless, Peltier-cooled design minimizes vibration and reduces noise by up to 100x compared to uncooled intensified cameras, ensuring sharp, low-noise images."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["High-speed fluorescence imaging, bioluminescence, and chemiluminescence detection for in-vivo imaging"] },
+    { "value": ["Time-resolved imaging of fluids for microfluidic research"] },
+    { "value": ["Particle Image Velocimetry (PIV)"] },
+    { "value": ["Time-resolved imaging and spectroscopy using ultra-short exposures (<3 ns)"] },
+    { "value": ["Laser-Induced Fluorescence (LIF)"] },
+    { "value": ["Super-slow motion combustion research"] },
+    { "value": ["Plasma physics research"] },
+    { "value": ["Single-photon imaging microscopy and quantum physics"] },
+    { "value": ["Plasma physics research for fusion energy"] }
+  ],
+  "id": "hicam-fluo",
+  "sub_category_id": "lambert"
+}

@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Digital Operating Microscope DOM-1001 | RWD | Spark Scientific Pvt Ltd",
+    "description": "High-precision digital operating microscope by RWD for microsurgery and research imaging. Supplied across India by Spark Scientific Pvt Ltd.",
+    "keywords": "Digital Operating Microscope DOM-1001, digital operating microscope, surgical microscope for small animals / preclinical, DOM-1001 microscope, 4K digital microscope camera, microscope for animal surgery, integrated surgical microscope system, real-time imaging surgical microscope, buy digital operating microscope, high definition operating microscope, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Digital Operating Microscope DOM-1001",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd introduces the Digital Operating Microscope DOM-1001, a cutting-edge surgical microscope designed for small animal and preclinical research. This all-in-one surgical microscope system is designed for precision, and its next-generation 4K digital microscope camera provides exceptional resolution and real-time imaging capabilities during microsurgery and small animal procedures. The DOM-1001 surgical microscopes offer superior illumination in addition to the ergonomic design to facilitate workflow in animal surgery. The Digital Operating Microscope DOM-1001 is an ideal surgical microscope for research institutions, providing a complete high-definition operating microscope with exceptional visible detail for surgical and micro-dissection applications. With Spark Scientific, you can trust their next-generation of tools to excel in your preclinical research program."
+   ],
+  "product_images": [
+    {
+      "src": "DOM-1001.png",
+      "alt": "Digital Operating Microscope DOM-1001"
+    }
+  ],
+  "features": [
+    {
+      "name": "Resolution",
+      "value": ["1920×1080 pixel"]
+    },
+    {
+      "name": "Sensor Grade",
+      "value": ["Panasonic 1600W 1/2.33″ CMOS"]
+    },
+    {
+      "name": "Pixel Size",
+      "value": ["1.335 μm x 1.335 μm"]
+    },
+    {
+      "name": "Sensor Size",
+      "value": ["6.18 mm x 4.65 mm"]
+    },
+    {
+      "name": "Magnification",
+      "value": ["18-100x (27-inch monitor)"]
+    },
+    {
+      "name": "Zoom Ratio",
+      "value": ["7:1"]
+    },
+    {
+      "name": "Working Distance",
+      "value": ["180 mm"]
+    },
+    {
+      "name": "Depth of Field",
+      "value": ["6.7 mm (Highest magnification), 0.41 mm (Lowest magnification)"]
+    },
+    {
+      "name": "16MP CMOS Camera",
+      "value": ["Fast automatic one-key exposure, supports exposure compensation, captures sharp bright/dark areas quickly."]
+    },
+    {
+      "name": "Color Accuracy",
+      "value": ["Auto/manual one-button white balance with RGB adjustment for true color reproduction."]
+    },
+    {
+      "name": "Real-time Imaging",
+      "value": ["FHD real-time images at 60 fps; records 4K photos and 1080p videos."]
+    },
+    {
+      "name": "Zoom Capability",
+      "value": ["7:1 zoom ratio with switchable locking aperture enables rapid magnification changes."]
+    },
+    {
+      "name": "Ergonomic Design",
+      "value": ["Foot pedal adjusts focal length, 180 mm working distance, designed for comfortable workflow."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Experimental teaching demonstration"] },
+    { "value": ["MCAO model experiment"] },
+    { "value": ["Insect observation"] },
+    { "value": ["Fiber Optic Cannula Implantation"] }
+  ],
+  "id": "digital-operating-microscope-dom-1001",
+  "sub_category_id": "rwd"
+}

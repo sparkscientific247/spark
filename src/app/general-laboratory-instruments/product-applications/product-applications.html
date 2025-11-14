@@ -1,28 +1,48 @@
-<div *ngIf="applicationsFeature" id="applications" class="applications-specs py-5">
-  <div class="container" data-aos-delay="400">
-    <h2 class="text-center h2_20 mb-5">Applications</h2>
-    <div class="row justify-content-center text-start align-items-stretch">
+<div *ngIf="applicationsFeature" id="applications" class="applications-specs py-4">
 
-      <!-- Image Column -->
-      <div class="col-12 col-md-6 d-flex" *ngIf="applicationsFeature.image">
-        <div class="image w-100 h-100">
-          <img
-            [src]="applicationsFeature.image.src"
-            [alt]="applicationsFeature.image.alt || 'Applications Image'"
-            class="w-100" id="image-life-science-application"
-          />
-        </div>
-      </div>
-
-      <!-- Text Column -->
-      <div class="col-12 col-md-6 d-flex">
-        <div class="applications-list-wrapper w-100 h-100 d-flex">
-          <ul class="applications-list m-auto">
-            <li *ngFor="let item of applicationsFeature.value">{{ item }}</li>
-          </ul>
-        </div>
-      </div>
-
+  <!-- If service-bio, show full-width image -->
+  <div *ngIf="product?.sub_category_id === 'service-bio'; else defaultLayout">
+    <div class="container-fluid" data-aos-delay="400">
+      <!-- <h2 class="text-center h2_20 mb-5">Applications</h2> -->
+      <img
+        [src]="applicationsFeature.image?.src"
+        [alt]="applicationsFeature.image?.alt || 'Applications Image'"
+        class="w-100"
+        style="max-width:100%;height:auto;border-radius:6px;"
+      />
     </div>
   </div>
+
+  <!-- Default layout for other sub-categories -->
+  <ng-template #defaultLayout>
+    <div class="container" data-aos-delay="400">
+      <h2 class="text-center h2_20 mb-5">Applications</h2>
+
+      <div class="row justify-content-center text-start align-items-stretch">
+
+        <!-- Image Column -->
+        <div class="col-12 col-md-6 d-flex" *ngIf="applicationsFeature.image">
+          <div class="image w-100 h-100">
+            <img
+              [src]="applicationsFeature.image.src"
+              [alt]="applicationsFeature.image.alt || 'Applications Image'"
+              class="w-100"
+              id="image-life-science-application"
+            />
+          </div>
+        </div>
+
+        <!-- Text Column -->
+        <div class="col-12 col-md-6 d-flex">
+          <div class="applications-list-wrapper w-100 h-100 d-flex">
+            <ul class="applications-list m-auto">
+              <li *ngFor="let item of applicationsFeature.value">{{ item }}</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </ng-template>
+
 </div>

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "PCR Plate Sealer (Smart) (FS-A20) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO FS-A20 Smart PCR plate sealer ensures contamination-free sealing for PCR & qPCR workflows. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "PCR Plate Sealer (Smart) (FS-A20), PCR plate sealer, FS-A20, smart sealing system, PCR consumables, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "PCR Plate Sealer (Smart) (FS-A20)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+    "The ServiceBio FS-A20 Smart PCR Plate Sealer offers secured automation sealing like no other. Its patented rolling mechanism is the perfect tool to eliminate inaccuracy of the manual scraping methods to provide a leak-proof seal to avoid evaporation and cross-contamination in your PCR and QPCR workflows. The sealer allows users to easily seal both 96/384-well plates and 8-strip tubes using different films, with rolling pressure that can be customized and operation modes selected by the user. This means that there is excellent reproducibility in the process of sealing across consumables. The user experiences a quiet, smart and value sealing process. Demo trials are available from Spark Scientific for an experiential difference."
+  ],
+  "product_images": [
+    {
+      "src": "pcr-plate-sealer-smart-fs-a20.png",
+      "alt": "PCR Plate Sealer (Smart) (FS-A20)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "PCR Plate Sealer (Smart) (FS-A20)"
+      }
+    }
+  ],
+  "id": "pcr-plate-sealer-smart-fs-a20",
+  "sub_category_id": "service-bio"
+}

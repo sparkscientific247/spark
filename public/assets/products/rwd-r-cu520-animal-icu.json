@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "title": "R-CU520 Animal ICU | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD R-CU520 Animal ICU provides stable environmental control for post-operative care. Distributed in India by Spark Scientific Pvt Ltd.",
+    "keywords": "R-CU520 Animal ICU, animal ICU system, small animal intensive care unit, R-CU520 animal ICU, rodent ICU monitoring equipment, laboratory animal ICU, animal critical care equipment, buy animal ICU, Spark Scientific Pvt Ltd"
+  },
+  "heading": "R-CU520 Animal ICU",
+  "sub_heading": "",
+  "overview": [
+    "The RWD R-CU520 Animal ICU is an innovative and advanced small animal medical intensive care unit made by Spark Scientific Pvt Ltd for enhanced veterinary and clinical research applications. The RWD lab animal ICU is a complete ICU system for laboratory animals providing accurate environmental control of temperature, humidity, oxygen concentration, and CO₂ levels. The RWD R-CU520 animal ICU provides intensive care for many types of animals such as cats, dogs, exotic pets (rabbits, birds), and experimental animals (mice, primates). Designed for maximum efficiency of use as well as animal comfort, this RWD system provides a professional cardiovascular rehabilitation environment in rodent ICU monitoring equipment for veterinary clinics and animal health facilities. Supply veterinary clinics and research facilities with a focus on trusted animal critical care solutions."
+  ],
+  "product_images": [
+    {
+      "src": "R-CU520-Animal-ICU.png",
+      "alt": "R-CU520 Animal ICU"
+    }
+  ],
+  "features": [
+     {
+      "name": "Item",
+      "value": ["R-CU520 Specification"]
+    },
+    {
+      "name": "Materials",
+      "value": ["Inner cabin: stainless steel; Door: acrylic"]
+    },
+    {
+      "name": "Air Temperature Control Method",
+      "value": ["AC system + PTC ceramic heater"]
+    },
+    {
+      "name": "Floor Temperature Control Method",
+      "value": ["TEC semiconductor thermostat"]
+    },
+    {
+      "name": "Temperature Control Range",
+      "value": ["15~40℃"]
+    },
+    {
+      "name": "Humidity Control Range",
+      "value": ["30%~70%RH"]
+    },
+    {
+      "name": "O₂ Concentration Control Range",
+      "value": ["20%~80%"]
+    },
+    {
+      "name": "CO₂ Concentration Control Range",
+      "value": ["500~4000PPM"]
+    },
+    {
+      "name": "Infrared Physiotherapy",
+      "value": ["1~30 minutes"]
+    },
+    {
+      "name": "UV Disinfection",
+      "value": ["Manual disinfection for 1~30 minutes adjustable; automatic disinfection for 30 minutes/every 8 hours"]
+    },
+    {
+      "name": "LED Lamp",
+      "value": ["Level 1 ~ Level 3"]
+    },
+    {
+      "name": "Inspection Lamp",
+      "value": ["Level 1 ~ Level 3"]
+    },
+    {
+      "name": "Anion",
+      "value": ["≥3.6×10⁶ PCS/cm³ (Anion Jet Port: 30cm)"]
+    },
+    {
+      "name": "Power Supply Voltage",
+      "value": ["AC 100~120V / 220~240V, 50/60Hz"]
+    },
+    {
+      "name": "Display",
+      "value": ["7-inch touchscreen"]
+    },
+    {
+      "name": "Weight",
+      "value": ["≤110KG"]
+    },
+    {
+      "name": "Size",
+      "value": ["External (with wheel base): 1155×885×935mm; Internal: 800×600×630mm"]
+    }
+  ],
+  "specifications": [
+    { "value": ["High-concentration Oxygen Control"] },
+    { "value": ["Stable & Balanced Temperature Control"] },
+    { "value": ["Reliable Humidity Control"] },
+    { "value": ["Efficient Automatic Removal of CO₂"] },
+    { "value": ["Smart Pre-set Parameters"] },
+    { "value": ["Comprehensive Care for AC System"] },
+    { "value": ["Air Purification"] },
+    { "value": ["Infrared Therapy"] },
+    { "value": ["Severity Level Indicating Lights"] }
+  ],
+  "id": "rwd-r-cu520-animal-icu",
+  "sub_category_id": "rwd"
+}

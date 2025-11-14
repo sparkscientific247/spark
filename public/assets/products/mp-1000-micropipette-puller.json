@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "MP-1000 Micropipette Puller | RWD | Spark Scientific Pvt Ltd",
+    "description": "MP-1000 Micropipette Puller by RWD | High-Consistency Micropipette Fabrication for Microinjection & Patch-Clamp Studies | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "MP-1000 Micropipette Puller, micropipette puller, MP-1000 pipette pulling system, glass pipette puller, microelectrode puller, buy micropipette puller, Spark Scientific Pvt Ltd"
+  },
+  "heading": "MP-1000 Micropipette Puller",
+  "sub_heading": "",
+  "overview": [
+    "The Spark Scientific Pvt Ltd's MP-1000 Micropipette Puller is a cutting-edge horizontal motorized micropipette puller designed for microelectrode applications encountered in patch clamp and microinjection experiments. This advanced MP-1000 pipette pulling system is an intelligent and steady platform that employs a color touchscreen and preset programs, with an integrated humidity control chamber for reproducible results. This precision glass pipette puller and microelectrode puller produces ideal pulling conditions for precision use with softening point testing and safe mode heating. The MP-1000 has been designed with the user experience in mind, and provides highly consistent micropipettes of the highest quality for the most extreme research demands. If you are looking to purchase a micropipette puller that presents you with reliability with precision and advanced functions, then contact Spark Scientific Pvt Ltd today!"
+   ],
+  "product_images": [
+    {
+      "src": "MP-1000.png",
+      "alt": "MP-1000 Micropipette Puller"
+    }
+  ],
+  "features": [
+    {
+      "name": "Electrophysiology",
+      "value": [
+        "Patch-clamp experiment – Making very fine pipette tips to record ionic currents, from a single cell or channel."
+      ]
+    },
+    {
+      "name": "Microinjection & Microelectrode Techniques",
+      "value": [
+        "Cranial injection – Being able to inject certain substances into the rostral or caudal part of the brain.",
+        "Intravitreal injection – Injection into the eye.",
+        "Insect, C. elegans, and Zebrafish Embryo injection – Delivering genetic material or other substances to the model organism.",
+        "Cell and Embryo injection – Injection of individual cells and embryos, particularly with developmental biology and genetics.",
+        "Embryo Electroporation – Making pipettes for injecting or electroporating DNA into embryos using electrical pulses."
+      ]
+    },
+    {
+      "name": "Specialized Technical Applications",
+      "value": [
+        "3D Print Nozzle – Making micro-scale nozzles for specialized 3D printing.",
+        "Cell Capture Technique – Making tools to isolate a single cell.",
+        "Microfluidic – Making parts and probes for microfluidic devices."
+      ]
+    }
+  ],
+"specifications": [
+ { "value": ["Improved electrode resistance stability by at least 10%"] },
+  { "value": ["Horizontal integrated manipulation arm structure reduces assembly errors and enhances experimental experience"] },
+  { "value": ["Glass tube position scale marking facilitates simultaneous extraction of two electrodes with identical length"] },
+  { "value": ["Enlarged buttons and extended levers make operation easier"] },
+  { "value": ["Position scale marking and fixed heating filament design simplifies replacement of filaments"] },
+  { "value": ["Reference pull protocols provided for various capillary glasses, filaments, and microelectrode types"] },
+  { "value": ["Integrated plug-in humidity control chamber keeps air around filament and capillary glass dry during pulling"] },
+  { "value": ["One-button glass softening point test displayed on main interface"] },
+  { "value": ["Safe heat mode prevents filament damage from high temperature"] },
+  { "value": ["Preheating and constant temperature function reduces heat accumulation impact on pulling consistency"] },
+  { "value": ["Produces two microelectrodes with symmetrical tips, tip diameter <0.06 μm, taper length 3–15 mm, and high repeatability resistance 1–100+ MΩ"] },
+  { "value": ["System diagnostic function automatically checks all components"] },
+  { "value": ["Copy-and-paste function allows storing up to 150 user-defined programs"] }
+],
+  "id": "mp-1000-micropipette-puller",
+  "sub_category_id": "rwd"
+}

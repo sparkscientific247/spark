@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "Ultra-high-definition focused and whole-body PET | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab’s ultra-high-definition PET enables precise focused and whole-body imaging. Available through Spark Scientific Pvt Ltd for advanced preclinical research.",
+    "keywords": "U-PET system, Ultra-high-definition PET imaging, Focused and whole-body PET, Quantitative 3D functional imaging, High-resolution PET scanner, Sub-millimeter PET imaging (<0.6 mm resolution), Multi-isotope PET imaging, Preclinical PET imaging system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Ultra-High-Definition Focused and Whole-Body PET",
+  "sub_heading": "",
+  "overview": [
+    "The future of molecular imaging is here with the MILabs U-PET system provided by Spark Scientific Pvt Ltd. The U-PET is an innovative preclinical PET imaging system that produces ultra-high PET imaging with outstanding resolution (<0.6 mm). It is a uniquely versatile high-resolution PET scanner that quickly transitions from focused PET imaging to whole-body PET imaging of rodents in both static and dynamic imaging modes. The U-PET system’s many patented technologies enable unprecedented quantitative 3D functional imaging, including positron-range-free imaging of 124I, 76Br, and 82Rb isotopes. The U-PET is also the only platform that offers simultaneous multi-isotope PET imaging of co-injected tracers in <0.75 mm resolution. Using an innovative detector design, it can eliminate random photons and suppress scatter to yield unparalleled image quality, exquisite noise performance, and deliver an incredible 15% randoms-free sensitivity resulting in high-quality data despite extremely low activity levels."
+   ],
+  "product_images": [
+    {
+      "src": "Ultra-high-definition focused and whole-body PET.webp",
+      "alt": "U-PET"
+    }
+  ],
+  "features": [
+    {
+      "name": "Sub-Millimeter Resolution",
+      "value": [
+        "Achieves exceptional <0.6 mm resolution for ultra-high-definition imaging."
+      ]
+    },
+    {
+      "name": "Dual Imaging Modes",
+      "value": ["Supports both focused and whole-body PET imaging of rodents."]
+    },
+    {
+      "name": "Multi-Isotope Capability",
+      "value": [
+        "Enables simultaneous imaging of co-injected PET tracers at <0.75 mm resolution."
+      ]
+    },
+    {
+      "name": "Positron-Range-Free Imaging",
+      "value": [
+        "Unique capability for imaging isotopes like 124I, 76Br, and 82Rb using prompt photons."
+      ]
+    },
+    {
+      "name": "Advanced Detector Technology",
+      "value": [
+        "Completely eliminates random photons and strongly suppresses scatter photons."
+      ]
+    },
+    {
+      "name": "High Sensitivity",
+      "value": [
+        "Operates at 15% randoms-free sensitivity for excellent image quality with low activities."
+      ]
+    },
+    {
+      "name": "Quantitative 3D Imaging",
+      "value": [
+        "Provides precise functional imaging in both static and dynamic PET modes."
+      ]
+    }
+  ],
+ "specifications": [
+  { "value": ["Oncology Research"] },
+  { "value": ["Neurological Studies"] },
+  { "value": ["Cardiovascular Research"] },
+  { "value": ["Inflammation Imaging"] },
+  { "value": ["Theragnostic Studies"] },
+  { "value": ["Multi‑Isotope Studies"] },
+  { "value": ["Dynamic PET Imaging"] },
+  { "value": ["Preclinical Drug Development"] }
+],
+
+  "id": "ultra-high-definition-focused-and-whole-body-pet",
+   "sub_category_id": "mi-labs"
+}

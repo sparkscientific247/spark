@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "title": "Minux® S700A Rotary Microtome | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The Minux® S700A Rotary Microtome is a fully automated tissue sectioning microtome for high-precision histology applications, offering four cutting methods and advanced safety features.",
+    "keywords": "Minux® S700A Rotary Microtome, S700A rotary microtome, Minux S700A microtome, rotary microtome instrument, tissue sectioning microtome, lab microtome for histology, precision rotary microtome, buy S700A microtome, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Minux® S700A Rotary Microtome",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The Minux® S700A Rotary Microtome is a fully automated rotary microtome designed for high accuracy and user comfort. It provides four mechanized cutting methods, supporting automatic, semi-automatic, and manual sectioning for various specimen types. The S700A improves workflow with a side specimen knob, visual pointer for precise control, and a memory system for storing settings. Safety is ensured with a handwheel double lock, blade guard, and a versatile 2-in-1 blade holder. Enhance your lab with this dependable microtome for precision tissue sectioning."
+  ],
+  "product_images": [
+    {
+      "src": "Minux_S700A.png",
+      "alt": "Minux S700A Rotary Microtome"
+    }
+  ],
+"features": [
+  {
+    "name": "Type",
+    "value": ["Semi-motorized (Motorized feeding, Manual sectioning)"]
+  },
+  {
+    "name": "Section Thickness Range",
+    "value": ["0.5-100 μm"]
+  },
+  {
+    "name": "Section Thickness Settings",
+    "value": ["0.5-5.0 µm (0.5 µm steps), 5-20 µm (1 µm steps), 20-30 µm (2 µm steps), 30-60 µm (5 µm steps), 60-100 µm (10 µm steps)"]
+  },
+  {
+    "name": "Trimming Thickness Range",
+    "value": ["1-800 μm"]
+  },
+  {
+    "name": "Trimming Thickness Settings",
+    "value": ["1-10 µm (1 µm steps), 10-20 µm (2 µm steps), 20-50 µm (5 µm steps), 50-100 µm (10 µm steps), 100-800 µm (50 µm steps)"]
+  },
+  {
+    "name": "Specimen Feed",
+    "value": ["28 mm"]
+  },
+  {
+    "name": "Vertical Stroke",
+    "value": ["70 mm"]
+  },
+  {
+    "name": "Maximum Sample Size",
+    "value": ["60 × 50 × 40 mm"]
+  },
+  {
+    "name": "Specimen Orientation",
+    "value": ["X/Y axis: 8°, Z axis: 360°"]
+  },
+  {
+    "name": "Specimen Retraction",
+    "value": ["0-250 μm adjustable"]
+  },
+  {
+    "name": "Blade Holder",
+    "value": ["2-in-1 (Accepts high & low-profile blades)"]
+  },
+  {
+    "name": "Horizontal Stroke Alert",
+    "value": ["1 mm remaining (Audible & visual warning)"]
+  },
+  {
+    "name": "Rock Mode",
+    "value": ["Yes"]
+  },
+  {
+    "name": "Memory Position",
+    "value": ["Yes"]
+  },
+  {
+    "name": "Historical Record System",
+    "value": ["Yes"]
+  },
+  {
+    "name": "Weight",
+    "value": ["28 kg"]
+  },
+  {
+    "name": "Dimensions (W×D×H)",
+    "value": ["470 × 553 × 305 mm"]
+  }
+],
+"specifications": [
+  {"name": "Primary Application", "value": ["Histopathology/Anatomical Pathology"]},
+  {"name": "Specimen Range", "value": ["Animal, plant, and human tissue sections"]},
+  {"name": "Laboratory Use", "value": ["Clinical and research laboratories"]},
+  {"name": "Sampling System", "value": ["German-imported cross roller bearings and spindle with five-phase stepper motor"]},
+  {"name": "Drive System", "value": ["Original imported drive motor and encoder for stable automatic slicing"]},
+  {"name": "Positioning System", "value": ["Patented visual pointer with precise angle adjustment and minimal lateral displacement"]},
+  {"name": "Safety Features", "value": ["Handwheel dual locking system with knife ejector and blade guard"]},
+  {"name": "Brake System", "value": ["Automatic electronic handwheel brake"]},
+  {"name": "Control Interface", "value": ["5-inch touch screen with history recording system"]},
+  {"name": "Operation Design", "value": ["Imported military-grade ergonomic side knob"]},
+  {"name": "Maintenance System", "value": ["Special non-stick material waste tank"]}
+],
+  "id": "minux-s700a-rotary-microtome",
+  "sub_category_id": "rwd"
+}

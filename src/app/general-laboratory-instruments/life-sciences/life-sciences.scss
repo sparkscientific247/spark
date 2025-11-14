@@ -37,7 +37,7 @@
       font-weight: 600;
     }
      p{
-      color: #333;
+      color: #333 !important;
      }
   }
   .btn {
@@ -45,5 +45,10 @@
     color: #fff;
     border-radius: 9px;
     padding: 10px 12px;
+  }
+  .text-center{
+    p{
+      color: #333 !important;
+    }
   }
 }

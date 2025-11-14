@@ -1,8 +1,10 @@
 <ul class="ps-3 mb-0">
     @for(subCategory of subCategories; track subCategory.id) {
-    <li [routerLink]="'/' + subCategory.id" [ngClass]="{ 'highlight-sub': subCategory.name === highlightedSubcategory }"
+    <li>
+
+    <a [routerLink]="'/' + subCategory.id" [ngClass]="{ 'highlight-sub': subCategory.name === highlightedSubcategory }"
         style="cursor: pointer">
-        {{ subCategory.name }}
+        {{ subCategory.name }}</a>
     </li>
     }
 </ul>

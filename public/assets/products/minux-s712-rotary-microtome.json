@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Minux® Rotary Microtome S712 | RWD | Spark Scientific Pvt Ltd",
+    "description": "Minux® S712 Rotary Microtome by RWD | Advanced Histology Sectioning Microtome Designed for Professional Lab Work | Supplied by Spark Scientific Pvt Ltd",
+    "keywords": "Minux® Rotary Microtome S712, S712 rotary microtome, Minux S712 microtome, rotary microtome S712, lab histology microtome, precision tissue sectioning microtome, buy S712 microtome, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Minux® Rotary Microtome S712",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The Minux® Rotary Microtome S712 is an advanced laboratory histology microtome that accommodates different operating preferences via an innovative combination of manual sectioning and semi-automated preparation. The Minux S712 rotary microtome features a separate control panel making the operation intuitive, where you can easily move the sample forward or back, convert between trimming and sectioning, adjust the thickness, utilize position memory or utilize half-knife. The Minux S712 microtome comes with a 5-inch touch screen with a historic usage record system to record usage and alarm usage to provide full traceability and cost-effective maintenance. This great rotary precision tissue sectioning microtome will serve the demands of any laboratory environment with two-in-one versatility for either high or low-profile blades.  Enhance your histology workflow today with the  Minux® S712 microtome by purchasing through Spark Scientific Pvt Ltd. "
+  ],
+  "product_images": [
+    {
+      "src": "Minux_S712.png",
+      "alt": "Minux S712 Rotary Microtome"
+    }
+  ],
+  "features": [
+    {
+      "name": "Operation Type",
+      "value": ["Semi-automated with manual control option"]
+    },
+    { "name": "Control Interface", "value": ["5-inch color touch screen"] },
+    {
+      "name": "Control Panel",
+      "value": ["Separate panel for all major functions"]
+    },
+    { "name": "Section Thickness Range", "value": ["1-60 μm"] },
+    { "name": "Blade Holder", "value": ["2-in-1 (high & low-profile blades)"] },
+    { "name": "Memory Function", "value": ["Position memory"] },
+    { "name": "Special Functions", "value": ["Half-knife function"] },
+    { "name": "Sample Control", "value": ["Advance and retreat controls"] },
+    {
+      "name": "Mode Conversion",
+      "value": ["Quick trimming/sectioning mode switch"]
+    },
+    {
+      "name": "Safety Features",
+      "value": ["Handwheel locking mechanism, integrated blade guard"]
+    },
+    {
+      "name": "Data Management",
+      "value": ["Historical record system with operation and alarm logs"]
+    },
+    { "name": "Vertical Stroke", "value": ["70 mm"] },
+    { "name": "Specimen Retraction", "value": ["70 μm"] }
+  ],
+  "specifications": [
+    {
+    "name": "Clinical Applications",
+    "value": [
+      "Histopathology laboratories",
+      "Anatomical pathology departments",
+      "Clinical diagnostic centers",
+      "Hospital pathology units",
+      "Medical research facilities"
+    ]
+  },
+  {
+    "name": "Research Applications",
+    "value": [
+      "Neuroscience and brain research",
+      "Biobanking and tissue preservation",
+      "Academic research institutions",
+      "Pharmaceutical development",
+      "Biotechnology research"
+    ]
+  },
+  {
+    "name": "Industrial Applications",
+    "value": [
+      "Quality control laboratories",
+      "Food and agriculture research",
+      "Veterinary pathology",
+      "Forensic science laboratories",
+      "Industrial research and development"
+    ]
+  },
+  {
+    "name": "Specialized Applications",
+    "value": [
+      "Delicate tissue processing",
+      "Serial section preparation",
+      "High-precision thin sections",
+      "Routine histology workflows",
+      "Tissue microarray preparation"
+    ]
+  }
+  ],
+  "id": "minux-s712-rotary-microtome",
+  "sub_category_id": "rwd"
+}

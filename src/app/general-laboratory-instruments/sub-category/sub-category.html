@@ -26,7 +26,7 @@
  <!-- Always add container-fluid -->
   <div class="container-fluid">
     <!-- Conditionally add container class if slug === 'instruments' -->
-    <div [ngClass]="slug === 'instruments' ? 'container' : ''">
+    <!-- <div [ngClass]="slug === 'instruments' ? 'container' : ''"> -->
   <div class="row">
     <!-- Sidebar (only for instruments) -->
     <div class="col-lg-3 col-md-12 mb-4" *ngIf="slug === 'instruments'">
@@ -62,8 +62,8 @@
 
             <div class="row g-3 mt-4">
               @for(product of products; track product) {
-              <div class="col-lg-3 col-md-4 col-sm-12" #productCard>
-                <app-product-card [product]="product" [activeProductId]="activeProductId"></app-product-card>
+              <div class="col-lg-3 col-md-4 col-sm-12 d-flex" #productCard>
+                <app-product-card  class="flex-fill"  [product]="product" [activeProductId]="activeProductId"></app-product-card>
               </div>
               }
               <!-- No Results Message -->
@@ -79,7 +79,7 @@
             </div>
           </div>
         </div>
-      </div>
+      <!-- </div> -->
     </div>
     </div>
 </div>

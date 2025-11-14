@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "M1324R High-Speed Refrigerated Microcentrifuge | RWD | Spark Scientific Pvt Ltd",
+    "description": "M1324R High-Speed Refrigerated Microcentrifuge by RWD | Compact Cooling Centrifuge for Molecular Biology Labs | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "M1324R High-Speed Refrigerated Microcentrifuge, M1324R refrigerated microcentrifuge, high speed refrigerated microcentrifuge, lab microcentrifuge with cooling, refrigerated microcentrifuge for molecular biology, buy high speed microcentrifuge, refrigerated microcentrifuge instrument, Spark Scientific Pvt Ltd"
+  },
+  "heading": "M1324R High-Speed Refrigerated Microcentrifuge",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The M1324R High-Speed Refrigerated Microcentrifuge is a user-friendly laboratory microcentrifuge with refrigeration capabilities that is designed to simplify and accelerate the workflow in your lab or research setting. This high speed refrigerated microcentrifuge has powerful performance, achieving speeds of up to 15,800 rpm (23,444×g) and achieving stable temperatures between -10°C to 40°C. It has fast cooling, reaching 4°C from room temperature in 8 minutes. Designed with user-friendliness in mind, it has a standard 24-place quick-lock rotor which can accommodate both PCR tubes and spin columns, making it the optimum refrigerated microcentrifuge for molecular biology. With 12 user-defined programs, small benchtop space, and intuitive one-click touchscreen control, the M1324R improves efficiency in any biological lab environment. Buy this high-speed microcentrifuge from Spark Scientific Pvt Ltd to experience reliable high-performance centrifugation."
+ ],
+  "product_images": [
+    {
+      "src": "M1324R High-Speed.png",
+      "alt": "M1324R High-Speed Refrigerated Microcentrifuge"
+    }
+  ],
+  "features": [
+    { "name": "Max. Speed", "value": ["15,800 rpm"] },
+    { "name": "Max. RCF", "value": ["23,444×g"] },
+    { "name": "Max. Capacity", "value": ["5 mL × 10"] },
+    { "name": "Display", "value": ["Touch screen"] },
+    { "name": "Program", "value": ["12 user-defined programs"] },
+    { "name": "Temperature Control", "value": ["-10°C to 40°C"] },
+    { "name": "Noise Level", "value": ["<54 dB(A)"] },
+    { "name": "Dimension (W×H×D)", "value": ["500 × 300 × 280 mm"] },
+    { "name": "Weight (with rotor)", "value": ["≤35 kg"] }
+  ],
+  "specifications": [
+    {
+      "value": ["Pelleting"]
+    },
+    {
+      "value": ["Extractions"]
+    },
+    {
+      "value": ["Purifications"]
+    },
+    {
+      "value": ["Concentrates "]
+    },
+    {
+      "value": ["Phase Separations"]
+    },
+    {
+      "value": ["Receptor Binding"]
+    },
+    {
+      "value": ["Rapid Sedimentation"]
+    }
+  ],
+  "id": "m1324r-high-speed-refrigerated-microcentrifuge",
+  "sub_category_id": "rwd"
+}

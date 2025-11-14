@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "Z52 VET | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Advanced veterinary diagnostic analyzer Z52 VET by ZYBIO delivers precise results for veterinary labs. Provided by Spark Scientific Pvt Ltd.",
+    "keywords": "Z52 VET, veterinary diagnostic system, animal laboratory instrument, veterinary diagnostics analyzer, Zybio VET series,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Z52 VET",
+  "sub_heading": "",
+  "overview": [
+    "The Z52 VET is the latest in veterinary diagnostics by offering lab-quality accuracy to animal health providers. This state-of-the-art hematology analyzer has a 5-part differential, which gives effective and reliable white blood cell differentiation using laser-scattering and flow cytometry technology, allowing veterinary professionals to support the diagnosis of inflammation and infections in companion and large animals.  The Z52 VET's precise measurement of RBC and HGB parameters permits practitioners to diagnose and evaluate potential anemia and nutritional needs with confidence. The Z52 VET was specifically designed for veterinary clinics, practices, hospitals, and research settings, while also providing high-quality performance with ease of use. The Z52 VET hematology analyzer is a member of the Zybio VET family of trusted blood analyzers that set a new standard for complete blood analysis among veterinarians to provide reliable diagnostics that ensure better outcomes for all patients. Trust Spark Scientific to provide the best diagnostic opportunities for quality animal health care. "
+  ],
+  "product_images": [
+    {
+      "src": "z52-vet.png",
+      "alt": "Z52 VET"
+    }
+  ],
+  "features": [
+    {
+      "name": "5-Part Differentiation",
+      "value": [
+        "Uses a sophisticated laser-scatter and flow cytometry system for precise determination of neutrophils, lymphocytes, monocytes, eosinophils, and basophils."
+      ]
+    },
+    {
+      "name": "Red Blood Cell/Hemoglobin Values - High Accuracy",
+      "value": [
+        "Provides a high degree of accuracy to assess red blood cell information, as a whole, for reliability of anemia and nutritional status."
+      ]
+    },
+    {
+      "name": "Enhanced Flow Cytometry Technology",
+      "value": [
+        "Higher accuracy for counting and identifying cells than traditional counting methods."
+      ]
+    },
+    {
+      "name": "Complete Species Compatibility",
+      "value": [
+        "Offers precise analysis capabilities on both companion animal and livestock species."
+      ]
+    },
+    {
+      "name": "Easy to Use",
+      "value": [
+        "Fast workflow with an intuitive user interface for ease of operation in a busy veterinary practice."
+      ]
+    },
+    {
+      "name": "Other Comprehensive Diagnostic Capabilities",
+      "value": [
+        "Quickly investigate inflammation, infection, and hematological diseases."
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Complete Health Assessment",
+      "value": [
+        "Routine evaluations of wellness and preventive care in animal hospitals and veterinarians."
+      ]
+    },
+    {
+      "name": "Diagnosis of Inflammatory Conditions",
+      "value": [
+        "Accurate diagnosis of infectious and inflammatory diseases in animals."
+      ]
+    },
+    {
+      "name": "Evaluation of Anemia",
+      "value": [
+        "The evaluation of red blood cells in animals for the diagnosis or monitoring of anemia."
+      ]
+    },
+    {
+      "name": "Monitoring of Nutritional Status",
+      "value": [
+        "Assessment of animal nutritional status by using hematological parameters."
+      ]
+    },
+    {
+      "name": "Veterinary Research Use",
+      "value": [
+        "Advanced research studies in hematology in veterinary research institutions and universities."
+      ]
+    },
+    {
+      "name": "Large Animal Practice",
+      "value": [
+        "Health monitoring and disease diagnosis in equine, bovine, and large animal practices."
+      ]
+    }
+  ],
+  "id": "z52-vet",
+  "sub_category_id": "zybio"
+}

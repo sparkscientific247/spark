@@ -1,67 +1,65 @@
 {
-
   "meta": {
     "title": "Odyssey XF | Life Sciences | Spark Scientific Pvt Ltd",
     "description": "Discover the Odyssey XF Imaging System from Spark Scientific Pvt Ltd – advanced fluorescence and chemiluminescence imaging for high-resolution Western blot and gel analysis with unmatched precision.",
     "keywords": "Odyssey XF, Odyssey XF Imaging System, LICORbio Odyssey XF, Near-Infrared (NIR) imaging, Chemiluminescent detection, FieldBrite™ technology, two-channel multiplex fluorescence, Chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels, Image Studio™ Software, Empiria Studio® Software, LI-COR® Acquisition Software, Workflow-driven image acquisition & analysis"
   },
-  "heading": "Odyssey XF",
+  "heading": "Odyssey® XF",
   "sub_heading": "Life Sciences",
   "overview": [
-    "The Odyssey XF Imaging System from LICORbio is the most flexible imaging system on the market for sophisticated imaging tasks.  It has built-in Near-Infrared (NIR) imaging, chemiluminescent sensing, and patented FieldBrite™ technology that make it more sensitive, evenly lit, and able to see a wide variety of colors.  Researchers can clearly and consistently image chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels.  The system's two-channel multiplex fluorescence makes it possible to find numerous targets on the same blot, which speeds up workflows.  It uses Image Studio™ Software, Empiria Studio® Software, and LI-COR® Acquisition Software to make sure that image acquisition and analysis are done in a way that is driven by workflow, which leads to dependable, publication-quality results.  The Odyssey XF Imaging System sets a new standard for excellence in life science research by providing findings you can trust every time."
+    "The Odyssey® XF Imaging System from LICORbio™ is the most flexible imaging system on the market for sophisticated imaging tasks.  It has built-in Near-Infrared (NIR) imaging, chemiluminescent sensing, and patented FieldBrite™ technology that make it more sensitive, evenly lit, and able to see a wide variety of colors.  Researchers can clearly and consistently image chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels.  The system's two-channel multiplex fluorescence makes it possible to find numerous targets on the same blot, which speeds up workflows.  It uses Image Studio™ Software, Empiria Studio® Software, and LI-COR™ Acquisition Software to make sure that image acquisition and analysis are done in a way that is driven by workflow, which leads to dependable, publication-quality results.  The Odyssey® XF Imaging System sets a new standard for excellence in life science research by providing findings you can trust every time."
   ],
   "product_images": [
     {
-      "src": "Odyssey-xf.png",
+      "src": "Odyssey-xf.webp",
       "alt": "Odyssey XF"
     }
-
   ],
   "aplications": [
-  {
-    "name": "Applications",
-    "image": {
-      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-      "alt": "Applications Image"
-    },
-    "value": [
-      "Glycoprotein Staining",
-      "Nucleic Acid Gel Imaging",
-      "Fluorescent Gel Staining",
-      "Quantitative Western Blots",
-      "Chemiluminescent Western Blots",
-      "Protein Arrays",
-      "Fluorescent Proteins"
-    ]
-  }
-],
- "specifications": [
+    {
+      "name": "Applications",
+      "image": {
+        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
+        "alt": "Applications Image"
+      },
+      "value": [
+        "Glycoprotein Staining",
+        "Nucleic Acid Gel Imaging",
+        "Fluorescent Gel Staining",
+        "Quantitative Western Blots",
+        "Chemiluminescent Western Blots",
+        "Protein Arrays",
+        "Fluorescent Proteins"
+      ]
+    }
+  ],
+  "specifications": [
     {
       "name": "Optical System",
       "value": [
         {
           "key": "Image Field Size",
-          "value": "25 cm W × 18 cm D (9.8” W × 7.1” D)"
+          "value": "12 cm W × 10 cm D (4.7″ W × 3.9″ D)"
         },
         {
-          "key": "Scan Area (Chemi)",
-          "value": "15 cm W × 11 cm D (5.9” W × 4.3” D)"
+          "key": "XF Imaging Tray Inside Dimensions",
+          "value": "14 cm W × 12 cm D (5.5″ W × 4.7″ D)"
         },
         {
           "key": "Resolution",
-          "value": "5, 10, 20, 50, or 100 µm"
+          "value": "125 µm"
         },
         {
-          "key": "Dynamic Range*",
-          "value": ">6 logs for chemiluminescence (optional) and fluorescence"
+          "key": "Dynamic Range",
+          "value": "> 6 logs (in a single acquisition)"
         },
         {
           "key": "Detectors",
-          "value": "sCMOS image sensor; CCD sensor for chemiluminescence"
+          "value": "Low-noise CCD, thermoelectrically cooled (CCD pixel size: 6.45 µm)"
         },
         {
-          "key": "Focusing",
-          "value": "Microscope adjustable -1 to 5 mm above scan bed for optimal signal-to-noise ratio"
+          "key": "Light Sources",
+          "value": "525 nm LED; solid-state diode lasers at 685 nm & 785 nm"
         }
       ]
     },
@@ -70,15 +68,15 @@
       "value": [
         {
           "key": "Laser Lifetime",
-          "value": "685 & 785 nm: 20,000 hrs; 488 & 520 nm: 40,000 hrs"
+          "value": "20,000 hours"
         },
         {
           "key": "Safety",
           "value": "Class 1 Laser Product"
         },
         {
-          "key": "Light Sources",
-          "value": "RGB LED (trans-illumination); RGB LED (reflective illumination); Solid-state diode lasers at 488, 520, 685, 785 nm"
+          "key": "Uniformity",
+          "value": "Patented FieldBrite™ XT² Technology, coefficient of variation (CV) < 3% across field"
         }
       ]
     },
@@ -87,15 +85,15 @@
       "value": [
         {
           "key": "Dimensions (Instrument Only)",
-          "value": "61 cm W × 76 cm D × 38 cm H (24” W × 30” D × 15” H)"
+          "value": "41.4 cm W × 47.0 cm D × 67.3 cm H (16.3″ W × 18.5″ D × 26.5″ H)"
         },
         {
-          "key": "Height with Lid Open",
-          "value": "71 cm (28”)"
+          "key": "Depth with Imaging Drawer Open",
+          "value": "59.7 cm (23.5″)"
         },
         {
           "key": "Weight",
-          "value": "55 kg (121 lbs) with chemiluminescence module; 52 kg (115 lbs) without module"
+          "value": "27 kg (60 lbs)"
         }
       ]
     },
@@ -103,7 +101,7 @@
       "name": "Note",
       "value": [
         {
-          "value": "*Dynamic range obtained in a single acquisition. Specifications subject to change without notice."
+          "value": "*Dynamic range is obtained in a single acquisition. Specifications subject to change without notice."
         }
       ]
     }
@@ -112,4 +110,3 @@
 
   "sub_category_id": "li-cor-bio"
 }
-

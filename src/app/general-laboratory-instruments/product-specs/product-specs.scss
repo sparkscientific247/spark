@@ -14,7 +14,7 @@
 
     .spec-list {
       list-style: none;
-      padding-left: 20px;
+      padding-left: 0px;
 
       li {
         margin-bottom: 6px;
@@ -29,11 +29,12 @@
     }
   }
   .specifications-section {
-    background-color: #fff;
+    background-color: #f9f9f9;
+       border: 1px solid #eee;
     margin-top: 30px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+
     .row {
-      margin: 0 50px;
+      // margin: 0 50px;
     }
 
     h5 {
@@ -54,16 +55,10 @@
       list-style: none;
       padding-left: 0;
 
-      li::before {
-        content: "\2022";
-        color: #333;
-        display: inline-block;
-        width: 1em;
-        margin-left: 0;
-      }
+
 
       li {
-        margin-bottom: 6px;
+        margin-bottom: 3px;
         color: #333;
         font-family: "Inter", sans-serif;
         font-size: 16px;

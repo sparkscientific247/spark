@@ -1,0 +1,94 @@
+.modal-dialog {
+  max-width: 500px;
+
+  .modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    background: #f9f9f9;
+    // ---------------------------
+    // Header
+    // ---------------------------
+    .modal-header {
+      padding: 1.2rem 1.5rem;
+      background: #f9f9f9;
+      border-bottom: 1px solid #eee;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+
+      .modal-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #333;
+      }
+    }
+
+    // ---------------------------
+    // Body
+    // ---------------------------
+    .modal-body {
+      padding: 1.8rem;
+
+      form {
+        .form-control,
+        textarea {
+          border-radius: 8px;
+          padding: 0.75rem;
+
+          &:focus {
+            border-color: #ff0020;
+            box-shadow: 0 0 0 0.2rem rgba(#ff0020, 0.25);
+          }
+        }
+
+        textarea {
+          resize: none;
+        }
+
+        label {
+          font-weight: 500;
+          margin-bottom: 4px;
+        }
+      }
+    }
+
+    // ---------------------------
+    // Footer
+    // ---------------------------
+    .modal-footer {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid #eee;
+
+      .btn {
+        padding: 0.6rem 1.4rem;
+        font-weight: 500;
+        border-radius: 8px;
+      }
+
+      .btn-danger {
+        background-color: #ff0020;
+        color: #fff !important;
+        border: none;
+
+        &:hover {
+          background-color: #ff0020;
+        }
+      }
+    }
+  }
+}
+
+// ===============================
+// Media Queries
+// ===============================
+@media (max-width: 576px) {
+  .modal-dialog {
+    margin: 1rem;
+
+    .modal-content {
+      .modal-body {
+        padding: 1.2rem;
+      }
+    }
+  }
+}

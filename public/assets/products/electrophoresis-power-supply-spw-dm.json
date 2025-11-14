@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Electrophoresis Power Supply (SPW-DM) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SPW-DM electrophoresis power supply ensures stable voltage/current for DNA and protein gel runs. Trusted for research labs. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "Electrophoresis Power Supply (SPW-DM), electrophoresis power supply, dual-module, programmable power supply, high current electrophoresis, ServiceBio SPW-DM, , Spark Scientific Pvt Ltd"
+  },
+  "heading": "Electrophoresis Power Supply (SPW-DM)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Introducing the Servicebio SPW-DM, an advanced electrophoresis power supply with dual-module capability and programmability, by Spark Scientific. The SPW-DM is designed for high-current electrophoresis and offers superior stability and control. Independent dual-system operation allows electrophoresis experiments to run simultaneously in constant current, constant voltage, and gradient modes, with no crosstalk. The high-definition touchscreen enables real-time adjustment and monitoring of experimental parameters. Intelligent PID-controlled output, multiple programmability modes, and comprehensive protection safeguards provide a reliable and accurate power supply solution for advanced research in biology and medical research. The unique memory function can restart power supply settings after a power interruption, ensuring troubleshooting-free performance."
+  ],
+  "product_images": [
+    {
+      "src": "electrophoresis-power-supply-spw-dm.png",
+      "alt": "Electrophoresis Power Supply (SPW-DM)"
+    },
+    {
+      "src": "electrophoresis-power-supply-spw-dm-2.png",
+      "alt": "Electrophoresis Power Supply (SPW-DM)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Gel Casting Stand (BVE-4-ZJ)"
+      }
+    }
+  ],
+  "id": "electrophoresis-power-supply-spw-dm",
+  "sub_category_id": "service-bio"
+}

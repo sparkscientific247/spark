@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "EXI 1800 Fully Auto - Chemiluminescence Immunoassay Analyzer | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "High-performance EXI 1800 chemiluminescence immunoassay analyzer by ZYBIO for precise diagnostics. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "EXI 1800 Fully Auto, Chemiluminescence Immunoassay Analyzer, EXI 1800, automated immunoassay system, tumor markers, thyroid, fertility, COVID-19, Zybio immunoassay,Spark Scientific Pvt Ltd"
+  },
+  "heading": "EXI 1800 Fully Auto - Chemiluminescence Immunoassay Analyzer",
+  "sub_heading": "",
+  "overview": [
+    "The EXI 1800 Fully Auto Chemiluminescence Immunoassay Analyzer embodies the highest level of automated diagnostic capability, boasting unmatched precision and efficiency appropriate for today's laboratory. Features include patented magnetic separation technology that is along with Vortexing mixing technology without any coming into contact with samples, providing higher sensitivity detection, consistency, and precision. The EXI 1800 features a time to first result of just 15 minutes and can perform up to 180 tests per hour ultimately allowing you to efficiently assess high-volume testing without sacrificing accuracy. The EXI 1800 is set up for user convenience with a 15-inch HD touchscreen, intelligent auto-maintenance and continuous reagent loading. With multiple sample types and testing modes, the EXI 1800 offers a menu of tests covering tumor markers, thyroid function, fertility hormones, and a variety of infectious disease tests including COVID-19.  Rely on Zybio and Spark Scientific for a dependable immunoassay solution that combines sophisticated technology with intuitive operation for efficient laboratory operation."
+  ],
+  "product_images": [
+    {
+      "src": "exi-1800-fully-auto-chemiluminescence-analyzer.png",
+      "alt": "EXI 1800 Chemiluminescence Immunoassay Analyzer"
+    }
+  ],
+  "features": [
+    {
+      "name": "Innovative Magnetic Separation",
+      "value": [
+        "Increases detection sensitivity and accuracy, yielding superior analytical performance."
+      ]
+    },
+    {
+      "name": "High-Throughput Capability",
+      "value": [
+        "Up to 180 tests or assays can be run per hour, first result in as little as 15 minutes."
+      ]
+    },
+    {
+      "name": "Revolutionary Mixing Technology",
+      "value": [
+        "Utilizes no contact vortex mixing to ensure complete and consistent magnetic bead resuspension."
+      ]
+    },
+    {
+      "name": "Advanced Incubation System",
+      "value": [
+        "A stable temperature is maintained with little fluctuation, allowing exceptional repeatability of results."
+      ]
+    },
+    {
+      "name": "Walk-Away Automation",
+      "value": [
+        "Features a large consumable capacity and ability to continuously load reagent for extended, hands-free testing."
+      ]
+    },
+    {
+      "name": "Easy to Use Interfaces",
+      "value": [
+        "A 15-inch HD touchscreen with a graphical interface. Multi-language supported."
+      ]
+    },
+    {
+      "name": "Dual Substrate System",
+      "value": [
+        "In-house designed for easy replacement and flexible reagent management."
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "name": "Cancer",
+      "value": [
+        "Quantitative evaluation of tumor markers for screening and tracking."
+      ]
+    },
+    {
+      "name": "Thyroid Function",
+      "value": [
+        "Comprehensive assessment of thyroid hormone for diagnosis and management of thyroid disorders."
+      ]
+    },
+    {
+      "name": "Fertility and Endocrinology",
+      "value": [
+        "Assess and measure reproductive hormones for fertility and endocrine evaluation."
+      ]
+    },
+    {
+      "name": "Infectious Disease Serology",
+      "value": [
+        "Large scale testing of pathogens including SARS-CoV-2 (COVID-19) antibody testing."
+      ]
+    },
+    {
+      "name": "Cardiac Markers",
+      "value": [
+        "Measurement of cardiac markers for cardiovascular disease risk and management."
+      ]
+    },
+    {
+      "name": "Routine Health Screening",
+      "value": [
+        "Efficient processing of various immunoassay panels for wellness and diagnostic screening."
+      ]
+    }
+  ],
+  "id": "exi-1800-fully-auto-chemiluminescence-analyzer",
+  "sub_category_id": "zybio"
+}

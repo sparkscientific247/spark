@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Exclusive dual-use of MILabs’ Optical Imaging module | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab’s exclusive dual-use optical imaging module supports flexible multimodal workflows. Available with expert support from Spark Scientific Pvt Ltd.",
+    "keywords": "Exclusive dual-use of MILabs’ Optical Imaging module, Dual-use optical imaging module, Docking station optical imaging, Bench-top optical imaging system, Portable optical imaging unit, Optical box for multimodal integration, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Exclusive Dual-Use of MILabs’ Optical Imaging Module",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd is offering the exclusive use of MILabs’ Optical Imaging module that provides unmatched flexibility. This portable optical imaging unit operates as a high-throughput, bench-top optical imaging system for 2D planar imaging of up to ten mice at once when docked on the bench. The same optical box can then transition to the CT or Nuclear/CT platform for CT-guided 3D Fluorescence (FLT) and Bioluminescence (BLT) Tomography to facilitate sophisticated quantitative analysis. With this dual-use optical imaging module there is no need to shuttle animals, and implementation of multimodal integration is seamless, creating an extraordinarily flexible solution for all preclinical research purposes."
+  ],
+  "product_images": [
+    {
+      "src": "Exclusive-Dual-Use-of-MILabs-Optical-Imaging-Module.png",
+      "alt": "Exclusive Dual-Use of MILabs’ Optical Imaging Module"
+    }
+  ],
+  "features": [
+    { "value":["High-throughput 2D planar imaging"]},
+    { "value":["Seamless transfer between bench and integrated systems"]},
+    { "value":["Enables CT-guided 3D Optical Tomography (FLT/BLT)"]},
+    { "value":["Eliminates animal shuttling for multimodal studies"]}
+
+  ],
+  "specifications": [
+    { "value": ["High-throughput optical screening"] },
+    { "value": ["Deep-tissue quantitative 3D biodistribution studies"] },
+    { "value": ["Multimodal imaging workflows (Optical/CT/Nuclear)"] }
+  ],
+  "id": "exclusive-dual-use-of-milabs-optical-imaging-module",
+  "sub_category_id": "mi-labs"
+}

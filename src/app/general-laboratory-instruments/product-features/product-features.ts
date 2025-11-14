@@ -8,8 +8,9 @@ import Aos from 'aos';
   styleUrl: './product-features.scss'
 })
 export class ProductFeatures implements OnInit {
-  @Input() features: any[] = [];
-
+ @Input() features: { name?: string, value: string[] }[] = [];
+ // New input to know if we need to show Taiji table
+  @Input() isTaijiProduct: boolean = false;
   ngOnInit(): void {
     // Aos.init({
     //   duration: 1000,

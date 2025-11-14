@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Transfer Electrophoresis System (BVT- 4) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO BVT-4 system enables efficient protein transfer for Western blot workflows. Robust design for research labs. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "Transfer Electrophoresis System (BVT- 4),transfer electrophoresis system, 4-membrane transfer, BVT-4, protein blotting, gel to membrane transfer, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Transfer Electrophoresis System (BVT-4)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Improve your laboratory efficiency with the ServiceBio BVT-4 Transfer Electrophoresis System from Spark Scientific. The BVT-4 allows high-throughput protein blots by performing simultaneous 4-membrane transfers, completing gel-to-membrane transfer in just 20-40 minutes. Designed to work seamlessly with BVE-4 systems, it ensures efficient transfer of proteins and nucleic acids. The BVT-4 features a durable, high-clarity polycarbonate tank, color-coded clamps with handles for quick setup, and supports an ice bath to prevent overheating during high-power electrophoresis. Ideal for Western blotting, the BVT-4 enables rapid processing and a streamlined workflow, delivering consistent, high-quality results for downstream analysis in demanding life sciences research environments."
+  ],
+  "product_images": [
+    {
+      "src": "transfer-electrophoresis-system-bvt-4.png",
+      "alt": "Transfer Electrophoresis System (BVT-4)"
+    },
+    {
+      "src": "transfer-electrophoresis-system-bvt-4-2.png",
+      "alt": "Transfer Electrophoresis System (BVT-4)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Transfer Electrophoresis System (BVT-4)"
+      }
+    }
+  ],
+  "id": "transfer-electrophoresis-system-bvt-4",
+  "sub_category_id": "service-bio"
+}

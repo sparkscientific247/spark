@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "R415 VentStar Small Animal Ventilator | RWD | Spark Scientific Pvt Ltd",
+    "description": "R415 VentStar Small Animal Ventilator by RWD | Advanced Ventilation Support for Rodent & Small Animal Research Labs | Supplied by Spark Scientific Pvt Ltd",
+    "keywords": "R415 VentStar Small Animal Ventilator, small animal ventilator, R415 VentStar ventilator, ventilator for rodents, lab animal mechanical ventilator, buy animal ventilator, respiratory support for small animals, Spark Scientific Pvt Ltd"
+  },
+  "heading": "R415 VentStar Small Animal Ventilator",
+  "sub_heading": "",
+  "overview": [
+    "The R415 VentStar Small Animal Ventilator by Spark Scientific Pvt Ltd is a lab animal mechanical ventilator that provides accurate respiratory support for small animals. This sophisticated ventilator for small animals, including rodents such as mice, rats, and guinea pigs (10 g-1 kg), ensures a stable breathing pattern during medically urgent procedures and has been developed specifically to manage breathing in a variety of procedures where the small animal is under anesthesia or mechanical control. The R415 VentStar ventilator is an essential ventilator in creating models of myocardial ischemia, evaluating lung mechanics, and various surgical procedures involving research. A reliable small animal ventilator, the R415 VentStar provides stability and reliability for biomedical studies. Contact Spark Scientific Pvt Ltd to buy an animal ventilator that provides accuracy, precision, and ease of use for your laboratory. Learn more about the R415 VentStar today."
+  ],
+  "product_images": [
+    {
+      "src": "r415-ventstar.png",
+      "alt": "R415 VentStar Small Animal Ventilator"
+    }
+  ],
+  "features": [
+    {
+      "name": "Animal Compatibility",
+      "value": [
+        "Recommended Weight Range – 10g - 1 kg",
+        "Supported Species – Mouse, Rat, Guinea Pig"
+      ]
+    },
+    {
+      "name": "Ventilation Parameters",
+      "value": [
+        "Tidal Volume (TV) Range – 0.05ml - 5ml (Resolution: 0.001ml)",
+        "Peak Inspiratory Pressure (PIP) Range – 1 - 50 cmH₂O (Resolution: 1 cmH₂O, Accuracy: ±0.7 cmH₂O)",
+        "PEEP Range – 0 - 10 cmH₂O (Resolution: 1 cmH₂O)",
+        "Breath Rate – 10 - 300 bpm",
+        "I:E Ratio – 20% - 80%"
+      ]
+    },
+    {
+      "name": "Other Features",
+      "value": [
+        "Sigh Breath – Frequency: Every 10-999 Breaths or Manual; Volume: 0-20% of TV or PIP",
+        "Safety Alarms – Over-pressure, Under-pressure, Occlusion, High PEEP"
+      ]
+    },
+    {
+      "name": "Display & Communication",
+      "value": [
+        "Display – 7\" LCD resistive touchscreen",
+        "Remote Communication – RS-485"
+      ]
+    },
+    {
+      "name": "Physical Dimensions",
+      "value": ["Size – 320 x 210 x 180 mm", "Weight – 5.1 kg"]
+    },
+    {
+      "name": "Power & Environmental",
+      "value": [
+        "Power Supply – 100-240V AC, 50/60Hz",
+        "Input Power – 24V DC, 40W Max (Adapter)",
+        "Operating Temperature – 4°C - 40°C (40°F - 104°F)",
+        "Operating Humidity – 20% - 80% non-condensing",
+        "Storage Conditions – -10°C - 70°C (14°F - 158°F), 20% - 80%"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Suitable for mice to guinea pigs range from 10g to 1kg"] },
+    {
+      "value": [
+        "Convenient for the setting of animal ventilator data by inputting animal weight"
+      ]
+    },
+    { "value": ["Built-in VCV and PIPCV working mode"] },
+    { "value": ["Real-time graphical display of tracheal pressure"] },
+    {
+      "value": [
+        "Touch Screen with a 75-degree visual surface design for easy operation"
+      ]
+    },
+    {
+      "value": [
+        "Provide safe and effective intermittent positive pressure ventilation (IPPV), volume and pressure modes are available"
+      ]
+    },
+    {
+      "value": [
+        "Sound, intelligent text, error code and other fault alarm alerts"
+      ]
+    }
+  ],
+  "id": "r415-ventstar-small-animal-ventilator",
+  "sub_category_id": "rwd"
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Small Animal In Vivo Imaging System | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD in Small Animal In Vivo Imaging System designed for non-invasive small animal fluorescence and bioluminescence studies. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "Spark Scientific Pvt Ltd has a state-of-the-art small animal in vivo imaging system designed for superior preclinical optical imaging. It is a flexible, purpose-built platform for preclinical imaging of small animals, allowing specific imaging of small animal molecular targets. Our system provides high sensitivity data for both bioluminescence and fluorescence imaging for researchers for non-invasive, real-time imaging in better understanding disease mechanisms, and evaluating therapeutic efficacy. This imaging system is perfect for preclinical imaging of oncology, immunology and drug development. Our small animal in vivo imaging system provides the high sensitivity data needed for clinically relevant research breakthroughs. If you are looking to purchase a small animal imaging system that values dependability, with high performance, Spark Scientific Pvt Ltd makes an excellent choice. Get in touch with us, and we will help you enhance your research."
+  },
+  "heading": "Small Animal In Vivo Imaging System",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd has a state-of-the-art small animal in vivo imaging system designed for superior preclinical optical imaging. It is a flexible, purpose-built platform for preclinical imaging of small animals, allowing specific imaging of small animal molecular targets. Our system provides high sensitivity data for both bioluminescence and fluorescence imaging for researchers for non-invasive, real-time imaging in better understanding disease mechanisms, and evaluating therapeutic efficacy. This imaging system is perfect for preclinical imaging of oncology, immunology and drug development. Our small animal in vivo imaging system provides the high sensitivity data needed for clinically relevant research breakthroughs. If you are looking to purchase a small animal imaging system that values dependability, with high performance, Spark Scientific Pvt Ltd makes an excellent choice. Get in touch with us, and we will help you enhance your research."
+  ],
+  "product_images": [
+    {
+      "src": "small-animal-in-vivo-imaging-system.png",
+      "alt": "Small Animal In Vivo Imaging System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Imaging Modules",
+      "value": [
+        "Core Imaging: Fluorescence, Bioluminescence, Spectral High-Resolution",
+        "Advanced Module: X-Ray Imaging (MOIS HTX only)",
+        "Upgrade Options: Upconversion Fluorescence Imaging (UCFI)"
+      ]
+    },
+    {
+      "name": "Detector Performance",
+      "value": [
+        "Camera Type: Back-illuminated Scientific-grade CCD",
+        "Operating Temperature: -70°C (MOIS HTP) / -90°C (MOIS HT/HTX)",
+        "Resolution: 1024 x 1024 Pixels",
+        "Aperture: F-Stop ≤ 0.95",
+        "Field of View (FOV): 2.5 x 2.5 cm to 25 x 25 cm",
+        "Quantum Efficiency: ≥ 90% (500-700 nm range)"
+      ]
+    },
+    {
+      "name": "Illumination & Optics",
+      "value": [
+        "Light Source: 150W Halogen-tungsten Broadband Source",
+        "Excitation Filters: 19 Filters",
+        "Emission Filters: 7 Filters"
+      ]
+    },
+    {
+      "name": "Software Suite",
+      "value": [
+        "Acquisition: Real-time multi-mode imaging with time-series and synchronous modules",
+        "Analysis: Offline workstation for image analysis, time spectrum, and quantitative modules"
+      ]
+    },
+    {
+      "name": "Animal Handling & Environment",
+      "value": [
+        "Chamber Capacity: Multi-animal imaging chamber with 5 channels",
+        "Temperature Control: 20°C to 40°C (±0.1°C accuracy)",
+        "Anesthesia System: Integrated isoflurane control (0.5% - 5% adjustable)"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Cancer"] },
+    { "value": ["Drug Development"] },
+    { "value": ["Immunity & Stem Cells"] },
+    { "value": ["Developmental Biology"] },
+    { "value": ["Neuroscience"] },
+    { "value": ["Genetics & Molecular Biology"] }
+  ],
+  "id": "small-animal-in-vivo-imaging-system",
+  "sub_category_id": "rwd"
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "R821 /FR-21Tricolor Multichannel Fiber Photometry System | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD R821 / FR-21 Tricolor Multichannel Fiber Photometry System enabling multi-channel neural fluorescence recording. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System, tricolor fiber photometry system, R821 photometry, three-color fiber photometry, multichannel photometry system, in vivo calcium & neurotransmitter imaging, triple channel fiber photometry, buy tricolor fiber photometry, Spark Scientific Pvt Ltd"
+  },
+  "heading": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System",
+  "sub_heading": "",
+  "overview": [
+    "The R821/FR-21 Tricolor Multichannel Fiber Photometry System, offered by Spark Scientific Pvt Ltd, is a cutting-edge system for multifunctional in vivo neural recording. It is a revolutionary three-color fiber photometry system that employs excitation wavelengths of 410 nm, 470 nm, and 560 nm, enabling recording of the brain's neural signals in real time, with multiple channels at once. The R821 photometry system incorporates the 410 nm wavelength as an excitation reference in order to effectively remove noise, while the other two wavelengths can target green or red fluorescent indicators of neuronal activity, including indicators such as GCaMP, dLight, RCaMP, or jrGECO1a. The system supports simultaneous recording of up to 9 channels. The multichannel photometry system provides the ability to monitor multiple channel changes in relation to calcium dynamics or neurotransmitter dynamics in complex experimental designs in a one-system framework. Overall, this provides exceptional flexibility for complex, flexible applications in advanced neuroscience research."
+  ],
+  "product_images": [
+    {
+      "src": "R821-FR21-Tricolor-Fiber-Photometry-System.png",
+      "alt": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System"
+    }
+  ],
+  "features": [
+    { "value": ["Three excitation wavelengths (410 nm, 470 nm, 560 nm)"] },
+    { "value": ["Up to 9 simultaneous recording channels"] },
+    { "value": ["Dual highly sensitive detectors for interference-free acquisition"] },
+    { "value": ["Professional software with no programming required"] },
+    { "value": ["Multiple acquisition modes (continuous, triggered, timed)"] },
+    { "value": ["Real-time DeltaF/F display"] },
+    { "value": ["Full optogenetics compatibility"] },
+    { "value": ["Stable long-term recording (500+ hours)"] }
+  ],
+  "specifications": [
+    { "value": ["Calcium and neurotransmitter imaging at the same time"] },
+    { "value": ["Multiregional analysis of neural circuits"] },
+    { "value": ["Studies of learning and memory"] },
+    { "value": ["Research on reward and addiction"] },
+    { "value": ["Studies of emotional behavior"] },
+    { "value": ["Research into psychiatric and neurodegenerative diseases"] },
+    { "value": ["Study of circadian rhythms and sleep"] },
+    { "value": ["Neural correlates of social behavior"] }
+  ],
+  "id": "r821-fr21-tricolor-fiber-photometry-system",
+  "sub_category_id": "rwd"
+}

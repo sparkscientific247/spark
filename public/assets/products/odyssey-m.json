@@ -4,14 +4,14 @@
     "description": "The Odyssey M from Spark Scientific Pvt Ltd is a multifunctional imager offering superior quantitative imaging for Western blots, plates, and slides with exceptional clarity and performance.",
     "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
   },
-  "heading": "Odyssey M",
+  "heading": "Odyssey® M",
   "sub_heading": "Imaging System",
   "overview": [
-    "The Odyssey M Imaging System, produced by LI-COR, is capable of handling high-performance applications and is an advanced Odyssey M multimodal imager.  Featuring a powerful sCMOS image sensor with 5-micron resolution, the Odyssey M can provide precise measurement capabilities with true six-log dynamic range for reproducing detection in all conditions. This 19-channel multimodal imager features a line-scanning technology for rapid, accurate acquisition and an onboard chemiluminescence module for live imaging of western blots.  The Odyssey M Imaging System supports multiplex fluorescence imaging across both visible and NIR wavelengths, allowing for a wide variety of assays and imaging applications.  The Odyssey M is specific ally designed for easy integration with Image Studio Software™, Empiria Studio® Software, and LICORbio Odyssey M Acquisition Software for rapid, efficient, workflow driven image analysis. This Imaging System is perfect for leading and innovative core and research labs requiring speed, versatility, and reliability."
-  ],
+"The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance applications and is an advanced Odyssey® M multimodal imager.  Featuring a powerful sCMOS image sensor with 5-micron resolution, the Odyssey® M can provide precise measurement capabilities with true six-log dynamic range for reproducing detection in all conditions. This 19-channel multimodal imager features a line-scanning technology for rapid, accurate acquisition and an onboard chemiluminescence module for live imaging of western blots.  The Odyssey® M Imaging System supports multiplex fluorescence imaging across both visible and NIR wavelengths, allowing for a wide variety of assays and imaging applications.  The Odyssey® M is specifically designed for easy integration with Image Studio Software™, Empiria Studio® Software, and LICORbio™ Odyssey® M Acquisition Software for rapid, efficient, workflow driven image analysis. This Imaging System is perfect for leading and innovative core and research labs requiring speed, versatility, and reliability."
+   ],
   "product_images": [
     {
-      "src": "Odyssey-m.png",
+      "src": "Odyssey-m.webp",
       "alt": "Odyssey M Imaging System"
     }
   ],

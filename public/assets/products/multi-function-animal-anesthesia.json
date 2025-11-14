@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "Multi-function Animal Anesthesia Solutions | RWD | Spark Scientific Pvt Ltd",
+    "description": "Multi-function Animal Anesthesia Solutions by RWD | Complete Inhalation Anesthesia Systems for Lab Research | Distributed in India by Spark Scientific Pvt Ltd",
+    "keywords": "multi-function animal anesthesia system, small animal anesthesia solution, lab animal anesthesia system, multi-gas anesthesia machine, research anesthesia equipment, anesthesia monitoring for rodents, modular anesthesia setup, anesthesia solution for life science research, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Multi-function Animal Anesthesia Solutions",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd delivers sophisticated multi-function anesthesia systems for animals to meet the requirements of contemporary life science research. Our complete small animal anesthesia solution provides a well-rounded anesthesia platform with safety, versatility, and modularity. This lab animal anesthesia system offers integrated gas scavenging to provide protection to the user and can be configured to be a multi-gas anesthesia machine to satisfy heterogeneous experimental scenarios. This is the ideal research anesthesia-based equipment for multi-parameter implantable procedures, including cerebral and myocardial ischemia modeling, precise injection delivery and monitoring protocols, and repeated complex blood sampling. Our modular anesthesia setup and integrated anesthesia monitoring designs allow for greater accuracy and precision for all of your surgical experiments in rodents."
+  ],
+  "product_images": [
+     {
+      "src": "multi-function-animal-anesthesia.png",
+      "alt": "Multi-function Animal Anesthesia Solutions"
+    }
+  ],
+  "features": [
+    {
+      "name": "Air Pump",
+      "value": [
+        "Voltage – 110-120V",
+        "Frequency – 60Hz",
+        "Air Flow – 18L/min",
+        "AMP (A) – 0.36",
+        "WATT (W) – 20",
+        "Maximum Size – 163×128×111 mm"
+      ]
+    },
+    {
+      "name": "Vaporizer",
+      "value": [
+        "Flowmeter Range – 0-4 L/min",
+        "Concentration Range (Isoflurane) – 0-5%",
+        "Concentration Range (Sevoflurane) – 0-8%",
+        "Output Accuracy – ±0.1% (0-1%); ±0.15% (>1%)",
+        "Capacity – ≥120 ml",
+        "Operating Temperature – 10-35 °C"
+      ]
+    },
+    {
+      "name": "Chamber (V105)",
+      "value": [
+        "Size – 310×150×190 mm"
+      ]
+    },
+    {
+      "name": "Anesthesia Platform",
+      "value": [
+        "Size – 300×210×10 mm"
+      ]
+    },
+    {
+      "name": "Canister",
+      "value": [
+        "Net Weight – 800 g",
+        "Gas Absorption Capacity – 200 g"
+      ]
+    },
+    {
+      "name": "Gas Evacuation",
+      "value": [
+        "Size – 232×200×184 mm",
+        "Net Weight (without canister) – 2.9 kg",
+        "Display Screen – 2 inch, 128×64 Resolution",
+        "Weight Range – 1-2000 g",
+        "Flow Rate – 8-60 LPM",
+        "Noise Level – ≤50 dB",
+        "Working Power – 100V-240V, 50/60Hz, 1.5A"
+      ]
+    }
+  ],
+  "specifications": [
+      { "value": ["High accuracy vaporizer (Each one has an independent test report)."] },
+  { "value": ["Dual channels: Independent switches for chamber and mask channels."] },
+  { "value": ["Integrated design, no need to install vaporizer separately."] },
+  { "value": ["Low stress induction chamber, supporting active recycling."] },
+  { "value": ["High efficiency gas evacuation system preventing the researchers from exposure to anesthesia gas."] },
+  { "value": ["Can be upgraded with a mobile trolley to save space."] }
+
+  ],
+
+  "id": "multi-function-animal-anesthesia",
+  "sub_category_id": "rwd"
+}

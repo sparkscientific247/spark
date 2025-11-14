@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Gel Casting System (T-20 PLUS) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "T-20 PLUS gel casting system from SERVICE BIO ensures leak-proof gel mold formation for better electrophoresis results. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "gel casting system, T-20 PLUS, gel preparation, acrylamide gel casting, ServiceBio accessory,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Gel Casting System (T-20 PLUS)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Revolutionize laboratory workflows with the ServiceBio T-20 PLUS Gel Casting System, a high-performance accessory from Spark Scientific. This advanced system automates acrylamide gel casting, enabling fast and precise preparation of 4%-20% gradient gels and isocratic gels. The T-20 PLUS features real-time reagent mixing and temperature-controlled gelation to prevent premature solidification, ensuring consistent results. Designed for high-throughput applications, it supports preparation of approximately 260 gels with its compatible reagent kit, making it ideal for batch gel casting. With its efficient, user-friendly design, the T-20 PLUS simplifies and scales the acrylamide gel preparation process, providing reliability and precision for molecular biology research laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "gel-casting-system-t-20-plus.png",
+      "alt": "Gel Casting System (T-20 PLUS)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Gel Casting System (T-20 PLUS)"
+      }
+    }
+  ],
+  "id": "gel-casting-system-t-20-plus",
+  "sub_category_id": "service-bio"
+}

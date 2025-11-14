@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Automated Stereotaxic Instrument | RWD | Spark Scientific Pvt Ltd",
+    "description": "Automated Stereotaxic Instrument by RWD | Digital Precision Control for Neuroscience & Brain Mapping Research | Available from Spark Scientific Pvt Ltd",
+    "keywords": "automated stereotaxic instrument, automatic stereotaxic system, motorized stereotaxic apparatus, robotic stereotaxic surgery system, stereotaxic instrument for neuroscience research, 3D positioning stereotaxic device, automated animal brain surgery equipment, precision stereotaxic instrument, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Automated Stereotaxic Instrument",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd delivers sophisticated automated stereotaxic instruments to meet the requirements of contemporary neuroscience research. Our system provides a well-rounded platform with safety, precision, and modularity. This instrument enables precise positioning and 3D brain surgery in small animals, integrating atlas guidance, tiltable injection capabilities, and automated functions for high repeatability. The system ensures reliable operation under controlled working conditions and supports multi-parameter experimental procedures, including precise injection delivery, monitoring protocols, and repeated complex experimental interventions."
+  ],
+   "product_images": [
+    {
+      "src": "automated-stereotaxic-instrument.png",
+      "alt": "Automated Stereotaxic Instrument"
+    }
+  ],
+  "features": [
+    {
+      "name": "Working Environment",
+      "value": [
+        "Temperature – 5°C ~ 40°C",
+        "Humidity – 15% ~ 95% (non-condensing)",
+        "Air Pressure – 57 kPa ~ 106 kPa"
+      ]
+    },
+    {
+      "name": "Storage Environment",
+      "value": [
+        "Temperature – -20°C ~ 60°C",
+        "Humidity – 10% ~ 90% (non-condensing)",
+        "Air Pressure – 50 kPa ~ 106 kPa"
+      ]
+    },
+    {
+      "name": "Power Supply",
+      "value": [
+        "AC Input – 90 V ~ 264 V, 50/60 Hz",
+        "DC Input – 24 VDC, 1.5 A, 36 W",
+        "Voltage Stability – Fluctuation ≤ ±1% of operating range"
+      ]
+    }
+  ],
+  "applications": [
+    { "value": ["Precision"] },
+    { "value": ["Precise Positioning Without Leveling"] },
+    { "value": ["Atlas Integration"] },
+    { "value": ["Tiltable Injection"] },
+    { "value": ["Automated Functions"] },
+    { "value": ["High Repeatability"] }
+  ],
+
+  "id": "automated-stereotaxic-instrument",
+  "sub_category_id": "rwd"
+}

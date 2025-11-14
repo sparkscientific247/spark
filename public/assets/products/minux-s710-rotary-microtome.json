@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Minux® Rotary Microtomes S710 | RWD | Spark Scientific Pvt Ltd",
+    "description": "Minux® S710 Rotary Microtome by RWD | Smooth & Accurate Tissue Sectioning for Histology & Pathology Labs | Available from Spark Scientific Pvt Ltd",
+    "keywords": "Minux® Rotary Microtomes S710, S710 rotary microtome, Minux S710 microtome, high precision microtome, advanced rotary microtome instrument, tissue sectioning microtome, buy S710 microtome, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Minux® Rotary Microtomes S710",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    " The Minux® Rotary Microtome S710 has brought a new era of technological advancement to instruments designed for microtomy. This rotary microtome has been designed for operation according to the desires of various operators by allowing for manual and semi automated sectioning at the highest degree of accuracy and consistent operation, particularly during hard tissue sectioning.  The S710 5-inch touch screen will allow for logs of operation and alarms and it will make organization of tracking information and maintenance costs, easier to manage. The new 2-in-1 blade holder will permit the interchange of either a high-profile or low-profile blade and will aim to give users added versatility.  Designed for research laboratories as well as those in the clinical laboratory space, the Minux S710 is designed for precision, durability and reliability. For the best S710 microtome, obtain through Spark Scientific Pvt Ltd—instrumentation for the future of advanced laboratory instruments that will be your 'go-to' solution. "
+  ],
+  "product_images": [
+    {
+      "src": "Minux_S710.png",
+      "alt": "Minux S710 Rotary Microtome"
+    }
+  ],
+  "features": [
+    {
+      "name": "Type",
+      "value": ["Semi-motorized (Motorized feeding, Manual sectioning)"]
+    },
+    { "name": "Section Thickness Range", "value": ["0.5-100 μm"] },
+    {
+      "name": "Section Thickness Increments",
+      "value": [
+        "0.5-5.0 µm (0.5 µm), 5-20 µm (1 µm), 20-30 µm (2 µm), 30-60 µm (5 µm), 60-100 µm (10 µm)"
+      ]
+    },
+    { "name": "Trimming Thickness Range", "value": ["1-800 μm"] },
+    {
+      "name": "Trimming Thickness Increments",
+      "value": [
+        "1-10 µm (1 µm), 10-20 µm (2 µm), 20-50 µm (5 µm), 50-100 µm (10 µm), 100-800 µm (50 µm)"
+      ]
+    },
+    { "name": "Specimen Feed", "value": ["28 mm"] },
+    { "name": "Vertical Stroke", "value": ["70 mm"] },
+    { "name": "Maximum Sample Size", "value": ["60 × 50 × 40 mm"] },
+    { "name": "Specimen Orientation", "value": ["X/Y axis: 8°, Z axis: 360°"] },
+    { "name": "Specimen Retraction", "value": ["0-250 μm adjustable"] },
+    { "name": "Blade Holder", "value": ["2-in-1 (high & low-profile blades)"] },
+    {
+      "name": "Horizontal Stroke Alert",
+      "value": ["1 mm remaining (audible & visual)"]
+    },
+    { "name": "Rock Mode", "value": ["Yes"] },
+    { "name": "Memory Position", "value": ["Yes"] },
+    { "name": "Historical Record System", "value": ["Yes"] },
+    { "name": "Weight", "value": ["28 kg"] },
+    { "name": "Dimensions", "value": ["470 × 553 × 305 mm (W×D×H)"] }
+  ],
+
+  "specifications": [
+    {
+      "name": "Precise Sampling",
+      "value": [
+        "Cross roller bearings and spindle combined with five-phase high-resolution stepper motor and aviation aluminum link block for guaranteed slice quality"
+      ]
+    },
+    {
+      "name": "Accurate Positioning",
+      "value": [
+        "Patented pointer identification technology for visual angle adjustment; minimal knife holder lateral displacement; scaled base for precise positioning"
+      ]
+    },
+    {
+      "name": "Operator Safety",
+      "value": [
+        "Handwheel dual locking system with audible prompt, knife ejector, and blade guard for safe blade and sample replacement"
+      ]
+    },
+    {
+      "name": "Information Tracking",
+      "value": [
+        "5-inch touch screen with history recording system for easy data traceability and problem resolution"
+      ]
+    },
+    {
+      "name": "Convenient Operation",
+      "value": [
+        "German military-grade side injection knob with ergonomic design for comfortable and coordinated operation"
+      ]
+    },
+    {
+      "name": "Convenient Maintenance",
+      "value": ["Special non-stick material waste tank for easy cleaning"]
+    }
+  ],
+  "id": "minux-s710-rotary-microtome",
+  "sub_category_id": "rwd"
+}

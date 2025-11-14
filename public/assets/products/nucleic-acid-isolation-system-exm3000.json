@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Nucleic acid isolation system EXM3000 (Molecular) | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Efficient nucleic acid isolation system EXM3000 (Molecular) by ZYBIO, ideal for molecular biology and diagnostics research. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "Nucleic acid isolation system EXM3000 (Molecular), EXM3000, nucleic acid isolation system, magnetic bead extraction, DNA/RNA purification,molecular diagnostics instrument, Zybio molecular,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Nucleic acid isolation system EXM3000 (Molecular)",
+  "sub_heading": "",
+  "overview": [
+   "The ZYBIO EXM3000 Nucleic Acid Isolation System is an advanced instrument for molecular diagnostics enabling maximum efficiency and safety. It provides a fast and high-quality DNA and RNA purification process based on technology that uses the extraction of magnetic beads, for up to 32 samples in just 9 minutes. The EXM3000 is a high-performance system with a 5500GS magnetic flux: ensuring no bead loss. It also promises a superior recovery rate of ≥98% with great reproducibility (CV≤3%). It also includes built-in UV sterilization and HEPA filters to avoid contamination. The compact and high throughput ZYBIO EXM3000 Nucleic Acid Isolation System from Spark Scientific is the most reliable solution for fast and accurate molecular testing in any modern laboratory."
+   ],
+  "product_images": [
+    {
+      "src": "nucleic-acid-isolation-system-exm3000.png",
+      "alt": "Nucleic acid isolation system EXM3000 (Molecular)"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["1 - 32 samples per run"]
+    },
+    {
+      "name": "Process Volume",
+      "value": ["30 μL - 1000 μL"]
+    },
+    {
+      "name": "Recovery Rate",
+      "value": ["≥ 98%"]
+    },
+    {
+      "name": "Stability (CV)",
+      "value": ["≤ 3%"]
+    },
+    {
+      "name": "Pollution Control",
+      "value": ["UV Sterilization & HEPA Filter"]
+    },
+    {
+      "name": "Dimensions (L x W x H)",
+      "value": ["375 mm x 415 mm x 440 mm"]
+    },
+    {
+      "name": "Weight",
+      "value": ["27 kg"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Molecular Diagnostics",
+      "value": [
+        " Important for obtaining high-quality DNA and RNA for applications like PCR, qPCR, and diagnostic testing in clinical and research environments."
+      ]
+    },
+    {
+      "name": "Life Science Research",
+      "value": [
+        "Designed for isolating nucleic acids from a range of sample types for genomics, transcriptomics, and genetic studies in academic and institutional laboratories."
+      ]
+    },
+    {
+      "name": "Clinical and Public Health Laboratories",
+      "value": [
+        "Aids in meeting the needs of high-throughput testing scenarios, including detection of pathogens, genomic screening, and epidemiological studies."
+      ]
+    },
+    {
+      "name": "Biotechnology and Pharmaceutical Development",
+      "value": [
+        "Used in R&D and quality testing and control processes where rapid and reliable nucleic acid purification is necessary. "
+      ]
+    }
+  ],
+  "id": "nucleic-acid-isolation-system-exm3000",
+  "sub_category_id": "zybio"
+}

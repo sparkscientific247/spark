@@ -1,31 +1,44 @@
-  .applications-specs {
-    background-color: #fff;
-    margin-top: 30px;
-    border-radius: 12px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
-    .row{
-      margin: 0 50px;
-    }
+.applications-specs {
+  // background-color: #fff;
+  background-color: #f9f9f9;
+  margin-top: 30px;
+  border-radius: 12px;
+  // box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+  .row {
+    margin: 0 50px;
+  }
 
-    .applications-list {
-      list-style: none; /* or circle / none if you want custom */
-      padding-left: 20%;
-      // margin-top: 20px;
+  .applications-list {
+    list-style: none; /* or circle / none if you want custom */
+    padding-left: 20%;
+    // margin-top: 20px;
 
-      li {
-        color: #333;
-         font-family: 'Inter', sans-serif;
-        font-weight: 800;
-        margin-bottom: 10px;
-        font-size: 16px; /* adjust if needed */
-      }
-    }
-    .applications-list li::before {
-      content: "➤";
+    li {
       color: #333;
-      margin-right: 10px;
+      font-family: "Inter", sans-serif;
+      font-weight: 800;
+      margin-bottom: 10px;
+      font-size: 16px; /* adjust if needed */
     }
   }
-#image-life-science-application{
-  height: 400px;
+  .applications-list li::before {
+    content: "➤";
+    color: #333;
+    margin-right: 10px;
+  }
+}
+#image-life-science-application {
+  // height: 400px;
+}
+@media screen and (max-width: 768px) {
+  .applications-specs {
+    .row {
+      margin: 0 1px !important;
+    }
+    .applications-list {
+      padding-left: 0%;
+      margin-top: 40px !important;
+    }
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Integrated Horizontal Electrophoresis System (SVL-2) | SERVICE BIOD | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SVL-2 horizontal electrophoresis system designed for agarose DNA electrophoresis with ease. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "horizontal electrophoresis system, SVL-2, integrated horizontal gel system, DNA agarose electrophoresis ,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Integrated Horizontal Electrophoresis System (SVL-2)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Enhance nucleic acid analysis with the Spark Scientific ServiceBio SVL-2 Integrated Horizontal Electrophoresis System. This all-in-one horizontal system combines an electrophoresis tank with a blue light transilluminator in a compact design, allowing rapid DNA gel electrophoresis. The SVL-2 supports casting four different gel sizes and real-time band visualization during runs, eliminating the need for external equipment and streamlining workflows. It features a clear, vented lid for easy sample monitoring and removable electrodes for simple cleaning. The SVL-2 is a reliable, fast, and complete molecular biology platform, providing researchers with efficient, high-quality horizontal electrophoresis for DNA analysis in life sciences laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "integrated-horizontal-electrophoresis-system-svl-2.png",
+      "alt": "Integrated Horizontal Electrophoresis System (SVL-2)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Integrated Horizontal Electrophoresis System (SVL-2)"
+      }
+    }
+  ],
+  "id": "integrated-horizontal-electrophoresis-system-svl-2",
+  "sub_category_id": "service-bio"
+}

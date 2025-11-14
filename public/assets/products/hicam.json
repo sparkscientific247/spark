@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "HiCAM | LAMBERT | Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT HiCAM delivers high-speed imaging performance for scientific and industrial applications. Now available at Spark Scientific Pvt Ltd.",
+    "keywords": "HiCAM, Intensified high-speed high-sensitivity imaging camera, HiCAM High-Speed Camera, High-Speed Imaging Camera, Scientific Imaging Camera, Fast Motion Capture Camera, Lambert Instruments HiCAM, High-Speed Video System, Spark Scientific Pvt Ltd"
+  },
+  "heading": "HiCAM",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd offers the HiCAM, an intensified high-speed camera system, by Lambert Instruments. The HiCAM high-speed camera is an advanced device made for scientific imaging that is capable of capturing fast, low-light events with excellent sensitivity and temporal resolution. This sophisticated high-speed video system is well positioned for imaging applications in bioluminescence imaging, PLIF, material science and industrial inspection. The camera's unique intensifier technology gives researchers the means to visualize events that were previously too dim or too fast to capture, providing valuable insights into dynamic processes with unparalleled clarity and precision."
+   ],
+  "product_images": [
+    {
+      "src": "hicam.png",
+      "alt": "HiCAM"
+    }
+  ],
+  "features": [
+    {
+      "name": "Ultra-short Gating",
+      "value": ["Effective exposure time < 3 ns (FWHM) for time-resolved imaging"]
+    },
+    {
+      "name": "Fast Streaming",
+      "value": ["Four CoaXPress (CXP) interfaces with 6.25 Gbit/s channel speed"]
+    },
+    {
+      "name": "Longterm Streaming",
+      "value": ["Direct streaming to hard drive with capacity-limited recording length"]
+    },
+    {
+      "name": "High-sensitivity Intensifiers",
+      "value": ["Wide variety of intensifiers to match spectral application needs"]
+    },
+    {
+      "name": "Cycled Bursts",
+      "value": ["Three different gate widths with optional burst mode combination"]
+    },
+    {
+      "name": "Fiber-optically Coupled",
+      "value": ["Sensor coupled to image intensifier via fiber-optic window"]
+    }
+  ],
+  "specifications": [
+    { "value": ["Super-slow motion combustion research for the automotive industry"] },
+    { "value": ["Time-resolved imaging in plasma physics research"] },
+    { "value": ["Dynamic phenomena in microscopy, e.g. imaging the rotation of single molecules of ATPase"] },
+    { "value": ["Laser-Induced Fluorescence (LIF)"] },
+    { "value": ["Flow visualization and velocity measurements using Particle Image Velocimetry (PIV)"] },
+    { "value": ["Time-resolved imaging of fluids for microfluidic research"] },
+    { "value": ["Blood flow analysis"] },
+    { "value": ["Time-resolved fluorescence"] },
+    { "value": ["UV imaging for hydrogen combustion"] }
+  ],
+  "id": "hicam",
+  "sub_category_id": "lambert"
+}

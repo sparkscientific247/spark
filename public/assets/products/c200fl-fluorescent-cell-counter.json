@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "C100-Pro Automated Cell Counter | RWD | Spark Scientific Pvt Ltd",
+    "description": "C100-Pro Automated Cell Counter by RWD | High-Performance Cell Counting with Improved Detection Accuracy | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "C200FL fluorescent cell counter, fluorescent cell counter, fluorescence cell counting system, fluorescent viability analyzer, cell counter with fluorescence detection, buy fluorescent cell counter, Spark Scientific Pvt Ltd"
+  },
+  "heading": "C200FL Fluorescent Cell Counter",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+   "The C200FL Fluorescent Cell Counter is the most advanced technology available for automated cell analysis today. This innovative fluorescence cell counting system combines intelligent image recognition and outstanding optical imaging technology - with counting accuracy, viability determination, all within 5 seconds! This fluorescent viability analyzer uses proprietary algorithms to distinguish live cells from dead cells, eliminating human errors, and saving valuable laboratory time. With an innovative app-style interface, this system enables a one-click operation, with automatic sample loading and automatic analysis immediately. In addition, the C200FL cell counter with fluorescence detection includes cell number, viability percentage, percent agglomeration rate, and growth curves. Streamline your cell culture experience with this instrument - purchase the C200FL fluorescent cell counter today from Spark Scientific Pvt. Ltd. for fast, reliable high-throughput cell analysis." ],
+  "product_images": [
+    {
+      "src": "C200FL.png",
+      "alt": "C200FL Fluorescent Cell Counter"
+    }
+  ],
+  "features": [
+    { "name": "Model", "value": ["C200FL"] },
+    { "name": "Software Interface", "value": ["APP-style program, one-click counting"] },
+    { "name": "Sampling System", "value": ["6-channel automatic sampling"] },
+    { "name": "Software Management", "value": ["APPs can be managed in groups"] },
+    { "name": "Data Export", "value": ["Multiple data formats available"] },
+    { "name": "Results Display", "value": ["Real-time display of counting results"] },
+    { "name": "Display Screen", "value": ["10.1-inch LCD touch screen"] },
+    { "name": "Optical Parameters", "value": ["5X, 5.0 Megapixel"] },
+    { "name": "Fluorescence Channels", "value": ["AO/GFP: Ex 480/30 nm, Em 535/40 nm", "PI/RFP: Ex 525/30 nm, Em 590 LP"] },
+    { "name": "Cell Size Range", "value": ["3–180 μm (Optimal: 5–30 μm)"] },
+    { "name": "Cell Concentration Range", "value": ["1×10⁴ – 3×10⁷ cells/mL"] },
+    { "name": "Counting Area", "value": ["1.72 mm × 1.3 mm (Optional 1–3 zones)"] },
+    { "name": "Counting Time", "value": ["5 seconds/sample (bright field)"] },
+    { "name": "Storage Capacity", "value": ["500 GB"] },
+    { "name": "Dimensions", "value": ["310 × 420 × 270 mm (W×H×D)"] },
+    { "name": "Weight", "value": ["~11 kg"] },
+    { "name": "Languages", "value": ["Chinese, English"] },
+    { "name": "Consumables", "value": ["DS-66 Disposable Slides"] },
+    { "name": "Slide Model", "value": ["DS-66"] },
+    { "name": "Chamber Volume", "value": ["20 μL"] },
+    { "name": "Number of Chambers", "value": ["6"] },
+    { "name": "Slide Dimensions", "value": ["75 × 25 × 2.1 mm"] },
+    { "name": "Chamber Dimensions", "value": ["16.2 × 6.2 × 0.2 mm"] },
+    { "name": "Packaging", "value": ["50 slides/box"] }
+  ],
+  "specifications": [
+    {
+      "name": "Tumor Research",
+      "value": ["Passage cell line, pre-detection of apoptosis"]
+    },
+    {
+      "name": "Immunological Research",
+      "value": ["PBMCs, lymphocytes"]
+    },
+    {
+      "name": "Cell Biology Research",
+      "value": ["Primary cells"]
+    },
+    {
+      "name": "Cell Quality Control",
+      "value": ["Stem cells, CIK"]
+    },
+    {
+      "name": "Cell Expression Level Detection",
+      "value": ["Fluorescent protein, transfection efficiency detection"]
+    }
+  ],
+  "id": "c200fl-fluorescent-cell-counter",
+  "sub_category_id": "rwd"
+}

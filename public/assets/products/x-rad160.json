@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "X-rad160 | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The X-RAD 160 by Spark Scientific Pvt Ltd provides controlled X-ray irradiation for in vitro and in vivo studies, ensuring reproducibility and safety in biomedical research environments.",
+    "keywords": "X-Rad 160 Irradiator, X-Rad iR-160 Cabinet Irradiator, Precision X-Ray X-Rad 160, Largest internal x-ray chamber, Optional OptiMAX imaging, Cell and tissue culture irradiation, stem cell research, cancer & immunotherapy studies"
+  },
+  "heading": "X-Rad160",
+  "sub_heading": "X-Rad Systems",
+  "overview": [
+    "The X-Rad160XL from Precision X-Ray is a flexible X-Rad iR-160 Cabinet Irradiator designed to meet the needs of the most demanding life science applications. The X-Rad160XL offers the largest internal x-ray chamber of any cabinet irradiator in the industry, making it ideal for high-throughput irradiation of cell and tissue cultures. The X-Rad160XL is especially suited for use in investigational studies of stem cells and as an in vivo irradiator for cancer & immunotherapy research, where precise, homogeneous dosing is critical. Additionally, with optional OptiMAX imaging, researchers have additional targeting and verification capabilities. The Precision X-Ray X-Rad 160 provides a simple to operate/x-ray irradiation system that has strong capabilities for reproducible research in the fields of radiobiology and preclinical therapeutics. As a self-shielded cabinet irradiator, the X-Rad 160 having a safe and compact design offers both safety and quality. The resulting device becomes a mainstay in the modern-day laboratory focused on developing new methods and procedures in medical science."
+   ],
+  "product_images": [
+    {
+      "src": "X-Rad160.png",
+      "alt": "X-Rad160"
+    }
+  ],
+  "features": [
+    {
+      "name": "Primary Application",
+      "value": ["Advanced cellular research, including cell/tissue culture irradiation, stem cell research, cancer, and immunotherapy studies."]
+    },
+    {
+      "name": "Key Feature",
+      "value": ["Self-contained system with a highly homogenous beam for precise radiation dosage."]
+    },
+    {
+      "name": "Control System",
+      "value": ["TouchRad multi-user, password-protected touchscreen interface."]
+    },
+    {
+      "name": "User Management",
+      "value": ["Supports up to 9999 individual user accounts; exposure history logged to a downloadable database."]
+    },
+    {
+      "name": "Imaging Option",
+      "value": ["Optional OptiMAX imaging for enhanced targeting and verification (with dual focal spots: 1mm & 5.5mm)."]
+    },
+    {
+      "name": "Specimen Viewing",
+      "value": ["Full screen real-time specimen viewing via interior light and camera."]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": ["Metal Ceramic, Fixed Anode, Water Cooled; Standard: 160kV / 18.7mA; High Power: 160kV / 25mA; 4000W power."]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": ["Maximum Output: 160kV / 30mA."]
+    },
+    {
+      "name": "Dose Output (at 30cm SSD)",
+      "value": ["Raw Beam: ~60 Gy/min", "Filtered Beam (2mm Al): ~5.5 Gy/min", "High Power (2mm Al): ~7.3 Gy/min."]
+    },
+    {
+      "name": "Chamber Capacity",
+      "value": ["Largest internal x-ray chamber in its class (64cm W x 69cm D x 106cm H) for high throughput."]
+    },
+    {
+      "name": "Beam Conditioning",
+      "value": ["Beam hardening filter and collimator holder with filter recognition; changeable filter slides."]
+    },
+    {
+      "name": "Specimen Positioning",
+      "value": ["Key-operated motorized adjustable shelf (15cm - 90cm SSD); Options: Programmable Motorized Rotating Shelf, Planetary Turntable."]
+    },
+    {
+      "name": "Additional Options",
+      "value": ["Environmental Chamber (O₂, CO₂, heating control)."]
+    },
+    {
+      "name": "Cooling System",
+      "value": ["External cooling (Water-Air or Water-Water) for continuous duty cycle and extended tube life."]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": ["Self-shielded cabinet; requires no additional shielding; complies with US and international regulations."]
+    },
+    {
+      "name": "Portability",
+      "value": ["Wheeled design for mobility through standard doorways."]
+    },
+    {
+      "name": "Dimensions (W x D x H)",
+      "value": ["Overall: 142cm x 78cm x 193cm (56\" x 31\" x 76\")", "Chamber: 64cm x 69cm x 106cm (25\" x 27\" x 42\")"]
+    },
+    {
+      "name": "Weight",
+      "value": ["1497 kg (3300 lbs)"]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["230VAC, 50 A, 50/60 Hz."]
+    }
+  ],
+  "specifications": [
+    { "value": ["Cell and Tissue Culture Irradiation"] },
+    { "value": ["Stem Cell Research"] },
+    { "value": ["Cancer Research"] },
+    { "value": ["Immunotherapy Studies"] },
+    { "value": ["Radiobiology Research"] },
+    { "value": ["Preclinical Radiation Therapy"] }
+  ],
+  "id": "x-rad160",
+  "sub_category_id": "precision-x-ray"
+}

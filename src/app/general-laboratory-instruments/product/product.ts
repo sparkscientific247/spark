@@ -15,6 +15,8 @@ export class Product implements OnInit, AfterViewInit {
   activeTab: string = 'overview';
   activeBtn: string = 'demo';
 
+  isTaijiProduct: boolean = false;
+
   productData: any;
   breadCumbs: any[] = [];
   product_related_categories: any[] = [];
@@ -37,14 +39,24 @@ export class Product implements OnInit, AfterViewInit {
       easing: 'ease-out-cubic',
     });
 
+    if (
+      this.product_slug === 'taiji-small-animal-anesthesia-machine' &&
+      this.subcategory_slug === 'rwd'
+    ) {
+      this.isTaijiProduct = true;
+    }
+
     if (this.product_slug && this.subcategory_slug) {
       this.getProductBreadCumbs();
       this.getProductDetails();
       this.getProductRelatedCategories();
     }
-this.isLifeSciencePage =
-  this.router.url.startsWith('/li-cor-bio') ||
-  this.router.url.startsWith('/precision-x-ray');
+    this.isLifeSciencePage =
+      this.router.url.startsWith('/li-cor-bio') ||
+      this.router.url.startsWith('/precision-x-ray') ||
+      this.router.url.startsWith('/mi-labs') ||
+      this.router.url.startsWith('/lambert') ||
+      this.router.url.startsWith('/rwd');
   }
 
   ngAfterViewInit(): void {
@@ -94,9 +106,7 @@ this.isLifeSciencePage =
     );
   }
 
-  initializeSliders() {
-
-  }
+  initializeSliders() {}
   scrollTo(section: string): void {
     this.activeTab = section;
     const element = document.getElementById(section);
@@ -114,7 +124,7 @@ this.isLifeSciencePage =
     if (button === 'demo') {
       this.modalTitle = 'Request Demo';
     } else if (button === 'pricing') {
-      this.modalTitle = 'Get Pricing';
+      this.modalTitle = 'Enquire';
     } else if (button === 'download') {
       this.downloadBrochure();
       return;

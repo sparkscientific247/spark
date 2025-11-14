@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Integrate with PET and/or SPECT for synergistic multimodal probe imaging | MILab | Spark Scientific Pvt Ltd",
+    "description": "Combine MILab optical imaging with PET/SPECT to enhance multimodal probe studies. Distributed in India by Spark Scientific Pvt Ltd.",
+    "keywords": "Integrate with PET and/or SPECT for synergistic multimodal probe imaging, PET/Optical/SPECT multimodal imaging, Integrated optical and nuclear imaging, Multimodal probe imaging, Optical-PET-CT imaging system, Translational in vivo research imaging, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Integrate with PET and/or SPECT for Synergistic Multimodal Probe Imaging",
+  "sub_heading": "",
+  "overview": [
+    "Enhance your translational in vivo research with MILabs' breakthrough platform through their partner Spark Scientific Pvt Ltd. Our systems allow for seamless PET/Optical/SPECT multimodal imaging in one session, alleviating the need to shuttle the animal and maintaining consistent physiological conditions. Our system leverages integrated optical and nuclear imaging capabilities to rapidly develop multimodal probes and obtain complementary datasets simultaneously using different molecular targets. The Optical-PET-CT imaging system signifies the new state-of-the-art translational in vivo research imaging platform, and permits direct comparisons of optical probes with clinical nuclear tracers. Using both the optical and nuclear imaging simultaneously generates richer datasets, reduces animal use, and expedites the path from preclinical discovery to clinical application as part of developing the next generation of therapeutic products."
+  ],
+  "product_images": [
+    {
+      "src": "integrate-with-pet-and-spect.png",
+      "alt": "Integrate with PET and/or SPECT for Synergistic Multimodal Probe Imaging"
+    }
+  ],
+  "features": [
+    {
+      "name": "Total Modality Fusion",
+      "value": [
+        "Incorporating Optical, PET, SPECT, and CT as a single entity"
+      ]
+    },
+    {
+      "name": "Simultaneous Datapoint Acquisition",
+      "value": [
+        "Ability to acquire co-registered optical and nuclear imaging modalities in one session"
+      ]
+    },
+    {
+      "name": "Anesthesia Sparing",
+      "value": [
+        "All imaging modalities can be performed under a single anesthesia session"
+      ]
+    },
+    {
+      "name": "Streamlined Workflow",
+      "value": [
+        "Avoids the need to transfer an animal between imaging systems"
+      ]
+    },
+    {
+      "name": "Improved Quantitation",
+      "value": [
+        "Allows for accurate spatial and temporal co-registration across imaging modalities"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Validation of Multimodal Probes"] },
+    { "value": ["Therapeutic Development"] },
+    { "value": ["Translational Studies"] },
+    { "value": ["Biodistribution"] },
+    { "value": ["Researching Mechanisms of Disease"] }
+  ],
+  "id": "integrate-with-pet-and-spect-for-synergistic-multimodal-probe-imaging",
+  "sub_category_id": "mi-labs"
+}

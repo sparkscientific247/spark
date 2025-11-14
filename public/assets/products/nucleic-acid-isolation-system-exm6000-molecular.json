@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Nucleic Acid Isolation System EXM6000 (Molecular) | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "ZYBIO EXM6000 Nucleic Acid Isolation System | High-throughput 96-sample DNA/RNA Extraction | Magnetic Bead Technology | Molecular Testing Platform | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Nucleic acid isolation system EXM6000 (Molecular), EXM6000, nucleic acid isolation system, high throughput (96 samples), magnetic bead method, DNA/RNA extraction, clinical diagnosis instrument, molecular testing platform, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Nucleic Acid Isolation System EXM6000 (Molecular)",
+  "sub_heading": "",
+  "overview": [
+    "The ZYBIO EXM6000 Nucleic Acid Isolation System redefines laboratory efficiency with high-throughput technology. Utilizing next-generation magnetic bead technology, this cutting-edge technology can efficiently process up to 96 samples in 12 minutes, and gives you a remarkable boost in your laboratory workflow while sustaining quality output. One of the excellent features of this technology is its high performance on important applications that require accuracy with 98% extraction yield and fantastic consistency (CV≤3%). With an easy to use 8.4 inch touch screen, different connectivity options, and built in reliable UV sterilization with HEPA filtration, the EXM6000 is a dependable choice for the laboratory without compromising reliability. Approved for clinical diagnostics, research applications, and agency diagnostics and epidemiology, from Spark Scientific, the EXM6000 offers the most reliable automated nucleic acid extraction technology available to the modern laboratory that demands a combination of high speed and accuracy in molecular testing."
+  ],
+  "product_images": [
+    {
+      "src": "nucleic-acid-isolation-system-exm6000-molecular.png",
+      "alt": "ZYBIO EXM6000 Nucleic Acid Isolation System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["1–96 samples per run"]
+    },
+    {
+      "name": "Process Volume",
+      "value": ["20 μL – 1000 μL"]
+    },
+    {
+      "name": "Operation Interface",
+      "value": ["8.4-inch touch screen"]
+    },
+    {
+      "name": "Connectivity",
+      "value": ["Standard USB, Ethernet"]
+    },
+    {
+      "name": "Pollution Control",
+      "value": ["UV sterilization, anti-drop plate"]
+    },
+    {
+      "name": "Exhaust Way",
+      "value": ["By fan"]
+    },
+    {
+      "name": "Filtration",
+      "value": ["HEPA Filter"]
+    },
+    {
+      "name": "Dimensions (W × D × H)",
+      "value": ["696 mm × 450 mm × 460 mm"]
+    },
+    {
+      "name": "Weight",
+      "value": ["50 kg"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Clinical Diagnostics",
+      "value": [
+        "Provides a suitable solution for high-volume pathogen testing, whether it be viral or bacterial load monitoring, genetic screening and testing within clinical or reference laboratories as part of routine care."
+      ]
+    },
+    {
+      "name": "Life Sciences Research",
+      "value": [
+        "A critical tool for genomics, transcriptomics and large-scale biobanks in academic and pharmaceutical laboratories."
+      ]
+    },
+    {
+      "name": "Public Health & Disease Control",
+      "value": [
+        "Enables widespread surveillance, monitoring of an epidemic or outbreak site and background sampling by processing hundreds of samples easily and consistently."
+      ]
+    },
+    {
+      "name": "Forensic Science",
+      "value": [
+        "A practical means of extracting DNA from many different samples for identity testing or forensic applications."
+      ]
+    },
+    {
+      "name": "Veterinary and Agricultural Diagnostics",
+      "value": [
+        "A high-throughput option for testing animal diseases and plant genetic traits."
+      ]
+    }
+  ],
+  "id": "nucleic-acid-isolation-system-exm6000-molecular",
+  "sub_category_id": "zybio"
+}

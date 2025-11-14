@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "C100-Pro Automated Cell Counter | RWD | Spark Scientific Pvt Ltd",
+    "description": "C100-Pro Automated Cell Counter, automated cell counter, cell counting instrument, cell viability analyzer, lab cell counter, automated cell counting system, buy automated cell counter, high throughput cell counter, Spark Scientific Pvt Ltd",
+    "keywords": "C100-Pro Automated Cell Counter by RWD | High-Performance Cell Counting with Improved Detection Accuracy | Distributed by Spark Scientific Pvt Ltd"
+  },
+  "heading": "C100-Pro Automated Cell Counter",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The C100-Pro Automated Cell Counter is a highly sophisticated automated counting system that promotes a faster pace of research, while ensuring complete regulatory compliance. This premium cell counting device includes both very intelligent analysis software and superior optics for microscopy, presenting a fast and trustable way to analyze cell concentration and profile viability. The C100-Pro meets the requirements for full FDA 21 CFR Part 11 compliance regarding data management and software requirements, which assures compliance surrounding data integrity and security. The C100-Pro acts as a robust cell viability analyzer and a high throughput cell counter that streamlines lab work while also adhering to stringent compliance. Buy a C100-Pro automated counting device from Spark Scientific Pvt Ltd with confidence in upgrading your lab with efficiency, traceability, and accuracy vital to your research and production process."
+  ],
+  "product_images": [
+    {
+      "src": "c100-pro-automated-cell-counter.png",
+      "alt": "C100-Pro Automated Cell Counter"
+    }
+  ],
+  "features": [
+    { "name": "Model", "value": ["C100-Pro"] },
+    {
+      "name": "Fluorescence Application",
+      "value": [
+        "Excitation 375/28nm; Emission 460/50nm",
+        "Excitation 480/30nm; Emission 535/40nm",
+        "Excitation 540/25nm; Emission 620/60nm"
+      ]
+    },
+    { "name": "Amplification Factor", "value": ["2.5×, 5.0 Megapixel"] },
+    { "name": "Focus Method", "value": ["Manual & Autofocusing"] },
+    { "name": "Counting Area", "value": ["2.15 mm × 1.62 mm"] },
+    {
+      "name": "Cell Type",
+      "value": ["Cell lines, stem cells, primary cells, pollens, beer yeast"]
+    },
+    { "name": "Cell Size Range", "value": ["4–60 μm (Optimal: 7–60 μm)"] },
+    { "name": "Concentration Range", "value": ["10⁴–10⁷ cells/mL"] },
+    { "name": "Counting Time", "value": ["< 9 seconds"] },
+    {
+      "name": "Data Storage",
+      "value": ["Up to 1000 counting reports & images"]
+    },
+    { "name": "Languages", "value": ["Chinese, English"] },
+    { "name": "Dimensions (W×H×D)", "value": ["212 × 264 × 165 mm"] },
+    { "name": "Weight", "value": ["~3.5 kg"] }
+  ],
+  "specifications": [
+    {
+      "name": "Cell Count Analysis",
+      "value": [
+        "Counts cells or particles with a diameter of 4–60 μm.",
+        "Suitable for most cell lines, stem cells, and primary cells."
+      ]
+    },
+    {
+      "name": "Cell Viability Analysis (Trypan Blue Mode)",
+      "value": [
+        "Automatically distinguishes live and dead cells.",
+        "Live cells are circled in green.",
+        "Dead cells are circled in red."
+      ]
+    },
+    {
+      "name": "Cell Size Analysis",
+      "value": [
+        "Measures average cell diameter, a key feature for transfection and drug testing.",
+        "Automatically generates a size distribution histogram after counting."
+      ]
+    },
+    {
+      "name": "Cell Fluorescence Analysis",
+      "value": [
+        "Transfection Efficiency (GFP, RFP)",
+        "Replaces complex fluorescence microscopes and flow cytometers.",
+        "Uses specific fluorescence modules to analyze GFP/RFP expression.",
+        "Automatically calculates the positive transfection rate quickly and efficiently."
+      ]
+    },
+
+    {
+      "name": "Cell Viability (AO/PI Dual Fluorescence)",
+      "value": [
+        "Provides an advanced, dual-fluorescence method for precise live/dead cell identification."
+      ]
+    }
+  ],
+  "id": "c100-pro-automated-cell-counter",
+  "sub_category_id": "rwd"
+}

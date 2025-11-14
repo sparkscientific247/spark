@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "CELLRADHD | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The CellRad HD from Spark Scientific Pvt Ltd offers high-dose X-ray irradiation for cell and molecular studies, ensuring accurate, repeatable results for radiobiology applications.",
+    "keywords": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "CELLRADHD",
+  "sub_heading": "Spark Scientific Systems",
+  "overview": [
+    "The CellRadHD, produced by Spark Scientific Pvt Ltd, offers a superior solution for benchtop irradiation in precision settings. This high-power X-ray irradiator works at 160 kV and is capable of administering a high dose for capacity and cell therapy and stem cell research. This advanced benchtop irradiation system has dosimetry capability and Automatic Dose Control which will automatically end exposure at the exact target dose, for the highest level of accuracy."
+  ],
+  "product_images": [
+    {
+      "src": "CellRadHD.png",
+      "alt": "CellRadHD"
+    }
+  ],
+  "features": [
+    {
+      "name": "Energy up to 160kV",
+      "value": ["Increases throughput and accommodates larger sample sizes"]
+    },
+    {
+      "name": "Ceramic Tube",
+      "value": ["Enhanced cooling for improved performance and longevity"]
+    },
+    {
+      "name": "Motorized Turntable",
+      "value": ["Ensures uniform dose throughout the X-ray cycle"]
+    },
+    {
+      "name": "Automatic Dose Control",
+      "value": ["Precisely terminates exposure at target dose"]
+    },
+    {
+      "name": "Benchtop Design",
+      "value": [
+        "Integrated closed-loop cooling eliminates need for core irradiator access"
+      ]
+    },
+    {
+      "name": "0.5mm Al Filter",
+      "value": ["Optimizes dose delivery for consistent results"]
+    },
+    {
+      "name": "Adjustable Sample Shelf",
+      "value": ["Flexibility to modify field size and dose rate"]
+    },
+    {
+      "name": "Plug N Play",
+      "value": ["No special wiring or power requirements for easy installation"]
+    }
+  ],
+
+  "specifications": [
+    { "value": ["Cell Therapy Development"] },
+    { "value": ["Tumor Irradiation Studies"] },
+    { "value": ["Immunotherapy Research"] },
+    { "value": ["Specialized Cell Model Development"] },
+    { "value": ["Antibody and Antigen Research"] },
+    { "value": ["Stem Cell Production"] },
+    { "value": ["Apoptosis Induction"] },
+    { "value": ["Hybridoma Cell Development"] },
+    { "value": ["Feeder Cell Arrestment"] },
+    { "value": ["Viral Studies"] },
+    { "value": ["Pathway and Signaling Analysis"] }
+  ],
+  "id": "cellradhd",
+  "sub_category_id": "precision-x-ray"
+}

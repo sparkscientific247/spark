@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "D165HT CO2 Incubator | RWD | Spark Scientific Pvt Ltd",
+    "description": "D165HT CO₂ Incubator by RWD | High-Precision Temperature & CO₂ Control for Cell Biology Studies | Available from Spark Scientific Pvt Ltd",
+    "keywords": "D165HT CO2 incubator, CO2 incubator with humidity control, high performance CO2 incubator, CO₂ incubator for cell culture, lab CO2 incubator D165HT, advanced CO2 incubation system, buy CO2 incubator, Spark Scientific Pvt Ltd"
+  },
+  "heading": "D165HT CO₂ Incubator",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The D165HT CO2 Incubator is an advanced performance CO2 incubator designed for specialist cell culture applications. Its advanced CO2 incubation system offers precise three-gas (CO₂, O₂, N₂) capabilities that create a controlled low-oxygen space for researchers With accurate precision of oxygen levels, the D165HT lab CO2 incubator better advances in-vivo conditions for cell tissues in vitro, including stem cells and cancer cells, while maximizing cell growth performance and viability. Co2 incubator with humidity control, is the ultimate tool for demanding research in stem cell studies, developmental biology, and cancer studies. Make your discoveries. Purchase the D165HT CO2 incubator from Spark Scientific Pvt Ltd and expand restrictions in cell culture."
+  ],
+  "product_images": [
+    {
+      "src": "D165HT.png",
+      "alt": "D165HT CO₂ Incubator"
+    }
+  ],
+  "features": [
+    { "name": "Internal Volume", "value": ["170 L"] },
+    {
+      "name": "Internal Dimensions (W×D×H)",
+      "value": ["47.0 × 57.0 × 60.0 cm"]
+    },
+    {
+      "name": "External Dimensions (W×D×H)",
+      "value": ["69.0 × 87.0 × 93.0 cm"]
+    },
+    { "name": "Net Weight", "value": ["110 kg"] },
+    { "name": "Shelves (Standard / Max)", "value": ["3 / Up to 11"] },
+    { "name": "Shelf Dimensions", "value": ["41.8 × 46.5 cm"] },
+    { "name": "Shelf Surface Area", "value": ["1943.7 cm²"] },
+    { "name": "Shelf Load Bearing", "value": ["16 kg per sheet"] },
+    { "name": "Heating Method", "value": ["Gas jacket direct heating"] },
+    {
+      "name": "Temperature Sensor",
+      "value": ["Dual Pt1000 platinum thermistor"]
+    },
+    { "name": "Temperature Control", "value": ["PID controller"] },
+    {
+      "name": "Temperature Range & Accuracy",
+      "value": ["3°C – 55°C above ambient; ±0.1°C @37°C"]
+    },
+    { "name": "Temperature Uniformity", "value": ["±0.25°C @37°C"] },
+    { "name": "CO₂ Control & Range", "value": ["0 – 20%; ±0.1% @5%"] },
+    {
+      "name": "CO₂ Sensor",
+      "value": ["190°C high-temperature infrared (IR) probe"]
+    },
+    { "name": "CO₂ Input Pressure", "value": ["0.08 – 0.1 MPa (recommended)"] },
+    { "name": "CO₂ Uniformity", "value": ["±0.3%"] },
+    { "name": "CO₂ Readability/Setability", "value": ["0.1%"] },
+    { "name": "O₂ Control & Range", "value": ["1% – 21% (hypoxia); ±0.1%"] },
+    { "name": "O₂ Sensor", "value": ["Zirconia"] },
+    { "name": "O₂ Input Pressure", "value": ["0.08 – 0.1 MPa (recommended)"] },
+    { "name": "Humidification Mode", "value": ["Integrated reservoir"] },
+    { "name": "Relative Humidity", "value": ["≥93%"] },
+    { "name": "Water Reservoir Volume", "value": ["3.8 L"] },
+    { "name": "Water Level Display", "value": ["Yes"] },
+    {
+      "name": "Sterilization Temperature",
+      "value": ["180°C high-temperature dry heat"]
+    },
+    { "name": "Sterilization Time", "value": ["~12 hours"] },
+    {
+      "name": "Air Filtration",
+      "value": ["0.3 µm HEPA high-efficiency filter"]
+    },
+    {
+      "name": "Temperature Alarm",
+      "value": ["User-customizable upper/lower limits"]
+    },
+    { "name": "CO₂ Alarm", "value": ["User-customizable upper/lower limits"] },
+    { "name": "Humidity Alarm", "value": ["Low water level alert"] },
+    { "name": "Door Alarm", "value": ["Activates after 2 minutes"] },
+    {
+      "name": "Safety Door Lock",
+      "value": [
+        "Auto-locks when internal temperature >65°C during sterilization"
+      ]
+    },
+    { "name": "Display & Control", "value": ["High-definition touch screen"] },
+    {
+      "name": "Data Storage & Export",
+      "value": ["R-link IoT module; remote monitoring; 6-month data logging"]
+    }
+  ],
+  "specifications": [
+    {
+      "value": [
+        "Stem Cell Research"
+      ]
+    },
+    {
+      "value": [
+        "Cancer Research"
+      ]
+    },
+    {
+      "value": [
+        "Developmental Biology"
+      ]
+    },
+    {
+      "value": [
+        "Immunology Research"
+      ]
+    },
+    {
+      "value": ["Neuroscience"]
+    },
+    {
+      "value": ["Biobanking"]
+    }
+  ],
+  "id": "d165ht-co2-incubator",
+  "sub_category_id": "rwd"
+}

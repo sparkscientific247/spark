@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "ichroma™ II | BODITECH | Spark Scientific Pvt Ltd",
+    "description": "Compact immunoassay analyzer ichroma™ II by BODITECH for rapid diagnostics and lab testing. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "ichroma™ II,compact immuno-analyzer, fluorescence and Europium nanoparticle scanning, point-of-care testing (POCT) immunoassay, single-cartridge immunoassay system, rapid biomarker detection, blood / urine specimen analyzer, Boditech,Spark Scientific Pvt"
+  },
+  "heading": "ichroma™ II",
+  "sub_heading": "",
+  "overview": [
+    "The ichroma™ II by Boditech, which is provided through Spark Scientific, is an innovative, compact immuno-analyzer for point-of-care testing. The system uses cutting-edge scanning technology that incorporates fluorescence and Europium nanoparticle features to provide a portable device that provides rapid, dependable results for a variety of biomarkers from blood and urine samples. It covers an extensive variety of clinical and biomarker range, including cardiac, cancer, other infectious diseases, and hormone testing, to meet specific clinical needs with an extraordinary level of accuracy."
+  ],
+  "product_images": [
+    {
+      "src": "ichroma-II.jpg",
+      "alt": "ichroma™ II Immuno-analyzer"
+    }
+  ],
+  "features": [
+    {
+      "name": "Dimensions",
+      "value": ["276 x 220 x 91 mm"]
+    },
+    {
+      "name": "Weight",
+      "value": ["1.3 kg"]
+    },
+    {
+      "name": "Power Supply",
+      "value": ["100–240V AC, 50–60Hz, Internal & external battery"]
+    },
+    {
+      "name": "Display",
+      "value": ["7-inch touchscreen"]
+    },
+    {
+      "name": "Printer",
+      "value": ["Built-in thermal printer"]
+    },
+    {
+      "name": "Interfaces",
+      "value": ["USB port, Ethernet, SD card slot"]
+    },
+    {
+      "name": "Connectivity",
+      "value": ["LIS/HIS compatible"]
+    },
+    {
+      "name": "Data Storage",
+      "value": ["1,000 patient results, 1,000 QC results, 100 user IDs"]
+    },
+    {
+      "name": "Throughput",
+      "value": ["Up to 30 tests/hour"]
+    },
+    {
+      "name": "QC / Calibration",
+      "value": ["System check cartridge & internal and external controls"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Cardiac Marker Testing",
+      "value": [
+        "Rapid assessment of heart-related biomarkers for emergency and critical care."
+      ]
+    },
+    {
+      "name": "Infectious Disease Screening",
+      "value": [
+        "Detection of various infectious agents for rapid diagnosis and management."
+      ]
+    },
+    {
+      "name": "Hormone Level Investigation",
+      "value": [
+        "Measurement of hormonal biomarkers for endocrine and metabolic disease."
+      ]
+    },
+    {
+      "name": "Cancer Biomarker Assessment",
+      "value": [
+        "Augments the follow-up and screening for various cancer biomarkers."
+      ]
+    },
+    {
+      "name": "Autoimmune Disease Testing",
+      "value": ["Identification of the appropriate autoantibodies and markers."]
+    },
+    {
+      "name": "General Practice and Community Based Health",
+      "value": [
+        "Ideal for rapid diagnostic testing for clinics and community health centers."
+      ]
+    },
+    {
+      "name": "Mobile and Remote Healthcare",
+      "value": [
+        "Ideally suited for hospital ships, military medical units, and other field applications."
+      ]
+    }
+  ],
+  "id": "ichroma-ii",
+  "sub_category_id": "boditech-med"
+}

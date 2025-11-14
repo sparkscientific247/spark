@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "EXS 2600 Mass Spectrometry System | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Powerful EXS 2600 mass spectrometry system by ZYBIO for clinical diagnostics and proteomics research. Distributed through Spark Scientific Pvt Ltd.",
+    "keywords": "EXS 2600 Mass Spectrometry System, EXS 2600, mass spectrometry system, clinical microbiology / MALDI-TOF, proteomics / pathogen ID, high-end lab instrument,Spark Scientific Pvt Ltd"
+  },
+  "heading": "EXS 2600 Mass Spectrometry System",
+  "sub_heading": "",
+  "overview": [
+    "The EXS 2600 Mass Spectrometry System changes the laboratory environment by introducing unique MALDI-TOF science technology. The premium instrument affords the laboratory innovation with rapid detection, for example, identifying microorganisms in fewer than one minute with a run capacity of 96 samples.  Designed for ease of use, having very high reliability, and exceptionally low complexity and low maintenance costs, an advanced oil-free turbomolecular pump is just one example of an income-generating device that Lab Manager will appreciate.  The system's user-friendly software displays spectra and score results for identification on one screen. Results can be further enhanced with an image of the colony growth to facilitate confident identification in extemporaneous analyses. Continuous software support and updates, along with the comprehensive database of clinical strains, ensures that you can depend on the EXS 2600 to accurately detect potentially pathogenic organisms in both diagnostic and research environments. Trust Spark Scientific to provide access to a complex, yet convenient, mass spectrometry technology solution to address the analytical demands of the lab. "
+  ],
+  "product_images": [
+    {
+      "src": "exs-2600-mass-spectrometry-system.png",
+      "alt": "EXS 2600 Mass Spectrometry System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Work Principle",
+      "value": ["MALDI-TOF"]
+    },
+    {
+      "name": "Mass Range",
+      "value": ["1500 - 30000 Da"]
+    },
+    {
+      "name": "Operation System",
+      "value": ["Windows 11 Pro (64 bit) and above, LIS Support"]
+    },
+    {
+      "name": "Laser",
+      "value": ["N₂ UV Laser, Frequency 1-60 Hz"]
+    },
+    {
+      "name": "Power Supply",
+      "value": ["100-240 V, 50/60 Hz, 300 W"]
+    },
+    {
+      "name": "Weight",
+      "value": ["116.1 kg"]
+    },
+    {
+      "name": "Dimensions (W×D×H)",
+      "value": ["490 × 800 × 1215 mm"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Clinical Microbiology",
+      "value": [
+        "Prompt and precise identification of bacteria, yeasts, filamentous fungi, and mycobacteria from clinical specimens."
+      ]
+    },
+    {
+      "name": "Pathogen Identification",
+      "value": [
+        "High-throughput screening for outbreak type analysis and organism identification for microbial surveillance within a public health or hospital context."
+      ]
+    },
+    {
+      "name": "Pharmaceutical Research",
+      "value": [
+        "Phosphoprotein analysis from antibiotic-resistant isolates and support of drug sensitivity studies (Research Use Only)."
+      ]
+    },
+    {
+      "name": "Proteomics Research",
+      "value": [
+        "Positive/negative dual-ion mode for broad biomarker discovery and protein characterization."
+      ]
+    },
+    {
+      "name": "Quality Control",
+      "value": [
+        "Microbial identification to support quality assurance in pharmaceutical or biotechnology product manufacturing."
+      ]
+    }
+  ],
+  "id": "exs-2600-mass-spectrometry-system",
+  "sub_category_id": "zybio"
+}

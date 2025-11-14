@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "HiCATT | LAMBERT | Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT HiCATT enhances illumination for high-speed imaging systems, ensuring bright and clear output. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "HiCATT, High-speed camera attachment for intensified imaging, HiCATT Image Intensifier, High-Speed Intensifier, Camera Intensifier Attachment, High Sensitivity Image Intensifier, Lambert Instruments HiCATT, Scientific Imaging Intensifier, Spark Scientific Pvt Ltd"
+  },
+  "heading": "HiCATT",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd is proud to offer the HiCATT from Lambert Instruments, a high-speed camera attachment for intensified imaging. The Lambert Instruments HiCATT is an ultra-sensitive image intensifier that transforms standard cameras into scientific tools that can capture ultra-fast, low-light phenomena. The camera intensifier attachment can gate ultra-short down to 3 nanoseconds and can detect single photon events, making it a perfect solution for applications that require precise temporal resolution. The HiCATT can be easily integrated with available camera systems to provide researchers unprecedented flexibility for advanced imaging in bioluminescence studies, PLIF, combustion diagnostics, and a wide variety of other demanding scientific applications where speed and sensitivity are important."
+  ],
+  "product_images": [
+    {
+      "src": "hicatt.png",
+      "alt": "HiCATT"
+    }
+  ],
+  "features": [
+    {
+      "name": "Optimised for Your Application",
+      "value": [
+        "Configurable with a wide range of image intensifiers. Our experts assist in selecting the most suitable intensifier to match specific research or industrial needs."
+      ]
+    },
+    {
+      "name": "High-Speed Imaging",
+      "value": [
+        "Upgrades existing high-speed cameras to capture light-intensified footage at frame rates up to 1,000,000 fps, enhancing performance and image quality."
+      ]
+    },
+    {
+      "name": "Ultra-Short Exposures",
+      "value": [
+        "Gated image intensifier supports exposure times as short as 3 ns, effectively eliminating motion blur and ensuring razor-sharp image clarity."
+      ]
+    },
+    {
+      "name": "50% QE High-Sensitivity Intensifiers",
+      "value": [
+        "Available with a wide variety of high-sensitivity image intensifiers optimized to match the spectral characteristics of your application."
+      ]
+    },
+    {
+      "name": "Rotating Camera Mount",
+      "value": [
+        "Allows safe and precise camera coupling, maintaining proper orientation between the HiCATT and the attached high-speed camera."
+      ]
+    },
+    {
+      "name": "Compatibility",
+      "value": [
+        "Fully compatible with Shimadzu and Vision Research cameras, with integrated solutions tailored to specific experimental setups."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Combustion research / Hydrogen discovery"] },
+    {
+      "value": [
+        "High-speed fluorescence, bioluminescence, and chemiluminescence detection for in-vivo imaging"
+      ]
+    },
+    {
+      "value": [
+        "Super-slow motion combustion research for the automotive industry"
+      ]
+    },
+    { "value": ["Time-resolved imaging in plasma physics research"] },
+    { "value": ["Dynamic phenomena in microscopy"] },
+    { "value": ["Laser-Induced Fluorescence (LIF)"] },
+    {
+      "value": [
+        "Industrial and scientific low-light-level high-speed imaging applications"
+      ]
+    },
+    { "value": ["UV imaging for hydrogen and fusion research"] }
+  ],
+  "id": "hicatt",
+  "sub_category_id": "lambert"
+}

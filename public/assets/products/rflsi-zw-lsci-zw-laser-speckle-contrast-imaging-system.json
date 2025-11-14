@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System | RWD | Spark Scientific Pvt Ltd",
+    "description": "RWD RFLSI-ZW/LSCI-ZW laser speckle contrast imaging systems for real-time cerebral blood flow analysis. Supplied by Spark Scientific Pvt Ltd.",
+    "keywords": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System, laser speckle contrast imaging, LSCI imaging system, RFLSI-ZW speckle imaging, blood flow imaging system, cerebral blood flow laser speckle, in vivo speckle imaging, buy speckle contrast imaging, Spark Scientific Pvt Ltd"
+  },
+  "heading": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System",
+  "sub_heading": "",
+  "overview": [
+    "One of the best blood flow imaging systems for microcirculation research is Spark Scientific Pvt Ltd's RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System.  With its remarkable 3.9 µm/pixel resolution and high 100 fps frame rate, this cutting-edge LSCI imaging system provides outstanding performance for in-depth cerebral blood flow laser speckle analysis.  Without using contrast chemicals on any exposed tissue, its non-contact architecture allows for safe in vivo speckle imaging.  With features including rigorous calibration, auto-focus, and motorized zoom, the RFLSI-ZW speckle imaging system is a strong and effective instrument for visualizing hemodynamic changes in real time.  Get in touch with us right now to get the best speckle contrast imaging technology available."
+    ],
+  "product_images": [
+    {
+      "src": "RFLSI-ZW-LSCI-ZW.png",
+      "alt": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System"
+    }
+  ],
+  "features": [
+    {
+        "name": "Core Imaging Performance",
+        "value": [
+            "High Optical Resolution: Best resolution of 3.9 µm/pixel for detailed tissue structures.",
+            "High-Speed Frame Rate: Max full-field frame rate of 100 fps for real-time blood flow monitoring.",
+            "Large, Variable Field of View: Image size from 0.57×0.75 cm² to 22.5×30 cm² in an all-in-one imager.",
+            "Motorized Optical Zoom: 10x optical zoom for flexible framing and detailed examination."
+        ]
+    },
+    {
+        "name": "Hardware & Optics",
+        "value": [
+            "Advanced Camera: Built-in CMOS global shutter camera for fast acquisition and processing.",
+            "Precise Focusing: Fast auto-focus and fine manual focus for accuracy on various tissues.",
+            "Optimal Lens Assembly: Filters ambient and reflecting light to enhance image clarity."
+        ]
+    },
+    {
+        "name": "Measurement & Safety",
+        "value": [
+            "Non-Invasive Method: Non-contact measurement that requires no contrast agents.",
+            "Laser Safety: Class 1 measurement (785 nm) and indicating lasers; safe without eye protection.",
+            "System Calibration: Calibration with included Calibration Box for consistent, reliable measurements."
+        ]
+    },
+    {
+        "name": "Software & Analysis",
+        "value": [
+            "Acquisition Modes: Continuous, Interval, and Fixed frame number collection modes.",
+            "ROI/TOI Analysis: Multiple tools to Draw, Copy, Delete, and Edit Regions/Time of Interest with statistical analysis (Max, Min, Mean, SD).",
+            "Data Display: View data as Flux, Gray, Intensity, Color, or Overlay images.",
+            "Data Export: Export images, videos (with adjustable play rate), and perfusion graphs (.txt, .csv, .jpg).",
+            "Image Processing: Features like background removal, image magnification, montage display, and image smoothing."
+        ]
+    },
+    {
+        "name": "Connectivity & Integration",
+        "value": [
+            "External Device Sync: Trigger In/Out BNC connections for communication with external devices.",
+            "Software License: Unlimited installation of the analysis software on PCs."
+        ]
+    }
+],
+  "specifications": [
+    { "value": ["Cerebral blood perfusion monitoring"] },
+    { "value": ["MCAO model assessment"] },
+    { "value": ["Cortical spreading depression observation"] },
+    { "value": ["Hind-limb ischemia research"] },
+    { "value": ["Skin burn/skin flap transplantation"] },
+    { "value": ["Organ microcirculation observation"] },
+    { "value": ["Skin allergies"] },
+    { "value": ["Septic Shock"] },
+    { "value": ["Chicken Chorioallantoic Membrane Assay"] },
+    { "value": ["Diabetic Foot"] }
+  ],
+  "id": "rflsi-zw-lsci-zw-laser-speckle-contrast-imaging-system",
+  "sub_category_id": "rwd"
+}

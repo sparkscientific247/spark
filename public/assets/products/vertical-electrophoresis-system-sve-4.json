@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "Vertical Electrophoresis System (SVE - 4) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SVE-4 vertical gel electrophoresis unit provides high-resolution separation for research. Distributed across India by Spark Scientific Pvt Ltd.",
+    "keywords": "vertical electrophoresis system, SVE-4, 4-gel vertical electrophoresis, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Vertical Electrophoresis System (SVE-4)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "The ServiceBio SVE-4 Vertical Electrophoresis System, available from Spark Scientific, maximizes research throughput by allowing four gels to run simultaneously for efficient protein sample analysis. It features an integrated gel preparation mode, enabling gel casting and running on a single glass plate, saving time and bench space. The SVE-4 is versatile, accommodating all comb thicknesses (1.5mm, 1.0mm, 0.75mm) and supporting prefabricated gels. Designed for seamless workflow integration, it works with the SVT-4 transfer apparatus to provide a complete and reliable electrophoresis solution for demanding life sciences research, ensuring high-quality, reproducible results in protein and nucleic acid analysis."
+  ],
+  "product_images": [
+    {
+      "src": "vertical-electrophoresis-system-sve-4.png",
+      "alt": "Vertical Electrophoresis System (SVE-4)"
+    },
+    {
+      "src": "vertical-electrophoresis-system-sve-4-2.png",
+      "alt": "Vertical Electrophoresis System (SVE-4)"
+    },
+    {
+      "src": "vertical-electrophoresis-system-sve-4-2 (2).png",
+      "alt": "Vertical Electrophoresis System (SVE-4)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Vertical Electrophoresis System (SVE-4)"
+      }
+    }
+  ],
+  "id": "vertical-electrophoresis-system-sve-4",
+  "sub_category_id": "service-bio"
+}

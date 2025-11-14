@@ -55,5 +55,15 @@ export class ProductCard {
     }
   }
 }
-
+ getImageStyle() {
+    if (this.router.url.startsWith('/instruments')) {
+      return {
+     width: '180px',
+    height: '200px',
+    objectFit: 'contain'
+      };
+    }
+    return {};
+  }
 }
+

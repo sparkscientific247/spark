@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Tissue Homogenizer (Vertical) (SWE-C6) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SWE-C6 vertical homogenizer designed for consistent tissue grinding and extraction. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "Tissue Homogenizer (Vertical) (SWE-C6), tissue homogenizer vertical, SWE-C6, vertical homogenizer, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Tissue Homogenizer (Vertical) (SWE-C6)",
+  "sub_heading": "ServiceBio",
+  "overview": [
+"The ServiceBio SWE-C6 Vertical Tissue Homogenizer is designed for exceptional sample preparation. It utilizes a vertical, high-speed reciprocating motion to force frozen samples against grinding beads, rapidly and efficiently disrupting the tissue through shear and impact forces. This laboratory vertical homogenizer is ideal for high-throughput applications in research, biomedical, and food testing laboratories. This vertical homogenizer features a strong linear guide rail for continuous, 24-hour operation, in addition to processing a maximum of up to 96 samples at once. The SWE-C6 Adapter module is pre-coolable to minimize potential sample degradation. It has a user-friendly 5-inch screen and features multiple cycling options, making this compact, powerfully homogenizer from Spark Scientific a one-of-a-kind and reliable tool in the laboratory for challenging applications."
+  ],
+  "product_images": [
+    {
+      "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Gel Casting Stand (BVE-4-ZJ)"
+      }
+    }
+  ],
+  "id": "tissue-homogenizer-vertical-swe-c6",
+  "sub_category_id": "service-bio"
+}

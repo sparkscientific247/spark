@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Fast Real-time PCR System EXP 160 | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "High-speed real-time PCR system EXP 160 from ZYBIO ensures precise molecular diagnostics and research efficiency. Distributed by Spark Scientific Pvt Ltd.",
+    "keywords": "Fast Real-time PCR System EXP 160, EXP160, fast real-time PCR system, 4 fluorescent channels, flexible detection strategy, Zybio qPCR instrument,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Fast Real-time PCR System EXP 160",
+  "sub_heading": "",
+  "overview": [
+    "The Zybio EXP 160 Fast Real-Time PCR System addresses the challenges of nucleic acid detection by providing qualitative and quantitative results in just 35 minutes. This next-generation qPCR system is a combination of both high speed and remarkable modular flexibility through 4 independent fluorescent channels (FAM, VIC/HEX, ROX, CY5) to accommodate nearly any assay design.  The EXP 160 is optimized for use in a variety of settings such as rapid pathogen detection, genetic testing, and routine clinical diagnostics, and can be used anywhere, including in a central lab or distributed into smaller satellite labs. Its innovative design weighs only 12.5 kg and has a 2x8 well layout making it an ideal solution for both high-throughput labs and small labs needing reliable and expedient turnaround times.  The Zybio EXP 160 provides a brand new level of productivity and precision for laboratories built for today's increasing demands for efficiency and productivity. The Spark Scientific fluorescent qPCR system is built for performance and breaks new ground in rapid molecular analysis. "
+  ],
+  "product_images": [
+    {
+      "src": "fast-real-time-pcr-system-exp160.png",
+      "alt": "Fast Real-time PCR System EXP 160"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["16 tests per run (2 × 8 wells)"]
+    },
+    {
+      "name": "Reaction Volume",
+      "value": ["15 - 100 μL"]
+    },
+    {
+      "name": "Fluorescent Channels",
+      "value": ["FAM/SYBR Green I; VIC/HEX/JOE/TET; ROX/Texas Red; CY5"]
+    },
+    {
+      "name": "Maximum Heating Rate",
+      "value": ["≥ 5.8 °C/s"]
+    },
+    {
+      "name": "Maximum Cooling Rate",
+      "value": ["≥ 4.5 °C/s"]
+    },
+    {
+      "name": "Temperature Accuracy",
+      "value": ["≤ 0.5° C"]
+    },
+    {
+      "name": "Temperature Precision",
+      "value": ["≤ 0.3° C"]
+    },
+    {
+      "name": "Temperature Uniformity",
+      "value": ["± 1° C"]
+    },
+    {
+      "name": "Fluorescence Linearity",
+      "value": ["r ≥ 0.990"]
+    },
+    {
+      "name": "Fluorescence Repeatability (CV)",
+      "value": ["≤ 1%"]
+    },
+    {
+      "name": "Dynamic Range",
+      "value": ["1 - 10¹⁰ copies"]
+    },
+    {
+      "name": "Sample Repeatability (CV)",
+      "value": ["≤ 3%"]
+    },
+    {
+      "name": "Dimensions (W×D×H)",
+      "value": ["360 × 330 × 260 mm"]
+    },
+    {
+      "name": "Weight",
+      "value": ["12.5 kg"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Pathogen Detection Express",
+      "value": [
+        "Great for rapid diagnosis of infectious disease in laboratory-based and point-of-care settings."
+      ]
+    },
+    {
+      "name": "Genetic Testing",
+      "value": [
+        "Quickly and efficiently performs mutation screening and SNP genotyping for research and diagnostic purposes."
+      ]
+    },
+    {
+      "name": "Food Safety Testing",
+      "value": [
+        "Quickly detects foodborne pathogens and genetic modifications (GMO) in quality control laboratories."
+      ]
+    },
+    {
+      "name": "Veterinary Diagnostics",
+      "value": [
+        "Quickly detects animal pathogens in veterinary clinics and farms as well."
+      ]
+    },
+    {
+      "name": "Research Applications",
+      "value": [
+        "Adequate for gene expression analysis and target validation in life science research."
+      ]
+    }
+  ],
+  "id": "fast-real-time-pcr-system-exp160",
+  "sub_category_id": "zybio"
+}

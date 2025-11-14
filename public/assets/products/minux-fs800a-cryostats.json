@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Minux® FS800A Cryostats | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd presents the Minux® FS800A Cryostats – advanced tissue cryostat microtomes for high-quality frozen section preparation with superior temperature stability and user-friendly workflow.",
+    "keywords": "Minux® FS800A Cryostats, FS800A cryostat, tissue cryostat instrument, Cryostats, cryostat microtome, Minux cryostat, buy cryostat, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Minux® FS800A Cryostats",
+  "sub_heading": "Minux Cryostat Systems",
+  "overview": [
+    "The Minux® FS800A Cryostats from Spark Scientific Pvt Ltd are the ultimate in tissue preparation accuracy. The FS800A is an advanced cryostat that utilizes fully automated suction to generate high quality reproducible frozen sections. As a modern cryostat microtome, it has excellent thermal stability, maintaining temperature fluctuations of 2°C or less for a period of 3 hours in an open-window mode. The Minux cryostat has four automated modes for sectioning, an easy-to-use touchscreen, and built-in safety features such as UVC disinfection, antimicrobial coating, and advanced security protocols. It would be an ideal cryostat for anyone conducting research and needing reliable reliable performance capable of an affordable price. If you're searching to purchase a cryostat that offers cutting edge technology at an affordable price, please contact Spark Scientific Pvt Ltd today for a competitive quote."
+   ],
+  "product_images": [
+    {
+      "src": "minux-fs800a-cryostats.png",
+      "alt": "Minux FS800A Cryostat"
+    }
+  ],
+  "features": [
+    {
+      "name": "Smart Operation",
+      "value": [
+        "Comes with four automated sectioning modes and a cutting window function that accommodates different user habits to increase efficiency."
+      ]
+    },
+    {
+      "name": "Superior Temperature Stability",
+      "value": [
+        "Advanced cooling technology keeps temperature fluctuation to less than 2°C for 3 hours, even if the window is open."
+      ]
+    },
+    {
+      "name": "High-Quality Sectioning",
+      "value": [
+        "Equipped with a high-precision cross rail, a five-phase motor, and an aviation aluminum slider for stable, high-quality sectioning."
+      ]
+    },
+    {
+      "name": "Increased Safety",
+      "value": [
+        "Includes UVC disinfection, wicking antimicrobial coatings, and a waste liquid system to manage contamination."
+      ]
+    },
+    {
+      "name": "User-Friendly Workflow",
+      "value": [
+        "Features a 7-inch color touchscreen and integrated joystick for coarse feeding, trimming, and sectioning to increase workflow efficiency."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Clinical Pathology"] },
+    { "value": ["Histology & Histopathology Research"] },
+    { "value": ["Neuroscience"] },
+    { "value": ["Cancer Research"] },
+    { "value": ["General Research Labs"] }
+  ],
+  "id": "minux-fs800a-cryostats",
+  "sub_category_id": "rwd"
+}

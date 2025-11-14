@@ -1,85 +1,106 @@
 :host {
-    .our-products {
-        margin-top: 30px;
-        background-color: #333;
-        padding: 20px 0;
-        border-radius: 16px;
+  .our-products {
+    margin-top: 30px;
+    background-color: #333;
+    padding: 20px 0;
+    border-radius: 16px;
 
-        h2 {
-            color: #fff;
-            margin-bottom: 30px;
-        }
-
-        .product-slider {
-            .slider-item {
-                display: flex;
-                padding: 0 10px;
-
-                .card-box {
-                    background: #fff;
-                    border: 1px solid transparent;
-                    border-radius: 12px;
-                    transition: 0.3s ease;
-                    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
-                    cursor: pointer;
-                    width: 280px;
-                    margin-bottom: 20px;
-                    position: relative;
-
-                    .icon-box {
-                        width: 48px;
-                        height: 48px;
-                        background-color: #fdecec;
-                        padding: 6px;
-
-                        img {
-                            max-width: 24px;
-                            height: 24px;
-                        }
-                    }
-
-                    h3 {
-                        color: #333;
-                        font-weight: 600;
-                    }
-
-                    &:hover {
-                        border: 1px solid #ff0020;
-                        box-shadow: 0 0 20px rgba(255, 0, 32, 0.3);
-                    }
-                }
-            }
-
-            ::ng-deep .slick-prev:before,
-            ::ng-deep .slick-next:before {
-                font-family: "slick";
-                font-size: 20px;
-                line-height: 1;
-                opacity: 1;
-                /* opacity removed */
-            }
-
-            ::ng-deep .slick-dots li button:before {
-                font-size: 10px;
-                color: #fff !important;
-                opacity: 1;
-            }
-
-            ::ng-deep .slick-dots li.slick-active button:before {
-                color: #ff0020 !important;
-            }
-        }
+    h2 {
+      color: #fff;
+      margin-bottom: 30px;
     }
-        @media screen and (max-width: 768px) {
-          .card-box{
-            width: 100% !important;
+
+    .product-slider {
+      display: flex;
+      flex-wrap: wrap; // allows cards to wrap on smaller screens
+      gap: 20px; // space between each card-box (external spacing)
+
+      .slider-item {
+        display: flex;
+        justify-content: center; // centers card-box inside slider-item
+        width: auto;
+
+        .card-box {
+          background: #fff;
+          border: 1px solid transparent;
+          border-radius: 12px;
+          transition: 0.3s ease;
+          box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+          cursor: pointer;
+          width: 260px;
+          min-height: 150px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: flex-start;
+
+          .card-slider {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px; // space between icon and h3
+            width: 100%;
           }
-          ::ng-deep .slick-prev{
-            left: 0px !important;
+
+          .icon-box {
+            width: 48px;
+            height: 48px;
+            background-color: #fdecec;
+            padding: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            img {
+              max-width: 24px;
+              max-height: 24px;
+              display: block;
+            }
           }
-          ::ng-deep .slick-next{
-            right: 0px !important;
+
+          h3 {
+            color: #333;
+            font-weight: 600;
+            text-align: center;
+            margin-top: 4px;
+          }
+
+          &:hover {
+            border: 1px solid #ff0020;
+            box-shadow: 0 0 20px rgba(255, 0, 32, 0.3);
           }
         }
+      }
 
+      ::ng-deep .slick-prev:before,
+      ::ng-deep .slick-next:before {
+        font-family: "slick";
+        font-size: 20px;
+        line-height: 1;
+        opacity: 1;
+      }
+
+      ::ng-deep .slick-dots li button:before {
+        font-size: 10px;
+        color: #fff !important;
+        opacity: 1;
+      }
+
+      ::ng-deep .slick-dots li.slick-active button:before {
+        color: #ff0020 !important;
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .card-box {
+      width: 100% !important;
+    }
+    ::ng-deep .slick-prev {
+      left: 0px !important;
+    }
+    ::ng-deep .slick-next {
+      right: 0px !important;
+    }
+  }
 }

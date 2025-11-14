@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Chemiluminescence Imaging System (SCG-W3000 PLUS) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Chemiluminescence Imaging System (SCG-W3000 PLUS) Western blot detection. High image clarity. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "chemiluminescence imaging system, SCG-W3000 PLUS, ECL detection, Western blot imaging, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Chemiluminescence Imaging System (SCG-W3000 PLUS)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Get the best imaging results using the ServiceBio SCG-W3000 PLUS Chemiluminescence Imaging System from Spark Scientific! Designed for high-sensitivity ECL detection, this imaging system acquires everything from weak to strong signals in a single exposure, without the need for multiple captures. The SCG-W3000 PLUS has a special dual-camera design that includes a color camera for accurate marker alignment and a high-sensitivity monochrome camera for impressive Western blot imaging. Significantly increase your lab's throughput by imaging up to 10 membranes at the same time. Plus, you can feel good about the SCG-W3000 PLUS' intelligence, timeline shifting, and source file storage capabilities to capture your data and optimize it after imaging—delivering usable, publication-quality data when you need it for your toughest research"
+  ],
+  "product_images": [
+    {
+      "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
+      "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
+      }
+    }
+  ],
+  "id": "chemiluminescence-imaging-system-scg-w3000-plus",
+  "sub_category_id": "service-bio"
+}

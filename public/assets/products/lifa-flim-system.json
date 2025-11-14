@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "LIFA FLIM System | LAMBERT | Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT LIFA FLIM System offers precise fluorescence lifetime imaging for advanced life science research. Available at Spark Scientific Pvt Ltd.",
+    "keywords": "LIFA FLIM System, Fluorescence Lifetime Imaging, Fluorescence Lifetime Imaging Microscopy (FLIM), FLIM Camera System, Time-Correlated FLIM, Frequency Domain FLIM, FLIM Microscopy System, Lambert Instruments FLIM, Spark Scientific Pvt Ltd"
+  },
+  "heading": "LIFA FLIM System",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "Spark Scientific Pvt Ltd, is pleased to present the LIFA FLIM System from Lambert Instruments, the premier design for Fluorescence Lifetime Imaging Microscopy, or FLIM. This cutting-edge FLIM camera system easily fits existing microscopes, and can be used for Time-Correlated FLIM, or Frequency Domain FLIM, without complex changes to your microscope. The LIFA system produces fast, quantitative results across a broad range of applications from live-cell imaging to materials science. The LIFA system is designed for durable, intuitive use, and makes advanced fluorescence lifetime imaging available to all researchers, regardless of their level of experience, who seek to unveil dynamic molecular interactions, and changes in the microenvironment with precision and reliability."
+   ],
+  "product_images": [
+    {
+      "src": "lifa-flim-system.png",
+      "alt": "LIFA FLIM System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Experiments from start to finish",
+      "value": ["From recording images to lifetime calculation and data analysis"]
+    },
+    {
+      "name": "Dedicated LIFA Software",
+      "value": [
+        "Using our stand-alone LIFA Software, you can instantly calculate the fluorescence lifetime and present it as a colour-coded overlay and a phaser plot"
+      ]
+    },
+    {
+      "name": "Comprehensive SDK",
+      "value": [
+        "Our software development kit (SDK) provides a flexible platform for integrating and automating experiments, offering you full control and customization of your fluorescence lifetime measurements"
+      ]
+    },
+    {
+      "name": "Broad Lifetime Range",
+      "value": ["From sub microsecond down to picoseconds"]
+    },
+    {
+      "name": "Multiple Configurations",
+      "value": ["System components to suit your applications"]
+    },
+    {
+      "name": "Non-phototoxic Illumination",
+      "value": [
+        "Illumination designed to minimize phototoxic damage to samples, ideal for live-cell imaging"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Bacterial Studies"] },
+    { "value": ["High-Throughput Screening"] },
+    { "value": ["Live-Cell Imaging"] }
+  ],
+  "id": "lifa-flim-system",
+  "sub_category_id": "lambert"
+}

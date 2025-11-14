@@ -1,61 +1,99 @@
-<ng-container *ngIf="isLifeSciences; else generalSpecs">
+<!-- ✅ Precision X-Ray Applications -->
+<ng-container *ngIf="!isServiceBio">
+<ng-container *ngIf="isPrecisionXray || isMiLabs || isLambert || isRwd || isHuayonBiotech || isRayto || isBoditechMed || isZybio; else lifeOrGeneral">
   <div
-    id="specifications"
-    class="specifications-section rounded-4 py-5"
+    id="applications"
+    class="specifications-section rounded-4 py-4"
     data-aos="zoom-in"
     data-aos-delay="300"
   >
-    <h2 class="text-center h2_20 mb-5">Specifications</h2>
+    <h2 class="text-center h2_20 mb-5">Applications</h2>
     <div class="container">
-      <div class="row text-start">
-        <ng-container *ngFor="let spec of specifications">
-          <div
-            class="col-lg-4 mb-4"
-            *ngIf="spec.name?.toLowerCase() !== 'note'"
-          >
-            <h5
-              class="h4_20 mb-3"
-              *ngIf="spec.name?.toLowerCase() !== 'laser & light sources'"
-            >
-             <span>•</span> {{ spec.name }}
-            </h5>
-            <ul class="specifications-list">
-              <li *ngFor="let v of spec.value">
-                <strong *ngIf="v.key">{{ v.key }}:</strong>
-                <br *ngIf="v.key" />
-                {{ v.value }}
-              </li>
-            </ul>
-          </div>
-        </ng-container>
-      </div>
+      <div class="row">
+        <div
+          class="col-12 col-md-6 col-lg-4"
+          *ngFor="let app of specifications"
+        >
+             <!-- Only show the name if it exists -->
+          <h5 *ngIf="app.name" class="h4_20 mb-3">
+            {{ app.name }}
+          </h5>
 
-      <div class="row text-start mt-4" *ngIf="noteText">
-        <div class="col-12">
-          <p class="note h4_20 mb-3"> Note: <span>{{ noteText }}</span></p>
-          <!-- <p class="mt-3">{{ noteText }}</p> -->
+          <ul class="specifications-list">
+            <!-- Always an array now -->
+            <li *ngFor="let v of app.value">{{ v }}</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 </ng-container>
 
-<ng-template #generalSpecs>
-  <div class="technical-specs py-4" data-aos="zoom-in" data-aos-delay="300">
-    <div class="container">
-      <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
-      <div class="row justify-content-center text-start">
-        <div  class="mb-4"
-    *ngFor="let spec of specifications"
-    [ngClass]="getColClass()">
-          <h3 class="h4_20 mb-3"><span>•</span> {{ spec.name }}</h3>
-          <ul class="spec-list">
-            <li *ngFor="let v of spec.value">
-              <strong *ngIf="v.key">{{ v.key }}:</strong> {{ v.value }}
-            </li>
-          </ul>
+<!-- ✅ Life Sciences / General Sections -->
+<ng-template #lifeOrGeneral>
+  <ng-container *ngIf="isLifeSciences; else generalSpecs">
+    <div
+      id="specifications"
+      class="specifications-section rounded-4 py-4"
+      data-aos="zoom-in"
+      data-aos-delay="300"
+    >
+      <h2 class="text-center h2_20 mb-5">Specifications</h2>
+      <div class="container">
+        <div class="row text-start">
+          <ng-container *ngFor="let spec of specifications">
+            <div
+              class="col-lg-4 mb-4"
+              *ngIf="spec.name?.toLowerCase() !== 'note'"
+            >
+              <h5
+                class="h4_20 mb-3"
+                *ngIf="spec.name?.toLowerCase() !== 'laser & light sources'"
+              >
+                 {{ spec.name }}
+              </h5>
+              <ul class="specifications-list">
+                <li *ngFor="let v of spec.value">
+                  <strong *ngIf="v.key">{{ v.key }}:</strong>
+                  <br *ngIf="v.key" />
+                  {{ v.value }}
+                </li>
+              </ul>
+            </div>
+          </ng-container>
+        </div>
+
+        <div class="row text-start mt-4" *ngIf="noteText">
+          <div class="col-12">
+            <p class="note h4_20 mb-3">
+              Note: <span>{{ noteText }}</span>
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
+  </ng-container>
+
+  <ng-template #generalSpecs>
+    <div class="technical-specs py-4" data-aos="zoom-in" data-aos-delay="300">
+      <div class="container">
+        <h2 class="text-center h2_20 mb-5">Technical Specifications</h2>
+        <div class="row justify-content-center text-start">
+          <div
+            class="mb-4"
+            *ngFor="let spec of specifications"
+            [ngClass]="getColClass()"
+          >
+            <h3 class="h4_20 mb-3">{{ spec.name }}</h3>
+            <ul class="spec-list">
+              <li *ngFor="let v of spec.value">
+                <strong *ngIf="v.key">{{ v.key }}:</strong> {{ v.value }}
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </ng-template>
 </ng-template>
+</ng-container>

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Minux® S700 Semi-Automatic Rotary Microtome | RWD | Spark Scientific Pvt Ltd",
+    "description": "Minux® S700 Semi-Automatic Rotary Microtome by RWD | Stable & Repeatable Tissue Sectioning Performance for Lab Use | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Minux® S700 Semi-Automatic Rotary Microtome , Spark Scientific Pvt Ltd, S700 semi automatic microtome, semi automatic rotary microtome, Minux S700 microtome, histology microtome semi auto, tissue sectioning semi automatic, buy S700 microtome"
+  },
+  "heading": "Minux® S700 Semi-Automatic Rotary Microtome",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The Minux® S700 Semi-Automatic Rotary Microtome uses sophisticated engineering with a user-friendly design to provide exceptional results in histological procedures. The semi-automatic rotary microtome augments your slicing approach by enhancing control of slicing tissue sections for delicate specimens—such as brain tissues. The ergonomically conscious design promotes comfort during long sessions, and a number of design features, including the unique side specimen knob, obtains visual pointers, showcase specimen advancement and retraction. Safety features are central to this instrument, including a handwheel double lock system, knife ejector, and blade guard. The 2-in-1 blade holder design easily accommodates both high-profile and low-profile blades, making the Minux S700 microtome the ideal tool for usage in histopathology and anatomic pathology settings. Leverage this effective semi-automatic tissue sectioning instrument for your laboratory. Shop for the S700 microtome from Spark Scientific Pvt Ltd today, and provide reproducible, high-quality sections."
+  ],
+  "product_images": [
+    {
+      "src": "Minux_S700.png",
+      "alt": "Minux S700 Semi-Automatic Rotary Microtome"
+    }
+  ],
+  "features": [
+     {
+      "name": "Type",
+      "value": ["Semi-motorized: motorized feeding, manual sectioning"]
+    },
+    {
+      "name": "Section Thickness Range",
+      "value": ["0.5–100 μm: 0.5–5 μm in 0.5 μm increments, 5–20 μm in 1 μm increments, 20–30 μm in 2 μm increments, 30–60 μm in 5 μm increments, 60–100 μm in 10 μm increments"]
+    },
+    {
+      "name": "Trimming Section Thickness",
+      "value": ["1–800 μm: 1–10 μm in 1 μm increments, 10–20 μm in 2 μm increments, 20–50 μm in 5 μm increments, 50–100 μm in 10 μm increments, 100–800 μm in 50 μm increments"]
+    },
+    {
+      "name": "Specimen Feed",
+      "value": ["28 mm"]
+    },
+    {
+      "name": "Vertical Stroke",
+      "value": ["70 mm"]
+    },
+    {
+      "name": "Maximum Sample Size",
+      "value": ["60 × 50 × 40 mm"]
+    },
+    {
+      "name": "Specimen Orientation",
+      "value": ["X axis/Y axis 8°, Z axis 360°"]
+    },
+    {
+      "name": "Specimen Retraction",
+      "value": ["0–250 μm adjustable"]
+    },
+    {
+      "name": "Blade Holder",
+      "value": ["2-in-1"]
+    },
+    {
+      "name": "Remaining Horizontal Stroke",
+      "value": ["1 mm, acoustical and visual prompts"]
+    },
+    {
+      "name": "Rock Mode",
+      "value": ["Yes"]
+    },
+    {
+      "name": "Memory Position",
+      "value": ["Yes"]
+    },
+    {
+      "name": "Historical Record System",
+      "value": ["Yes"]
+    },
+    {
+      "name": "Weight",
+      "value": ["28 kg"]
+    },
+    {
+      "name": "Dimensions (W × D × H)",
+      "value": ["470 × 553 × 305 mm"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Accurate",
+      "value": [
+        "Precise sampling: Our rotary microtome machine is well-equipped with cross roller bearings and spindle, combined with a five-phase high-resolution stepper motor and an aviation aluminum link block to form a high-precision sampling system to ensure slice quality.",
+     "Accurate positioning: With patented pointer identification technology, our rotary microtome machine enables visual adjustment of the sample angle for pinpoint accuracy; minimal lateral knife holder displacement enhances accuracy. The base has a scale for precise knife holder positioning."
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Operator safety: Handwheel dual locking system with lock prompt sound, knife ejector, and blade guard for safe replacement of samples and blades."
+      ]
+    },
+    {
+      "name": "Intelligent",
+      "value": [
+        "Information tracking: 5-inch touch screen with history recording system for easy traceability and problem resolution."
+      ]
+    },
+    {
+      "name": "Convenience",
+      "value": [
+        "Convenient operation: German military-grade side injection knob conforms to ergonomic design for comfortable operation.",
+        "Convenient maintenance: Special non-stick material waste tank, easy to clean."
+      ]
+    }
+  ],
+  "id": "minux-s700-semi-automatic-rotary-microtome",
+  "sub_category_id": "rwd"
+}

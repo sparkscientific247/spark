@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "MultiRad 225 | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "The MultiRad 225 from Spark Scientific Pvt Ltd combines innovation and reliability in X-ray irradiation, supporting a wide range of research applications from radiobiology to oncology.",
+    "keywords": "MultiRad 225 Irradiator, Precision X-Ray MultiRad 225, 225 kV cabinet irradiator, High-powered research platform, cell/tissue culture irradiation, small animal studies, translational radiobiology, Automatic Dose Control"
+  },
+  "heading": "MultiRad225",
+  "sub_heading": "MultiRad Systems",
+  "overview": [
+    "The Precision X-Ray MultiRad 225 Irradiator is a durable 225 kV cabinet irradiator that can be an adaptable, high-power research platform. It has been expertly developed for precise irradiation of cell/tissue cultures as well as complex small animal studies and is especially well suited for translational radiobiology research. An important feature is its innovative Automatic Dose Control (ADC) system that provides exact reproducible doses to every experiment. The Precision X-Ray MultiRad 225 combines power, precision, and simplicity into a self-contained cabinet, and the versatility of not having to use radioactive sources. The system is the clear choice for laboratories that demand consistent accuracy and reliability for their irradiation workflow."
+  ],
+  "product_images": [
+    {
+      "src": "MultiRad 225.png",
+      "alt": "MultiRad225"
+    }
+  ],
+"features": [
+  {
+    "name": "High Voltage Generator",
+    "value": [
+      "Maximum Output Voltage: 160 kV",
+      "Maximum Output Current: 30 mA"
+    ]
+  },
+  {
+    "name": "X-Ray Tube",
+    "value": [
+      "Maximum Potential: 160 kV / 25 mA",
+      "Maximum Power: 4000 W",
+      "Focal Spot (Irradiation): 5.5mm² (per EN12543)",
+      "Focal Spot (Imaging): 1.2mm² (<0.5mm IEC, per EN12543)",
+      "Inherent Filtration: 2.0 mm Beryllium",
+      "Beam Angle: 40° divergence"
+    ]
+  },
+  {
+    "name": "Dose Output (at max power)",
+    "value": [
+      "Unfiltered Beam: Up to 300 Gy/min at 160kVp, 25mA",
+      "With 2mm Al Filter: Up to 32 Gy/min at 160kV, 25mA",
+      "With 0.3mm Cu Filter: Up to 16 Gy/min at 160kV, 25mA"
+    ]
+  },
+  {
+    "name": "Beam Coverage",
+    "value": [
+      "Beam Coverage Range: 3.6° (9cm) – 16.0° (40cm) diameter",
+      "Source to Sample Range (SSD): 5.2° (13cm) – 26.0° (65cm)"
+    ]
+  },
+  {
+    "name": "Cabinet",
+    "value": [
+      "Overall Dimensions (W x D x H): 43” (108cm) x 35” (88cm) x 74” (188cm)",
+      "Irradiation Chamber (W x D x H): 16” (41cm) x 17” (43cm) x 23” (58cm)",
+      "Weight: 2120 lbs (960 kg)"
+    ]
+  },
+  {
+    "name": "Power Requirements",
+    "value": [
+      "Input: 220VAC ±10%, 50/60Hz, single phase",
+      "Capacity: 7.5 KVA"
+    ]
+  }
+],
+
+  "specifications": [
+    { "value": ["Cell Culture Irradiation"] },
+    { "value": ["Tissue Culture Irradiation"] },
+    { "value": ["Small Animal Irradiation"] },
+    { "value": ["Targeted Irradiation Studies"] },
+    { "value": ["Translational Radiobiology Research"] },
+    { "value": ["Preclinical Radiation Therapy"] }
+  ],
+  "id": "multirad225",
+  "sub_category_id": "precision-x-ray"
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Ultra-high-resolution SPECT | MILab | Spark Scientific Pvt Ltd",
+    "description": "MILab’s ultra-high-resolution SPECT solution provides unmatched molecular imaging clarity. Distributed in India by Spark Scientific Pvt Ltd.",
+    "keywords": "SPECT system, Ultra-high-resolution SPECT, High-resolution SPECT imaging, Quantitative 3D SPECT imaging, Sub-millimeter SPECT system, Preclinical SPECT imaging, Small animal SPECT scanner, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Ultra-High-Resolution SPECT",
+  "sub_heading": "",
+  "overview": [
+    "Preclinical SPECT imaging is redefined by Spark Scientific Pvt Ltd's U-SPECT technology. This sophisticated SPECT system achieves a demonstrated consistent resolution of 0.25 mm in vivo and provides quantitative 3D SPECT imaging with unmatched clarity. Rapid, dynamic scans without recalibration are made possible by its fixed detectors. It has sub-millimeter resolution and a sensitivity of up to 150,000 cps/MBq thanks to its supersensitive collimator. ¹³¹I, ¹⁸⁸Re, ²¹³Bi, ²²⁵Ac, and ²²³Ra are among the important isotopes for which it is exclusive to quantitative high-energy theranostic imaging as the leading sub-millimeter SPECT system. Your go-to instrument for cutting-edge research, this small animal SPECT scanner has expandable features to accommodate future requirements."
+  ],
+  "product_images": [
+    {
+      "src": "Ultra-high-resolution SPECT.webp",
+      "alt": "Ultra-High-Resolution SPECT System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Imaging Performance",
+      "value": [
+        "Spatial Resolution: 0.25 mm in vivo, 0.13 mm ex vivo",
+        "Image Quality: Maintains sub-millimeter resolution at maximum sensitivity",
+        "Imaging Type: Quantitative 3D functional SPECT imaging",
+        "Dynamic Range: Excellent for rapid pharmacokinetic studies"
+      ]
+    },
+    {
+      "name": "Detector System",
+      "value": [
+        "Detector Type: Stationary gamma-ray detectors",
+        "Calibration: No geometrical recalibrations required",
+        "Collimator: Supersensitive option available",
+        "Sensitivity: 150,000 cps/MBq maximum",
+        "Energy Window: 15% system sensitivity with 20% window"
+      ]
+    },
+    {
+      "name": "Temporal Performance",
+      "value": [
+        "Focused Imaging: Down to 1 second acquisition",
+        "Whole-body Imaging: Under 8 seconds complete scan",
+        "Imaging Modes: Both focused and whole-body capabilities",
+        "Application: Ideal for dynamic process studies"
+      ]
+    },
+    {
+      "name": "Isotope Compatibility",
+      "value": [
+        "Primary Isotopes: ¹³¹I, ¹⁸⁸Re, ²¹³Bi, ²²⁵Ac, ²²³Ra",
+        "Energy Range: High-energy theranostic isotopes",
+        "Imaging Capability: Quantitative sub-mm imaging",
+        "Upgrade Options: High Energy (HE) package available"
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Theranostics Research"] },
+    { "value": ["Dynamic Functional Studies"] },
+    { "value": ["Neurological Research"] },
+    { "value": ["Cardiovascular Applications"] },
+    { "value": ["Oncology Research"] },
+    { "value": ["Metabolism Studies"] }
+  ],
+  "id": "ultra-high-resolution-spect",
+  "sub_category_id": "mi-labs"
+}

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "High Frequency Small Animal Ultrasound Imaging System | RWD | Spark Scientific Pvt Ltd",
+    "description": "High Frequency Small Animal Ultrasound Imaging System by RWD | High-Resolution In-Vivo Imaging for Rodent Research | Distributed by Spark Scientific Pvt Ltd in India",
+    "keywords": "High Frequency Small Animal Ultrasound Imaging System, high frequency small animal ultrasound, preclinical ultrasound imaging, rodent ultrasound system, high resolution ultrasound imaging, small animal ultrasound equipment, buy small animal ultrasound, Spark Scientific Pvt Ltd"
+  },
+  "heading": "High Frequency Small Animal Ultrasound Imaging System",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific Pvt Ltd offers the RevoSilex F30/F60 High Frequency Small Animal Ultrasound Imaging System with high resolution ultrasound imaging for preclinical research. This state of the art rodent ultrasound system provides ultra-high frequency and color Doppler for real-time imaging of cardiovascular function, tumor angiogenesis, and developmental processes. As a popular preclinical ultrasound imaging modality, it provides non-invasive imaging of detailed anatomical and functional imaging in experimental mice, rabbits, and zebrafish. RevoSilex equipment is great for small animal imaging modalities in oncology, cardiology, and drug development studies. When buying small animal ultrasound equipment you want accuracy and reliability to improve your research outputs - and it's a popular product choice. If you would like to touch base regarding where to buy small animal ultrasound systems from Spark Scientific Pvt Ltd for your preclinical research outcomes - contact us!"
+  ],
+  "product_images": [
+    {
+      "src": "high-frequency-small-animal-ultrasound-imaging-system.png",
+      "alt": "High Frequency Small Animal Ultrasound Imaging System"
+    }
+  ],
+  "features": [
+    {
+      "name": "Product Name",
+      "value": ["High Frequency Small Animal Ultrasound Imaging System"]
+    },
+    {
+      "name": "Model",
+      "value": ["RevoSilex F Series (F30 / F60)"]
+    },
+    {
+      "name": "Imaging Modes",
+      "value": ["B-Mode, M-Mode, Color Doppler Mode, Power Doppler Mode, Contrast-Enhanced Ultrasound (CEUS)"]
+    },
+    {
+      "name": "Frequency Range",
+      "value": ["F30: 15-30 MHz; F60: 20-60 MHz"]
+    },
+    {
+      "name": "Spatial Resolution",
+      "value": ["Up to 30 µm (F60 version)"]
+    },
+    {
+      "name": "Scan Depth",
+      "value": ["Up to 30 mm"]
+    },
+    {
+      "name": "Frame Rate",
+      "value": ["Up to 1000 fps (B-Mode)"]
+    },
+    {
+      "name": "Probes",
+      "value": ["Ultra high frequency linear array probes; F60 supports single element mechanical scanning"]
+    },
+    {
+      "name": "Software Analysis",
+      "value": ["Comprehensive cardiology, oncology, and embryo analysis packages with 3D reconstruction capability"]
+    },
+    {
+      "name": "Key Features",
+      "value": ["Very high resolution in vivo imaging, real-time dynamic imaging, high-resolution morphologic and functional information, compact and portable design, user-friendly software"]
+    }
+  ],
+  "specifications": [
+    { "value": ["Cardiovascular Research"] },
+    { "value": ["Oncology and Cancer Research"] },
+    { "value": ["Developmental Biology"] },
+    { "value": ["Organ-Specific Research"] },
+    { "value": ["Musculoskeletal Research"] },
+    { "value": ["Drug Discovery & Efficacy"] }
+  ],
+  "id": "high-frequency-small-animal-ultrasound-imaging-system",
+  "sub_category_id": "rwd"
+}

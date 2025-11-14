@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "RT-6900 Microplate Reader | Spark Scientific Pvt. Ltd.",
+    "description": "The Rayto RT-6900 Microplate Reader is a high-performance 96-well ELISA reader designed for fast, accurate, and efficient absorbance measurement in diagnostic and research laboratories.",
+    "keywords": "RT-6900, microplate reader, ELISA reader, 96-well plate reader, absorbance measurement, laboratory diagnostics instrument, Spark Scientific Pvt Ltd"
+  },
+  "heading": "RT-6900 Microplate Reader",
+  "sub_heading": "Advanced 96-Well ELISA Reader",
+  "overview": [
+    "The Rayto RT-6900 Microplate Reader is a durable and adaptable 96-well reader with a focus on accuracy and efficiency for laboratory diagnostics. It possesses fast reading capabilities by reading an entire plate in 5 seconds with its reliable 8-channel optical fiber system. With a 7-inch color LCD touchscreen and thermal printer built in, the RT-6900 offers a user-friendly experience with immediate output. The RT-6900 supports single/dual wavelength measurement, a customizable plate shake function, as well as allows you to store 100 programs and 10,000 results. Its calculation methods include ABS, Cut-off, and 4PL Regression, which provides for diverse applications. No matter what your needs are in a hospital clinic, research lab, or veterinary lab, the RT-6900 from Spark Scientific offers reliable, high-throughput absorbance measurement with a multitude of functional possibilities for your diagnostics."
+  ],
+  "product_images": [
+    {
+      "src": "rt-6900-microplate-reader.png",
+      "alt": "RT-6900 Microplate Reader"
+    }
+  ],
+  "features": [
+    {
+      "name": "Display",
+      "value": ["7-inch color LCD touchscreen with in-built printer"]
+    },
+    {
+      "name": "Reading Speed",
+      "value": ["5 seconds for 96-well plate (single wavelength)"]
+    },
+    {
+      "name": "Optical System",
+      "value": ["8-channel optical fiber system"]
+    },
+    {
+      "name": "Wavelength Modes",
+      "value": ["Single/Dual wavelength measurement"]
+    },
+    {
+      "name": "Plate Shaking",
+      "value": ["Adjustable speed and frequency"]
+    },
+    {
+      "name": "Data Storage",
+      "value": ["Up to 100 programs and 10,000 sample results"]
+    },
+    {
+      "name": "Multi-Assay Capability",
+      "value": ["Up to 12 different assays in one plate"]
+    },
+    {
+      "name": "Self-Check",
+      "value": ["Auto self-check when Power-ON"]
+    },
+    {
+      "name": "Control Setting",
+      "value": ["Random positive and negative control setting"]
+    },
+    {
+      "name": "Data Protection",
+      "value": ["Saves data automatically in case of power outage"]
+    },
+    {
+      "name": "Lamp Function",
+      "value": ["Lamp saving function"]
+    },
+    {
+      "name": "Absorbance Range",
+      "value": ["0–4.000 Abs"]
+    },
+    {
+      "name": "Resolution",
+      "value": ["0.001 Abs (displayed), 0.0001 Abs (calculated)"]
+    },
+    {
+      "name": "Light Source",
+      "value": ["Halogen lamp 6V/19W"]
+    },
+    {
+      "name": "Wavelengths",
+      "value": ["4 standard filters: 405, 450, 492, 630nm + 3 optional"]
+    },
+    {
+      "name": "Wavelength Accuracy",
+      "value": ["±2nm"]
+    },
+    {
+      "name": "Band Width",
+      "value": ["8±2nm"]
+    },
+    {
+      "name": "Calculation Methods",
+      "value": [
+        "ABS, Cut-off, Multi-percent, Percent log, Linear, Exponential, Index, 4PL Regression, etc."
+      ]
+    },
+    {
+      "name": "Methodologies",
+      "value": ["End-point, Fixed-time, Kinetic"]
+    },
+    {
+      "name": "Microplate Type",
+      "value": ["Standard 96-well plate and strips"]
+    },
+    {
+      "name": "Interfaces",
+      "value": ["USB port, LAN, SD card slot, RS-232"]
+    },
+    {
+      "name": "Power Supply",
+      "value": ["AC100–240V, 50Hz/60Hz"]
+    },
+    {
+      "name": "Dimensions",
+      "value": ["425(L) × 310(W) × 215(H) mm"]
+    },
+    {
+      "name": "Weight",
+      "value": ["12kg"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Clinical Diagnostics",
+      "value": [
+        "Ideal for ELISA testing in hospitals for infectious disease, autoimmune, and hormone assays"
+      ]
+    },
+    {
+      "name": "Life Science Research",
+      "value": [
+        "Used in protein quantification, enzyme kinetics, and cell viability studies"
+      ]
+    },
+    {
+      "name": "Veterinary Medicine",
+      "value": [
+        "Supports disease testing and health checks in animal diagnostics"
+      ]
+    },
+    {
+      "name": "Food Safety & Quality Control",
+      "value": ["Detects pathogens and allergens in food and beverage testing"]
+    },
+    {
+      "name": "Blood Bank Testing",
+      "value": [
+        "Used for serological blood typing and infectious disease screening"
+      ]
+    }
+  ],
+
+  "id": "rt-6900-microplate-reader",
+  "sub_category_id": "rayto"
+}

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "AFIAS-1 | BODITECH | Spark Scientific Pvt Ltd",
+    "description": "Fully automated AFIAS-1 immunoassay analyzer from BODITECH ensures accurate point-of-care diagnostics. Available via Spark Scientific Pvt Ltd.",
+    "keywords": "AFIAS-1, single-channel immunoassay analyzer, fluorescence lateral-flow immunoassay, point-of-care immuno-diagnostics, small clinic/POC lab instrument, capillary blood, serum or plasma sample, Boditech,Spark Scientific Pvt Ltd"
+  },
+  "heading": "AFIAS-1",
+  "sub_heading": "",
+  "overview": [
+    "Spark Scientific sells the AFIAS-1, a cutting-edge small immunoassay analyser made by Boditech specifically for point-of-care diagnostics. This single-channel device makes testing very easy and effective by combining cutting-edge fluorescence lateral-flow immunoassay technology with creative all-in-one cartridges. Because every disposable cartridge comes with all the reagents needed, handling is reduced and consistent, dependable results are guaranteed.  Testing using capillary blood, serum, or plasma samples is supported by the AFIAS-1, making it ideal for mobile medical units, community health centres, and small clinics. Its intuitive design features patented C-tips for simple fingertip blood collection, providing rapid and precise diagnosis for a range of ailments. This CE-marked, small, and light analyser offers laboratory-caliber testing at any point-of-care environment. For quick, accurate, and convenient diagnostic solutions that improve patient care, rely on Boditech and Spark Scientific. "
+  ],
+  "product_images": [
+    {
+      "src": "afias-1.jpg",
+      "alt": "AFIAS-1 Immunoassay Analyzer"
+    }
+  ],
+  "features": [
+    {
+      "name": "All-in-One Cartridge System",
+      "value": [
+        "Disposable, self-contained cartridges include all reagents to reduce contamination risk."
+      ]
+    },
+    {
+      "name": "Single-Channel Design",
+      "value": [
+        "Easy to use and effective for low-to-mid volume testing requirements."
+      ]
+    },
+    {
+      "name": "Fluorescence Lateral-Flow Immunoassay",
+      "value": [
+        "Advanced detection technology provides reliable and highly sensitive results."
+      ]
+    },
+    {
+      "name": "Compact & Portable",
+      "value": [
+        "Lightweight, space-saving design ideal for point-of-care locations with limited room."
+      ]
+    },
+    {
+      "name": "Simple Sample Handling",
+      "value": [
+        "Supports serum, plasma, and capillary blood (with patented C-tips)."
+      ]
+    },
+    {
+      "name": "Automated & User-Friendly",
+      "value": [
+        "Requires minimal training, suitable for diverse medical settings."
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Small and Medium-Sized Hospitals",
+      "value": [
+        "Perfect for standard diagnostic examinations at medical facilities with minimal resources."
+      ]
+    },
+
+    {
+
+      "value": [
+        "General practitioners are assisted by private clinics that have fast and accurate in-house testing facilities."
+      ]
+    },
+    {
+
+      "value": [
+        "For underprivileged or isolated people, community health centres provide easily available diagnostics."
+      ]
+    },
+    {
+
+      "value": [
+        "Hospital ships, military medical institutions, and emergency field deployments may all benefit from mobile medical units."
+      ]
+    },
+    {
+
+      "value": [
+        "Rapid pathogen detection for prompt diagnosis and treatment is known as infectious disease testing."
+      ]
+    },
+    {
+
+      "value": ["Supporting the treatment of illnesses that need routine biomarker tracking is chronic disease monitoring."]
+    },
+    {
+
+      "value": ["A variety of common health indicators may be tested for using Primary Care Diagnostics"]
+    }
+  ],
+  "id": "afias-1",
+  "sub_category_id": "boditech-med"
+}

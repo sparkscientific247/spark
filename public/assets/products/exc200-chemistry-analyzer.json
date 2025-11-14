@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "EXC200 Chemistry Analyzer | ZYBIO | Spark Scientific Pvt Ltd",
+    "description": "Fully automated EXC200 Chemistry Analyzer from ZYBIO designed for reliable clinical chemistry and diagnostics. Offered by Spark Scientific Pvt Ltd.",
+    "keywords": "EXC200 Chemistry Analyzer, EXC200, chemistry analyzer, clinical biochemistry analyzer, small lab/clinic instrument, Zybio clinical chemistry,Spark Scientific Pvt Ltd"
+  },
+  "heading": "EXC200 Chemistry Analyzer",
+  "sub_heading": "",
+  "overview": [
+    "The EXC200 Chemistry Analyzer by Zybio represents an innovative, automated desktop system process for small health care agencies. This compact clinical biochemistry analyzer features an integrated design that merges the operation system and analyzer into one unit, which is a significant advantage for clinic and small laboratory workspaces. The EXC200 comes equipped with a vivid colored touch screen and an easy to navigate menu that requires little training needed for operation. Additionally, the analyzer employs exceptional cost savings with available minimum reaction volume to obtain desirable results starting at 90μL while effectively flushing water out of the analyzer. With the EXC200 users can have a bilateral LIS interface to immediately relay data. The EXC200 is backed by over 100 original reagents and quality controls to provide reliable, traceable results, bringing quality to routine biochemistry testing. Trust Spark Scientific to bring compact, efficient diagnose tests without compromising quality."
+  ],
+  "product_images": [
+    {
+      "src": "exc200-chemistry-analyzer.png",
+      "alt": "EXC200 Chemistry Analyzer"
+    }
+  ],
+  "features": [
+    {
+      "name": "Throughput",
+      "value": ["Up to 240 tests/hour"]
+    },
+    {
+      "name": "Methodology",
+      "value": ["End point, Fixed-time (two point), Kinetic"]
+    },
+    {
+      "name": "Sample Capacity",
+      "value": ["40 positions"]
+    },
+    {
+      "name": "Reagent Capacity",
+      "value": ["40 positions with 24-hour refrigeration"]
+    },
+    {
+      "name": "Reagent Type",
+      "value": ["Liquid, ready-to-use"]
+    },
+    {
+      "name": "Control Methods",
+      "value": ["Real-time, within-day, between-day control"]
+    },
+    {
+      "name": "Wavelength",
+      "value": ["340-800nm (12 wavelengths total)"]
+    },
+    {
+      "name": "Operation System",
+      "value": ["Windows 10, LIS support"]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Small Clinics & Private Practices",
+      "value": [
+        "Enable ongoing tracking of a patient's health status and the ability to run diagnostic testing in primary care environments."
+      ]
+    },
+    {
+      "name": "Community Health Centers",
+      "value": [
+        "Provide access to critical biochemistry profiling that promotes healthcare coverage for a community population."
+      ]
+    },
+    {
+      "name": "Physician Office Laboratories (POLs)",
+      "value": [
+        "Testing initiated and completed in the office setting to aid clinicians in making timely patient care decisions."
+      ]
+    },
+    {
+      "name": "Veterinary Clinics",
+      "value": [
+        "Performing analysis of companion animal biochemistry in support of total patient care."
+      ]
+    },
+    {
+      "name": "Urgent Care Clinics",
+      "value": [
+        "Provide rapid diagnostic tests that have been designed for evaluation during acute clinical visits."
+      ]
+    },
+    {
+      "name": "Wellness Centers",
+      "value": [
+        "Support routine annual physical examinations, as well as preventive health screening."
+      ]
+    },
+    {
+      "name": "Small Hospital Laboratories",
+      "value": [
+        "Ability to provide vital laboratory support in an under-resourced setting."
+      ]
+    }
+  ],
+  "id": "exc200-chemistry-analyzer",
+  "sub_category_id": "zybio"
+}

@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "MultiRad 160 | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the MultiRad 160 – a compact and efficient X-ray irradiator providing uniform dose delivery and intuitive operation for life science research laboratories.",
+    "keywords": "MultiRad 160, compact self-contained X-ray irradiator, fully shielded X-ray irradiator, touchscreen user control, cell and tissue culture irradiation, cell irradiation, stem cell research, cancer research, immunotherapy research, radiation injury studies"
+  },
+  "heading": "MultiRad160",
+  "sub_heading": "MultiRad Systems",
+  "overview": [
+    "The MultiRad 160 is a compact, self-contained, fully shielded X-ray irradiator specially designed for high precision life science applications. It features an easy-to-use touchscreen control, allowing the researcher to operate below an advanced technology platform. This system is engineered to provide highly reproducible doses for cell and tissue culture irradiations and accurate irradiations of cells. This is a vital tool for high-impact research studies for stem cell research, cancer research, immunotherapy research, and models of radiation injury. The MultiRad 160 provides a safe, low-cost alternative to radioactive isotopes, reproducible doses and consistent performance on a durable table-top platform, without any complicated licensing or facility requirements."
+   ],
+  "product_images": [
+    {
+      "src": "MultiRad 160.png",
+      "alt": "MultiRad160"
+    }
+  ],
+  "features": [
+    {
+      "name": "High Voltage Generator",
+      "value": [
+        "Maximum Output Voltage: 160 kV",
+        "Maximum Output Current: 30 mA"
+      ]
+    },
+    {
+      "name": "X-Ray Tube",
+      "value": [
+        "Maximum Potential: 160 kV / 25 mA",
+        "Maximum Power: 4000 W",
+        "Focal Spot (Irradiation): 5.5mm² (per EN12543)",
+        "Focal Spot (Imaging): 1.2mm² (<0.5mm IEC, per EN12543)",
+        "Inherent Filtration: 2.0 mm Beryllium",
+        "Beam Angle: 40° divergence"
+      ]
+    },
+    {
+      "name": "Dose Output (at max power)",
+      "value": [
+        "Unfiltered Beam: Up to 300 Gy/min at 160kVp, 25mA",
+        "With 2mm Al Filter: Up to 32 Gy/min at 160kV, 25mA",
+        "With 0.3mm Cu Filter: Up to 16 Gy/min at 160kV, 25mA"
+      ]
+    },
+    {
+      "name": "Beam Coverage",
+      "value": [
+        "Beam Coverage Range: 3.6° (9cm) – 16.0° (40cm) diameter",
+        "Source to Sample Range (SSD): 5.2° (13cm) – 26.0° (65cm)"
+      ]
+    },
+    {
+      "name": "Cabinet",
+      "value": [
+        "Overall Dimensions (W x D x H): 43” (108cm) x 35” (88cm) x 74” (188cm)",
+        "Irradiation Chamber (W x D x H): 16” (41cm) x 17” (43cm) x 23” (58cm)",
+        "Weight: 2120 lbs (960 kg)"
+      ]
+    },
+    {
+      "name": "Power Requirements",
+      "value": [
+        "Input: 220VAC ±10%, 50/60Hz, single phase",
+        "Capacity: 7.5 KVA"
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": ["Touchscreen user interface for simple and precise operation."]
+    },
+    {
+      "name": "Safety & Compliance",
+      "value": [
+        "Fully shielded, self-contained cabinet; safe operation without additional shielding."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Cell Culture Irradiation"] },
+    { "value": ["Tissue Culture Irradiation"] },
+    { "value": ["Stem Cell Research"] },
+    { "value": ["Cancer Research"] },
+    { "value": ["Immunotherapy Research"] },
+    { "value": ["Radiation Injury Studies"] }
+  ],
+  "id": "multirad160",
+  "sub_category_id": "precision-x-ray"
+}

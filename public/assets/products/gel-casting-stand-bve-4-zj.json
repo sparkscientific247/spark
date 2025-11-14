@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Gel Casting Stand (BVE-4 -ZJ) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "Gel casting stand by SERVICE BIO designed for precise gel preparation in electrophoresis workflows. Reliable lab-grade construction. Available through Spark Scientific Pvt Ltd in India.",
+    "keywords": "Gel Casting Stand (BVE-4-ZJ), Gel casting stand, Split type gel casting stand, BVE-4 ZJ gel casting stand, Polyacrylamide gel casting stand, Gel casting equipment, Dual gel casting, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Gel Casting Stand (BVE-4-ZJ)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "The Servicebio Gel Casting Stand (BVE-4-ZJ), distributed by Spark Scientific Pvt Ltd, is a split-type gel casting stand engineered for maximum laboratory efficiency. This specialized polyacrylamide gel casting stand enables dual gel casting, allowing researchers to prepare two gels simultaneously—effectively doubling throughput. Featuring a compact, space-saving design that allows multiple units to be combined, this BVE-4 ZJ gel casting stand ensures a perfect seal with Servicebio’s proprietary glass plates for consistent, high-quality gels. As versatile gel casting equipment, it is fully compatible with major brands like Bio-Rad, making it an essential tool for SDS-PAGE, western blotting, and other molecular biology workflows requiring reliable, high-throughput gel production."
+  ],
+  "product_images": [
+    {
+      "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    },
+     {
+      "src": "Gel-Casting-Stand-BVE-4-ZJ.jpg",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    },
+      {
+      "src": "gel-casting-stand-bve-4-zj-2.png",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    }
+  ],
+"features": [
+
+  {
+
+      "name": "applications",
+    "image": {
+      "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+    }
+  }
+],
+  "id": "gel-casting-stand-bve-4-zj",
+  "sub_category_id": "service-bio"
+}

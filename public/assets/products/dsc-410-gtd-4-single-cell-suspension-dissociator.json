@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "DSC-410/GTD-4 Single Cell Suspension Dissociator | RWD | Spark Scientific Pvt Ltd",
+    "description": "DSC-410 / GTD-4 Single Cell Suspension Dissociator by RWD | Efficient Tissue to Single-Cell Preparation System | Supplied by Spark Scientific Pvt Ltd",
+    "keywords": "DSC-410/GTD-4 Single Cell Suspension Dissociator, single cell suspension dissociator, DSC-410 cell dissociator, tissue dissociation instrument, cell suspension system for research, buy cell dissociator, high throughput dissociator, Spark Scientific Pvt Ltd"
+  },
+  "heading": "DSC-410/GTD-4 Single Cell Suspension Dissociator",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+    "The DSC-410/GTD-4 Single Cell Suspension Dissociator is a state-of-the-art tissue dissociation device designed to convert complex tissues into single-cell suspensions or homogenates with high-viability and less than 15-30 minutes of processing time. This new cell suspension system for research significantly increases the repeatability and efficiency of experiments.  With 4 independent working channels featuring automated programs, this high throughput dissociator will allow you to simultaneously work with various tissue samples isolated from patients. This system is ideal for preparing tissue samples for flow cytometry, primary cell culture, and cell sorting.  The DSC-410 cell dissociator works effectively on a wide range of tissue types, including human and brain tumors, and tissue types such as spleen, lung, and liver. Save time in your approach—buy the single cell suspension dissociator from Spark Scientific Pvt Ltd for reliable and reproducible results every time. "
+  ],
+  "product_images": [
+    {
+      "src": "DSC-410-GTD-4.png",
+      "alt": "DSC-410/GTD-4 Single Cell Suspension Dissociator"
+    }
+  ],
+  "features": [
+    { "name": "Model", "value": ["DSC-410/GTD-4"] },
+    { "name": "Sample Volume", "value": ["20 - 4000 mg"] },
+    { "name": "Buffer Volume", "value": ["0.3 - 10 mL"] },
+    { "name": "Speed Range", "value": ["0 - 4000 rpm"] },
+    { "name": "Temperature", "value": ["37°C"] },
+    { "name": "Channels", "value": ["4 independent channels"] },
+    { "name": "Operation Method", "value": ["Touch screen"] },
+    { "name": "Dimensions (W×D×H)", "value": ["215 × 380 × 190 mm"] },
+    { "name": "Weight", "value": ["~10.3 kg"] }
+  ],
+  "specifications": [
+    { "value": ["Compound toxicity evaluation"] },
+    { "value": ["Drug development process"] },
+    { "value": ["Single-cell sequencing"] },
+    { "value": ["Primary cell culture"] },
+    { "value": ["Fluorescence-activated cell sorting"] },
+    { "value": ["Cell therapy"] },
+    { "value": ["Flow cytometry"] }
+  ],
+  "id": "dsc-410-gtd-4-single-cell-suspension-dissociator",
+  "sub_category_id": "rwd"
+}

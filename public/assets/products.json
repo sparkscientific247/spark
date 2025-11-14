@@ -1942,47 +1942,47 @@
   },
   {
     "id": "odyssey-xf",
-    "name": "Odyssey XF",
+    "name": "Odyssey® XF",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-xf.png",
+    "img_path": "Odyssey-xf.webp",
     "alt": "Odyssey-xf",
-    "description": "The Odyssey XF Imaging System from LICORbio is the most imaging system that is",
+    "description": "The Odyssey® XF Imaging System from LICORbio™ is the most flexible imaging system on the market",
     "keywords": "Odyssey XF, Odyssey XF Imaging System, LICORbio Odyssey XF, Near-Infrared (NIR) imaging, Chemiluminescent detection, FieldBrite™ technology, two-channel multiplex fluorescence, Chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels, Image Studio™ Software, Empiria Studio® Software, LI-COR® Acquisition Software, Workflow-driven image acquisition & analysis"
   },
   {
     "id": "odyssey-f",
-    "name": "Odyssey F",
+    "name": "Odyssey® F",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-f.png",
+    "img_path": "Odyssey-f.webp",
     "alt": "Odyssey F",
-    "description": "The Odyssey F Imaging System from LICORbio is a state-of-the-art fluorescent",
+    "description": "The Odyssey® F Imaging System from LICORbio™ is a state-of-the-art fluorescent imaging system that is built for advanced research and offers speed, sensitivity, and versatility.  It has near-infrared (NIR) lasers and visible fluorescence lasers, which make sure that it can accurately identify things in a wide range of situations.  Odyssey® F comes in both 10-channel imager and 3-channel model versions. This means it may be used for a wide range of investigations, such as quantitative Western blots, plate-based assays, slide imaging, tissue section imaging, and protein gels.  Its excellent optics and high dynamic range make it possible to do exact multiplex analysis, which gives dependable multiplex fluorescence results.  Odyssey® F is designed to be as efficient as possible and also supports high-throughput imaging, which gives researchers data that can be reproduced and published, allowing them to do more in every process.",
     "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
   },
   {
     "id": "c-digit-blot-scanner",
     "name": "C-DiGit Blot Scanner",
     "sub_category_id": "li-cor-bio",
-    "img_path": "c-digit-blot-scanner.png",
+    "img_path": "c-digit-blot-scanner.webp",
     "alt": "C-DiGit Blot Scanner",
-    "description": "The C-DiGit Blot Scanner is made for labs who want to be efficient and stay within",
+    "description": "The C-DiGit® Blot Scanner is made for labs who want to be efficient and stay within their budget",
     "keywords": "C-DiGit Blot Scanner, LICORbio C-DiGit, C-DiGit Gel Scanner, C-DiGit Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
   },
   {
     "id": "d-digit-gel-scanner",
     "name": "D-DiGit® Gel Scanner",
     "sub_category_id": "li-cor-bio",
-    "img_path": "d-digit-gel-scanner.png",
+    "img_path": "d-digit-gel-scanner.webp",
     "alt": "D-DiGit® Gel Scanner ",
-    "description": "The D-DiGit Gel Scanner from LICORbio D-DiGit, which you can get from Spark Scientific",
+    "description": "The D-DiGit® Gel Scanner from LICORbio™ D-DiGit®, which you can get from Spark Scientific",
     "keywords": "D-DiGit Gel Scanner, LICORbio D-DiGit, D-DiGit DNA Gel Scanner, Safe DNA gel imager, UV-free LED gel imaging, Blue LED illumination, High-sensitivity CCD detection, Safe-stain compatible scanner, Compact flatbed gel scanner, Benchtop gel imager, D-DiGit Acquisition Software, Image Studio™ Software, Empiria Studio® compatibility, USB 2.0 interface, Grayscale TIFF/JPEG outputs"
   },
   {
     "id": "odyssey-m",
-    "name": "Odyssey M",
+    "name": "Odyssey® M",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-m.png",
+    "img_path": "Odyssey-m.webp",
     "alt": "Odyssey M",
-    "description": "The Odyssey M Imaging System, produced by LI-COR, is capable of handling ",
+    "description": "The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance",
     "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
   },
 
@@ -1990,7 +1990,7 @@
     "id": "pearl-triology-invivo-small-animal-imager",
     "name": "Pearl Trilogy - Invivo Small Animal Imager",
     "sub_category_id": "li-cor-bio",
-    "img_path": "pearl-trilogy.png",
+    "img_path": "pearl-trilogy.webp",
     "alt": "PEARL TRILOGY - INVIVO SMALL ANIMAL IMAGER",
     "description": "The Pearl Trilogy Small Animal Imager from LICORbio Pearl Trilogy, which Spark Scientific sells",
     "keywords": "Pearl Trilogy, Pearl Trilogy Small Animal Imager, Small Animal Imager, LICORbio Pearl Trilogy, in vivo imaging system, small animal NIR imager, 2-color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6-log dynamic range, low-noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, workflow-based acquisition and analysis tools"
@@ -1999,7 +1999,7 @@
     "id": "licorbio-reagents-antibodies-consumables",
     "name": "Licor Reagents, Antibodies & Consumables",
     "sub_category_id": "li-cor-bio",
-    "img_path": "licorbio-reagents-consumables.png",
+    "img_path": "licorbio-reagents-consumables.webp",
     "alt": "Licor reagents, antibodies & consumables",
     "description": "The LICORbio Reagents Store has a full line of high-quality reagents that will help you get the",
     "keywords": "Reagents, Reagents Store, LICORbio Reagents Store, LICORbio Reagents, imaging system reagents, reagents for Odyssey and Pearl imaging systems, Antibody Diluents, Blocking Buffers, In-Cell Western Kits, IRDye Infrared Dyes, Secondary Antibodies, Protein Stains, Protein Ladders, Chemiluminescent Reagents, Click Chemistry Reagents"
@@ -2011,7 +2011,7 @@
     "img_path": "atlas-imager.png",
     "alt": "Atlas Imager",
     "description": "Experience the evolution in cellular analysis with the ATLAS IMAGER, the leading",
-    "keywords": ""
+    "keywords": "Atlas Imaging System, LICORbio Atlas, 2D and 3D cell imaging, High-throughput cell imaging, Multiplexed fluorescence imaging, Z-stack imaging system, Whole-plate imaging, Spatial biology imaging, Cell-based screening instrument"
   },
   {
     "id": "x-rad320",
@@ -2019,7 +2019,917 @@
     "sub_category_id": "precision-x-ray",
     "img_path": "X-Rad-320.png",
     "alt": "X-Rad320",
-    "description": "",
-    "keywords": ""
+    "description": "The X-Rad320 from Precision X-Ray is a leading 320 kV biological irradiator for the latest biol",
+    "keywords": "X-Rad 320 X-Ray Irradiator, Precision X-Ray X-Rad 320, 320 kV biological irradiator, OptiMAX imaging module, homogenous X-ray"
+  },
+  {
+    "id": "x-rad225",
+    "name": "X-Rad225",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "X-Rad225.png",
+    "alt": "X-Rad225",
+    "description": "The X-Rad 225XL from Precision X-Ray is the best 225 kV cabinet irradiator on the market. It ",
+    "keywords": "X-Rad 225 X-Ray Irradiator, Precision X-Ray X-Rad 225XL, 225 kV cabinet irradiator, OptiMAX imaging module, Largest internal x-ray chamber, Full screen, real-time specimen viewing,optical + X-ray imaging, Large cell cultures, small animal irradiation"
+  },
+  {
+    "id": "x-rad160",
+    "name": "X-Rad160",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "X-Rad160.png",
+    "alt": "X-Rad160",
+    "description": "The X-Rad160XL from Precision X-Ray is a flexible X-Rad iR-160 Cabinet Irradiator designed to meet the needs of the most",
+    "keywords": "X-Rad 160 Irradiator, X-Rad iR-160 Cabinet Irradiator, Precision X-Ray X-Rad 160, Largest internal x-ray chamber, Optional OptiMAX imaging, Cell and tissue culture irradiation, stem cell research, cancer & immunotherapy studies"
+  },
+  {
+    "id": "multirad350",
+    "name": "MultiRad 350",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "MultiRad 350.png",
+    "alt": "MultiRad 350",
+    "description": "The MultiRad 350 by Precision X-Ray is a powerful cabinet irradiator featuring 350 kV of energy capable of delivering the maximum dose",
+    "keywords": "MultiRad 350 Irradiator, Precision X-Ray MultiRad 350, 350 kV cabinet irradiator, Maximum dose penetration, uniform depth irradiation, dense specimens, whole-body and targeted irradiation, industrial use"
+  },
+  {
+    "id": "multirad225",
+    "name": "MultiRad 225",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "MultiRad 225.png",
+    "alt": "MultiRad 225",
+    "description": "The Precision X-Ray MultiRad 225 Irradiator is a durable 225 kV cabinet irradiator that can be an adaptable, high-power research platform. It has been expertly dev",
+    "keywords": "MultiRad 225 Irradiator, Precision X-Ray MultiRad 225, 225 kV cabinet irradiator, High-powered research platform, cell/tissue culture irradiation, small animal studies, translational radiobiology, Automatic Dose Control"
+  },
+  {
+    "id": "multirad160",
+    "name": "MultiRad 160",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "MultiRad 160.png",
+    "alt": "MultiRad 160",
+    "description": "The MultiRad 160 is a compact, self-contained, fully shielded X-ray irradiator specially designed for high precision life science applic",
+    "keywords": "MultiRad 160, compact self-contained X-ray irradiator, fully shielded X-ray irradiator, touchscreen user control, cell and tissue culture irradiation, cell irradiation, stem cell research, cancer research, immunotherapy research, radiation injury studies"
+  },
+  {
+    "id": "smart-plus",
+    "name": "SmART+",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "smartplus.png",
+    "alt": "SmART+",
+    "description": "The SmART+ by Precision X-Ray is the leading small animal IGRT system, and it will change the future of preclinical research.",
+    "keywords": "SmART+, Small Animal IGRT system, Small animal image-guided radiotherapy, Image SmART Plan SmART Treat SmART ,Precision X-Ray"
+  },
+  {
+    "id": "cellradhd",
+    "name": "CellRadHD",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "CellRadHD.png",
+    "alt": "CellRadHD",
+    "keyword": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd",
+    "description": "The CellRadHD, produced by Spark Scientific Pvt Ltd, offers a superior solution for benchtop"
+  },
+  {
+    "id": "smart-ib",
+    "name": "Smart+IB",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "Smart-IB.png",
+    "alt": "Smart+IB",
+    "keyword": "Smart+IB, Precision X-Ray Smart+IB, small animal irradiation system, x-ray + CBCT imaging, translational radiobiology equipment, FLASH radiation research system, animal radiotherapy imaging system, imaging and treatment planning, Spark Scientific Pvt Ltd",
+    "description": "The Smart+IB is a systems advancement in translational radiobiology equipment from Spark Scientific in partnership"
+  },
+  {
+    "id": "cellrad-plus",
+    "name": "CellRad+",
+    "sub_category_id": "precision-x-ray",
+    "img_path": "CellRad-plus.jpg",
+    "alt": "CellRad+",
+    "keyword": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd",
+    "description": "The CellRad+ by Spark Scientific Pvt Ltd is a breakthrough cabinet X-ray irradiator engineered for the modern laboratory."
+  },
+  {
+    "id": "ultra-high-definition-focused-and-whole-body-pet",
+    "name": "Ultra-High-Definition Focused and Whole-Body PET",
+    "sub_category_id": "mi-labs",
+    "img_path": "Ultra-high-definition focused and whole-body PET.webp",
+    "alt": "Ultra-high-definition focused and whole-body PET",
+    "keyword": "U-PET system, Ultra-high-definition PET imaging, Focused and whole-body PET, Quantitative 3D functional imaging, High-resolution PET scanner, Sub-millimeter PET imaging (<0.6 mm resolution), Multi-isotope PET imaging, Preclinical PET imaging system, Spark Scientific Pvt Ltd",
+    "description": "The future of molecular imaging is here with the MILabs U-PET system provided by Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "vector-simultaneous-pet-spect",
+    "name": "VECTor: Simultaneous PET-SPECT",
+    "sub_category_id": "mi-labs",
+    "img_path": "VECTor-Simultaneous PET-SPECT.png",
+    "alt": "VECTor: Simultaneous PET-SPECT",
+    "keyword": "VECTor PET-SPECT system, Simultaneous PET-SPECT imaging, Integrated PET/SPECT platform, Sub-millimeter PET/SPECT imaging, U-PET upgradeable to VECTor, Multi-modal molecular imaging system, High-resolution PET-SPECT scanner, PET/SPECT hybrid imaging, Spark Scientific Pvt Ltd",
+    "description": "The VECTor PET-SPECT system, developed by MILabs and exclusively available from Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "ultra-high-resolution-spect",
+    "name": "ultra-high-resolution-spect",
+    "sub_category_id": "mi-labs",
+    "img_path": "Ultra-high-resolution SPECT.webp",
+    "alt": "ultra-high-resolution-spect",
+    "keyword": "SPECT system, Ultra-high-resolution SPECT, High-resolution SPECT imaging, Quantitative 3D SPECT imaging, Sub-millimeter SPECT system, Preclinical SPECT imaging, Small animal SPECT scanner, Spark Scientific Pvt Ltd",
+    "description": "Preclinical SPECT imaging is redefined by Spark Scientific Pvt Ltd's U-SPECT technology."
+  },
+  {
+    "id": "milabs-stand-alone-optical-imaging-units",
+    "name": "MILabs’ Stand-Alone Optical Imaging Units",
+    "sub_category_id": "mi-labs",
+    "img_path": "MILabs Stand-Alone Optical Imaging Units.png",
+    "alt": "MILabs’ Stand-Alone Optical Imaging Units",
+    "keyword": "MILabs Optical Imaging system, MILabs’ stand-alone Optical Imaging units, U-OI module, Bioluminescence imaging system, Fluorescence imaging system, Cherenkov imaging system, Preclinical optical imaging, Spark Scientific Pvt Ltd",
+    "description": "Explore the MILabs Optical Imaging system, which offers an unrivaled level of flexibility through "
+  },
+  {
+    "id": "integrate-with-ct-for-deep-tissue-3d-optical-tomography",
+    "name": "Integrate with CT for Deep-Tissue 3D Optical Tomography",
+    "sub_category_id": "mi-labs",
+    "img_path": "integrate-with-ct-for-deep.png",
+    "alt": "Integrate with CT for Deep-Tissue 3D Optical Tomography",
+    "keywords": "Integrate with CT for deep-tissue 3D Optical Tomography, Optical tomography system, 3D/4D Fluorescence Tomography (FLT), Bioluminescence Tomography (BLT), Integrated optical and CT imaging, Deep-tissue optical imaging, U-CT integrated imaging, Spark Scientific Pvt Ltd",
+    "description": "Explore MILabs' integrated optical tomography system from Spark Scientific Pvt Ltd for a glimpse into the future"
+  },
+  {
+    "id": "integrate-with-pet-and-spect-for-synergistic-multimodal-probe-imaging",
+    "name": "Integrate with PET and/or SPECT for Synergistic Multimodal Probe Imaging",
+    "sub_category_id": "mi-labs",
+    "img_path": "integrate-with-pet-and-spect.png",
+    "alt": "Integrate with PET and/or SPECT for Synergistic Multimodal Probe Imaging",
+    "keywords": "Integrate with PET and/or SPECT for synergistic multimodal probe imaging, PET/Optical/SPECT multimodal imaging, Integrated optical and nuclear imaging, Multimodal probe imaging, Optical-PET-CT imaging system, Translational in vivo research imaging, Spark Scientific Pvt Ltd",
+    "description": "Enhance your translational in vivo research with MILabs' breakthrough platform through their "
+  },
+  {
+    "id": "exclusive-dual-use-of-milabs-optical-imaging-module",
+    "name": "Exclusive dual-use of MILabs’ Optical Imaging module",
+    "sub_category_id": "mi-labs",
+    "img_path": "Exclusive-Dual-Use-of-MILabs-Optical-Imaging-Module.png",
+    "alt": "Exclusive dual-use of MILabs’ Optical Imaging module",
+    "keyword": "Exclusive dual-use of MILabs’ Optical Imaging module, Dual-use optical imaging module, Docking station optical imaging, Bench-top optical imaging system, Portable optical imaging unit, Optical box for multimodal integration, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd is offering the exclusive use of MILabs’ Optical Imaging module that provides unmatched flexibility."
+  },
+  {
+    "id": "adaptive-diagnostic-ct",
+    "name": "Adaptive Diagnostic CT",
+    "sub_category_id": "mi-labs",
+    "img_path": "adaptive-diagnostic-ct.png",
+    "alt": "Adaptive Diagnostic CT",
+    "keyword": "Adaptive diagnostic CT, U-CT system, Adaptive diagnostic CT, Preclinical CT imaging, High-speed micro-CT scanner, Low-dose animal CT imaging, Small animal CT system, Whole-body CT for mice and rats, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd presents the U-CT system, an adaptive diagnostic CT platform redefining preclinical CT imaging."
+  },
+  {
+    "id": "molecular-ct-upgrades",
+    "name": "Molecular CT Upgrades",
+    "sub_category_id": "mi-labs",
+    "img_path": "Molecular-CT-Upgrades.png",
+    "alt": "Molecular CT Upgrades",
+    "keyword": "Molecular CT upgrades, Standard E-Class CTSD, High-Resolution U-CTHR, Ultra-High Resolution U-CTUHR, Extra-Ultra-High Resolution U-CTXUHR, Micro-CT resolution down to 2.4 μm, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd provides a robust option for a Molecular CT upgrade with its adaptable U-CT platform."
+  },
+  {
+    "id": "lifa-flim-system",
+    "name": "LIFA FLIM System",
+    "sub_category_id": "lambert",
+    "img_path": "lifa-flim-system.png",
+    "alt": "LIFA FLIM System",
+    "keyword": "LIFA FLIM System, Fluorescence Lifetime Imaging, Fluorescence Lifetime Imaging Microscopy (FLIM), FLIM Camera System, Time-Correlated FLIM, Frequency Domain FLIM, FLIM Microscopy System, Lambert Instruments FLIM, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd, is pleased to present the LIFA FLIM System from Lambert Instruments"
+  },
+  {
+    "id": "hicam",
+    "name": "HiCAM",
+    "sub_category_id": "lambert",
+    "img_path": "hicam.png",
+    "alt": "HiCAM",
+    "keyword": "HiCAM, Intensified high-speed high-sensitivity imaging camera, HiCAM High-Speed Camera, High-Speed Imaging Camera, Scientific Imaging Camera, Fast Motion Capture Camera, Lambert Instruments HiCAM, High-Speed Video System, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the HiCAM, an intensified high-speed camera system, by Lambert"
+  },
+  {
+    "id": "hicam-fluo",
+    "name": "HiCAM Fluo",
+    "sub_category_id": "lambert",
+    "img_path": "hicam-fluo.png",
+    "alt": "HiCAM Fluo",
+    "keyword": "HiCAM Fluo, Cooled High-speed Camera for Fluorescence Imaging, HiCAM Fluo Camera, High-Speed Fluorescence Imaging, Fluorescence Lifetime Camera, High-Speed FLIM Camera, Lambert Instruments HiCAM Fluo, Time-Resolved Fluorescence Imaging, Spark Scientific Pvt Ltd",
+    "description": ""
+  },
+  {
+    "id": "tricam",
+    "name": "TRiCAM",
+    "sub_category_id": "lambert",
+    "img_path": "TRiCAM.png",
+    "alt": "TRiCAM",
+    "keyword": "TRiCAM, Intensified low-light imaging CMOS camera with ultra-short gating, TRiCAM Modulated Camera, Time-Resolved Imaging Camera, Compact FLIM Camera, Modulated Light Imaging, Lambert Instruments TRiCAM, Scientific Modulation Camera, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd introduces the TRiCAM from Lambert Instruments, an intensified CMOS"
+  },
+  {
+    "id": "hicatt",
+    "name": "HiCATT",
+    "sub_category_id": "lambert",
+    "img_path": "hicatt.png",
+    "alt": "HiCATT",
+    "keyword": "HiCATT, High-speed camera attachment for intensified imaging, HiCATT Image Intensifier, High-Speed Intensifier, Camera Intensifier Attachment, High Sensitivity Image Intensifier, Lambert Instruments HiCATT, Scientific Imaging Intensifier, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd is proud to offer the HiCATT from Lambert Instruments, a high-speed"
+  },
+  {
+    "id": "tricatt",
+    "name": "TRiCATT",
+    "sub_category_id": "lambert",
+    "img_path": "TRiCATT.png",
+    "alt": "TRiCATT",
+    "keyword": "TRiCATT, Compact lens-coupled image intensifier, TRiCATT Intensified Camera, Time-Resolved Image Intensifier, Modulated Intensifier Camera, Lambert Instruments TRiCATT, High-Speed Modulated Imaging, FLIM Image Intensifier, Spark Scientific Pvt Ltd",
+    "description": "The LAMBERT TRiCATT provides high-efficiency illumination control for fluorescence and microscopy workflows"
+  },
+
+  {
+    "id": "digital-operating-microscope-dom-1001",
+    "name": "Digital Operating Microscope DOM-1001",
+    "sub_category_id": "rwd",
+    "img_path": "DOM-1001.png",
+    "alt": "Digital Operating Microscope DOM-1001",
+    "keyword": "Digital Operating Microscope DOM-1001, digital operating microscope, surgical microscope for small animals / preclinical, DOM-1001 microscope, 4K digital microscope camera, microscope for animal surgery, integrated surgical microscope system, real-time imaging surgical microscope, buy digital operating microscope, high definition operating microscope, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd introduces the Digital Operating Microscope DOM-1001, a cutting-edge surgical microscope designed"
+  },
+  {
+    "id": "rwd-r-cu520-animal-icu",
+    "name": "R-CU520 Animal ICU",
+    "sub_category_id": "rwd",
+    "img_path": "R-CU520-Animal-ICU.png",
+    "alt": "R-CU520 Animal ICU",
+    "keyword": "R-CU520 Animal ICU, animal ICU system, small animal intensive care unit, R-CU520 animal ICU, rodent ICU monitoring equipment, laboratory animal ICU, animal critical care equipment, buy animal ICU, Spark Scientific Pvt Ltd",
+    "description": "The RWD R-CU520 Animal ICU is an innovative and advanced small animal medical intensive care unit made by Spark Scientific Pvt Ltd for enhanced veterinary and clinical research applications. The RWD lab animal ICU is a complete ICU system for laboratory animals providing accurate environmental control of temperature, humidity,"
+  },
+  {
+    "id": "r811-fr11-dual-color-fiber-photometry-system",
+    "name": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System",
+    "sub_category_id": "rwd",
+    "img_path": "R811-FR11-Dual-Color-Fiber-Photometry-System.png",
+    "alt": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System",
+    "keyword": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System, dual color fiber photometry system, R811 fiber photometry, multichannel fiber photometry, in vivo fluorescence recording system, neural activity fiber photometry, dual wavelength photometry, buy fiber photometry system, Spark Scientific Pvt Ltd",
+    "description": "The R811/FR-11 Dual Color Multichannel Fiber Photometry System from Spark Scientific Pvt Ltd "
+  },
+  {
+    "id": "rwd-r821-fr21-tricolor-fiber-photometry-system",
+    "name": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System",
+    "sub_category_id": "rwd",
+    "img_path": "R821-FR21-Tricolor-Fiber-Photometry-System.png",
+    "alt": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System",
+    "keywords": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System, tricolor fiber photometry system, R821 photometry, three-color fiber photometry, multichannel photometry system, in vivo calcium & neurotransmitter imaging, triple channel fiber photometry, buy tricolor fiber photometry, Spark Scientific Pvt Ltd",
+    "description": "The R821/FR-21 Tricolor Multichannel Fiber Photometry System, offered by Spark Scientific Pvt Ltd, is a cutting-edge system for multifunctional"
+  },
+  {
+    "id": "ios-465-589-635-intelligent-optogenetics-system",
+    "name": "IOS-465/589/635 Intelligent Optogenetics System",
+    "sub_category_id": "rwd",
+    "img_path": "IOS-465-589-635-Intelligent-Optogenetics-System.png",
+    "alt": "IOS-465/589/635 Intelligent Optogenetics System",
+    "keywords": "IOS-465/589/635 Intelligent Optogenetics System, intelligent optogenetics system, IOS-465 optogenetics, multi-wavelength optogenetics stimulation, optogenetics hardware for neuroscience, in vivo optogenetic stimulation system, buy optogenetics equipment , Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd introduces the IOS-465/589/635 Intelligent Optogenetics System, a sophisticated platform for advanced"
+  },
+  {
+    "id": "rflsi-zw-lsci-zw-laser-speckle-contrast-imaging-system",
+    "name": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System",
+    "sub_category_id": "rwd",
+    "img_path": "RFLSI-ZW-LSCI-ZW.png",
+    "alt": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System",
+    "description": "One of the best blood flow imaging systems for microcirculation research is Spark Scientific Pvt Ltd's",
+    "keywords": "RFLSI-ZW/LSCI-ZW Laser Speckle Contrast Imaging System, laser speckle contrast imaging, LSCI imaging system, RFLSI-ZW speckle imaging, blood flow imaging system, cerebral blood flow laser speckle, in vivo speckle imaging, buy speckle contrast imaging, Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "small-animal-in-vivo-imaging-system",
+    "name": "Small Animal In Vivo Imaging System",
+    "sub_category_id": "rwd",
+    "img_path": "small-animal-in-vivo-imaging-system.png",
+    "alt": "Small Animal In Vivo Imaging System",
+    "keywords": "Spark Scientific Pvt Ltd has a state-of-the-art small animal in vivo imaging system designed for superior preclinical optical imaging. It is a flexible, purpose-built platform for preclinical imaging of small animals, allowing specific imaging of small animal molecular targets. Our system provides high sensitivity data for both bioluminescence and fluorescence imaging for researchers for non-invasive, real-time imaging in better understanding disease mechanisms, and evaluating therapeutic efficacy. This imaging system is perfect for preclinical imaging of oncology, immunology and drug development. Our small animal in vivo imaging system provides the high sensitivity data needed for clinically relevant research breakthroughs. If you are looking to purchase a small animal imaging system that values dependability, with high performance, Spark Scientific Pvt Ltd makes an excellent choice. Get in touch with us, and we will help you enhance your research.",
+    "description": "Spark Scientific Pvt Ltd has a state-of-the-art small animal in vivo imaging system designed for superior preclinical optical imaging."
+  },
+  {
+    "id": "high-frequency-small-animal-ultrasound-imaging-system",
+    "name": "High Frequency Small Animal Ultrasound Imaging System",
+    "sub_category_id": "rwd",
+    "img_path": "high-frequency-small-animal-ultrasound-imaging-system.png",
+    "alt": "High Frequency Small Animal Ultrasound Imaging System",
+    "keywords": "High Frequency Small Animal Ultrasound Imaging System, high frequency small animal ultrasound, preclinical ultrasound imaging, rodent ultrasound system, high resolution ultrasound imaging, small animal ultrasound equipment, buy small animal ultrasound, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the RevoSilex F30/F60 High Frequency Small Animal Ultrasound Imaging System with"
+  },
+  {
+    "id": "r-480-nanoliter-microinjection-pump",
+    "name": "R-480 Nanoliter Microinjection Pump",
+    "sub_category_id": "rwd",
+    "img_path": "r-480-nanoliter-microinjection-pump.png",
+    "alt": "R-480 Nanoliter Microinjection Pump",
+    "keywords": "R-480 Nanoliter Microinjection Pump, nanoliter microinjection pump, R-480 microinjection system, precision microinjection pump, micropipette injection device, microinjection for small animals, buy microinjection pump, Spark Scientific Pvt Ltd",
+    "description": "The R-480 Nanoliter Microinjection Pump from Spark Scientific Pvt Ltd is an advanced precision"
+  },
+  {
+    "id": "r415-ventstar-small-animal-ventilator",
+    "name": "R415 VentStar Small Animal Ventilator",
+    "sub_category_id": "rwd",
+    "img_path": "r415-ventstar.png",
+    "alt": "R415 VentStar Small Animal Ventilator",
+    "keywords": "R415 VentStar Small Animal Ventilator, small animal ventilator, R415 VentStar ventilator, ventilator for rodents, lab animal mechanical ventilator, buy animal ventilator, respiratory support for small animals, Spark Scientific Pvt Ltd",
+    "description": "The R415 VentStar Small Animal Ventilator by Spark Scientific Pvt Ltd is a lab animal mechanical ventilator that provides accurate"
+  },
+  {
+    "id": "taiji-small-animal-anesthesia-machine",
+    "name": "TAIJI Small Animal Anesthesia Machine",
+    "sub_category_id": "rwd",
+    "img_path": "taiji-small-animal-anesthesia-machine.png",
+    "alt": "TAIJI Small Animal Anesthesia Machine",
+    "keywords": "TAIJI Small Animal Anesthesia Machine, small animal anesthesia machine, TAIJI anesthesia system, rodent anesthesia setup, laboratory animal anesthesia equipment, inhalation anesthesia system for mice and rats, animal anesthesia workstation, gas anesthesia for small animals, anesthesia system for research labs, Spark Scientific Pvt Ltd",
+    "description": "The TAIJI Small Animal Anesthesia Machine offered by Spark Scientific Pvt Ltd is the best choice when looking for laboratory"
+  },
+  {
+    "id": "multi-function-animal-anesthesia",
+    "name": "Multi-function Animal Anesthesia Solutions",
+    "sub_category_id": "rwd",
+    "img_path": "multi-function-animal-anesthesia.png",
+    "alt": "Multi-function Animal Anesthesia Solutions",
+    "keywords": "multi-function animal anesthesia system, small animal anesthesia solution, lab animal anesthesia system, multi-gas anesthesia machine, research anesthesia equipment, anesthesia monitoring for rodents, modular anesthesia setup, anesthesia solution for life science research, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd delivers sophisticated multi-function anesthesia systems for animals to meet the requirements"
+  },
+  {
+    "id": "automated-stereotaxic-instrument",
+    "name": "Automated Stereotaxic Instrument",
+    "sub_category_id": "rwd",
+    "img_path": "automated-stereotaxic-instrument.png",
+    "alt": "Automated Stereotaxic Instrument",
+    "keywords": "automated stereotaxic instrument, automatic stereotaxic system, motorized stereotaxic apparatus, robotic stereotaxic surgery system, stereotaxic instrument for neuroscience research, 3D positioning stereotaxic device, automated animal brain surgery equipment, precision stereotaxic instrument, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd delivers sophisticated automated stereotaxic instruments to meet the requirements of contemporary"
+  },
+  {
+    "id": "68099ii-precise-impactor",
+    "name": "68099Ⅱ Precise Impactor – Built for Speed",
+    "sub_category_id": "rwd",
+    "img_path": "68099ii-precise-impactor.png",
+    "alt": "68099Ⅱ Precise Impactor – Built for Speed",
+    "keywords": "68099Ⅱ Precise Impactor – Built for Speed, precise impactor device, 68099Ⅱ impactor system, brain injury model equipment, cortical impactor for neuroscience research, traumatic brain injury impactor, controlled cortical impact device, high-speed impactor system, preclinical TBI model instrument, Spark Scientific Pvt Ltd",
+    "description": "The 68099Ⅱ Precise Impactor from Spark Scientific Pvt Ltd is a manufacturing-grade controlled cortical impact device developed"
+  },
+  {
+    "id": "vascular-infusion-sampling-system",
+    "name": "Vascular Infusion and Sampling System for Small Animals",
+    "sub_category_id": "rwd",
+    "img_path": "vascular-infusion-sampling-system.png",
+    "alt": "Vascular Infusion and Sampling System for Small Animals",
+    "keywords": "Vascular Infusion and Sampling System for Small Animals, vascular infusion and sampling system, small animal blood sampling system, rodent infusion and sampling equipment, animal catheterization system, continuous blood sampling for small animals, intravenous infusion setup for lab animals, vascular access system for rodents, animal blood collection equipment, Spark Scientific Pvt Ltd",
+    "description": "The RWD Vascular Infusion and Sampling System for Small Animals from Spark Scientific Pvt Ltd is an advanced vascular infusion and sampling system"
+  },
+  {
+    "id": "mm-500-motorized-micromanipulator",
+    "name": "MM-500 Motorized Micromanipulator",
+    "sub_category_id": "rwd",
+    "img_path": "mm-500-motorized-micromanipulator.png",
+    "alt": "MM-500 Motorized Micromanipulator",
+    "description": "The MM-500 Motorized Micromanipulator from Spark Scientific Pvt Ltd is a state-of-the-art precision",
+    "keywords": "MM-500 Motorized Micromanipulator, motorized micromanipulator, MM-500 micromanipulator, precision micromanipulator system, micropositioning device for neuroscience, electrophysiology micromanipulator, motor-driven micromanipulator, 3-axis micromanipulator, lab micromanipulation equipment, Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "mp-1000-micropipette-puller",
+    "name": "MP-1000 Micropipette Puller",
+    "sub_category_id": "rwd",
+    "img_path": "MP-1000.png",
+    "alt": "MP-1000 Micropipette Puller",
+    "keywords": "MP-1000 Micropipette Puller, micropipette puller, MP-1000 pipette pulling system, glass pipette puller, microelectrode puller, buy micropipette puller, Spark Scientific Pvt Ltd",
+    "description": "The Spark Scientific Pvt Ltd's MP-1000 Micropipette Puller is a cutting-edge horizontal motorized"
+  },
+  {
+    "id": "rwd-olfactometer",
+    "name": "RWD Olfactometer",
+    "sub_category_id": "rwd",
+    "img_path": "rwd-olfactometer.png",
+    "alt": "RWD Olfactometer",
+    "keywords": "RWD Olfactometer, olfactometer system, RWD olfactometer, odor delivery system for animal studies, behavioral olfactory testing, buy olfactometer, Spark Scientific Pvt Ltd",
+    "description": "The RWD Olfactometer is an advanced olfactometer system for behavioral olfactory testing in animals"
+  },
+  {
+    "id": "minux-fs800a-cryostats",
+    "name": "Minux® FS800A Cryostats",
+    "sub_category_id": "rwd",
+    "img_path": "minux-fs800a-cryostats.png",
+    "alt": "Minux_FS800A Cryostats",
+    "keywords": "Minux® FS800A Cryostats, FS800A cryostat, tissue cryostat instrument, Cryostats, cryostat microtome, Minux cryostat, buy cryostat, Spark Scientific Pvt Ltd",
+    "description": "The Minux® FS800A Cryostats from Spark Scientific Pvt Ltd are the ultimate in tissue preparation accuracy."
+  },
+  {
+    "id": "minux-fs800-cryostats-semi-automatic",
+    "name": "Minux® FS800 Cryostats Semi-Automatic",
+    "sub_category_id": "rwd",
+    "img_path": "Minux_FS800.png",
+    "alt": "Minux® FS800 Cryostats Semi-Automatic",
+    "keywords": "Minux® FS800 Cryostats Semi-Automatic, semi-automatic cryostat, Minux FS800 cryostat, histology cryostat instrument, tissue cryosectioning system, lab cryostat for pathology, semi automatic frozen section cryostat, Minux cryostat semi automatic, buy FS800 cryostat, Spark Scientific Pvt Ltd",
+    "description": "The Minux® FS800 Cryostats Semi-Automatic is an advanced semi-automatic cryostat designed for the precise cryosectioning"
+  },
+  {
+    "id": "minux-s700a-rotary-microtome",
+    "name": "Minux® S700A Rotary Microtome",
+    "sub_category_id": "rwd",
+    "img_path": "Minux_S700A.png",
+    "alt": "Minux® S700A Rotary Microtome",
+    "keywords": "Minux® S700A Rotary Microtome, S700A rotary microtome, Minux S700A microtome, rotary microtome instrument, tissue sectioning microtome, lab microtome for histology, precision rotary microtome, buy S700A microtome, Spark Scientific Pvt Ltd",
+    "description": "The Minux® S700A Rotary Microtome is a fully automated rotary microtome designed for high accuracy and user comfort."
+  },
+  {
+    "id": "minux-s700-semi-automatic-rotary-microtome",
+    "name": "Minux® S700 Semi-Automatic Rotary Microtome",
+    "sub_category_id": "rwd",
+    "img_path": "Minux_S700.png",
+    "alt": "Minux® S700 Semi-Automatic Rotary Microtome",
+    "keywords": "Minux® S700 Semi-Automatic Rotary Microtome , Spark Scientific Pvt Ltd, S700 semi automatic microtome, semi automatic rotary microtome, Minux S700 microtome, histology microtome semi auto, tissue sectioning semi automatic, buy S700 microtome",
+    "description": "The Minux® S700 Semi-Automatic Rotary Microtome uses sophisticated engineering with a user-friendly"
+  },
+  {
+    "id": "minux-s710-rotary-microtome",
+    "name": "Minux® Rotary Microtomes S710",
+    "sub_category_id": "rwd",
+    "img_path": "Minux_S710.png",
+    "alt": "Minux® Rotary Microtomes S710",
+    "description": "The Minux® Rotary Microtome S710 has brought a new era of technological advancement ",
+    "keywords": "Minux® Rotary Microtomes S710, S710 rotary microtome, Minux S710 microtome, high precision microtome, advanced rotary microtome instrument, tissue sectioning microtome, buy S710 microtome, Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "minux-s712-rotary-microtome",
+    "name": "Minux® Rotary Microtome S712",
+    "sub_category_id": "rwd",
+    "img_path": "Minux_S712.png",
+    "alt": "Minux® Rotary Microtome S712",
+    "keywords": "Minux® Rotary Microtome S712, S712 rotary microtome, Minux S712 microtome, rotary microtome S712, lab histology microtome, precision tissue sectioning microtome, buy S712 microtome, Spark Scientific Pvt Ltd",
+    "description": "The Minux® Rotary Microtome S712 is an advanced laboratory histology microtome that accommodates different operating preferences"
+  },
+  {
+    "id": "c100-c100-se-automated-cell-counter",
+    "name": "C100/C100-SE Automated Cell Counter",
+    "sub_category_id": "rwd",
+    "img_path": "C100.png",
+    "alt": "C100/C100-SE Automated Cell Counter",
+    "keywords": "C100/C100-SE Automated Cell Counter, C100/C100-SE, automated cell counter, C100 cell counter, cell counting instrument, automatic cell counting device, buy cell counter, Spark Scientific Pvt Ltd",
+    "description": "The C100/C100-SE Automated Cell Counter is a highly advanced automatic cell counter that will"
+  },
+  {
+    "id": "c100-pro-automated-cell-counter",
+    "name": "C100-Pro Automated Cell Counter",
+    "sub_category_id": "rwd",
+    "img_path": "c100-pro-automated-cell-counter.png",
+    "alt": "C100-Pro Automated Cell Counter",
+    "keywords": "C100-Pro Automated Cell Counter, automated cell counter, cell counting instrument, cell viability analyzer, lab cell counter, automated cell counting system, buy automated cell counter, high throughput cell counter, Spark Scientific Pvt Ltd",
+    "description": "The C100-Pro Automated Cell Counter is a highly sophisticated automated counting system that promotes a faster pace of research, while ensuring complete regulatory compliance."
+  },
+  {
+    "id": "c200fl-fluorescent-cell-counter",
+    "name": "C200FL Fluorescent Cell Counter",
+    "sub_category_id": "rwd",
+    "img_path": "C200FL.png",
+    "alt": "C200FL Fluorescent Cell Counter",
+    "description": "The C200FL Fluorescent Cell Counter is the most advanced technology available for automated cell analysis today.",
+    "keywords": "C200FL fluorescent cell counter, fluorescent cell counter, fluorescence cell counting system, fluorescent viability analyzer, cell counter with fluorescence detection, buy fluorescent cell counter, Spark Scientific Pvt Ltd"
+  },
+  {
+    "id": "d165h-co2-incubator",
+    "name": "D165H CO₂ Incubator",
+    "sub_category_id": "rwd",
+    "img_path": "D165H.png",
+    "alt": "D165H CO₂ Incubator",
+    "keywords": "D165H CO2 incubator, CO2 incubator, cell culture CO2 incubator, laboratory incubator for cells, CO₂ incubator for mammalian cells, buy CO2 incubator, controlled environment incubator, Spark Scientific Pvt Ltd",
+    "description": "The D165H CO2 Incubator was designed to provide an uncompromised environment for even the most sensitive"
+  },
+  {
+    "id": "d165ht-co2-incubator",
+    "name": "D165HT CO₂ Incubator",
+    "sub_category_id": "rwd",
+    "img_path": "D165HT.png",
+    "alt": "D165HT CO₂ Incubator",
+    "keywords": "D165HT CO2 incubator, CO2 incubator with humidity control, high performance CO2 incubator, CO₂ incubator for cell culture, lab CO2 incubator D165HT, advanced CO2 incubation system, buy CO2 incubator, Spark Scientific Pvt Ltd",
+    "description": "The D165HT CO2 Incubator is an advanced performance CO2 incubator designed for specialist cell"
+  },
+  {
+    "id": "m1324r-high-speed-refrigerated-microcentrifuge",
+    "name": "M1324R High-Speed Refrigerated Microcentrifuge",
+    "sub_category_id": "rwd",
+    "img_path": "M1324R High-Speed.png",
+    "alt": "M1324R High-Speed Refrigerated Microcentrifuge",
+    "keywords": "M1324R High-Speed Refrigerated Microcentrifuge, M1324R refrigerated microcentrifuge, high speed refrigerated microcentrifuge, lab microcentrifuge with cooling, refrigerated microcentrifuge for molecular biology, buy high speed microcentrifuge, refrigerated microcentrifuge instrument, Spark Scientific Pvt Ltd",
+    "description": "The M1324R High-Speed Refrigerated Microcentrifuge is a user-friendly laboratory microcentrifuge"
+  },
+  {
+    "id": "m1416r-high-speed-benchtop-refrigerated-centrifuge",
+    "name": "M1416R High-Speed Benchtop Refrigerated Centrifuge",
+    "sub_category_id": "rwd",
+    "img_path": "M1416R-High-Speed.jpg",
+    "alt": "M1416R High-Speed Benchtop Refrigerated Centrifuge",
+    "keywords": "M1416R High-Speed Benchtop Refrigerated Centrifuge, M1416R, M1416R benchtop refrigerated centrifuge, high speed benchtop refrigerated centrifuge, lab refrigerated centrifuge, benchtop centrifuge with cooling, buy benchtop refrigerated centrifuge, high performance refrigerated centrifuge, Spark Scientific Pvt Ltd",
+    "description": "The M1416R High-Speed Benchtop Refrigerated Centrifuge is a high performance, multifunctional "
+  },
+  {
+    "id": "dsc-410-gtd-4-single-cell-suspension-dissociator",
+    "name": "DSC-410/GTD-4 Single Cell Suspension Dissociator",
+    "sub_category_id": "rwd",
+    "img_path": "DSC-410-GTD-4.png",
+    "alt": "DSC-410/GTD-4 Single Cell Suspension Dissociator",
+    "keywords": "DSC-410/GTD-4 Single Cell Suspension Dissociator, single cell suspension dissociator, DSC-410 cell dissociator, tissue dissociation instrument, cell suspension system for research, buy cell dissociator, high throughput dissociator, Spark Scientific Pvt Ltd",
+    "description": "The DSC-410/GTD-4 Single Cell Suspension Dissociator is a state-of-the-art tissue dissociation device"
+  },
+  {
+    "id": "mouse-tail-vein-injection-imaging",
+    "name": "Mouse Tail-Vein Injection Imaging Equipment",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Mouse-Tail-Vein-Injection-Imaging.webp",
+    "alt": "Mouse Tail-Vein Injection Imaging Equipment",
+    "keywords": "Mouse Tail-vein Injection Imaging Equipment, rat tail vein injection system, tail vein injection apparatus, mouse restrainer for tail vein injection, LED tail vein injection device, small animal injection equipment, mouse vein imaging light, Spark Scientific Pvt Ltd",
+    "description": "The Mouse Tail-Vein Injection Imaging Equipment (Model: TVI2100MT) will change the future of small"
+  },
+  {
+    "id": "rodent-gait-analysis-system",
+    "name": "Rodent Gait Analysis System",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Rodent-Gait-Analysis-System.webp",
+    "alt": "Rodent Gait Analysis System",
+    "keywords": "Rodents Gait, rodent gait analysis system, mouse gait analysis, rat gait analysis, rodent locomotion analysis, automated gait analysis for rodents, small animal gait analysis, gait analysis equipment, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd’s Rodent Gait Analysis System provides advanced automated gait assessment for "
+  },
+  {
+    "id": "rota-rod",
+    "name": "Rota Rod",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Rota-Rod.png",
+    "alt": "Rota Rod",
+    "keywords": "Rota Rod, rotarod test, rota rod apparatus, mouse rotarod, rat rotarod test, rotarod equipment, motor coordination test for rodents, rodent balance test, Spark Scientific Pvt Ltd",
+    "description": "The Rota Rod device from Spark Scientific Pvt Ltd is a basic device used to determine motor coordination"
+  },
+  {
+    "id": "rat-mouse-treadmill",
+    "name": "Rat and Mouse Treadmill",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Rat-Mouse-Treadmill.webp",
+    "alt": "Rat and Mouse Treadmill",
+    "keywords": "Rat and Mouse Treadmill, rodent treadmill, rat treadmill, mouse treadmill, animal treadmill, treadmill for rodents, small animal treadmill system, Spark Scientific Pvt Ltd",
+    "description": "The Spark Scientific Pvt Ltd advanced Rat and Mouse Treadmill is designed for accurate data collection"
+  },
+  {
+    "id": "grip-strength-meter",
+    "name": "Grip Strength Meter",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Grip-Strength-Meter.png",
+    "alt": "Grip Strength Meter",
+    "keywords": "Grip Strength Meter, grip strength meter, rodent grip strength meter, mouse grip strength meter, rat grip strength meter, animal grip strength tester, rodent muscle strength analyzer, digital grip strength meter, Spark Scientific Pvt Ltd",
+    "description": "The Spark Scientific Pvt Ltd Digital Grip Strength Meter provides accurate measurement of muscle function in rodents. This rodent grip strength meter has specialized grip"
+  },
+  {
+    "id": "voluntary-running-wheel",
+    "name": "Voluntary Running Wheel",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Voluntary-Running-Wheel.png",
+    "alt": "Voluntary Running Wheel",
+    "keywords": "Voluntary Running Wheel, rodent running wheel, mouse running wheel, rat running wheel, animal activity wheel, voluntary running wheel, rodent exercise wheel, laboratory running wheel, Spark Scientific Pvt Ltd",
+    "description": "The Voluntary Running Wheel is a high-throughput laboratory running wheel for measuring spontaneous motor"
+  },
+  {
+    "id": "heart-and-brain-perfusion-system",
+    "name": "Heart and Brain Perfusion System",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Heart-and-Brain-Perfusion-System.webp",
+    "alt": "Heart and Brain Perfusion System",
+    "keywords": "Heart and Brain Perfusion System, heart and brain perfusion system, rodent perfusion system, mouse perfusion apparatus, rat perfusion system, cardiac perfusion system, brain perfusion setup, Spark Scientific Pvt Ltd",
+    "description": "The Heart and Brain Perfusion System from Spark Scientific Pvt Ltd offers a complete, self-contained"
+  },
+  {
+    "id": "sleep-deprivation",
+    "name": "Sleep Deprivation",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Sleep-Deprivation.webp",
+    "alt": "Sleep Deprivation",
+    "keywords": "sleep deprivation system, automated sleep deprivation system, rodent sleep deprivation apparatus, mouse sleep deprivation system, rat sleep deprivation system, sleep fragmentation system, animal sleep deprivation equipment, Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd has developed a one-of-a-kind Automated Sleep Deprivation System"
+  },
+  {
+    "id": "beam-balance-test-device",
+    "name": "Beam Balance Test Device",
+    "sub_category_id": "huayon-biotech",
+    "img_path": "Beam-Balance-Test-Device.png",
+    "alt": "Beam Balance Test Device",
+    "keywords": "beam balance test device, beam walking test, beam balance apparatus, rodent beam balance test, mouse beam walking assay, rat beam balance system, Spark Scientific Pvt Ltd",
+    "description": "The Beam Balance Test Device from Spark Scientific Pvt Ltd is a precision-engineered"
+  },
+  {
+    "id": "gel-casting-stand-bve-4-zj",
+    "name": "Gel Casting Stand (BVE-4-ZJ)",
+    "sub_category_id": "service-bio",
+    "img_path": "Gel-Casting-Stand-BVE-4-ZJ.png",
+    "alt": "Gel Casting Stand (BVE-4-ZJ)",
+    "keywords": "Gel Casting Stand (BVE-4-ZJ), Gel casting stand, Split type gel casting stand, BVE-4 ZJ gel casting stand, Polyacrylamide gel casting stand, Gel casting equipment, Dual gel casting, Spark Scientific Pvt Ltd",
+    "description": "The Servicebio Gel Casting Stand (BVE-4-ZJ), distributed by Spark Scientific Pvt Ltd, is a split-type"
+  },
+  {
+    "id": "electrophoresis-power-supply-spw-dm",
+    "name": "Electrophoresis Power Supply (SPW-DM)",
+    "sub_category_id": "service-bio",
+    "img_path": "electrophoresis-power-supply-spw-dm.png",
+    "alt": "Electrophoresis Power Supply (SPW-DM)",
+    "keywords": "Electrophoresis Power Supply (SPW-DM), electrophoresis power supply, dual-module, programmable power supply, high current electrophoresis, ServiceBio SPW-DM, , Spark Scientific Pvt Ltd",
+    "description": "Introducing the Servicebio SPW-DM, an advanced electrophoresis power supply with dual-module"
+  },
+  {
+    "id": "vertical-electrophoresis-system-bve-4",
+    "name": "Vertical Electrophoresis System (BVE-4)",
+    "sub_category_id": "service-bio",
+    "img_path": "vertical-electrophoresis-system-bve-4.png",
+    "alt": "Vertical Electrophoresis System (BVE-4)",
+    "keywords": "Vertical Electrophoresis System (BVE - 4), vertical electrophoresis system, 4-gel vertical electrophoresis, BVE-4, ServiceBio, gel separation, Spark Scientific Pvt Ltd",
+    "description": "Discover the Servicebio BVE-4 Vertical Electrophoresis System, a high-capacity 4-gel vertical"
+  },
+  {
+    "id": "transfer-electrophoresis-system-bvt-4",
+    "name": "Transfer Electrophoresis System (BVT-4)",
+    "sub_category_id": "service-bio",
+    "img_path": "transfer-electrophoresis-system-bvt-4.png",
+    "alt": "Transfer Electrophoresis System (BVT-4)",
+    "keywords": "Transfer Electrophoresis System (BVT- 4),transfer electrophoresis system, 4-membrane transfer, BVT-4, protein blotting, gel to membrane transfer, Spark Scientific Pvt Ltd",
+    "description": "Improve your laboratory efficiency with the ServiceBio BVT-4 Transfer Electrophoresis System "
+  },
+  {
+    "id": "vertical-electrophoresis-system-sve-4",
+    "name": "Vertical Electrophoresis System (SVE-4)",
+    "sub_category_id": "service-bio",
+    "img_path": "vertical-electrophoresis-system-sve-4.png",
+    "alt": "Vertical Electrophoresis System (SVE-4)",
+    "keywords": "vertical electrophoresis system, SVE-4, 4-gel vertical electrophoresis, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SVE-4 Vertical Electrophoresis System, available from Spark Scientific"
+  },
+  {
+    "id": "transfer-electrophoresis-system-svt-4",
+    "name": "Transfer Electrophoresis System (SVT-4)",
+    "sub_category_id": "service-bio",
+    "img_path": "transfer-electrophoresis-system-svt-4.png",
+    "alt": "Transfer Electrophoresis System (SVT-4)",
+    "keywords": "transfer electrophoresis, SVT-4, 4-membrane transfer electrophoresis, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "Complete your Western blotting workflow with the ServiceBio SVT-4 Transfer Electrophoresis System "
+  },
+  {
+    "id": "vertical-electrophoresis-system-sve-2",
+    "name": "Vertical Electrophoresis System (SVE-2)",
+    "sub_category_id": "service-bio",
+    "img_path": "vertical-electrophoresis-system-sve-2.png",
+    "alt": "Vertical Electrophoresis System (SVE-2)",
+    "keywords": "vertical electrophoresis system, 2-gel vertical electrophoresis, SVE-2, compact vertical electrophoresis,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SVE-2 Vertical Electrophoresis System from Spark Scientific maximizes efficiency"
+  },
+  {
+    "id": "transfer-electrophoresis-system-svt-2",
+    "name": "Transfer Electrophoresis System (SVT-2)",
+    "sub_category_id": "service-bio",
+    "img_path": "transfer-electrophoresis-system-svt-2.png",
+    "alt": "Transfer Electrophoresis System (SVT-2)",
+    "keywords": "transfer electrophoresis, SVT-2, 2-membrane transfer electrophoresis, compact transfer system,,Spark Scientific Pvt Ltd",
+    "description": "Complete your Western blotting workflow with the ServiceBio SVT-2 Transfer Electrophoresis"
+  },
+  {
+    "id": "integrated-horizontal-electrophoresis-system-svl-2",
+    "name": "Integrated Horizontal Electrophoresis System (SVL-2)",
+    "sub_category_id": "service-bio",
+    "img_path": "integrated-horizontal-electrophoresis-system-svl-2.png",
+    "alt": "Integrated Horizontal Electrophoresis System (SVL-2)",
+    "keywords": "horizontal electrophoresis system, SVL-2, integrated horizontal gel system, DNA agarose electrophoresis ,Spark Scientific Pvt Ltd",
+    "description": "Enhance nucleic acid analysis with the Spark Scientific ServiceBio SVL-2 Integrated Horizontal"
+  },
+  {
+    "id": "gel-casting-system-t-20-plus",
+    "name": "Gel Casting System (T-20 PLUS)",
+    "sub_category_id": "service-bio",
+    "img_path": "gel-casting-system-t-20-plus.png",
+    "alt": "Gel Casting System (T-20 PLUS)",
+    "keywords": "gel casting system, T-20 PLUS, gel preparation, acrylamide gel casting, ServiceBio accessory,Spark Scientific Pvt Ltd",
+    "description": "Revolutionize laboratory workflows with the ServiceBio T-20 PLUS Gel Casting System,"
+  },
+  {
+    "id": "multi-functional-imaging-system-scg-w5000-plus",
+    "name": "Multi-functional Imaging System (SCG-W5000 PLUS)",
+    "sub_category_id": "service-bio",
+    "img_path": "multi-functional-imaging-system-scg-w5000-plus.png",
+    "alt": "Multi-functional Imaging System (SCG-W5000 PLUS)",
+    "keywords": "multi-functional imaging system, SCG-W5000 PLUS, gel imaging, chemiluminescence, fluorescence imaging, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SCG-W5000 PLUS Multi-functional Imaging System from Spark Scientific is a ve"
+  },
+  {
+    "id": "chemiluminescence-imaging-system-scg-w3000-plus",
+    "name": "Chemiluminescence Imaging System (SCG-W3000 PLUS)",
+    "sub_category_id": "service-bio",
+    "img_path": "chemiluminescence-imaging-system-scg-w3000-plus.png",
+    "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)",
+    "keywords": "chemiluminescence imaging system, SCG-W3000 PLUS, ECL detection, Western blot imaging, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "Get the best imaging results using the ServiceBio SCG-W3000 PLUS Chemiluminescence Imaging"
+  },
+  {
+    "id": "gel-imaging-system-scg-w1000-plus",
+    "name": "Gel Imaging System (SCG-W1000 PLUS)",
+    "sub_category_id": "service-bio",
+    "img_path": "gel-imaging-system-scg-w1000-plus.png",
+    "alt": "Gel Imaging System (SCG-W1000 PLUS)",
+    "keywords": "gel imaging system, SCG-W1000 PLUS, gel documentation, UV/white light imaging, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "Capture accurate results with the ServiceBio SCG-W1000 PLUS Gel Imaging System, available from"
+  },
+  {
+    "id": "cell-counter-scc-m630",
+    "name": "Cell Counter (SCC-M630)",
+    "sub_category_id": "service-bio",
+    "img_path": "cell-counter-scc-m630.png",
+    "alt": "Cell Counter (SCC-M630)",
+    "keywords": "cell counter, SCC-M630, automated cell counting, ServiceBio, cell biology instrument,Spark Scientific Pvt Ltd",
+    "description": "Enhance your cell culture process with the ServiceBio SCC-M630, a state-of-the-art cell counter"
+  },
+  {
+    "id": "tissue-homogenizer-low-temperature-swe-fp",
+    "name": "Tissue Homogenizer Low Temperature (SWE-FP)",
+    "sub_category_id": "service-bio",
+    "img_path": "tissue-homogenizer-low-temperature-swe-fp.png",
+    "alt": "Tissue Homogenizer Low Temperature (SWE-FP)",
+    "keywords": "tissue homogenizer, low temperature homogenization, SWE-FP, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SWE-FP Tissue Homogenizer, a discrete device for low temperature homogenization,"
+  },
+  {
+    "id": "tissue-homogenizer-swe-3d",
+    "name": "Tissue Homogenizer (SWE-3D)",
+    "sub_category_id": "service-bio",
+    "img_path": "tissue-homogenizer-swe-3d.png",
+    "alt": "Tissue Homogenizer (SWE-3D)",
+    "keywords": "Tissue Homogenizer (SWE-3D), tissue homogenizer, SWE-3D, 3D homogenizer, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "ServiceBio SWE-3D Tissue Homogenizer, from Spark Scientific, is prepared to work through the"
+  },
+  {
+    "id": "tissue-homogenizer-vertical-swe-c6",
+    "name": "Tissue Homogenizer (Vertical) (SWE-C6)",
+    "sub_category_id": "service-bio",
+    "img_path": "tissue-homogenizer-vertical-swe-c6.png",
+    "alt": "Tissue Homogenizer (Vertical) (SWE-C6)",
+    "keywords": "Tissue Homogenizer (Vertical) (SWE-C6), tissue homogenizer vertical, SWE-C6, vertical homogenizer, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SWE-C6 Vertical Tissue Homogenizer is designed for exceptional sample preparation"
+  },
+  {
+    "id": "tissue-homogenizer-3d-swe-d6",
+    "name": "Tissue Homogenizer (3D) (SWE-D6)",
+    "sub_category_id": "service-bio",
+    "img_path": "tissue-homogenizer-3d-swe-d6.png",
+    "alt": "Tissue Homogenizer (3D) (SWE-D6)",
+    "keywords": "Tissue Homogenizer (3D) (SWE-D6), tissue homogenizer, 3D motion, SWE-D6, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio SWE-D6 3D Tissue Homogenizer delivers exceptional sample preparation using its unique "
+  },
+  {
+    "id": "pcr-plate-sealer-smart-fs-a20",
+    "name": "PCR Plate Sealer (Smart) (FS-A20)",
+    "sub_category_id": "service-bio",
+    "img_path": "pcr-plate-sealer-smart-fs-a20.png",
+    "alt": "PCR Plate Sealer (Smart) (FS-A20)",
+    "keywords": "PCR Plate Sealer (Smart) (FS-A20), PCR plate sealer, FS-A20, smart sealing system, PCR consumables, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio FS-A20 Smart PCR Plate Sealer offers secured automation sealing like no other. "
+  },
+  {
+    "id": "multi-functional-marking-system-zy-d200",
+    "name": "Multi-functional Marking System (ZY-D200)",
+    "sub_category_id": "service-bio",
+    "img_path": "multi-functional-marking-system-zy-d200.png",
+    "alt": "Multi-functional Marking System (ZY-D200)",
+    "keywords": "Multi-functional Marking System (ZY-D200), marking system, ZY-D200, multi-functional marking, slide labeling,Spark Scientific Pvt Ltd , ServiceBio",
+    "description": "Transform your lab labeling with the ServiceBio ZY-D200 Multi-functional Marking System"
+  },
+  {
+    "id": "slide-marking-system-zy-a100",
+    "name": "Slide Marking System (ZY-A100)",
+    "sub_category_id": "service-bio",
+    "img_path": "slide-marking-system-zy-a100.png",
+    "alt": "Slide Marking System (ZY-A100)",
+    "keywords": "Slide Marking System (ZY-A100), slide marking system, ZY-A100, slide labeling, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The system includes AI visual positioning technology for minimal manual use as well as three versatile modes"
+  },
+  {
+    "id": "wax-sealing-machine-swe-fl",
+    "name": "Wax Sealing Machine (SWE-FL)",
+    "sub_category_id": "service-bio",
+    "img_path": "wax-sealing-machine-swe-fl.png",
+    "alt": "Wax Sealing Machine (SWE-FL)",
+    "keywords": "Wax Sealing Machine (SWE-FL) wax sealing machine, SWE-FL, sample sealing, ServiceBio,Spark Scientific Pvt Ltd",
+    "description": "The ServiceBio ZY-A100 Slide Marking System uses advanced laser technology to change how"
+  },
+  {
+    "id": "nucleic-acid-isolation-system-exm3000",
+    "name": "Nucleic acid isolation system EXM3000 (Molecular)",
+    "sub_category_id": "zybio",
+    "img_path": "nucleic-acid-isolation-system-exm3000.png",
+    "alt": "Nucleic acid isolation system EXM3000 (Molecular)",
+    "keywords": "Nucleic acid isolation system EXM3000 (Molecular), EXM3000, nucleic acid isolation system, magnetic bead extraction, DNA/RNA purification,molecular diagnostics instrument, Zybio molecular,Spark Scientific Pvt Ltd",
+    "description": "The ZYBIO EXM3000 Nucleic Acid Isolation System is an advanced instrument for molecular diagnostics enabling"
+  },
+  {
+    "id": "nucleic-acid-isolation-system-exm6000-molecular",
+    "name": "Nucleic Acid Isolation System EXM6000 (Molecular)",
+    "sub_category_id": "zybio",
+    "img_path": "nucleic-acid-isolation-system-exm6000-molecular.png",
+    "alt": "Nucleic Acid Isolation System EXM6000 (Molecular)",
+    "keywords": "Nucleic acid isolation system EXM6000 (Molecular), EXM6000, nucleic acid isolation system, high throughput (96 samples), magnetic bead method, DNA/RNA extraction, clinical diagnosis instrument, molecular testing platform, Spark Scientific Pvt Ltd",
+    "description": "The ZYBIO EXM6000 Nucleic Acid Isolation System redefines laboratory efficiency with high-throughput technology"
+  },
+  {
+    "id": "quantitative-real-time-pcr-system-zip-96v",
+    "name": "Quantitative real-time PCR system ZIP-96V",
+    "sub_category_id": "zybio",
+    "img_path": "quantitative-real-time-pcr-system-zip-96v.png",
+    "alt": "Quantitative real-time PCR system ZIP-96V",
+    "keywords": "Zybio molecular, ZIP-96V, quantitative real-time PCR, 96-well real-time thermal cycler, 4 fluorescent channels, pathogen detection, gene expression, genotyping, molecular diagnostics instrument,Spark Scientific Pvt Ltd",
+    "description": "The Zybio ZIP-96V Quantitative Real-Time PCR System is a powerful 96-well platform for precise molecular testing"
+  },
+  {
+    "id": "fast-real-time-pcr-system-exp160",
+    "name": "Fast Real-time PCR System EXP 160",
+    "sub_category_id": "zybio",
+    "img_path": "fast-real-time-pcr-system-exp160.png",
+    "alt": "Fast Real-time PCR System EXP 160",
+    "keywords": "Fast Real-time PCR System EXP 160, EXP160, fast real-time PCR system, 4 fluorescent channels, flexible detection strategy, Zybio qPCR instrument,Spark Scientific Pvt Ltd",
+    "description": "The Zybio EXP 160 Fast Real-Time PCR System addresses the challenges of nucleic acid detection"
+  },
+  {
+    "id": "quantitative-real-time-pcr-system-exp960",
+    "name": "Quantitative real-time PCR system EXP 960",
+    "sub_category_id": "zybio",
+    "img_path": "quantitative-real-time-pcr-system-exp960.png",
+    "alt": "Quantitative real-time PCR system EXP 960",
+    "keywords": "Quantitative real-time PCR system EXP 960 , EXP960, quantitative real-time PCR system, high throughput real-time PCR, molecular diagnostics, nucleic acid testing, quantitative and qualitative detection,Spark Scientific Pvt Ltd",
+    "description": "The Zybio EXP 960 Real-Time PCR System offers high-performance molecular diagnostics with high"
+  },
+  {
+    "id": "exs-2600-mass-spectrometry-system",
+    "name": "EXS 2600 Mass Spectrometry System",
+    "sub_category_id": "zybio",
+    "img_path": "exs-2600-mass-spectrometry-system.png",
+    "alt": "EXS 2600 Mass Spectrometry System",
+    "keywords": "EXS 2600 Mass Spectrometry System, EXS 2600, mass spectrometry system, clinical microbiology / MALDI-TOF, proteomics / pathogen ID, high-end lab instrument,Spark Scientific Pvt Ltd",
+    "description": "The EXS 2600 Mass Spectrometry System changes the laboratory environment by introducing unique "
+  },
+  {
+    "id": "z4-vet",
+    "name": "Z4 VET",
+    "sub_category_id": "zybio",
+    "img_path": "z4-vet.png",
+    "alt": "Z4 VET",
+    "keywords": "Z4 VET, veterinary diagnostic analyzer, animal health lab instrument, veterinary chemistry / immunoassay, Zybio VET series,Spark Scientific Pvt Ltd",
+    "description": "The Z4 VET from Zybio represents a cutting-edge advance in veterinary diagnostic testing by offerin"
+  },
+  {
+    "id": "z52-vet",
+    "name": "Z52 VET",
+    "sub_category_id": "zybio",
+    "img_path": "z52-vet.png",
+    "alt": "Z52 VET",
+    "keywords": "Z52 VET, veterinary diagnostic system, animal laboratory instrument, veterinary diagnostics analyzer, Zybio VET series,Spark Scientific Pvt Ltd",
+    "description": "The Z52 VET is the latest in veterinary diagnostics by offering lab-quality accuracy to animal"
+  },
+  {
+    "id": "exc200-chemistry-analyzer",
+    "name": "EXC200 Chemistry Analyzer",
+    "sub_category_id": "zybio",
+    "img_path": "exc200-chemistry-analyzer.png",
+    "alt": "EXC200 Chemistry Analyzer",
+    "keywords": "EXC200 Chemistry Analyzer, EXC200, chemistry analyzer, clinical biochemistry analyzer, small lab/clinic instrument, Zybio clinical chemistry,Spark Scientific Pvt Ltd",
+    "description": "The EXC200 Chemistry Analyzer by Zybio represents an innovative, automated desktop system process"
+  },
+  {
+    "id": "exi-1800-fully-auto-chemiluminescence-analyzer",
+    "name": "EXI 1800 Fully Auto Chemiluminescence Immunoassay Analyzer",
+    "sub_category_id": "zybio",
+    "img_path": "exi-1800-fully-auto-chemiluminescence-analyzer.png",
+    "alt": "EXI 1800 Fully Auto Chemiluminescence Immunoassay Analyzer",
+    "keywords": "EXI 1800 Fully Auto, Chemiluminescence Immunoassay Analyzer, EXI 1800, automated immunoassay system, tumor markers, thyroid, fertility, COVID-19, Zybio immunoassay,Spark Scientific Pvt Ltd",
+    "description": "The EXI 1800 Fully Auto Chemiluminescence Immunoassay Analyzer embodies the highest level of automated"
+  },
+  {
+    "id": "rt-6900-microplate-reader",
+    "name": "RT-6900 Microplate Reader",
+    "sub_category_id": "rayto",
+    "img_path": "rt-6900-microplate-reader.png",
+    "alt": "RT-6900 Microplate Reader",
+    "keywords": "RT-6900, microplate reader, ELISA reader, 96-well plate reader, absorbance measurement,laboratory diagnostics instrument,Spark Scientific Pvt Ltd",
+    "description": "The Rayto RT-6900 Microplate Reader is a durable and adaptable 96-well reader with a focus on accuracy and efficiency for laboratory diagnostic"
+  },
+  {
+    "id": "ichroma-ii",
+    "name": "ichroma™ II",
+    "sub_category_id": "boditech-med",
+    "img_path": "ichroma-II.jpg",
+    "alt": "ichroma™ II",
+    "keywords": "ichroma™ II,compact immuno-analyzer, fluorescence and Europium nanoparticle scanning, point-of-care testing (POCT) immunoassay, single-cartridge immunoassay system, rapid biomarker detection, blood / urine specimen analyzer, Boditech,Spark Scientific Pvt",
+    "description": "The ichroma™ II by Boditech, which is provided through Spark Scientific, is an innovative, compact immuno-analyzer"
+  },
+  {
+    "id": "afias-1",
+    "name": "AFIAS-1",
+    "sub_category_id": "boditech-med",
+    "img_path": "afias-1.jpg",
+    "alt": "AFIAS-",
+    "keywords": "AFIAS-1, single-channel immunoassay analyzer, fluorescence lateral-flow immunoassay, point-of-care immuno-diagnostics, small clinic/POC lab instrument, capillary blood, serum or plasma sample, Boditech,Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific sells the AFIAS-1, a cutting-edge small immunoassay analyser made by Boditech"
+  },
+  {
+    "id": "afias-6",
+    "name": "AFIAS-6",
+    "sub_category_id": "boditech-med",
+    "img_path": "afias-6.jpg",
+    "alt": "AFIAS-6",
+    "keywords": "AFIAS-6,six-channel immunoassay analyzer, six-channel immunoassay analyzer, multi-test simultaneous analysis, capillary blood/serum/plasma testing, Boditech,Spark Scientific Pvt Ltd",
+    "description": "Boditech's AFIAS-6, which is sold by Spark Scientific, is a significant advancement in automated"
   }
 ]

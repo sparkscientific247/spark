@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "title": "",
+    "description": "",
+    "keywords": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd"
+  },
+  "heading": "CellRad+",
+  "sub_heading": "Compact Benchtop Irradiator",
+  "overview": [
+    "The CellRad+ by Spark Scientific Pvt Ltd is a breakthrough cabinet X-ray irradiator engineered for the modern laboratory. This space-saving benchtop X-ray irradiator generates 150kV of radiation with only a standard AC outlet. It is intuitive for users with no specialized X-ray training thanks to the touchscreen interface and integrated dosimeter that features Automatic Dose Control to deliver precise doses. The integrated turntable is electrically operated to deliver even irradiation. The CellRad+ is a complete benchtop irradiation system that can replace gamma radioisotopes with a safer and more cost-effective solution for cell therapy, stem cell research, or immunotherapy applications. Expand your laboratory’s research capabilities with this space-efficient and easy-to-use X-ray laboratory irradiator that provides the precision you demand"
+    ],
+  "product_images": [
+    {
+      "src": "CellRad-plus.jpg",
+      "alt": "CellRad+"
+    }
+  ],
+  "features": [
+    {
+      "name": "Category",
+      "value": ["Specifications", "Cabinet Specifications"]
+    },
+    {
+      "name": "Overall Dimensions",
+      "value": ["21\" W × 24\" D × 30\" H (53×61×77 cm)"]
+    },
+    {
+      "name": "Irradiation Chamber",
+      "value": ["12\" W × 12\" D × 14\" H (30×32×37 cm)"]
+    },
+    {
+      "name": "Weight",
+      "value": ["485 lbs (220 kg)"]
+    },
+    {
+      "name": "Power Requirements",
+      "value": ["100-230VAC ±10%, 50/60Hz"]
+    },
+    {
+      "name": "High Voltage Generator",
+      "value": ["Maximum Output Voltage: 150 kV", "Maximum Current: 6.25 mA"]
+    },
+    {
+      "name": "X-ray Tube Specifications",
+      "value": [
+        "Maximum Potential: 150 kV",
+        "Maximum Power: 940 W",
+        "Focal Spot: 2.5 mm",
+        "Beam Angle: 40° divergence",
+        "Beam Coverage: 12\" (30 cm)",
+        "Source to Sample Distance: 17\" (44 cm)"
+      ]
+    },
+    {
+      "name": "Safety Features",
+      "value": [
+        "Shielding: Self-contained, no additional shielding required",
+        "Certification: NRTL Certified by Intertek",
+        "Cooling System: Integrated closed-loop heat exchanger",
+        "Access Control: Password-protected system"
+      ]
+    },
+    {
+      "name": "Control System",
+      "value": [
+        "Voltage Range: 10-150 kV",
+        "Current Range: 0.1-6.25 mA",
+        "Exposure Control: Programmable or continuous",
+        "Turntable: Electrically-operated (2 RPM)",
+        "Dose Control: Automatic Dose Control (ADC)",
+        "Interface: Touchscreen control panel"
+      ]
+    },
+    {
+      "name": "Operational Features",
+      "value": [
+        "Installation: Plug and play operation",
+        "Maintenance: Automatic warm-up cycle",
+        "Support: Remote diagnostics capability",
+        "Data Management: USB data export",
+        "Accessories: Conical tube holder included"
+      ]
+    }
+  ],
+
+  "specifications": [
+    { "value": ["Cancer Cell Research"] },
+    { "value": ["Feeder Cell Proliferation Arrest"] },
+    { "value": ["Tissue Studies"] },
+    { "value": ["Stem Cell Research"] },
+    { "value": ["Immunotherapy Development"] }
+  ],
+  "id": "cellrad-plus",
+  "sub_category_id": "precision-x-ray"
+}

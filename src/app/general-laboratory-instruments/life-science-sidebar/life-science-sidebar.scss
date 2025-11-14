@@ -1,11 +1,12 @@
 .sidebar {
-  background: #fff;
+  background: #f9f9f9 !important;
   border-radius: 12px;
   position: sticky;
   top: 100px;
   padding: 20px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
-font-family: 'Inter', sans-serif;
+  // box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+  border: 1px solid #eee;
   ul {
     list-style: none;
     padding-left: 0;

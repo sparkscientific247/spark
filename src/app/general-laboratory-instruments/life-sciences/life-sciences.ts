@@ -29,13 +29,13 @@ export class LifeSciences {
         'Pioneers in multi-modality imaging solutions for molecular imaging and preclinical research.',
     },
     {
-      title: 'Lambert Instruments',
+      title: 'Lambert',
       image: '/images/vertical/brand-logos/LAMBERT.png',
       description:
         'Specialists in fluorescence lifetime imaging and high-speed imaging technologies.',
     },
     {
-      title: 'RWD Life Science',
+      title: 'RWD',
       image: '/images/vertical/brand-logos/RWD.png',
       description:
         'Comprehensive provider of laboratory and animal research equipment with global recognition.',

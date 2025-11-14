@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Mouse Tail-vein Injection Imaging Equipment | HUAYON BIOTECH | Spark Scientific Pvt Ltd",
+    "description": "Mouse Tail-Vein Injection Imaging Equipment by Huayon Biotech | Precision Assisted Injection for Rodent Research Workflows | Distributed by Spark Scientific Pvt Ltd",
+    "keywords": "Mouse Tail-vein Injection Imaging Equipment, rat tail vein injection system, tail vein injection apparatus, mouse restrainer for tail vein injection, LED tail vein injection device, small animal injection equipment, mouse vein imaging light, Spark Scientific Pvt Ltd"
+  },
+  "heading": "Mouse Tail-Vein Injection Imaging Equipment",
+  "sub_heading": "HUAYON BIOTECH",
+  "overview": [
+    "The Mouse Tail-Vein Injection Imaging Equipment (Model: TVI2100MT) will change the future of small animal applications designed to address the three major issues in these procedures - stable animal restraint, filling the blood vessels nicely, and visibility of the needle. This system is a combination of a specially-designed mouse restrainer with a durable LED tail vein injection device that transilluminates the tail so micro-blood vessels and the syringe needle are visible regardless of the color of the animal's fur. This small animal injection device will administer drugs via the intravenous route in a precise manner and procure blood samples with little to no stress imposed on the animal, which is beneficial for preclinical research in pharmacology, oncology and promising compound screening studies. Increase the efficiency and accuracy of your laboratory with the purchase of this new tail vein injection device from Spark Scientific Pvt Ltd."
+  ],
+  "product_images": [
+    {
+      "src": "Mouse-Tail-Vein-Injection-Imaging.webp",
+      "alt": "Mouse Tail-Vein Injection Imaging Equipment"
+    }
+  ],
+  "features": [
+    {
+      "name": "Fluoroscopic LED Illumination",
+      "value": [
+        "Provides clear, transilluminated viewing of tail veins, independent of animal fur color."
+      ]
+    },
+    {
+      "name": "Secure Restrainer",
+      "value": [
+        "Safely and comfortably holds the mouse or rat in place during the procedure."
+      ]
+    },
+    {
+      "name": "Single-Channel Design (Mouse)",
+      "value": ["Dedicated setup for optimal mouse handling."]
+    },
+    {
+      "name": "Tiltable & User-Friendly",
+      "value": ["Allows for optimal viewing angles and easy operation."]
+    },
+    {
+      "name": "Solves Key Problems",
+      "value": [
+        "Addresses animal fixation, blood vessel filling, and needle visibility."
+      ]
+    }
+  ],
+  "specifications": [
+    { "value": ["Intravenous drug administration in preclinical research"] },
+    { "value": ["Compound screening and efficacy studies"] },
+    {
+      "value": [
+        "Repetitive blood sampling and injections in longitudinal studies"
+      ]
+    },
+    { "value": ["Tail-vein injections for oncology and pharmacology models"] }
+  ],
+  "id": "mouse-tail-vein-injection-imaging",
+  "sub_category_id": "huayon-biotech"
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Tissue Homogenizer (SWE-3D) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO SWE-3D homogenizer delivers efficient multi-directional sample disruption. Suitable for molecular & biochemical labs. Available at Spark Scientific Pvt Ltd.",
+    "keywords": "Tissue Homogenizer (SWE-3D), tissue homogenizer, SWE-3D, 3D homogenizer, ServiceBio,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Tissue Homogenizer (SWE-3D)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "ServiceBio SWE-3D Tissue Homogenizer, from Spark Scientific, is prepared to work through the toughest tissue samples. Using an innovative 3D homogenizer and uniquely designed to move in an '∞' rotational motion, the SampleBio SWE-3D provides the samples with a multi-directional impact for complete and total homogenization in as little as 15 seconds. The SWE-3D's operating chamber is -20°C to prevent degradation of sensitive biomolecules of RNA and proteins during the homogenization process. The SWE-3D will homogenize up to 24 samples at the same time, which allows for a reduction in processing time, while giving the best yield possible. This durable tissue homogenization is the complete solution for high-throughput, high-yield extraction in biomedicine and food science, while maintaining the integrity of the samples."
+  ],
+  "product_images": [
+    {
+      "src": "tissue-homogenizer-swe-3d.png",
+      "alt": "Tissue Homogenizer (SWE-3D)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Tissue Homogenizer (SWE-3D)"
+      }
+    }
+  ],
+  "id": "tissue-homogenizer-swe-3d",
+  "sub_category_id": "service-bio"
+}

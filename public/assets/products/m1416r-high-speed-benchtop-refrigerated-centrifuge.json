@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "M1416R High-Speed Benchtop Refrigerated Centrifuge | RWD | Spark Scientific Pvt Ltd",
+    "description": "M1416R High-Speed Benchtop Refrigerated Centrifuge by RWD | High-Capacity Cooling Centrifuge for Advanced Lab Workflows | Available from Spark Scientific Pvt Ltd",
+    "keywords": "M1416R High-Speed Benchtop Refrigerated Centrifuge, M1416R, M1416R benchtop refrigerated centrifuge, high speed benchtop refrigerated centrifuge, lab refrigerated centrifuge, benchtop centrifuge with cooling, buy benchtop refrigerated centrifuge, high performance refrigerated centrifuge, Spark Scientific Pvt Ltd"
+  },
+  "heading": "M1416R High-Speed Benchtop Refrigerated Centrifuge",
+  "sub_heading": "Spark Scientific Pvt Ltd",
+  "overview": [
+"The M1416R High-Speed Benchtop Refrigerated Centrifuge is a high performance, multifunctional refrigerated centrifuge intended for use in modern labs. This powerful refrigerated centrifuge is capable of speeds of 18,000 rpm (31,152×g), providing the necessary force for a broad range of applications, including micro-volumes samples, to medium throughput.  The key strength of the M1416R refrigerated centrifuge is adaptability, providing a wide selection of swing-bucket and fixed-angle rotors to fit a wide variety of processing requirements.  As a compact, efficient benchtop centrifuge with cooling, the M1416R brings together high capacity, intelligent operation, and streamlining workflows in basic research, clinical, and biopharmaceutical operations.  This reliable workhorse is an asset to enhance your lab's capabilities for years to come. Purchase M1416R benchtop refrigerated centrifuge today with Spark Scientific Pvt Ltd."
+  ],
+    "product_images": [
+    {
+      "src": "M1416R-High-Speed.jpg",
+      "alt": "M1416R High-Speed Benchtop Refrigerated Centrifuge"
+    }
+  ],
+  "features": [
+   { "name": "Swing-Out Rotor Max Capacity", "value": ["4 × 400 mL (M-S4-400-P)"] },
+  { "name": "Swing-Out Rotor Max Speed", "value": ["6,300 rpm (M-S4-180WS)"] },
+  { "name": "Swing-Out Rotor Max RCF", "value": ["7,188 ×g (M-S4-180WS)"] },
+  { "name": "Fixed-Angle Rotor Max Capacity", "value": ["6 × 100 mL (M-F6-100CF)"] },
+  { "name": "Fixed-Angle Rotor Max Speed", "value": ["18,000 rpm (M-F24-2QG)"] },
+  { "name": "Fixed-Angle Rotor Max RCF", "value": ["31,152 ×g (M-F24-2QG)"] },
+  { "name": "Temperature Range", "value": ["-10°C to +40°C"] },
+  { "name": "Noise Level", "value": ["≤56 dB(A)"] },
+  { "name": "Acceleration/Deceleration Ramps", "value": ["9 / 10"] },
+  { "name": "Program Storage", "value": ["100 programs with step programming"] },
+  { "name": "Dimensions (W×H×D)", "value": ["620 × 670 × 400 mm"] },
+  { "name": "Weight (without rotor)", "value": ["96.5 kg"] }
+  ],
+  "specifications": [
+   { "value": ["Nucleic Acid Research"] },
+  { "value": ["Protein Biochemistry"] },
+  { "value": ["Cell Culture Work"] },
+  { "value": ["Clinical Diagnostics"] },
+  { "value": ["Microbiology"] },
+  { "value": ["General Laboratory Use"] }
+  ],
+  "id": "m1416r-high-speed-benchtop-refrigerated-centrifuge",
+  "sub_category_id": "rwd"
+}
