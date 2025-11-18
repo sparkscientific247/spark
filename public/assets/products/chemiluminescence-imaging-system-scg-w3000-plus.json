@@ -11,7 +11,7 @@
   ],
   "product_images": [
     {
-      "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
+      "src": "chemiluminescence-imaging-system-scg-w3000-plus.jpg",
       "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
     }
   ],
@@ -19,7 +19,8 @@
     {
       "name": "applications",
       "image": {
-        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+                  "src": "/images/products/ServiceBio/chemiluminescence-imaging-system-scg-w3000-plus/chemiluminescence-imaging-system-scg-w3000-plus.jpg",
+
         "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
       }
     }

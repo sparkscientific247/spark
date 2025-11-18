@@ -26422,7 +26422,8 @@
     "heading": "Odyssey® M",
     "sub_heading": "Imaging System",
     "overview": [
-"The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance applications and is an advanced Odyssey® M multimodal imager.  Featuring a powerful sCMOS image sensor with 5-micron resolution, the Odyssey® M can provide precise measurement capabilities with true six-log dynamic range for reproducing detection in all conditions. This 19-channel multimodal imager features a line-scanning technology for rapid, accurate acquisition and an onboard chemiluminescence module for live imaging of western blots.  The Odyssey® M Imaging System supports multiplex fluorescence imaging across both visible and NIR wavelengths, allowing for a wide variety of assays and imaging applications.  The Odyssey® M is specifically designed for easy integration with Image Studio Software™, Empiria Studio® Software, and LICORbio™ Odyssey® M Acquisition Software for rapid, efficient, workflow driven image analysis. This Imaging System is perfect for leading and innovative core and research labs requiring speed, versatility, and reliability."    ],
+      "The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance applications and is an advanced Odyssey® M multimodal imager.  Featuring a powerful sCMOS image sensor with 5-micron resolution, the Odyssey® M can provide precise measurement capabilities with true six-log dynamic range for reproducing detection in all conditions. This 19-channel multimodal imager features a line-scanning technology for rapid, accurate acquisition and an onboard chemiluminescence module for live imaging of western blots.  The Odyssey® M Imaging System supports multiplex fluorescence imaging across both visible and NIR wavelengths, allowing for a wide variety of assays and imaging applications.  The Odyssey® M is specifically designed for easy integration with Image Studio Software™, Empiria Studio® Software, and LICORbio™ Odyssey® M Acquisition Software for rapid, efficient, workflow driven image analysis. This Imaging System is perfect for leading and innovative core and research labs requiring speed, versatility, and reliability."
+    ],
     "product_images": [
       {
         "src": "Odyssey-m.webp",
@@ -27262,55 +27263,55 @@
       }
     ],
     "features": [
-  {
-    "name": "High Voltage Generator",
-    "value": [
-      "Maximum Output Voltage: 160 kV",
-      "Maximum Output Current: 30 mA"
-    ]
-  },
-  {
-    "name": "X-Ray Tube",
-    "value": [
-      "Maximum Potential: 160 kV / 25 mA",
-      "Maximum Power: 4000 W",
-      "Focal Spot (Irradiation): 5.5mm² (per EN12543)",
-      "Focal Spot (Imaging): 1.2mm² (<0.5mm IEC, per EN12543)",
-      "Inherent Filtration: 2.0 mm Beryllium",
-      "Beam Angle: 40° divergence"
-    ]
-  },
-  {
-    "name": "Dose Output (at max power)",
-    "value": [
-      "Unfiltered Beam: Up to 300 Gy/min at 160kVp, 25mA",
-      "With 2mm Al Filter: Up to 32 Gy/min at 160kV, 25mA",
-      "With 0.3mm Cu Filter: Up to 16 Gy/min at 160kV, 25mA"
-    ]
-  },
-  {
-    "name": "Beam Coverage",
-    "value": [
-      "Beam Coverage Range: 3.6° (9cm) – 16.0° (40cm) diameter",
-      "Source to Sample Range (SSD): 5.2° (13cm) – 26.0° (65cm)"
-    ]
-  },
-  {
-    "name": "Cabinet",
-    "value": [
-      "Overall Dimensions (W x D x H): 43” (108cm) x 35” (88cm) x 74” (188cm)",
-      "Irradiation Chamber (W x D x H): 16” (41cm) x 17” (43cm) x 23” (58cm)",
-      "Weight: 2120 lbs (960 kg)"
-    ]
-  },
-  {
-    "name": "Power Requirements",
-    "value": [
-      "Input: 220VAC ±10%, 50/60Hz, single phase",
-      "Capacity: 7.5 KVA"
-    ]
-  }
-],
+      {
+        "name": "High Voltage Generator",
+        "value": [
+          "Maximum Output Voltage: 160 kV",
+          "Maximum Output Current: 30 mA"
+        ]
+      },
+      {
+        "name": "X-Ray Tube",
+        "value": [
+          "Maximum Potential: 160 kV / 25 mA",
+          "Maximum Power: 4000 W",
+          "Focal Spot (Irradiation): 5.5mm² (per EN12543)",
+          "Focal Spot (Imaging): 1.2mm² (<0.5mm IEC, per EN12543)",
+          "Inherent Filtration: 2.0 mm Beryllium",
+          "Beam Angle: 40° divergence"
+        ]
+      },
+      {
+        "name": "Dose Output (at max power)",
+        "value": [
+          "Unfiltered Beam: Up to 300 Gy/min at 160kVp, 25mA",
+          "With 2mm Al Filter: Up to 32 Gy/min at 160kV, 25mA",
+          "With 0.3mm Cu Filter: Up to 16 Gy/min at 160kV, 25mA"
+        ]
+      },
+      {
+        "name": "Beam Coverage",
+        "value": [
+          "Beam Coverage Range: 3.6° (9cm) – 16.0° (40cm) diameter",
+          "Source to Sample Range (SSD): 5.2° (13cm) – 26.0° (65cm)"
+        ]
+      },
+      {
+        "name": "Cabinet",
+        "value": [
+          "Overall Dimensions (W x D x H): 43” (108cm) x 35” (88cm) x 74” (188cm)",
+          "Irradiation Chamber (W x D x H): 16” (41cm) x 17” (43cm) x 23” (58cm)",
+          "Weight: 2120 lbs (960 kg)"
+        ]
+      },
+      {
+        "name": "Power Requirements",
+        "value": [
+          "Input: 220VAC ±10%, 50/60Hz, single phase",
+          "Capacity: 7.5 KVA"
+        ]
+      }
+    ],
 
     "specifications": [
       { "value": ["Cell Culture Irradiation"] },
@@ -28429,7 +28430,9 @@
     },
     "heading": "HiCAM Fluo",
     "sub_heading": "Spark Scientific Pvt Ltd",
-    "overview": [""],
+    "overview": [
+      "The HiCAM Fluo produced by Spark Scientific is a Cooled High-Speed Camera for Fluorescence Imaging applications. It is designed with precision and performance in mind. With image capture at frame rates greater than 2000 fps for high resolution and low-light imaging, the HiCAM Fluo Camera is equipped with a cooled image intensifier that provides excellent sensitivity and signal-to-noise ratio termed for Time-Resolved Fluorescence Imaging and Fluorescence Lifetime studies. Compact and rugged in an aluminum enclosure the HiCAM Fluo fits on any fluorescence microscope easily. A High-Speed Fluorescence Imaging solution from Lambert Instruments that produces clear detail in fast and dynamic scientific experiments—making it a strong choice for the scientist that needs more from an advanced high-speed FLIM camera."
+    ],
     "product_images": [
       {
         "src": "hicam-fluo.png",
@@ -31958,7 +31961,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/gel-casting-stand-bve-4-zj/gel-casting-stand-bve-4-zj.jpg",
           "alt": "Gel Casting Stand (BVE-4-ZJ)"
         }
       }
@@ -31991,7 +31994,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/electrophoresis-power-supply-spw-dm/electrophoresis-power-supply-spw-dm.jpg",
           "alt": "Gel Casting Stand (BVE-4-ZJ)"
         }
       }
@@ -32024,7 +32027,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/vertical-electrophoresis-system-bve-4/vertical-electrophoresis-system-bve-4.jpg",
           "alt": "Vertical Electrophoresis System (BVE-4)"
         }
       }
@@ -32057,7 +32060,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/transfer-electrophoresis-system-bvt-4/transfer-electrophoresis-system-bvt-4.jpg",
           "alt": "Transfer Electrophoresis System (BVT-4)"
         }
       }
@@ -32094,7 +32097,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/vertical-electrophoresis-system-sve-4/vertical-electrophoresis-system-sve-4.jpg",
           "alt": "Vertical Electrophoresis System (SVE-4)"
         }
       }
@@ -32139,7 +32142,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/transfer-electrophoresis-system-svt-4/transfer-electrophoresis-system-svt-4.jpg",
           "alt": "Transfer Electrophoresis System (SVT-4)"
         }
       }
@@ -32168,7 +32171,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/vertical-electrophoresis-system-sve-2/vertical-electrophoresis-system-sve-2.jpg",
           "alt": "Vertical Electrophoresis System (SVE-2)"
         }
       }
@@ -32205,7 +32208,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/transfer-electrophoresis-system-svt-2/transfer-electrophoresis-system-svt-2.jpg",
           "alt": "Transfer Electrophoresis System (SVT-2)"
         }
       }
@@ -32234,7 +32237,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/integrated-horizontal-electrophoresis-system-svl-2/integrated-horizontal-electrophoresis-system-svl-2.jpg",
           "alt": "Integrated Horizontal Electrophoresis System (SVL-2)"
         }
       }
@@ -32263,7 +32266,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/gel-casting-system-t-20-plus/gel-casting-system-t-20-plus.jpg",
           "alt": "Gel Casting System (T-20 PLUS)"
         }
       }
@@ -32292,7 +32295,8 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/multi-functional-imaging-system-scg-w5000-plus/multi-functional-imaging-system-scg-w5000-plus.jpg",
+
           "alt": "Multi-functional Imaging System (SCG-W5000 PLUS)"
         }
       }
@@ -32313,7 +32317,7 @@
     ],
     "product_images": [
       {
-        "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
+        "src": "chemiluminescence-imaging-system-scg-w3000-plus.jpg",
         "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
       }
     ],
@@ -32321,7 +32325,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/chemiluminescence-imaging-system-scg-w3000-plus/chemiluminescence-imaging-system-scg-w3000-plus.jpg",
           "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
         }
       }
@@ -32350,7 +32354,7 @@
       {
         "name": "applications",
         "image": {
-          "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+          "src": "/images/products/ServiceBio/gel-imaging-system-scg-w1000-plus/gel-imaging-system-scg-w1000-plus.jpg",
           "alt": "Gel Imaging System (SCG-W1000 PLUS)"
         }
       }
@@ -32358,6 +32362,35 @@
     "id": "gel-imaging-system-scg-w1000-plus",
     "sub_category_id": "service-bio"
   },
+  {
+  "meta": {
+    "title": "Cell Counter (SCC-M630) | SERVICE BIO | Spark Scientific Pvt Ltd",
+    "description": "SERVICE BIO Cell Counter (SCC-M630) automated cell counter ensures accurate cell concentration and viability readings. Available from Spark Scientific Pvt Ltd.",
+    "keywords": "cell counter, SCC-M630, automated cell counting, ServiceBio, cell biology instrument,Spark Scientific Pvt Ltd"
+  },
+  "heading": "Cell Counter (SCC-M630)",
+  "sub_heading": "Servicebio",
+  "overview": [
+    "Enhance your cell culture process with the ServiceBio SCC-M630, a state-of-the-art cell counter supplied to you by Spark Scientific. This type of cell culture instrumentation provides fully automated cell counting with reliable data on cell density, viability and morphology in just one click. The SCC-M630 features an innovative 6-well high-throughput design, which dramatically improves efficiency as you can quickly process multiple samples at once. The sophisticated image recognition uses advanced algorithms to effectively identify cells, distinguish the cell clumps, and remove debris to ensure optimized accuracy and results. Automatic focusing required for accurate sample feeding, provides accurate and detailed reports, making the SCC-M630 cell counter the go-to for reliable and consistent results in the life sciences laboratory. "
+  ],
+  "product_images": [
+    {
+      "src": "cell-counter-scc-m630.png",
+      "alt": "Cell Counter (SCC-M630)"
+    }
+  ],
+  "features": [
+    {
+      "name": "applications",
+      "image": {
+        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "alt": "Cell Counter (SCC-M630)"
+      }
+    }
+  ],
+  "id": "cell-counter-scc-m630",
+  "sub_category_id": "service-bio"
+},
   {
     "meta": {
       "title": "Tissue Homogenizer Low Temperature (SWE-FP) | SERVICE BIO | Spark Scientific Pvt Ltd",

@@ -56,7 +56,12 @@ export class Product implements OnInit, AfterViewInit {
       this.router.url.startsWith('/precision-x-ray') ||
       this.router.url.startsWith('/mi-labs') ||
       this.router.url.startsWith('/lambert') ||
-      this.router.url.startsWith('/rwd');
+      this.router.url.startsWith('/rwd') ||
+      this.router.url.startsWith('/huayon-biotech') ||
+      this.router.url.startsWith('/service-bio') ||
+      this.router.url.startsWith('/boditech-med') ||
+      this.router.url.startsWith('/rayto') ||
+      this.router.url.startsWith('/zybio');
   }
 
   ngAfterViewInit(): void {
