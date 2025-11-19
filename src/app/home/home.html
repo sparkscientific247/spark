@@ -1,282 +1,208 @@
 <section class="home-page">
   <div class="future">
-    <div class="container-fluid">
-      <div class="row d-flex align-items-stretch">
-        <div class="col-md-6 col-12 d-flex flex-column justify-content-between">
-          <div class="left-column h-100 d-flex flex-column">
-            <div class="left-first rounded-4">
-              <h1 class="color fs_30" data-aos="zoom-in" data-aos-delay="300">
-                Future of <br />
-                Medicine
-              </h1>
-              <h3 class="text-white" data-aos="zoom-in" data-aos-delay="500">
-                Smart Science, Simplified Supply. Your trusted partner for
-                essential lab consumables and instruments.
-              </h3>
+    <div class="container-fluid px-0">
+      <swiper-container
+        class="future"
+        slides-per-view="1"
+        space-between="20"
+        loop="true"
+        autoplay-delay="3000"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+        navigation
+      >
+        <swiper-slide class="position-relative">
+          <img
+            src="/images/home-page/home-banner-1.jpeg"
+            class="d-block w-100"
+          />
+        </swiper-slide>
 
-              <button
-                type="button"
-                class="btn explore"
-                data-aos="zoom-in"
-                data-aos-delay="600"
-              >
-                Explore
-              </button>
-            </div>
-            <div class="img-card left-img mt_20">
-              <img
-                src="/images/home-page/Section-2.webp"
-                class="rounded-4"
-                width="100%"
-                alt="Research Equipment"
-              />
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-12">
-          <div class="right-column h-100">
-            <img
-              src="/images/home-page/Section-1.webp"
-              width="100%"
-              alt="Microscope and Beakers"
-              class="h-100 w-100 rounded-4 object-fit-cover"
-            />
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- brand logos -->
-<div class="container-fluid mt_20">
-  <div class="brand_logos shadow ">
-    <div class="row align-items-center h-100">
-      <div class="logos">
-        <img src="/images/home-page/brand-logos/apsc-logo.png" alt="apsc-logo" />
-        <img src="/images/home-page/brand-logos/boditech.jpg" alt="boditech" />
-        <img src="/images/home-page/brand-logos/cytek.png" alt="cytek" />
-        <img src="/images/home-page/brand-logos/diatron.png" alt="diatron" />
-        <img src="/images/home-page/brand-logos/dlab.png" alt="dlab" />
-        <img src="/images/home-page/brand-logos/medica.png" alt="medica" />
-        <img src="/images/home-page/brand-logos/origio.png" alt="origio" />
-        <img src="/images/home-page/brand-logos/polylc-logo.png" alt="polylc-logo" />
-        <img src="/images/home-page/brand-logos/polyscience-logo.png" alt="polyscience-logo" />
-        <img src="/images/home-page/brand-logos/precision.png" alt="precision" />
-        <img src="/images/home-page/brand-logos/prokan.png" alt="prokan" />
-        <img src="/images/home-page/brand-logos/scas-logo.png" alt="scas-logo" />
-        <img src="/images/home-page/brand-logos/shodex.jpg" alt="shodex" />
-      </div>
-    </div>
-  </div>
-</div>
+        <swiper-slide class="position-relative">
+          <img
+            src="/images/home-page/home-banner-2.jpeg"
+            class="d-block w-100"
+          />
+        </swiper-slide>
 
-
-  <!-- about us -->
-  <div class="container-fluid mt_20">
-    <div class="about-us">
-      <div class="container-fluid">
-        <div class="about-section mt_20">
-          <div class="row p-5 bg-white align-items-center shadow">
-            <!-- Left Column: Text Content -->
-            <div class="col-md-6">
-              <h2 class="h2_28 color" data-aos="zoom-in" data-aos-delay="300">
-                About Us
-              </h2>
-              <div class="para">
-                <p class="mt_20" data-aos="zoom-in" data-aos-delay="500">
-                  Spark Scientific is a wholly owned subsidiary of an Indian
-                  company that has over 35 years of presence in India. While the
-                  parent company caters to the scientific research community to
-                  meet their specialized instruments need, Spark Scientific will
-                  focus on 4 specific markets verticals - Chromatography
-                  consumables, In-Vitro Diagnostics, Life Sciences and General
-                  Lab Instruments.
-                </p>
-                <p data-aos="zoom-in" data-aos-delay="600">
-                  Customer expectations and deliverables are different for
-                  capital equipments and off-the-shelf/ready-to-use instruments
-                  and consumables and Spark Scientific operations aims to
-                  address the demands of customers better as an independent
-                  entity. Headquartered in Hyderabad, Central India, Spark
-                  Scientific has presence in multiple cities across India
-                  offering sales and post sales support.
-                </p>
-              </div>
-            </div>
-
-            <!-- Right Column: Image -->
-            <div class="col-md-6 text-center">
-              <div class="counters" #counterSection>
-                <div class="row">
-                  <ng-container *ngFor="let row of [0, 1]">
-                    <div
-                      class="col-6"
-                      *ngFor="let item of counters.slice(row * 2, row * 2 + 2)"
-                    >
-                      <div class="counter mb-4">
-                        <h2
-                          class="color"
-                          data-aos="zoom-in"
-                          [attr.data-aos-delay]="item.delay"
-                        >
-                          {{ item.currentValue }}{{ item.suffix }}
-                        </h2>
-                        <p
-                          class="card-text lead m-0"
-                          data-aos="zoom-in"
-                          [attr.data-aos-delay]="item.delay + 100"
-                        >
-                          {{ item.label }}
-                        </p>
-                        <p
-                          class="description lead m-0"
-                          data-aos="zoom-in"
-                          [attr.data-aos-delay]="item.delay + 200"
-                        >
-                          {{ item.description }}
-                        </p>
-                      </div>
-                    </div>
-                  </ng-container>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <swiper-slide class="position-relative">
+          <img
+            src="/images/home-page/home-banner-3.jpeg"
+            class="d-block w-100"
+          />
+        </swiper-slide>
+      </swiper-container>
     </div>
   </div>
 
-  <!-- products -->
+  <section class="why-spark mt_48">
+    <div class="container">
+      <div class="row align-items-start">
+        <!-- Left text -->
+        <div
+          class="col-md-4 mb-4 mb-md-0"
+          data-aos="zoom-in"
+          data-aos-delay="300"
+        >
+          <h2 class="fw-bold">Why Spark</h2>
+          <p>
+            From high-precision instruments to specialized consumables, Spark
+            provides comprehensive, reliable, and innovative solutions designed
+            to support accuracy, efficiency, and consistency at every stage of
+            your scientific workflow, empowering researchers with the tools they
+            need to achieve exceptional results.
+          </p>
+        </div>
 
-  <div class="product-slider-wrapper mt_20">
-    <div class="container-fluid rounded-4">
-      <div class="row align-items-center">
-        <!-- Left Section -->
-        <div class="col-12 col-md-4 mb-4 mb-md-0">
-          <div class="pick">
-            <h2 class="h2_28 color" data-aos="zoom-in" data-aos-delay="300">
-              Featured Products
-            </h2>
-
-            <p data-aos="zoom-in" data-aos-delay="500">
-              Discover premium lab equipment at unbeatable prices. Whether
-              you're setting up a new lab or upgrading existing tools, our
-              selection ensures reliability, precision, and top-tier
-              performance. Enjoy exclusive discounts on magnetic hotplate
-              stirrers and more.
-            </p>
+        <!-- Features -->
+        <div class="col-md-8">
+          <div class="row g-4">
             <div
-              class="slider-nav d-flex gap-4 mt-3"
+              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
               data-aos="zoom-in"
-              data-aos-delay="600"
+              data-aos-delay="500"
             >
-              <button class="prev btn px-3">&lt;</button>
-              <button class="next btn px-3">&gt;</button>
+              <div class="icon accuracy mb-3"></div>
+              <h5 class="h5_22 fw-bold">Accuracy</h5>
+              <p>
+                Designed for superior precision, dependable performance, and
+                reproducible outcomes.
+              </p>
             </div>
-          </div>
-        </div>
 
-        <!-- Right Slider Section -->
-        <div class="col-12 col-md-8 p-0">
-          <div class="product-slider">
             <div
-              class="product-card p-3 rounded"
-              *ngFor="let product of products"
+              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+              data-aos="zoom-in"
+              data-aos-delay="500"
             >
-              <img
-                [src]="product.image"
-                alt="Product"
-                class="product-image img-fluid mb-3"
-              />
+              <div class="icon innovation mb-3"></div>
+              <h5 class="h6_20 fw-bold">Innovation</h5>
+              <p>
+                Advanced technologies and automation engineered to elevate
+                research efficiency.
+              </p>
+            </div>
 
-              <h4 class="title">{{ product.title }}</h4>
-              <div class="buttons d-flex gap-2 mt-3">
-                <button class="btn-k">Know More</button>
-                <button class="btn-e">Enquire Now</button>
-              </div>
+            <div
+              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            >
+              <div class="icon support mb-3"></div>
+              <h5 class="h6_20 fw-bold">Support</h5>
+              <p>
+                End-to-end technical assistance, expert guidance, and
+                comprehensive training.
+              </p>
+            </div>
+
+            <div
+              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            >
+              <div class="icon global-brands mb-3"></div>
+              <h5 class="h6_20 fw-bold">Global Brands</h5>
+              <p>
+                Strategic partnerships with world-leading manufacturers to
+                ensure top-tier product quality.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- Verticals -->
   <div class="container-fluid">
-    <div class="verticals-section shadow mt_20 pb-4 bg-white text-center">
-      <h2 class="color h2_28 pt-5 pb-3" data-aos="zoom-in">Verticals</h2>
-      <div class="cards mt_20 pb-5">
-        <div class="container">
-          <div class="row px-5 justify-content-center">
-            <!-- Card 1 -->
-            <div class="col-md-4 col-sm-12 mb-4" data-aos="zoom-in">
-              <div class="vertical-card">
-                <div class="card-text-section">
-                  <h5
-                    class="card-title pb-1"
-                    data-aos="zoom-in"
-                    data-aos-delay="200"
-                  >
-                    General Lab Instruments
-                  </h5>
-                  <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                    Cutting-edge lab gear for precision in science.
-                  </p>
-                </div>
-                <div class="card-image-section">
-                  <img
-                    src="/images/home-page/maxresdefault-1.jpg"
-                    alt="Personalized Medicine"
-                  />
-                </div>
+    <div class="verticals-section mt_48 rounded-4 text-center">
+      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">Verticals</h2>
+      <div class="cards pb-4">
+        <!-- <div class="container"> -->
+        <div class="row px-5 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
+            <div class="vertical-card">
+              <div class="card-text-section">
+                <h5
+                  class="card-title pb-1"
+                  data-aos="zoom-in"
+                  data-aos-delay="200"
+                >
+                  General Lab Instruments
+                </h5>
+                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                  Cutting-edge lab gear for precision in science.
+                </p> -->
+              </div>
+              <div class="card-image-section">
+                <img
+                  src="/images/home-page/maxresdefault-1.jpg"
+                  alt="Personalized Medicine"
+                />
               </div>
             </div>
+          </div>
 
-            <!-- Card 2 -->
-            <div class="col-md-4 col-sm-12 mb-4" data-aos="zoom-in">
-              <div class="vertical-card">
-                <div class="card-text-section">
-                  <h5
-                    class="card-title pb-1"
-                    data-aos="zoom-in"
-                    data-aos-delay="200"
-                  >
-                    Columns & Consumables
-                  </h5>
-                  <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                    Quality columns for reliable chromatography.
-                  </p>
-                </div>
-                <div class="card-image-section">
-                  <img
-                    src="/images/home-page/columns-3.jpg"
-                    alt="Gene Editing"
-                  />
-                </div>
+          <!-- Card 2 -->
+          <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
+            <div class="vertical-card">
+              <div class="card-text-section">
+                <h5
+                  class="card-title pb-1"
+                  data-aos="zoom-in"
+                  data-aos-delay="200"
+                >
+                  Columns & Consumables
+                </h5>
+                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                  Quality columns for reliable chromatography.
+                </p> -->
+              </div>
+              <div class="card-image-section">
+                <img src="/images/home-page/columns-3.jpg" alt="Gene Editing" />
               </div>
             </div>
+          </div>
 
-            <!-- Card 3 -->
-            <div class="col-md-4 col-sm-12 mb-4" data-aos="zoom-in">
-              <div class="vertical-card">
-                <div class="card-text-section">
-                  <h5
-                    class="card-title pb-1"
-                    data-aos="zoom-in"
-                    data-aos-delay="200"
-                  >
-                    Life Sciences
-                  </h5>
-                  <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                    Tools driving genomics, proteomics breakthroughs.
-                  </p>
-                </div>
-                <div class="card-image-section">
-                  <img
-                    src="/images/home-page/Screen-4.png"
-                    alt="Gene Editing"
-                  />
-                </div>
+          <!-- Card 3 -->
+          <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
+            <div class="vertical-card">
+              <div class="card-text-section">
+                <h5
+                  class="card-title pb-1"
+                  data-aos="zoom-in"
+                  data-aos-delay="200"
+                >
+                  Life Sciences
+                </h5>
+                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                  Tools driving genomics, proteomics breakthroughs.
+                </p> -->
+              </div>
+              <div class="card-image-section">
+                <img src="/images/home-page/Screen-4.png" alt="Gene Editing" />
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
+            <div class="vertical-card">
+              <div class="card-text-section">
+                <h5
+                  class="card-title pb-1"
+                  data-aos="zoom-in"
+                  data-aos-delay="200"
+                >
+                  Bulk Media
+                </h5>
+                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                  Tools driving genomics, proteomics breakthroughs.
+                </p> -->
+              </div>
+              <div class="card-image-section">
+                <img src="/images/home-page/Screen-4.png" alt="Gene Editing" />
               </div>
             </div>
           </div>
@@ -284,9 +210,62 @@
       </div>
     </div>
   </div>
+  <!-- </div> -->
+  <div class="container-fluid">
+    <div class="featured-section mt_48 rounded-4 text-center">
+      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
+        Featured Products
+      </h2>
+      <div
+        class="cards px-5 justify-content-center pb-5"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      >
+      <swiper-container
+  slidesPerView="6"
+  spaceBetween="20"
+  loop="true"
+  autoplay='{"delay":1000}'
+  navigation="true"
+  [breakpoints]="breakpointsConfig"
+  class="swiper-slider"
+>
+
+
+          <swiper-slide *ngFor="let product of products">
+            <a
+              [routerLink]="['/', product.sub_category_id, product.id]"
+              class="product-card text-center"
+              style="display: block"
+            >
+              <img
+                [src]="product.img"
+                [alt]="product.title"
+                class="img-fluid"
+              />
+              <!-- <h5 class="mt-3">{{ product.title }}</h5> -->
+            </a>
+          </swiper-slide>
+        </swiper-container>
+      </div>
+    </div>
+  </div>
+
+  <div class="barnds-logos mt_48">
+    <div class="container-fluid px-0">
+      <h2 class="color h2_28 pb-3" data-aos="zoom-in">Our Brands</h2>
+      <img
+        src="/images/home-page/home-page-brands-banner.webp"
+        class="img-fluid w-100"
+        alt="Brands Banner"
+        data-aos="zoom-in"
+      />
+    </div>
+  </div>
+
   <!-- news & EVENTS -->
   <div class="container-fluid">
-    <div class="new-and-event shadow  rounded-4">
+    <div class="new-and-event mt_48 shadow rounded-4">
       <div class="container">
         <div class="row">
           <div class="col-md-4">
@@ -354,12 +333,12 @@
   </div>
   <!-- linkedin ppost feed -->
 
-  <div class="linkedin-post mt_20">
+  <div class="linkedin-post mt_48">
     <h4 class="mb-4 h2_28 color" data-aos="zoom-in" data-aos-delay="300">
       Social Spark
     </h4>
     <div
-      class="container-fluid"
+      class="container"
       data-aos="zoom-in"
       data-aos-delay="300"
       height="400"
@@ -367,19 +346,24 @@
     >
       <div class="row">
         <div class="col-12">
-
-      <div class="linkedin-widget-wrapper">
-<!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
-<script src="https://static.elfsight.com/platform/platform.js" async></script>
-<div class="elfsight-app-5ae3233f-825f-4d34-95b3-805e169aa41d" data-elfsight-app-lazy></div>
-</div>
+          <div class="linkedin-widget-wrapper">
+            <!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
+            <script
+              src="https://static.elfsight.com/platform/platform.js"
+              async
+            ></script>
+            <div
+              class="elfsight-app-5ae3233f-825f-4d34-95b3-805e169aa41d"
+              data-elfsight-app-lazy
+            ></div>
+          </div>
+        </div>
+        <!-- this div should match -->
       </div>
-      <!-- this div should match -->
     </div>
   </div>
-</div>
   <!-- Contact Us Full Width -->
-  <div class="Contact-us mt_20">
+  <div class="Contact-us mt_48">
     <div class="container">
       <div class="content rounded-4">
         <div class="contact-us-text">

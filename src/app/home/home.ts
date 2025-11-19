@@ -18,60 +18,69 @@ declare var $: any; // jQuery
 export class Home implements OnInit, AfterViewInit {
   constructor(private router: Router) {}
   @ViewChild('counterSection') counterSection!: ElementRef;
+products = [
+  {
+    img: '/images/home-Product-images/ms-h-proa.jpeg',
+    title: 'Product 1',
+    id: 'ms-h-proa',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/ms-h-prot.jpeg',
+    title: 'Product 2',
+    id: 'ms-h-prot',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/ms-h280-s6.jpeg',
+    title: 'Product 3',
+    id: 'ms-h280-s6',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/ms-m-s10.jpeg',
+    title: 'Product 4',
+    id: 'ms-m-s10',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/ms10-h500-pro.jpeg',
+    title: 'Product 5',
+    id: 'ms10-h500-pro',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/mx-m.jpeg',
+    title: 'Product 6',
+    id: 'mx-m',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/mx-t6-pro.jpeg',
+    title: 'Product 7',
+    id: 'mx-t6-pro',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/tc2000-g3.jpeg',
+    title: 'Product 8',
+    id: 'tc2000-g3',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/vc100.jpeg',
+    title: 'Product 9',
+    id: 'vc100',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  }
+];
 
-  products = [
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h-pro-a.png',
-      title: 'Magnetic Hotplate Stirrer',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/MS-H-ProA-1.png',
-      title: 'Magnetic Hotplate Stirrer',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms7-h550-p.png',
-      title: 'Magnetic Hotplate Stirrer',
-    },
-    {
-      image: '/images/magnetic-hotplate-stirrer/ms-h280-pro.png',
-      title: 'Magnetic Hotplate Stirrer',
-    },
-  ];
-
-  counters = [
-    {
-      value: 35,
-      currentValue: 0,
-      suffix: '+',
-      label: 'Years of Excellence',
-      description: 'Trusted experience',
-      delay: 500,
-    },
-    {
-      value: 10,
-      currentValue: 0,
-      suffix: '+',
-      label: 'Product Categories',
-      description: 'Diverse portfolio',
-      delay: 500,
-    },
-    {
-      value: 20000,
-      currentValue: 0,
-      suffix: '+',
-      label: 'Happy Customers',
-      description: 'Worldwide reach',
-      delay: 500,
-    },
-    {
-      value: 5,
-      currentValue: 0,
-      suffix: '',
-      label: 'Industry Awards',
-      description: 'Recognition earned',
-      delay: 500,
-    },
-  ];
+breakpointsConfig = {
+  0: { slidesPerView: 1, spaceBetween: 10 },
+  576: { slidesPerView: 2, spaceBetween: 15 },
+  768: { slidesPerView: 5, spaceBetween: 20 },
+  992: { slidesPerView: 6, spaceBetween: 30 },
+};
 
   private hasStartedCounting = false;
 
@@ -88,87 +97,11 @@ export class Home implements OnInit, AfterViewInit {
     // Refresh AOS after DOM is ready
     setTimeout(() => Aos.refresh(), 900);
 
-    // Initialize Slick Slider
-    $('.product-slider').slick({
-      slidesToShow: 2,
-      slidesToScroll: 1,
-      infinite: true,
-      centerMode: true,
-      centerPadding: '30px',
-      prevArrow: $('.prev'),
-      nextArrow: $('.next'),
-      responsive: [
-        {
-          breakpoint: 768,
-          settings: {
-            slidesToShow: 1,
-          },
-        },
-      ],
-    });
 
-    $('.logos').slick({
-      slidesToShow: 5,
-      slidesToScroll: 1,
-      autoplay: true,
-      autoplaySpeed: 2000,
-      speed: 600,
-      cssEase: 'ease-in-out', // smooth easing
-      arrows: false,
-      dots: false,
-      infinite: true,
-      responsive: [
-        {
-          breakpoint: 992, // Tablet
-          settings: {
-            slidesToShow: 4,
-          },
-        },
-        {
-          breakpoint: 768, // Mobile
-          settings: {
-            slidesToShow: 1,
-          },
-        },
-      ],
-    });
 
-    // Counter section intersection observer
-    if (this.counterSection) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting && !this.hasStartedCounting) {
-              this.startCount();
-              this.hasStartedCounting = true;
-            }
-          });
-        },
-        { threshold: 0.3 }
-      );
-
-      observer.observe(this.counterSection.nativeElement);
-    }
   }
 
-  startCount() {
-    this.counters.forEach((counter) => {
-      const duration = 2000;
-      const steps = 100;
-      const increment = counter.value / steps;
 
-      let currentStep = 0;
-      const interval = setInterval(() => {
-        currentStep++;
-        counter.currentValue = Math.ceil(increment * currentStep);
-
-        if (currentStep >= steps) {
-          counter.currentValue = counter.value;
-          clearInterval(interval);
-        }
-      }, duration / steps);
-    });
-  }
   goToNewsEvents() {
     this.router.navigate(['/news-and-events']);
   }

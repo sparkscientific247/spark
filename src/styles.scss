@@ -301,6 +301,7 @@ h1, h3, h5, h6, h2, h4 {
 }
 p{
   color: #fff;
+  font-size: 16px;
 }
 /* Heading sizes */
 h1, .fs_30 { font-size: 30px; }
@@ -311,6 +312,9 @@ h1, .fs_30 { font-size: 30px; }
 .h5_20 { font-size: 18px; }
 .h5_22 { font-size: 22px; color: #333; }
 .h6_20 { font-size: 20px; }
+.fs_35{
+  font-size: 36px;
+}
 .sec-title {
   font-size: 42px;
   line-height: 50px;
@@ -334,7 +338,9 @@ h1, .fs_30 { font-size: 30px; }
 .mt_15 { margin-top: 15px; }
 .mt_20 { margin-top: 28px; }
 .mt_40 { margin-top: 35px; }
-
+.mt_48{
+  margin-top: 45px;
+}
 /* Backgrounds and colors */
 .bg_color { background-color: #ff0020; }
 .text_color { color: #fff; }

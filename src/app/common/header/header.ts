@@ -54,4 +54,7 @@ export class Header {
       this.isScrolled = false;
     }
   }
+   goToSearch() {
+    this.router.navigate(['/search']);
+  }
 }

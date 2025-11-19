@@ -3,7 +3,7 @@
 
   .navbar {
     padding: 10px 10px;
-    background-color: #f9f9f9;
+    background-color: #f9f9f9 !important;
     transition: background-color 0.3s ease;
     border: 1px solid #eee;
 
@@ -43,16 +43,7 @@
           font-size: 22px;
         }
 
-        &:not(:first-child)::before {
-          content: "";
-          position: absolute;
-          left: 0;
-          top: 50%;
-          transform: translateY(-50%);
-          height: 16px;
-          width: 1px;
-          background-color: #000;
-        }
+
 
         // 👉 Show dropdown on hover
         &.dropdown:hover .dropdown-menu {
@@ -91,20 +82,57 @@
   position: relative;
   display: flex;
   align-items: center;
+  width: 280px;
 }
 
 .search-form input {
-  // border-radius: 12px;
-  border: 1px solid #ccc;
-  padding: 8px 12px 8px 36px;
+  border: 2px solid #ff0000;        /* Red border */
+  border-radius: 20px;               /* Rounded corners */
+  padding: 8px 50px 8px 16px;       /* Right padding for icon space */
   background-color: #fff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  background-image: url('/images/home-page/search.png'); /* Add your search icon path */
-  background-repeat: no-repeat;
-  background-position: 10px center;
-  background-size: 16px;
-  width: 220px;
+  box-shadow: none;
+  font-size: 16px;
+  font-weight: 700;                  /* Bold text */
+  width: 100%;
+  cursor: pointer;
   transition: width 0.3s ease;
+  color: #000;
+}
+
+.search-form input::placeholder {
+  font-weight: 700;                  /* Bold placeholder */
+  color: #000;
+}
+// .search-form input { border: 2px solid #ff0000; /* Red border */ border-radius: 20px; /* Rounded corners */ padding: 8px 40px 8px 12px; /* Right padding for icon */ background-color: #fff; box-shadow: none; font-size: 16px; width: 220px; cursor: pointer; transition: width 0.3s ease; /* Search icon */ background-image: url('/images/home-page/search.png'); background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px; }
+/* Search icon container */
+.search-icon {
+  position: absolute;
+  top: 50%;
+  right: 0px;
+  transform: translateY(-50%);
+  background-color: #ff0000;         /* Red circle */
+  width: 41px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Search icon image */
+.search-icon img {
+  width: 18px;
+  height: 18px;
+  filter: brightness(0) invert(1); /* Make icon white */
+}
+
+
+.search-form input:focus {
+  outline: none;
+  /* Optional focus styles */
+  /* border-color: #ff0000; */
+  /* box-shadow: 0 0 5px #ff0000; */
 }
 
 }
