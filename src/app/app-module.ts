@@ -40,6 +40,7 @@ import { CompanyDetail } from './company-detail/company-detail';
 import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
 import { ProductApplications } from './general-laboratory-instruments/product-applications/product-applications';
 import { LifeScienceSidebar } from './general-laboratory-instruments/life-science-sidebar/life-science-sidebar';
+import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 @NgModule({
   declarations: [
     App,
@@ -69,7 +70,8 @@ import { LifeScienceSidebar } from './general-laboratory-instruments/life-scienc
     CompanyDetail,
     LifeSciences,
     ProductApplications,
-    LifeScienceSidebar
+    LifeScienceSidebar,
+    ColumnsAndConsumables
   ],
   imports: [
     BrowserModule,

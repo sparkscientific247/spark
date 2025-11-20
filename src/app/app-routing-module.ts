@@ -13,6 +13,8 @@ import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
 import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
+import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
+
 // import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
 // import { LifeScience } from './life-sciences/life-science/life-science';
 
@@ -70,7 +72,10 @@ const routes: Routes = [
     path: 'life-sciences',
     component: LifeSciences,
   },
-
+  {
+    path: 'columns-and-consumables',
+   component: ColumnsAndConsumables,
+  },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug
