@@ -11,7 +11,7 @@
   ],
   "product_images": [
     {
-      "src": "chemiluminescence-imaging-system-scg-w3000-plus.jpg",
+      "src": "chemiluminescence-imaging-system-scg-w3000-plus.png",
       "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
     }
   ],
@@ -19,7 +19,7 @@
     {
       "name": "applications",
       "image": {
-                  "src": "/images/products/ServiceBio/chemiluminescence-imaging-system-scg-w3000-plus/chemiluminescence-imaging-system-scg-w3000-plus.jpg",
+               "src": "/images/products/service-bio/chemiluminescence-imaging-system-scg-w3000-plus.webp",
 
         "alt": "Chemiluminescence Imaging System (SCG-W3000 PLUS)"
       }

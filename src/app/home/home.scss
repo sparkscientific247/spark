@@ -77,7 +77,14 @@
       background-size: contain;
       background-repeat: no-repeat;
       background-position: center;
+       transition: transform 0.5s ease;
+  transform-style: preserve-3d;
+  perspective: 600px; /* 3D depth */
     }
+.accuracy:hover { transform: rotateY(180deg); }      /* left-right */
+.innovation:hover { transform: rotateY(180deg); }    /* up-down */
+.support:hover { transform: rotateY(-180deg); }      /* opposite direction */
+.global-brands:hover { transform: rotateY(-180deg); }
 
     .accuracy {
       background-image: url("/images/home-page/Accuracy.png");
