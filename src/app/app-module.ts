@@ -41,6 +41,7 @@ import { LifeSciences } from './general-laboratory-instruments/life-sciences/lif
 import { ProductApplications } from './general-laboratory-instruments/product-applications/product-applications';
 import { LifeScienceSidebar } from './general-laboratory-instruments/life-science-sidebar/life-science-sidebar';
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
+import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
 @NgModule({
   declarations: [
     App,
@@ -71,7 +72,8 @@ import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-
     LifeSciences,
     ProductApplications,
     LifeScienceSidebar,
-    ColumnsAndConsumables
+    ColumnsAndConsumables,
+    Shodex
   ],
   imports: [
     BrowserModule,
