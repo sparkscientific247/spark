@@ -1,0 +1,192 @@
+.company-details {
+  margin-top: 90px;
+  p {
+    color: #333 !important;
+  }
+
+  .company {
+    .main-title {
+      font-weight: 700;
+      color: #333;
+      font-size: 35px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      span {
+        font-size: 30px;
+      }
+    }
+    p {
+      font-size: 16px;
+      color: #333;
+      text-align: justify;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 30px;
+      background-color: #f9f9f9 !important;
+      border: 1px solid #eee;
+      .list-inline-item {
+        cursor: pointer;
+        flex: 1 1 calc(33% - 20px); /* 4 per row */
+        display: flex; /* prevents full width background */
+        align-items: center;
+        border-radius: 8px;
+         padding: 6px 6px;
+        /* REMOVE width:auto and margin-right */
+        margin-right: 0;
+        h3 {
+          font-size: 20px !important;
+          margin-bottom: 0px !important;
+        }
+
+        .inner-box {
+          display: inline-flex;
+          align-items: center;
+          padding: 6px 10px;
+          border-radius: 8px;
+          transition: 0.3s;
+        }
+
+        img {
+          height: 25px;
+          padding-right: 6px;
+          transition: filter 0.3s;
+        }
+
+        /* HOVER EFFECT */
+        &:hover {
+          background-color: #fdecec; /* parent background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover .inner-box {
+          background-color: #fdecec; /* inner background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+
+        /* ACTIVE STATE */
+        &.active {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active .inner-box {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+      }
+    }
+  }
+  h4 {
+    font-size: 27px !important;
+    margin: 10px 0px;
+  }
+  p {
+    font-size: 16px;
+  }
+
+  .separation-table {
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #333;
+    caption-side: bottom;
+    border-collapse: collapse;
+    tr th {
+      padding: 12px 8px;
+      font-weight: 600;
+      vertical-align: middle;
+      text-align: center;
+      background-color: #ff0000 !important;
+      color: #fff !important;
+    }
+    th,
+    td {
+      vertical-align: top;
+      font-size: 15px;
+      padding: 12px 14px;
+    }
+    .custom-header {
+      th {
+        font-weight: 600;
+        color: #333;
+      }
+    }
+
+    .separation-type-cell {
+      vertical-align: middle;
+    }
+
+    .table-striped > tbody > tr:nth-of-type(odd) {
+      // background-color: rgba(0, 0, 0, 0.03);
+    }
+  }
+  .capillary-column-spec {
+    width: 300px; // Adjust width as needed
+    border-collapse: collapse;
+
+    // Default cell styling
+    td,
+    th {
+      border: 1px solid #333;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    // Main header styling (Length -> 25 m)
+    thead th {
+      background-color: #fff;
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+
+    // ID/OD header styling (e.g., 0.25 mm ID)
+    .id-od-header {
+      background-color: #fff;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 0.95em;
+    }
+
+    // Styling for data rows
+    tbody tr:not(:has(.id-od-header)) td:first-child {
+      text-align: left;
+    }
+  }
+  h2 {
+    font-size: 27px !important;
+    margin-top: 20px;
+  }
+  h3 {
+    font-size: 22px !important;
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .nav-tabs .list-inline-item {
+    flex: 1 1 100% !important; /* 1 per row */
+  }
+  h2 {
+    font-size: 20px !important;
+  }
+   h3 {
+    font-size: 18px !important;
+  }
+}

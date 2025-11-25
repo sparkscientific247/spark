@@ -42,6 +42,7 @@ import { ProductApplications } from './general-laboratory-instruments/product-ap
 import { LifeScienceSidebar } from './general-laboratory-instruments/life-science-sidebar/life-science-sidebar';
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
+import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-nagel/macharey-nagel';
 @NgModule({
   declarations: [
     App,
@@ -73,7 +74,8 @@ import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
     ProductApplications,
     LifeScienceSidebar,
     ColumnsAndConsumables,
-    Shodex
+    Shodex,
+    MachareyNagel
   ],
   imports: [
     BrowserModule,

@@ -20,70 +20,85 @@
       text-align: justify;
     }
 
-    .nav-tabs {
-      font-size: 16px;
-      font-weight: 500;
-      border-bottom: none;
-      // display: flex;
-
+   .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 30px;
+      background-color: #f9f9f9 !important;
+      border: 1px solid #eee;
       .list-inline-item {
         cursor: pointer;
-        margin-right: 20px;
-        display: inline-flex;
-        width: auto;
+        flex: 1 1 calc(33% - 20px); /* 4 per row */
+        display: flex; /* prevents full width background */
+        align-items: center;
         border-radius: 8px;
-        gap: 2px;
-        padding: 6px 6px;
-
+         padding: 6px 6px;
+        /* REMOVE width:auto and margin-right */
+        margin-right: 0;
         h3 {
+          font-size: 20px !important;
+          margin-bottom: 0px !important;
+        }
+
+        .inner-box {
           display: inline-flex;
-          margin-bottom: 0px;
-          font-size: 18px;
-
-          img {
-            height: 25px;
-            padding-right: 6px;
-            transition: filter 0.3s;
-            // filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg);
-
-            &:active {
-              // temporary click effect
-              filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
-                brightness(100%) contrast(100%) !important;
-            }
-          }
+          align-items: center;
+          padding: 6px 10px;
+          border-radius: 8px;
+          transition: 0.3s;
         }
 
-        // when parent has .active
-        &.active {
-          border-color: #fdecec;
-          color: red;
-          background-color: #fdecec;
-
-          h3 img {
-            // apply red filter when active
-            filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
-              brightness(100%) contrast(100%) !important;
-          }
+        img {
+          height: 25px;
+          padding-right: 6px;
+          transition: filter 0.3s;
         }
 
+        /* HOVER EFFECT */
         &:hover {
+          background-color: #fdecec; /* parent background */
           color: red;
-          background-color: #fdecec;
+          padding: 6px 6px;
+        }
 
-          h3 img {
-            filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
-              brightness(100%) contrast(100%);
-          }
+        &:hover .inner-box {
+          background-color: #fdecec; /* inner background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+
+        /* ACTIVE STATE */
+        &.active {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active .inner-box {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
         }
       }
     }
   }
-  h4{
+
+  h4 {
     font-size: 27px !important;
     margin: 10px 0px;
   }
-  p{
+  p {
     font-size: 16px;
   }
   .table-container {
@@ -132,14 +147,15 @@
       font-size: 25px !important;
     }
 
-    .nav-tabs {
-      flex-direction: column;
-      li {
-        margin: 4px 0px;
-        h3 {
-          font-size: 15px !important;
-        }
-      }
+
+    .nav-tabs .list-inline-item {
+      flex: 1 1 100% !important; /* 1 per row */
+    }
+    h2 {
+      font-size: 20px !important;
+    }
+    h3 {
+      font-size: 18px !important;
     }
   }
 }

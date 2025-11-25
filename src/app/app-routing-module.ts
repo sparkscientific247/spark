@@ -1,4 +1,4 @@
-import { NgModule } from '@angular/core';
+import { Component, NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { Home } from './home/home';
 import { About } from './about/about';
@@ -15,6 +15,7 @@ import { CompanyDetail } from './company-detail/company-detail';
 import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
+import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-nagel/macharey-nagel';
 
 // import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
 // import { LifeScience } from './life-sciences/life-science/life-science';
@@ -80,6 +81,10 @@ const routes: Routes = [
   {
     path: 'brand/shodex',
     component: Shodex,
+  },
+  {
+    path: 'brand/macharey-nagel',
+    component: MachareyNagel,
   },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
