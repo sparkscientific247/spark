@@ -43,6 +43,9 @@ import { LifeScienceSidebar } from './general-laboratory-instruments/life-scienc
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
 import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-nagel/macharey-nagel';
+import { VDSOptilab } from './general-laboratory-instruments/brand/vds-optilab/vds-optilab';
+import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
+import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
 @NgModule({
   declarations: [
     App,
@@ -75,7 +78,10 @@ import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-n
     LifeScienceSidebar,
     ColumnsAndConsumables,
     Shodex,
-    MachareyNagel
+    MachareyNagel,
+    VDSOptilab,
+    ScasSumicaChemicalAnalysisService,
+    AdvionInterchim
   ],
   imports: [
     BrowserModule,

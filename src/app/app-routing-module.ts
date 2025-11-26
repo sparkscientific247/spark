@@ -16,6 +16,9 @@ import { LifeSciences } from './general-laboratory-instruments/life-sciences/lif
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
 import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-nagel/macharey-nagel';
+import { VDSOptilab } from './general-laboratory-instruments/brand/vds-optilab/vds-optilab';
+import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
+import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
 
 // import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
 // import { LifeScience } from './life-sciences/life-science/life-science';
@@ -38,14 +41,18 @@ const routes: Routes = [
     loadChildren: () =>
       import('./verticals/verticals-module').then((m) => m.VerticalsModule),
   },
-  // {
-  //   path: 'life-sciences',
-  //   component: LifeSciences,
-  // },
-  //  {
-  //   path: 'life-science',
-  //   component: LifeScience,
-  // },
+  {
+    path: 'brand/vds-optilab',
+    component:VDSOptilab,
+  },
+   {
+    path: 'brand/scas-sumica-chemical-analysis-service',
+    component: ScasSumicaChemicalAnalysisService,
+  },
+  {
+    path: 'brand/advion-interchim',
+    component:AdvionInterchim,
+  },
   {
     path: 'columns-consumables',
     component: ColumnsConsumables,
