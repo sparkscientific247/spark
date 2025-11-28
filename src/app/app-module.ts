@@ -46,6 +46,8 @@ import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-n
 import { VDSOptilab } from './general-laboratory-instruments/brand/vds-optilab/vds-optilab';
 import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
 import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
+import { Biocomma } from './general-laboratory-instruments/brand/biocomma/biocomma';
+import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-technologies/sepax-technologies';
 @NgModule({
   declarations: [
     App,
@@ -81,7 +83,9 @@ import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-i
     MachareyNagel,
     VDSOptilab,
     ScasSumicaChemicalAnalysisService,
-    AdvionInterchim
+    AdvionInterchim,
+    Biocomma,
+    SepaxTechnologies
   ],
   imports: [
     BrowserModule,
