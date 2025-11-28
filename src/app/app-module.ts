@@ -48,6 +48,8 @@ import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instrume
 import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
 import { Biocomma } from './general-laboratory-instruments/brand/biocomma/biocomma';
 import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-technologies/sepax-technologies';
+import { PolySciences } from './general-laboratory-instruments/brand/poly-sciences/poly-sciences';
+import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
 @NgModule({
   declarations: [
     App,
@@ -85,7 +87,9 @@ import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-
     ScasSumicaChemicalAnalysisService,
     AdvionInterchim,
     Biocomma,
-    SepaxTechnologies
+    SepaxTechnologies,
+    PolySciences,
+    ThermoFisherScientific
   ],
   imports: [
     BrowserModule,

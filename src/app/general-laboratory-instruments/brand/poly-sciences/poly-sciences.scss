@@ -1,0 +1,40 @@
+.company-details {
+  margin-top: 90px;
+  p {
+    color: #333 !important;
+  }
+
+  .company {
+    .main-title {
+      font-weight: 700;
+      color: #333;
+      font-size: 35px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      span {
+        font-size: 30px;
+      }
+    }
+    p {
+      font-size: 16px;
+      color: #333;
+      text-align: justify;
+    }
+  }
+   h2 {
+    font-size: 28px !important;
+    margin-top: 20px;
+  }
+  h3 {
+    font-size: 20px !important;
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+.images{
+  margin: 20px;
+  img{
+    width: 300px;
+  }
+}
+
+}

@@ -29,7 +29,7 @@
       border: 1px solid #eee;
       .list-inline-item {
         cursor: pointer;
-        flex: 1 1 calc(33% - 20px); /* 4 per row */
+        flex: 0 1 calc(33% - 20px); /* 4 per row */
         display: flex; /* prevents full width background */
         align-items: center;
         border-radius: 8px;

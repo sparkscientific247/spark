@@ -21,6 +21,8 @@ import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instrume
 import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
 import { Biocomma } from './general-laboratory-instruments/brand/biocomma/biocomma';
 import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-technologies/sepax-technologies';
+import { PolySciences } from './general-laboratory-instruments/brand/poly-sciences/poly-sciences';
+import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
 
 // import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
 // import { LifeScience } from './life-sciences/life-science/life-science';
@@ -33,6 +35,14 @@ const routes: Routes = [
   {
     path: 'brand/biocomma',
     component: Biocomma,
+  },
+  {
+    path: 'brand/thermo-fisher-scientifi',
+    component: ThermoFisherScientific,
+  },
+  {
+    path: 'brand/poly-sciences',
+    component: PolySciences,
   },
   {
     path: 'brand/sepax-technologies',
