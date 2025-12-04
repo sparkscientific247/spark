@@ -1,32 +1,32 @@
 <section class="home-page">
   <div class="future">
     <div class="container-fluid px-0">
-      <swiper-container class="future" slides-per-view="1" space-between="20"  loop="true" autoplay-delay="3000" data-aos="zoom-in"
-        data-aos-delay="300" navigation pagination-clickable="true">
+      <swiper-container class="future" slides-per-view="1" space-between="20" loop="false" autoplay-delay="3000"
+        data-aos="zoom-in" data-aos-delay="300" navigation pagination-clickable="true">
         <swiper-slide class="position-relative">
-          <ng-container>
+          <span class="banner-overlay">
             <img src="/images/home-page/home-banner-1.png" class="d-block w-100" />
-            <h1 class="position-absolute banner-text text-black">Innovative Scientific Solutions for Every Laboratory
+            <h1 class="position-absolute banner-text">Innovative Scientific Solutions for Every Laboratory
               Need.</h1>
-          </ng-container>
+          </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
-          <ng-container>
+          <span class="banner-overlay">
             <img src="/images/home-page/home-banner-2.png" class="d-block w-100" />
-            <h1 class="position-absolute banner-text text-black">Reliable Lab Instruments Designed for Accuracy and
+            <h1 class="position-absolute banner-text">Reliable Lab Instruments Designed for Accuracy and
               Performance.
             </h1>
-          </ng-container>
+          </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
-          <ng-container>
+          <span class="banner-overlay">
             <img src="/images/home-page/home-banner-3.png" class="d-block w-100" />
-            <h1 class="position-absolute banner-text text-black">Trusted Health-Care Solutions for Better Safety and
+            <h1 class="position-absolute banner-text">Trusted Health-Care Solutions for Better Safety and
               Well-Being.
             </h1>
-          </ng-container>
+          </span>
         </swiper-slide>
       </swiper-container>
     </div>
@@ -206,27 +206,39 @@
       <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
         <span class="text-black">Featured</span> Products
       </h2>
-      <div class="cards px-5 justify-content-center pb-5" data-aos="zoom-in" data-aos-delay="300">
-        <!-- <swiper-container slidesPerView="6" spaceBetween="20" loop="true" autoplay='{"delay":1000}' navigation="true"
-          [breakpoints]="breakpointsConfig" class="swiper-slider">
-
-
-          <swiper-slide *ngFor="let product of products">
-            <a [routerLink]="['/', product.sub_category_id, product.id]" class="product-card text-center"
-              style="display: block">
-              <img [src]="product.img" [alt]="product.title" class="img-fluid" />
-              <h5 class="mt-3">{{ product.title }}</h5>
-            </a>
-          </swiper-slide>
-        </swiper-container> -->
+      <div class="cards px-5 pb-5" data-aos="zoom-in" data-aos-delay="300">
         <div class="row">
+          <div class="col-12 col-md-4 mb-4 mb-md-0 text-start">
+            <h2 class="fw-bold text-red">Why Spark</h2>
+            <p class="text-black">
+              From high-precision instruments to specialized consumables, Spark
+              provides comprehensive, reliable, and innovative solutions designed
+              to support accuracy, efficiency, and consistency at every stage of
+              your scientific workflow, empowering researchers with the tools they
+              need to achieve exceptional results.
+            </p>
+          </div>
+          <div class="col-12 col-md-8">
+            <swiper-container slidesPerView="3" spaceBetween="20" loop="true" autoplay='{"delay":1000}'
+              navigation="true" [breakpoints]="breakpointsConfig" class="swiper-slider">
+              <swiper-slide *ngFor="let product of products">
+                <a [routerLink]="['/', product.sub_category_id, product.id]" class="product-card text-center"
+                  style="display: block">
+                  <img [src]="product.img" [alt]="product.title" class="img-fluid" />
+                  <!-- <h5 class="mt-3">{{ product.title }}</h5> -->
+                </a>
+              </swiper-slide>
+            </swiper-container>
+          </div>
+        </div>
+        <!-- <div class="row">
           <div class="col-md-3 col-sm-6 mb-4 col-lg-custom" *ngFor="let product of products">
             <a [routerLink]="['/', product.sub_category_id, product.id]" class="product-card text-center"
               style="display: block" data-aos="zoom-in" data-aos-delay="300">
               <img [src]="product.img" [alt]="product.title" class="img-fluid" />
             </a>
           </div>
-        </div>
+        </div> -->
       </div>
     </div>
   </div>

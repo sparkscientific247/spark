@@ -49,37 +49,37 @@ products = [
     id: 'ms10-h500-pro',
     sub_category_id: 'magnetic-hotplate-stirrer'
   },
-  // {
-  //   img: '/images/home-Product-images/mx-m.jpeg',
-  //   title: 'Product 6',
-  //   id: 'mx-m',
-  //   sub_category_id: 'magnetic-hotplate-stirrer'
-  // },
-  // {
-  //   img: '/images/home-Product-images/mx-t6-pro.jpeg',
-  //   title: 'Product 7',
-  //   id: 'mx-t6-pro',
-  //   sub_category_id: 'magnetic-hotplate-stirrer'
-  // },
-  // {
-  //   img: '/images/home-Product-images/tc2000-g3.jpeg',
-  //   title: 'Product 8',
-  //   id: 'tc2000-g3',
-  //   sub_category_id: 'magnetic-hotplate-stirrer'
-  // },
-  // {
-  //   img: '/images/home-Product-images/vc100.jpeg',
-  //   title: 'Product 9',
-  //   id: 'vc100',
-  //   sub_category_id: 'magnetic-hotplate-stirrer'
-  // }
+  {
+    img: '/images/home-Product-images/spark product design-06.png',
+    title: 'Product 6',
+    id: 'mx-m',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/spark product design-07.png',
+    title: 'Product 7',
+    id: 'mx-t6-pro',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/spark product design-08.png',
+    title: 'Product 8',
+    id: 'tc2000-g3',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  },
+  {
+    img: '/images/home-Product-images/spark product design-09.png',
+    title: 'Product 9',
+    id: 'vc100',
+    sub_category_id: 'magnetic-hotplate-stirrer'
+  }
 ];
 
 breakpointsConfig = {
   0: { slidesPerView: 1, spaceBetween: 10 },
   576: { slidesPerView: 2, spaceBetween: 15 },
-  768: { slidesPerView: 5, spaceBetween: 20 },
-  992: { slidesPerView: 6, spaceBetween: 30 },
+  768: { slidesPerView: 3, spaceBetween: 20 },
+  992: { slidesPerView: 3, spaceBetween: 30 },
 };
 
   private hasStartedCounting = false;
