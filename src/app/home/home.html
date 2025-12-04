@@ -1,35 +1,32 @@
 <section class="home-page">
   <div class="future">
     <div class="container-fluid px-0">
-      <swiper-container
-        class="future"
-        slides-per-view="1"
-        space-between="20"
-        loop="true"
-        autoplay-delay="3000"
-        data-aos="zoom-in"
-        data-aos-delay="300"
-        navigation
-      >
+      <swiper-container class="future" slides-per-view="1" space-between="20"  loop="true" autoplay-delay="3000" data-aos="zoom-in"
+        data-aos-delay="300" navigation pagination-clickable="true">
         <swiper-slide class="position-relative">
-          <img
-            src="/images/home-page/home-banner-1.jpeg"
-            class="d-block w-100"
-          />
+          <ng-container>
+            <img src="/images/home-page/home-banner-1.png" class="d-block w-100" />
+            <h1 class="position-absolute banner-text text-black">Innovative Scientific Solutions for Every Laboratory
+              Need.</h1>
+          </ng-container>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
-          <img
-            src="/images/home-page/home-banner-2.jpeg"
-            class="d-block w-100"
-          />
+          <ng-container>
+            <img src="/images/home-page/home-banner-2.png" class="d-block w-100" />
+            <h1 class="position-absolute banner-text text-black">Reliable Lab Instruments Designed for Accuracy and
+              Performance.
+            </h1>
+          </ng-container>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
-          <img
-            src="/images/home-page/home-banner-3.jpeg"
-            class="d-block w-100"
-          />
+          <ng-container>
+            <img src="/images/home-page/home-banner-3.png" class="d-block w-100" />
+            <h1 class="position-absolute banner-text text-black">Trusted Health-Care Solutions for Better Safety and
+              Well-Being.
+            </h1>
+          </ng-container>
         </swiper-slide>
       </swiper-container>
     </div>
@@ -39,11 +36,7 @@
     <div class="container">
       <div class="row align-items-start">
         <!-- Left text -->
-        <div
-          class="col-md-4 mb-4 mb-md-0"
-
-
-        >
+        <div class="col-md-4 mb-4 mb-md-0">
           <h2 class="fw-bold">Why Spark</h2>
           <p>
             From high-precision instruments to specialized consumables, Spark
@@ -57,11 +50,8 @@
         <!-- Features -->
         <div class="col-md-8">
           <div class="row g-4">
-            <div
-              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
-              data-aos="zoom-in"
-              data-aos-delay="500"
-            >
+            <div class="col-6 col-lg-3 d-flex flex-column align-items-center text-center" data-aos="zoom-in"
+              data-aos-delay="500">
               <div class="icon accuracy mb-3"></div>
               <h5 class="h5_22 fw-bold">Accuracy</h5>
               <p>
@@ -70,11 +60,8 @@
               </p>
             </div>
 
-            <div
-              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
-              data-aos="zoom-in"
-              data-aos-delay="500"
-            >
+            <div class="col-6 col-lg-3 d-flex flex-column align-items-center text-center" data-aos="zoom-in"
+              data-aos-delay="500">
               <div class="icon innovation mb-3"></div>
               <h5 class="h6_20 fw-bold">Innovation</h5>
               <p>
@@ -83,11 +70,8 @@
               </p>
             </div>
 
-            <div
-              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
-              data-aos="zoom-in"
-              data-aos-delay="500"
-            >
+            <div class="col-6 col-lg-3 d-flex flex-column align-items-center text-center" data-aos="zoom-in"
+              data-aos-delay="500">
               <div class="icon support mb-3"></div>
               <h5 class="h6_20 fw-bold">Support</h5>
               <p>
@@ -96,11 +80,8 @@
               </p>
             </div>
 
-            <div
-              class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
-              data-aos="zoom-in"
-              data-aos-delay="500"
-            >
+            <div class="col-6 col-lg-3 d-flex flex-column align-items-center text-center" data-aos="zoom-in"
+              data-aos-delay="500">
               <div class="icon global-brands mb-3"></div>
               <h5 class="h6_20 fw-bold">Global Brands</h5>
               <p>
@@ -116,15 +97,15 @@
 
   <!-- Verticals -->
   <div class="container-fluid">
-    <div class="verticals-section mt_48 rounded-4 text-center">
-      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">Verticals</h2>
+    <div class="verticals-section mt_48 text-center">
+      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in"><span class="text-black">Business</span> Verticals</h2>
       <div class="cards pb-4">
         <!-- <div class="container"> -->
         <div class="row px-5 justify-content-center">
           <!-- Card 1 -->
           <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
             <div class="vertical-card">
-              <div class="card-text-section">
+              <!-- <div class="card-text-section">
                 <h5
                   class="card-title pb-1"
                   data-aos="zoom-in"
@@ -132,15 +113,15 @@
                 >
                   General Lab Instruments
                 </h5>
-                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
                   Cutting-edge lab gear for precision in science.
-                </p> -->
-              </div>
+                </p>
+              </div> -->
               <div class="card-image-section">
-                <img
-                  src="/images/home-page/maxresdefault-1.jpg"
-                  alt="Personalized Medicine"
-                />
+                <img src="/images/home-page/maxresdefault-1.jpg" alt="Personalized Medicine" />
+              </div>
+              <div class="card-text py-3" data-aos="zoom-in" data-aos-delay="300">
+                General Lab Instruments
               </div>
             </div>
           </div>
@@ -148,7 +129,7 @@
           <!-- Card 2 -->
           <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
             <div class="vertical-card">
-              <div class="card-text-section">
+              <!-- <div class="card-text-section">
                 <h5
                   class="card-title pb-1"
                   data-aos="zoom-in"
@@ -156,12 +137,15 @@
                 >
                   Columns & Consumables
                 </h5>
-                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
                   Quality columns for reliable chromatography.
-                </p> -->
-              </div>
+                </p>
+              </div> -->
               <div class="card-image-section">
                 <img src="/images/home-page/columns-3.jpg" alt="Gene Editing" />
+              </div>
+              <div class="card-text py-3" data-aos="zoom-in" data-aos-delay="300">
+                Columns & Consumables
               </div>
             </div>
           </div>
@@ -169,7 +153,7 @@
           <!-- Card 3 -->
           <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
             <div class="vertical-card">
-              <div class="card-text-section">
+              <!-- <div class="card-text-section">
                 <h5
                   class="card-title pb-1"
                   data-aos="zoom-in"
@@ -177,19 +161,22 @@
                 >
                   Life Sciences
                 </h5>
-                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
                   Tools driving genomics, proteomics breakthroughs.
-                </p> -->
-              </div>
+                </p>
+              </div> -->
               <div class="card-image-section">
                 <img src="/images/home-page/Screen-4.png" alt="Gene Editing" />
+              </div>
+              <div class="card-text py-3" data-aos="zoom-in" data-aos-delay="300">
+                Life Sciences
               </div>
             </div>
           </div>
           <!-- Card 4 -->
           <div class="col-md-3 col-sm-12 mb-4" data-aos="zoom-in">
             <div class="vertical-card">
-              <div class="card-text-section">
+              <!-- <div class="card-text-section">
                 <h5
                   class="card-title pb-1"
                   data-aos="zoom-in"
@@ -197,12 +184,15 @@
                 >
                   Bulk Media
                 </h5>
-                <!-- <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
+                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
                   Tools driving genomics, proteomics breakthroughs.
-                </p> -->
-              </div>
+                </p>
+              </div> -->
               <div class="card-image-section">
                 <img src="/images/home-page/Screen-4.png" alt="Gene Editing" />
+              </div>
+              <div class="card-text py-3" data-aos="zoom-in" data-aos-delay="300">
+                Bulk Media
               </div>
             </div>
           </div>
@@ -212,60 +202,46 @@
   </div>
   <!-- </div> -->
   <div class="container-fluid">
-    <div class="featured-section mt_48 rounded-4 text-center">
+    <div class="featured-section mt_48 text-center">
       <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
-        Featured Products
+        <span class="text-black">Featured</span> Products
       </h2>
-      <div
-        class="cards px-5 justify-content-center pb-5"
-        data-aos="zoom-in"
-        data-aos-delay="300"
-      >
-      <swiper-container
-  slidesPerView="6"
-  spaceBetween="20"
-  loop="true"
-  autoplay='{"delay":1000}'
-  navigation="true"
-  [breakpoints]="breakpointsConfig"
-  class="swiper-slider"
->
+      <div class="cards px-5 justify-content-center pb-5" data-aos="zoom-in" data-aos-delay="300">
+        <!-- <swiper-container slidesPerView="6" spaceBetween="20" loop="true" autoplay='{"delay":1000}' navigation="true"
+          [breakpoints]="breakpointsConfig" class="swiper-slider">
 
 
           <swiper-slide *ngFor="let product of products">
-            <a
-              [routerLink]="['/', product.sub_category_id, product.id]"
-              class="product-card text-center"
-              style="display: block"
-            >
-              <img
-                [src]="product.img"
-                [alt]="product.title"
-                class="img-fluid"
-              />
-              <!-- <h5 class="mt-3">{{ product.title }}</h5> -->
+            <a [routerLink]="['/', product.sub_category_id, product.id]" class="product-card text-center"
+              style="display: block">
+              <img [src]="product.img" [alt]="product.title" class="img-fluid" />
+              <h5 class="mt-3">{{ product.title }}</h5>
             </a>
           </swiper-slide>
-        </swiper-container>
+        </swiper-container> -->
+        <div class="row">
+          <div class="col-md-3 col-sm-6 mb-4 col-lg-custom" *ngFor="let product of products">
+            <a [routerLink]="['/', product.sub_category_id, product.id]" class="product-card text-center"
+              style="display: block" data-aos="zoom-in" data-aos-delay="300">
+              <img [src]="product.img" [alt]="product.title" class="img-fluid" />
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
   <div class="barnds-logos mt_48">
     <div class="container-fluid px-0">
-      <h2 class="color h2_28 pb-3" data-aos="zoom-in">Our Brands</h2>
-      <img
-        src="/images/home-page/home-page-brands-banner.webp"
-        class="img-fluid w-100"
-        alt="Brands Banner"
-        data-aos="zoom-in"
-      />
+      <h2 class="color h2_28 pb-3" data-aos="zoom-in"><span class="text-black">Our</span> Brands</h2>
+      <img src="/images/home-page/home-page-brands-banner.webp" class="img-fluid w-100" alt="Brands Banner"
+        data-aos="zoom-in" />
     </div>
   </div>
 
   <!-- news & EVENTS -->
   <div class="container-fluid">
-    <div class="new-and-event mt_48 shadow rounded-4">
+    <div class="new-and-event mt_48 shadow">
       <div class="container">
         <div class="row">
           <div class="col-md-4">
@@ -280,11 +256,7 @@
               engage with the scientific community through impactful events and
               announcements.
             </p>
-            <button
-              class="btn btn-primary"
-              data-aos="zoom-in"
-              data-aos-delay="600"
-            >
+            <button class="btn btn-primary" data-aos="zoom-in" data-aos-delay="600">
               View News Updates
             </button>
           </div>
@@ -299,11 +271,7 @@
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
                     do eiusmod tempor incididunt ut labore et dolore magna.
                   </h5>
-                  <span
-                    class="float-end text-secondary fs-4 arrow-icon"
-                    (click)="goToNewsEvents()"
-                    >&nearrow;</span
-                  >
+                  <span class="float-end text-secondary fs-4 arrow-icon" (click)="goToNewsEvents()">&nearrow;</span>
                 </div>
               </div>
             </div>
@@ -318,11 +286,8 @@
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
                     do eiusmod tempor incididunt ut labore et dolore magna.
                   </h5>
-                  <span
-                    class="float-end text-orange fs-4 arrow-icon-highlight"
-                    (click)="goToNewsEvents()"
-                    >&nearrow;</span
-                  >
+                  <span class="float-end text-orange fs-4 arrow-icon-highlight"
+                    (click)="goToNewsEvents()">&nearrow;</span>
                 </div>
               </div>
             </div>
@@ -335,27 +300,15 @@
 
   <div class="linkedin-post mt_48">
     <h4 class="mb-4 h2_28 color" data-aos="zoom-in" data-aos-delay="300">
-      Social Spark
+      <span class="text-black">Social</span> Spark
     </h4>
-    <div
-      class="container"
-      data-aos="zoom-in"
-      data-aos-delay="300"
-      height="400"
-      alt="LinkedIn Image"
-    >
+    <div class="container" data-aos="zoom-in" data-aos-delay="300" height="400" alt="LinkedIn Image">
       <div class="row">
         <div class="col-12">
           <div class="linkedin-widget-wrapper">
             <!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
-            <script
-              src="https://static.elfsight.com/platform/platform.js"
-              async
-            ></script>
-            <div
-              class="elfsight-app-5ae3233f-825f-4d34-95b3-805e169aa41d"
-              data-elfsight-app-lazy
-            ></div>
+            <script src="https://static.elfsight.com/platform/platform.js" async></script>
+            <div class="elfsight-app-5ae3233f-825f-4d34-95b3-805e169aa41d" data-elfsight-app-lazy></div>
           </div>
         </div>
         <!-- this div should match -->
@@ -365,7 +318,7 @@
   <!-- Contact Us Full Width -->
   <div class="Contact-us mt_48">
     <div class="container">
-      <div class="content rounded-4">
+      <div class="content">
         <div class="contact-us-text">
           <p class="pt-2 m-0" data-aos="zoom-in" data-aos-delay="500">
             We’re here to help. Reach out for product inquiries, support, or
