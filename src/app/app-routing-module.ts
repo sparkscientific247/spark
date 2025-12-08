@@ -73,11 +73,11 @@ const routes: Routes = [
     path: 'brand/advion-interchim',
     component: AdvionInterchim,
   },
-  {
-    path: 'columns-consumables',
-    component: ColumnsConsumables,
-  },
-  { path: 'columns-consumables/:company', component: CompanyDetail },
+  // {
+  //   path: 'columns-consumables',
+  //   component: ColumnsConsumables,
+  // },
+  // { path: 'columns-consumables/:company', component: CompanyDetail },
 
   {
     path: 'careers',
