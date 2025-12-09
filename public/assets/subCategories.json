@@ -95,7 +95,6 @@
     "category_id": "centrifuges",
     "category_name": "Centrifuges"
   },
-
   {
     "id": "digital-dry-baths",
     "name": "Digital Dry Baths",
@@ -180,7 +179,6 @@
     "category_id": "spectrophotometer-gelsmart",
     "category_name": "Spectrophotometer & GelSmart"
   },
-
   {
     "id": "mechanical-pipettes",
     "name": "Mechanical Pipettes",
@@ -289,7 +287,7 @@
     "category_id": "benchtop-analyser",
     "category_name": "Benchtop Analyser"
   },
- {
+  {
     "id": "instruments",
     "name": "Instruments",
     "category_id": "instruments",
@@ -335,24 +333,84 @@
     "id": "service-bio",
     "name": "ServiceBio",
     "category_id": "instruments",
-  "category_name": "Instruments"
+    "category_name": "Instruments"
   },
   {
     "id": "zybio",
     "name": "Zybio",
     "category_id": "instruments",
-  "category_name": "Instruments"
+    "category_name": "Instruments"
   },
   {
     "id": "rayto",
     "name": "Rayto",
     "category_id": "instruments",
-  "category_name": "Instruments"
+    "category_name": "Instruments"
   },
   {
     "id": "boditech-med",
     "name": "Boditech Med",
     "category_id": "instruments",
-  "category_name": "Instruments"
+    "category_name": "Instruments"
+  },
+  {
+    "id": "all-categories",
+    "name": "All Categories",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "hplc-uhplc-columns",
+    "name": "HPLC/ UHPLC Columns",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "spe",
+    "name": "SPE",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "tlc-plates",
+    "name": "TLC Plates",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "gc-columns",
+    "name": "GC Columns",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "flash-chromatography",
+    "name": "Flash Chromatography",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "hplc-accessories",
+    "name": "HPLC Accessories",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "gc-accessories",
+    "name": "GC Accessories",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "ion-chromatography",
+    "name": "Ion Chromatography ",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
+  },
+  {
+    "id": "sec-gpc-columns",
+    "name": "SEC/ GPC Columns ",
+    "category_id": "columns-consumables",
+    "category_name": "Columns & Consumables"
   }
 ]

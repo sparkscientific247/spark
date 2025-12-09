@@ -133,7 +133,7 @@ export class SubCategory implements OnInit {
 
               //  Filter all products belonging to those brands
               this.products = allProducts.filter((p) =>
-                instrumentBrands.includes(p.sub_category_id?.toLowerCase())
+                instrumentBrands.includes(p.sub_category_id)
               );
                setTimeout(() => {
             if (this.activeProductId) {

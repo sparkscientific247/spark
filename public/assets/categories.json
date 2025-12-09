@@ -89,6 +89,13 @@
     "img_path": "",
     "type": "Life Science",
     "type_id": "life-sciences"
-  }
+  },
+  {
+    "id": "columns-consumables",
+    "name": "Columns & Consumables",
+    "img_path": "",
+    "type": "columns-consumables",
+    "type_id": "columns-consumables"
+  }  
 
 ]

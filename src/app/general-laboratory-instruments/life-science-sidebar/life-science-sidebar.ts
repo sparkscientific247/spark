@@ -43,16 +43,16 @@ loadLifeScienceBrands(highlightProductId?: string) {
     );
 
     this.dataService.getProducts().subscribe((allProducts: any[]) => {
-      const normalize = (str: string) => str?.toLowerCase().replace(/[\s-]+/g, '');
+      // const normalize = (str: string) => str?.toLowerCase().replace(/[\s-]+/g, '');
 
       this.lifeScienceBrands = allBrands.map((brand) => {
         const products = allProducts.filter(
-          (p) => normalize(p.sub_category_id) === normalize(brand.id)
+          (p) => (p.sub_category_id) === (brand.id)
         );
 
         const isOpen =
           this.selectedBrand &&
-          normalize(this.selectedBrand) === normalize(brand.id);
+          (this.selectedBrand) === (brand.id);
 
         // ✅ highlight product and emit it immediately
         if (highlightProductId) {

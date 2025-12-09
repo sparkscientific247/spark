@@ -29,13 +29,13 @@ export class ProductRelatedCategories implements AfterViewInit {
       // Step 1: Get all subcategories under 'instruments'
       const instrumentSubCategories = subCategories
         .filter(s => s.category_id === 'instruments')
-        .map(s => s.id.toLowerCase())
+        .map(s => s.id)
 
       // Step 2: Now get all products and filter by those subcategory IDs
       this.dataService.getProducts().subscribe((allProducts: any[]) => {
         this.lifeScienceProducts = allProducts.filter(p =>
           instrumentSubCategories.includes(
-            p.sub_category_id?.toLowerCase()
+            p.sub_category_id
           )
         );
         setTimeout(() => this.initSlider(), 100);

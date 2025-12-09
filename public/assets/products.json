@@ -116,7 +116,6 @@
     "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments",
     "description": "The MS-M-S10 Magnetic Stirrer is a dependable digital magnetic stirrer "
   },
-
   {
     "id": "ecostir",
     "name": "EcoStir",
@@ -180,7 +179,6 @@
     "keywords": "MS-PB from Spark Scientific Pvt. Ltd. is a digital magnetic stirrer with heating, designed for accuracy, safety, and consistent results in laboratory environments.",
     "description": "The MS-PB Magnetic Stirrer is a dependable model from the Magnetic Stirrers (Non-Heating)"
   },
-
   {
     "id": "os20-pro",
     "name": "OS20-Pro",
@@ -442,7 +440,6 @@
     "keywords": "Mini HCL100, Mini HCL100 dry bath, dry bath,LCD dry bath, Mini-Dry Bath,compact dry bath incubator, Thermal Control , laboratory equipment, laboratory instruments",
     "description": "The Mini HCL100 dry bath is a tiny, dependable solution to keep the temperature in a lab "
   },
-
   {
     "id": "hcm100-pro",
     "name": "HCM100-Pro",
@@ -533,7 +530,6 @@
     "keywords": "SK-O180-S, Orbital Shakers,Orbital lab shakers, DLAB shakers, digital 3D shaker, 3D-Shakers, Shakers,laboratory shaker, laboratory equipment, laboratory instruments",
     "description": "The SK-O180-S is a dependable model from the Orbital Shakers line."
   },
-
   {
     "id": "sk-r330-pro",
     "name": "SK-R330-Pro",
@@ -930,7 +926,6 @@
     "keywords": "C410 , C410 Chemistry-design diapharm pump, Vacuum Controller, lab equipment, scientific instrument, laboratory instrument, analytical instrument,research lab equipment ",
     "description": "The C410 is a high-performance diaphragm pump designed specifically for Chemistry "
   },
-
   {
     "id": "dm0306",
     "name": "DM0306",
@@ -1174,7 +1169,6 @@
     "keywords": "MS-H280-F250, LCD Digital Magnetic Stirrer , Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F250 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
     "description": "The MS-H280-F250 LCD Digital Magnetic Stirrer offers professional functionality for laboratory "
   },
-
   {
     "id": "ms-h280-f500",
     "name": "MS-H280-F500",
@@ -1985,7 +1979,6 @@
     "description": "The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance",
     "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
   },
-
   {
     "id": "pearl-triology-invivo-small-animal-imager",
     "name": "Pearl Trilogy - Invivo Small Animal Imager",
@@ -2238,7 +2231,6 @@
     "keyword": "TRiCATT, Compact lens-coupled image intensifier, TRiCATT Intensified Camera, Time-Resolved Image Intensifier, Modulated Intensifier Camera, Lambert Instruments TRiCATT, High-Speed Modulated Imaging, FLIM Image Intensifier, Spark Scientific Pvt Ltd",
     "description": "The LAMBERT TRiCATT provides high-efficiency illumination control for fluorescence and microscopy workflows"
   },
-
   {
     "id": "digital-operating-microscope-dom-1001",
     "name": "Digital Operating Microscope DOM-1001",
@@ -2931,5 +2923,207 @@
     "alt": "AFIAS-6",
     "keywords": "AFIAS-6,six-channel immunoassay analyzer, six-channel immunoassay analyzer, multi-test simultaneous analysis, capillary blood/serum/plasma testing, Boditech,Spark Scientific Pvt Ltd",
     "description": "Boditech's AFIAS-6, which is sold by Spark Scientific, is a significant advancement in automated"
+  },
+  {
+    "id": "shodex-standards",
+    "name": "Shodex + Standards",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "ion-chromatography",
+      "sec-gpc-columns"
+    ],
+    "img_path": "shodex.jpg",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "macharey-nagel",
+    "name": "Macharey Nagel",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "spe",
+      "tlc-plates",
+      "gc-columns",
+      "flash-chromatography",
+      "hplc-accessories",
+      "gc-accessories"
+    ],
+    "img_path": "macherey-nagel.jpg",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Global supplier of chromatography, filtration, and laboratory consumables."
+  },
+  {
+    "id": "vds-optilab",
+    "name": "VDS Optilab",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns"
+    ],
+    "img_path": "vds-optilab-logo.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Leading international provider of measurement and analytical science solutions."
+  },
+  {
+    "id": "sumi-chiral",
+    "name": "Sumi Chiral",
+    "sub_category_id": [
+      "all-categories"
+    ],
+    "img_path": "afias-10.jpg",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Specializes in chromatography technology and separation science."
+  },
+  {
+    "id": "advin-interchim",
+    "name": "Advion Interchim",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "flash-chromatography"
+    ],
+    "img_path": "advion-interchim.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "biocomma",
+    "name": "Biocomma",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "spe",
+      "gc-columns"
+    ],
+    "img_path": "biocomma.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "sepex-technologies",
+    "name": "Sepax Technologies",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "sec-gpc-columns"
+    ],
+    "img_path": "sepax.jpg",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "poly-lc",
+    "name": "Poly LC",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "spe",
+      "ion-chromatography",
+      "sec-gpc-columns"
+    ],
+    "img_path": "polylc-logo.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "poly-sciences",
+    "name": "Poly Sciences",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "sec-gpc-columns"
+    ],
+    "img_path": "polyscience-logo.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "thermo-fisher-scientific",
+    "name": "Thermo Fisher Scientific ",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-accessories",
+      "gc-accessories"
+    ],
+    "img_path": "thermofisher.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "shinwa-chemical-industries",
+    "name": "Shinwa Chemical Industries ",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "gc-columns"
+    ],
+    "img_path": "shinva-chemical-Industries.webp",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "sielc-technologies",
+    "name": "Sielc Technologies  ",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "hplc-accessories"
+    ],
+    "img_path": "sielc.webp",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "nanochrom",
+    "name": "NanoChrom",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "spe",
+      "gc-columns",
+      "sec-gpc-columns"
+    ],
+    "img_path": "Nanochrom.webp",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "uct",
+    "name": "UCT    ",
+    "sub_category_id": [
+      "all-categories",
+      "hplc-uhplc-columns",
+      "spe",
+      "gc-accessories"
+    ],
+    "img_path": "uct-logo.png",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
+  },
+  {
+    "id": "nano-micro",
+    "name": "Nano Micro",
+    "sub_category_id": [
+      "all-categories"
+    ],
+    "img_path": "afias-10.jpg",
+    "alt": "AFIAS-10",
+    "keywords": "",
+    "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   }
 ]
