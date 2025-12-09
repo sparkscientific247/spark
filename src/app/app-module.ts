@@ -50,6 +50,8 @@ import { Biocomma } from './general-laboratory-instruments/brand/biocomma/biocom
 import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-technologies/sepax-technologies';
 import { PolySciences } from './general-laboratory-instruments/brand/poly-sciences/poly-sciences';
 import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
+import { PolyLc } from './general-laboratory-instruments/brand/poly-lc/poly-lc';
+import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
 @NgModule({
   declarations: [
     App,
@@ -89,7 +91,9 @@ import { ThermoFisherScientific } from './general-laboratory-instruments/brand/t
     Biocomma,
     SepaxTechnologies,
     PolySciences,
-    ThermoFisherScientific
+    ThermoFisherScientific,
+    PolyLc,
+    ShinwaChemicalIndustries
   ],
   imports: [
     BrowserModule,

@@ -18,7 +18,7 @@ companies = [
   },
   {
     logo: '/images/columns-consumables/C&C/macherey-nagel.jpg',
-    name: 'Macherey-Nagel',
+    name: 'macharey-nagel',
     slug: 'macherey-nagel',
     desc: 'Global supplier of chromatography, filtration, and laboratory consumables.',
     categories: ['hplc', 'spe', 'tlc', 'gc-columns', 'flash', 'hplc-accessories', 'gc-accessories']

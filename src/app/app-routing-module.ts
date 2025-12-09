@@ -23,30 +23,13 @@ import { Biocomma } from './general-laboratory-instruments/brand/biocomma/biocom
 import { SepaxTechnologies } from './general-laboratory-instruments/brand/sepax-technologies/sepax-technologies';
 import { PolySciences } from './general-laboratory-instruments/brand/poly-sciences/poly-sciences';
 import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
-
-// import { LifeSciences } from './life-sciences/life-sciences/life-sciences';
-// import { LifeScience } from './life-sciences/life-science/life-science';
+import { PolyLc } from './general-laboratory-instruments/brand/poly-lc/poly-lc';
+import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
 
 const routes: Routes = [
   {
     path: 'home',
     component: Home,
-  },
-  {
-    path: 'brand/biocomma',
-    component: Biocomma,
-  },
-  {
-    path: 'brand/thermo-fisher-scientifi',
-    component: ThermoFisherScientific,
-  },
-  {
-    path: 'brand/poly-sciences',
-    component: PolySciences,
-  },
-  {
-    path: 'brand/sepax-technologies',
-    component: SepaxTechnologies,
   },
   {
     path: 'about-us',
@@ -60,18 +43,6 @@ const routes: Routes = [
     path: 'verticals',
     loadChildren: () =>
       import('./verticals/verticals-module').then((m) => m.VerticalsModule),
-  },
-  {
-    path: 'brand/vds-optilab',
-    component: VDSOptilab,
-  },
-  {
-    path: 'brand/scas-sumica-chemical-analysis-service',
-    component: ScasSumicaChemicalAnalysisService,
-  },
-  {
-    path: 'brand/advion-interchim',
-    component: AdvionInterchim,
   },
   // {
   //   path: 'columns-consumables',
@@ -112,6 +83,42 @@ const routes: Routes = [
   {
     path: 'brand/macharey-nagel',
     component: MachareyNagel,
+  },
+  {
+    path: 'brand/biocomma',
+    component: Biocomma,
+  },
+  {
+    path: 'brand/poly-lc',
+    component: PolyLc,
+  },
+  {
+    path: 'brand/thermo-fisher-scientifi',
+    component: ThermoFisherScientific,
+  },
+  {
+    path: 'brand/poly-sciences',
+    component: PolySciences,
+  },
+  {
+    path: 'brand/sepax-technologies',
+    component: SepaxTechnologies,
+  },
+  {
+    path: 'brand/vds-optilab',
+    component: VDSOptilab,
+  },
+  {
+    path: 'brand/shinwa-chemical-industries',
+    component: ShinwaChemicalIndustries,
+  },
+  {
+    path: 'brand/scas-sumica-chemical-analysis-service',
+    component: ScasSumicaChemicalAnalysisService,
+  },
+  {
+    path: 'brand/advion-interchim',
+    component: AdvionInterchim,
   },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
