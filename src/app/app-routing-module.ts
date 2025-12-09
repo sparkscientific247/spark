@@ -74,6 +74,16 @@ const routes: Routes = [
     path: 'columns-and-consumables',
     component: ColumnsAndConsumables,
   },
+  { path: 'vds-optilab', component: VDSOptilab },
+  { path: 'scas-sumica', component: ScasSumicaChemicalAnalysisService },
+  { path: 'advion-interchim', component: AdvionInterchim },
+  { path: 'biocomma', component: Biocomma },
+  { path: 'sepax-technologies', component: SepaxTechnologies },
+  { path: 'poly-sciences', component: PolySciences },
+  { path: 'thermo-fisher-scientific', component: ThermoFisherScientific },
+  { path: 'poly-lc', component: PolyLc },
+  { path: 'shinwa-chemical-industries', component: ShinwaChemicalIndustries },
+
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug
@@ -102,4 +112,4 @@ const routes: Routes = [
   imports: [RouterModule.forRoot(routes, { useHash: true })],
   exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

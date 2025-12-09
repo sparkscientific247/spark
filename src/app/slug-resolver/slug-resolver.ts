@@ -15,6 +15,8 @@ import { Biocomma } from '../general-laboratory-instruments/brand/biocomma/bioco
 import { PolySciences } from '../general-laboratory-instruments/brand/poly-sciences/poly-sciences';
 import { ThermoFisherScientific } from '../general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
 import { ScasSumicaChemicalAnalysisService } from '../general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
+import { PolyLc } from '../general-laboratory-instruments/brand/poly-lc/poly-lc';
+import { ShinwaChemicalIndustries } from '../general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
 
 @Component({
   selector: 'app-slug-resolver',
@@ -75,7 +77,7 @@ export class SlugResolver implements OnInit {
             this.componentToRender = SepaxTechnologies;
             break;
           case 'poly-lc':
-            this.componentToRender = Shodex;
+            this.componentToRender = PolyLc;
             break;
           case 'poly-sciences':
             this.componentToRender = PolySciences;
@@ -84,7 +86,7 @@ export class SlugResolver implements OnInit {
             this.componentToRender = ThermoFisherScientific;
             break;
           case 'shinwa-chemical-industries':
-            this.componentToRender = Shodex;
+            this.componentToRender = ShinwaChemicalIndustries;
             break;
           case 'sielc-technologies':
             this.componentToRender = Shodex;

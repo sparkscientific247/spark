@@ -2935,7 +2935,7 @@
     ],
     "img_path": "shodex.jpg",
     "alt": "AFIAS-10",
-    "keywords": "",
+    "keywords": "Shodex HPLC Columns, Polymer-based HPLC Columns, Size Exclusion Chromatography (SEC) Columns, Aqueous SEC Columns, Organic GPC Columns, Sugar Analysis HPLC Columns, HILIC Columns — Shodex, Ion Exchange Chromatography Columns, Anion Exchange HPLC Columns, Cation Exchange HPLC Columns, Chiral HPLC Columns, Calibration Standards for SEC, Pullulan Calibration Standards, Polystyrene Calibration Standards, Reversed Phase Polymer Columns, USP Compliant HPLC Columns, HPLC Column Distributors, High-pH Resistant HPLC Columns, Protein & Antibody Analysis Columns, Analytical Chromatography Solutions",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -2952,31 +2952,26 @@
       "gc-accessories"
     ],
     "img_path": "macherey-nagel.jpg",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "macherey-nagel",
+    "keywords": "MACHEREY-NAGEL, MACHEREY-Nagel analytical chemistry, Filtration products MACHEREY-NAGEL, Chromatography consumables, HPLC columns MACHEREY-NAGEL, GC columns MACHEREY-NAGEL, SPE columns MN-net, Filter membranes MN-net, Test strips water analysis MACHEREY-NAGEL, Rapid test papers MACHEREY-NAGEL, Bioanalysis kits MACHEREY-NAGEL, DNA purification kits, Protein purification, Water analysis test kits ",
     "description": "Global supplier of chromatography, filtration, and laboratory consumables."
   },
   {
     "id": "vds-optilab",
     "name": "VDS Optilab",
-    "sub_category_id": [
-      "all-categories",
-      "hplc-uhplc-columns"
-    ],
+    "sub_category_id": ["all-categories", "hplc-uhplc-columns"],
     "img_path": "vds-optilab-logo.png",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "vds-optilab",
+    "keywords": "VDS Optilab, VDS Optilab HPLC columns, VDSpher silica gel columns, VDSpher Classic phase, VDSpher PUR phase, OptiAqua columns, Preparative chromatography columns VDS Optilab, Semi-preparative HPLC columns VDS Optilab, Analytical HPLC columns VDS Optilab, Ion exchange chromatography VDSpher, Normal phase chromatography VDS Optilab",
     "description": "Leading international provider of measurement and analytical science solutions."
   },
   {
     "id": "sumi-chiral",
     "name": "Sumi Chiral",
-    "sub_category_id": [
-      "all-categories"
-    ],
-    "img_path": "afias-10.jpg",
+    "sub_category_id": ["all-categories"],
+    "img_path": "scas-logo.png",
     "alt": "AFIAS-10",
-    "keywords": "",
+    "keywords": " Chemical Analysis Services, Analytical Testing Laboratory , Sumika Chemical Analysis Service, Integrated Analytical Company, Life Sciences Analytical Solutions, Pharmaceutical Testing Services, GLP and GMP Quality Assurance, Data Integrity in Pharmaceutical Analysis, Material Science Analysis, Environmental and Safety Evaluation, Carbon-Neutral Material Testing, Semiconductor Material Analysis, Mobility Material Research, Battery Material Evaluation, Regulatory Science Consulting, HPLC Column Supplier, Elemental Analyzer (Nitrogen, Carbon, Hydrogen), Scientific Evaluation Technology, Technical Analysis Partner, Analytical Technologies Think Tank",
     "description": "Specializes in chromatography technology and separation science."
   },
   {
@@ -2989,7 +2984,7 @@
     ],
     "img_path": "advion-interchim.png",
     "alt": "AFIAS-10",
-    "keywords": "",
+    "keywords": "Advion Interchim Scientific, Advion compact mass spectrometer, expression CMS mass spectrometer, Plate Express TLC mass spec reader, Atmospheric Solids Analysis Probe (ASAP) mass spectrometry, Inert ASAP (iASAP) probe for mass spec, Touch Express OPSI sampling interface,vAPCI volatile APCI interface, SOLATION ICP-MS system, puriFlash flash chromatography system",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3003,7 +2998,7 @@
     ],
     "img_path": "biocomma.png",
     "alt": "AFIAS-10",
-    "keywords": "",
+    "keywords": "Lab Filtration Consumables, Sample Preparation Products, SPE QuEChERS Kits, Nucleic Acid Extraction Columns, Oligonucleotide Synthesis Solutions, Chromatography Mass Spectrometry Columns, Proteomics Consumables, Bioprocess Consumables, Laboratory Filtration Products, Disposable Erlenmeyer Flasks, Microporous Filtration Membranes, Solid Phase Extraction Cartridges, Biological Sample Collection Kits, Gene Detection Consumables, Protein Purification Columns",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3015,8 +3010,8 @@
       "sec-gpc-columns"
     ],
     "img_path": "sepax.jpg",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "sepax",
+    "keywords": "Bioseparation, Chromatography Columns, HPLC Columns, Process Chromatography, Preparative Chromatography, Analytical Chromatography, Bulk Chromatography Media, Resin Manufacturing, Size Exclusion Chromatography (SEC), Ion Exchange Chromatography (IEX), Hydrophobic Interaction Chromatography (HIC), Affinity Chromatography, Mixed-Mode Chromatography, Reversed Phase (RP) Chromatography, Surface Chemistry, Ligand Immobilization",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3030,8 +3025,8 @@
       "sec-gpc-columns"
     ],
     "img_path": "polylc-logo.png",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "polylc",
+    "keywords": " PolyLC, HPLC columns, Bioseparation columns, Hydrophilic interaction chromatography (HILIC), Hydrophobic interaction chromatography (HIC), Ion exchange chromatography, Size exclusion chromatography (SEC), Chromatography resins, Portable HPLC system, On-site HPLC, Hemoglobin variant analysis ,PolyLC, Peptide mapping, Protein purification, Monoclonal antibody characterization, Oligonucleotide / DNA analysis",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3043,34 +3038,26 @@
       "sec-gpc-columns"
     ],
     "img_path": "polyscience-logo.png",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "Polysciences",
+    "keywords": "Polysciences, Inc, Specialty chemicals, Fine chemicals manufacturer, Custom synthesis, Contract manufacturing, Laboratory reagents, High purity monomers, High purity polymers, Microspheres & particles, Polymer microspheres, Fluorescent microspheres, Polystyrene microspheres , Silica microspheres , Carboxylate microspheres, Sulfate microspheres , Amino-functional microspheres , Magnetic microparticles ,Fluoresbrite® fluorescent particles , Biodegradable polymers,Polysciences, Specialty monomer synthesis",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
     "id": "thermo-fisher-scientific",
     "name": "Thermo Fisher Scientific ",
-    "sub_category_id": [
-      "all-categories",
-      "hplc-accessories",
-      "gc-accessories"
-    ],
+    "sub_category_id": ["all-categories", "hplc-accessories", "gc-accessories"],
     "img_path": "thermofisher.png",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "thermofisher",
+    "keywords": "Thermo Fisher Scientific, Thermo Fisher India, Laboratory instruments & reagents, Scientific research tools, Life science solutions, Analytical instrumentation, Specialty chemicals, Clinical diagnostics, Lab consumables & supplies, Laboratory services, Protein biology research, Diagnostics & clinical testing, Environmental / chemical analysis, Genomics & gene expression studies, Bioprocessing & scale-up manufacturing, Synthetic biology, High-throughput screening",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
     "id": "shinwa-chemical-industries",
     "name": "Shinwa Chemical Industries ",
-    "sub_category_id": [
-      "all-categories",
-      "hplc-uhplc-columns",
-      "gc-columns"
-    ],
+    "sub_category_id": ["all-categories", "hplc-uhplc-columns", "gc-columns"],
     "img_path": "shinva-chemical-Industries.webp",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": " Shinwa Chemical Industries",
+    "keywords": " Shinwa Chemical Industries, Shinwa CPC, Chromatography Technology, HPLC Columns Manufacturer, GC (Gas Chromatography) Columns, Capillary GC Columns, Packing Materials for HPLC, Packing Materials for Gas Chromatography, Analytical Reagents Company, Fine Chemicals for Environmental Analysis, Test Reagents for Analytical Instruments, Separation Science Experts, Chemical Separation Technology, Chromatography Support Materials, Porous Silica Supports (Shinwasorb), Shinwasorb GC Support, Monolithic Silica Columns, ULTRON HPLC Columns",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3082,8 +3069,8 @@
       "hplc-accessories"
     ],
     "img_path": "sielc.webp",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "SIELC",
+    "keywords": "SIELC Technologies, HPLC column manufacturer, High-Performance Liquid Chromatography solutions, Mixed-mode HPLC columns, Primesep HPLC columns, Obelisc LiSC technology, SHARC hydrogen-bonding columns, BIST ion-exchange columns, Newcrom HPLC phases, Lipak mixed-mode columns, Chromni universal column, Promix peptide and protein columns, Legacy USP-compliant HPLC columns, Single-ended HPLC column design,Zero dead-volume column adapter, Guard columns for HPLC, Silica-based stationary phases, Column selectivity for complex separations, Method development service (HPLC), Preparative chromatography as a service",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3097,8 +3084,8 @@
       "sec-gpc-columns"
     ],
     "img_path": "Nanochrom.webp",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "NanoChrom",
+    "keywords": "NanoChrom Technologies, NanoChrom chromatography consumables, HPLC column manufacturer, UHPLC column supplier, ChromCore LC columns, ChromCore reversed-phase columns, ChromCore normal phase columns, ChromCore HILIC columns, ChromCore ion exchange columns, ChromCore application-specific columns, ChromCore UHPLC columns, ChromCore silica columns, ChromCore NH2 columns, ChromCore sugar columns, BioCore chromatography columns, Biopharmaceutical separation columns, Protein, peptide, oligonucleotide separation",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
@@ -3111,19 +3098,17 @@
       "gc-accessories"
     ],
     "img_path": "uct-logo.png",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "alt": "UCT",
+    "keywords": "HPLC columns from UCT, Vacuum extraction manifolds, Positive pressure sample prep manifold, PFAS extraction solutions, Derivatization reagents for sample prep, GC liners deactivated with silane, Selectra HPLC columns, Beta-glucuronidase enzyme (SelectraZyme), Forensic toxicology testing kits, Analytical toxicology kits, Environmental sample preparation, Clinical sample prep solutions, Forensic analytical chemistry, Agricultural residue testing, Specialty chemical manufacturing, Organosilane chemistry",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   },
   {
     "id": "nano-micro",
     "name": "Nano Micro",
-    "sub_category_id": [
-      "all-categories"
-    ],
-    "img_path": "afias-10.jpg",
-    "alt": "AFIAS-10",
-    "keywords": "",
+    "sub_category_id": ["all-categories"],
+    "img_path": "Nano-micro.webp",
+    "alt": "Nano-micro",
+    "keywords": "ChromCore reversed-phase columns, ChromCore C18 columns, ChromCore AQ C18 column, ChromCore Polar C18 column, ChromCore 120 C18-T column,Normal phase HILIC columns, ChromCore NH2 HILIC column, High-purity porous silica particles, High-efficiency HPLC columns, Preparative chromatography columns, Semi-preparative LC columns, Chiral LC columns for enantiomer separation, Coated chiral chromatography column, Bonded chiral chromatography column, Sample preparation SPE products, Solid-phase extraction (SPE) columns",
     "description": "Manufacturer of high-quality HPLC columns and chromatography products."
   }
 ]

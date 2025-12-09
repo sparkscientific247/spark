@@ -41,11 +41,34 @@
       </div>
       <div class="products">
         <h2>Products</h2>
-        <h2>Instrument Standards</h2>
-        <h3>NIST Traceable Size Standards</h3>
-        <h3>PEI MAX® - Transfection Grade Linear Polyethylenimine</h3>
-        <h3>Hydrochloride</h3>
-        <h3>NIST Traceable Size Standards</h3>
+        <h3>Instrument Standards</h3>
+        <div class="main-title">
+          <ul class="nav-tabs list-inline mb-2">
+            <li class="li_fnt list-inline-item">
+              <h3 class="h4_20" (click)="scrollTo('nist-traceable')">
+                <img
+                  src="/images/columns-consumables/righ-mark.svg"
+                  alt="NIST Traceable Size Standards"
+                />
+                NIST Traceable Size Standards
+              </h3>
+            </li>
+
+            <!-- ✅ Newly added item -->
+            <li class="li_fnt list-inline-item">
+              <h3 class="h4_20" (click)="scrollTo('pei-max')">
+                <img
+                  src="/images/columns-consumables/righ-mark.svg"
+                  alt="HydrochloridePEI MAX® - Transfection Grade Linear Polyethylenimine Hydrochloride"
+                />
+                HydrochloridePEI MAX® - Transfection Grade Linear
+                Polyethylenimine Hydrochloride
+              </h3>
+            </li>
+          </ul>
+        </div>
+        <div id="nist-traceable">
+        <h4>NIST Traceable Size Standards</h4>
         <p>
           Precision Size Standards are offered in three size groupings:
           <b> Nanobead, Microbead, and Megabead.</b> They are measured on
@@ -56,9 +79,11 @@
           coefficient of variation, and lot number are printed on the label for
           easy reference.
         </p>
-        <h3>
+        </div>
+         <div id="pei-max">
+        <h4>
           PEI MAX® - Transfection Grade Linear Polyethylenimine Hydrochloride
-        </h3>
+        </h4>
         <p>
           Polyethylenimine “Max” (PEI MAX) is a powerful, trusted, and
           cost-effective reagent widely considered as a current gold standard
@@ -101,4 +126,5 @@
       </div>
     </div>
   </div>
+</div>
 </div>

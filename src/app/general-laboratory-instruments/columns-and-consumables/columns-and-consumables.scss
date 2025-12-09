@@ -1,145 +1,156 @@
 .columns-consumables-page {
   margin-top: 90px;
-  p{
+  p {
     color: #333 !important;
     font-size: 16px;
   }
-    .sidebar-side {
-            margin-bottom: 20px;
-            position: sticky;
-            top: 120px;
-            align-self: flex-start;
-            z-index: 10;
+  .sidebar-side {
+    margin-bottom: 20px;
+    position: sticky;
+    top: 120px;
+    align-self: flex-start;
+    z-index: 10;
 
-            .sidebar {
-                background: #f9f9f9;
-                border: 1px solid #eee;
-                border-radius: 12px;
-                padding: 20px;
-                box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    .sidebar {
+      background: #f9f9f9;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 
-                .widget-title {
-                    padding: 10px;
-                }
+      .widget-title {
+        padding: 10px;
+      }
 
-                .menu-item {
-                    display: flex;
-                    align-items: center;
-                    justify-content: space-between;
-                    gap: 2px;
-                    padding: 4px 6px;
-                    margin-bottom: 9px;
-                    border-radius: 8px;
-                    cursor: pointer;
-                    transition: background 0.2s ease;
-                    color: #333;
-                    font-weight: 500;
-                    font-size: 16px;
-                    line-height: 25px;
+      .menu-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2px;
+        padding: 4px 6px;
+        margin-bottom: 9px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+        color: #333;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 25px;
 
-                    .left {
-                        display: flex;
-                        align-items: center;
-                        gap: 10px;
+        .left {
+          display: flex;
+          align-items: center;
+          gap: 10px;
 
-                        .icon {
-                            width: 30px;
-                            height: 30px;
-                            cursor: pointer;
-                            transition: filter 0.3s ease;
+          .icon {
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            transition: filter 0.3s ease;
 
-                            &:hover,
-                            &:active {
-                                /* This filter gives red color effect */
-                                filter: brightness(0) saturate(100%) invert(18%) sepia(98%) saturate(7498%) hue-rotate(-1deg) brightness(102%) contrast(101%);
-                            }
-                        }
-                    }
-
-                    .arrow-icon {
-                        width: 20px;
-                        height: 19px;
-                        transition: filter 0.2s ease;
-                    }
-
-                    &:hover {
-                        background-color: #fdecec;
-                        color: #ff0000;
-                        //  padding: 0px 6px;
-
-                        .arrow-icon {
-                            filter: brightness(0) saturate(100%) invert(23%) sepia(94%) saturate(7465%) hue-rotate(358deg) brightness(101%) contrast(119%);
-                            // OR use different src:
-                            content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
-                        }
-
-                        .left span {
-                            color: #ff0000; // font-weight: 600;
-                        }
-                    }
-
-                    &.active {
-                        background-color: #fdecec;
-
-                        .left span {
-                            color: #ff0000;
-                            padding: 4px;
-                            // font-weight: 600;
-                        }
-
-                        .arrow-icon {
-                            filter: brightness(0) saturate(100%) invert(23%) sepia(94%) saturate(7465%) hue-rotate(358deg) brightness(101%) contrast(119%);
-                        }
-                    }
-                }
+            &:hover,
+            &:active {
+              /* This filter gives red color effect */
+              filter: brightness(0) saturate(100%) invert(18%) sepia(98%)
+                saturate(7498%) hue-rotate(-1deg) brightness(102%)
+                contrast(101%);
             }
+          }
         }
+
+        .arrow-icon {
+          width: 20px;
+          height: 19px;
+          transition: filter 0.2s ease;
+        }
+
+        &:hover {
+          background-color: #fdecec;
+          color: #ff0000;
+          //  padding: 0px 6px;
+
+          .arrow-icon {
+            filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+              saturate(7465%) hue-rotate(358deg) brightness(101%) contrast(119%);
+            // OR use different src:
+            content: url("/images/vertical/vertical-categ-icons/arrow-icon-red.svg");
+          }
+
+          .left span {
+            color: #ff0000; // font-weight: 600;
+          }
+        }
+
+        &.active {
+          background-color: #fdecec;
+
+          .left span {
+            color: #ff0000;
+            padding: 4px;
+            // font-weight: 600;
+          }
+
+          .arrow-icon {
+            filter: brightness(0) saturate(100%) invert(23%) sepia(94%)
+              saturate(7465%) hue-rotate(358deg) brightness(101%) contrast(119%);
+          }
+        }
+      }
+    }
+  }
   .columns-consumables-banner {
     position: relative;
     text-align: center;
   }
-  a{
+  a {
     text-decoration: none;
 
-  .partner-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-  height: 100%;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background: #fff;
-  text-align: center;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
+    .partner-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      height: 100%;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fff;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
 
+      img {
+        max-width: 200px;
+        height: 80px;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto 10px;
+      }
 
-  img {
-    max-width: 200px;
-    height: 80px;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 10px;
-  }
-
-  p {
-    margin: 0;
-    font-size: 15px;
-    text-align: center;
-    color: #333 !important;
-    list-style: none;
-  }
-}
+      p {
+        margin: 0;
+        font-size: 15px;
+        text-align: center;
+        color: #333 !important;
+        list-style: none;
+      }
+    }
   }
 
   .hero {
-    h2{
-    color: #333;
+    h2 {
+      color: #333;
     }
-    p{
+    p {
       text-align: justify;
     }
   }
+}
+@media (max-width: 765px) {
+  .columns-consumables-page{
+  .sidebar-side {
+    position: relative;
+    top: 0px;
+  }
+}
 }

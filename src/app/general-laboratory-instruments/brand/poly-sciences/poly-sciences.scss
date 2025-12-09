@@ -15,11 +15,87 @@
         font-size: 30px;
       }
     }
+     .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 30px;
+      background-color: #f9f9f9 !important;
+      border: 1px solid #eee;
+      .list-inline-item {
+        cursor: pointer;
+        flex: 1 1 calc(33% - 20px); /* 4 per row */
+        display: flex; /* prevents full width background */
+        align-items: center;
+        border-radius: 8px;
+         padding: 6px 6px;
+        /* REMOVE width:auto and margin-right */
+        margin-right: 0;
+        h3 {
+          font-size: 20px !important;
+          margin-bottom: 0px !important;
+        }
+
+        .inner-box {
+          display: inline-flex;
+          align-items: center;
+          padding: 6px 10px;
+          border-radius: 8px;
+          transition: 0.3s;
+        }
+
+        img {
+          height: 25px;
+          padding-right: 6px;
+          transition: filter 0.3s;
+        }
+
+        /* HOVER EFFECT */
+        &:hover {
+          background-color: #fdecec; /* parent background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover .inner-box {
+          background-color: #fdecec; /* inner background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+
+        /* ACTIVE STATE */
+        &.active {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active .inner-box {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+      }
+    }
     p {
       font-size: 16px;
       color: #333;
       text-align: justify;
     }
+  }
+   h4 {
+    font-size: 27px !important;
+    margin: 10px 0px;
   }
    h2 {
     font-size: 28px !important;
