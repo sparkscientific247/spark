@@ -1,21 +1,11 @@
 <div class="columns-consumables-page">
   <div class="container-fluid">
     <div class="columns-consumables-banner position-relative">
-      <img
-        src="/images/columns-consumables/columns-consumables-banner.jpeg"
-        width="100%"
-        class="rounded-4"
-        alt=""
-        data-aos="zoom-in"
-        data-aos-delay="300"
-      />
+      <img src="/images/columns-consumables/columns-consumables-banner.jpeg" width="100%" class="rounded-4" alt=""
+        data-aos="zoom-in" data-aos-delay="300" />
     </div>
     <div class="container">
-      <h1
-        class="text-center h2_28 mt-3 mb-3"
-        data-aos="zoom-in"
-        data-aos-delay="200"
-      >
+      <h1 class="text-center h2_28 mt-3 mb-3" data-aos="zoom-in" data-aos-delay="200">
         <strong>Our </strong>
         <span style="color: red">Brands</span>
       </h1>
@@ -29,91 +19,30 @@
         <!-- SIDEBAR -->
         <div class="col-lg-3 col-md-12 col-sm-12 sidebar-side">
           <div class="sidebar">
-             <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'all'}"
-       (click)="filterCompanies('all')">
-    <div class="left"><span>All Categories</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'hplc'}"
-       (click)="filterCompanies('hplc')">
-    <div class="left"><span>HPLC / UHPLC Columns</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'spe'}"
-       (click)="filterCompanies('spe')">
-    <div class="left"><span>SPE</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'tlc'}"
-       (click)="filterCompanies('tlc')">
-    <div class="left"><span>TLC Plates</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'gc-columns'}"
-       (click)="filterCompanies('gc-columns')">
-    <div class="left"><span>GC Columns</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'flash'}"
-       (click)="filterCompanies('flash')">
-    <div class="left"><span>Flash Chromatography</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'hplc-accessories'}"
-       (click)="filterCompanies('hplc-accessories')">
-    <div class="left"><span>HPLC Accessories</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'gc-accessories'}"
-       (click)="filterCompanies('gc-accessories')">
-    <div class="left"><span>GC Accessories</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'ion-chromatography'}"
-       (click)="filterCompanies('ion-chromatography')">
-    <div class="left"><span>Ion Chromatography</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-  <div class="menu-item"
-       [ngClass]="{'active': selectedCategory === 'sec-gpc'}"
-       (click)="filterCompanies('sec-gpc')">
-    <div class="left"><span>SEC / GPC Columns</span></div>
-    <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
-  </div>
-
-
-</div>
+            @for (category of columns_consumables_categories; track category.id)
+            {
+            <div class="menu-item" [ngClass]="{'active': selectedCategory() === category.id}"
+              (click)="filterCategory(category.id)">
+              <div class="left"><span>{{category.name}}</span></div>
+              <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
+            </div>
+            }
+          </div>
         </div>
 
         <!-- MAIN CONTENT (Companies Grid) -->
         <div class="col-lg-9 col-md-12">
           <div class="row">
-           <div class="col-12 col-md-4 mb-4" *ngFor="let company of filteredCompanies">
-  <a [routerLink]="getCompanyLink(company)">
-    <div class="partner-card">
-      <img [src]="company.logo" [alt]="company.name" class="img-fluid mb-2" />
-      <p>{{ company.desc }}</p>
-    </div>
-  </a>
-</div>
+            @for (product of getCCProducts(); track $index) {
+            <div class="col-12 col-md-4 mb-4">
+              <a [routerLink]="redirectTo(product.id)" class="text-decoration-none text-dark">
+                <div class="partner-card">
+                  <img [src]="'/images/columns-consumables/C&C/' + product.img_path" [alt]="product.name" class="img-fluid mb-2" />
+                  <p>{{ product.description }}</p>
+                </div>
+              </a>
+            </div>
+            }
           </div>
         </div>
       </div>

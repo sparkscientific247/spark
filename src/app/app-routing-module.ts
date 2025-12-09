@@ -14,8 +14,6 @@ import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
 import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
-import { Shodex } from './general-laboratory-instruments/brand/shodex/shodex';
-import { MachareyNagel } from './general-laboratory-instruments/brand/macharey-nagel/macharey-nagel';
 import { VDSOptilab } from './general-laboratory-instruments/brand/vds-optilab/vds-optilab';
 import { ScasSumicaChemicalAnalysisService } from './general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
 import { AdvionInterchim } from './general-laboratory-instruments/brand/advion-interchim/advion-interchim';
@@ -105,14 +103,6 @@ const routes: Routes = [
     path: 'columns-and-consumables',
     component: ColumnsAndConsumables,
   },
-  {
-    path: 'brand/shodex',
-    component: Shodex,
-  },
-  {
-    path: 'brand/macharey-nagel',
-    component: MachareyNagel,
-  },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug
@@ -141,4 +131,4 @@ const routes: Routes = [
   imports: [RouterModule.forRoot(routes, { useHash: true })],
   exports: [RouterModule],
 })
-export class AppRoutingModule {}
+export class AppRoutingModule { }
