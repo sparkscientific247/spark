@@ -52,6 +52,9 @@ import { PolySciences } from './general-laboratory-instruments/brand/poly-scienc
 import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
 import { PolyLc } from './general-laboratory-instruments/brand/poly-lc/poly-lc';
 import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
+import { SielcTechnologies } from './general-laboratory-instruments/brand/sielc-technologies/sielc-technologies';
+import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nano-chrom';
+import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 @NgModule({
   declarations: [
     App,
@@ -93,7 +96,10 @@ import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand
     PolySciences,
     ThermoFisherScientific,
     PolyLc,
-    ShinwaChemicalIndustries
+    ShinwaChemicalIndustries,
+    SielcTechnologies,
+    NanoChrom,
+    UctUnitedChemTechnologies
   ],
   imports: [
     BrowserModule,

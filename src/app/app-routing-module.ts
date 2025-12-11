@@ -23,6 +23,9 @@ import { PolySciences } from './general-laboratory-instruments/brand/poly-scienc
 import { ThermoFisherScientific } from './general-laboratory-instruments/brand/thermo-fisher-scientific/thermo-fisher-scientific';
 import { PolyLc } from './general-laboratory-instruments/brand/poly-lc/poly-lc';
 import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
+import { SielcTechnologies } from './general-laboratory-instruments/brand/sielc-technologies/sielc-technologies';
+import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nano-chrom';
+import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 
 const routes: Routes = [
   {
@@ -83,7 +86,9 @@ const routes: Routes = [
   { path: 'thermo-fisher-scientific', component: ThermoFisherScientific },
   { path: 'poly-lc', component: PolyLc },
   { path: 'shinwa-chemical-industries', component: ShinwaChemicalIndustries },
-
+ { path: 'sielc-technologies', component: SielcTechnologies },
+  { path: 'nano-chrom', component: NanoChrom },
+   { path: 'uct-united-chem-technologies', component: UctUnitedChemTechnologies },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug

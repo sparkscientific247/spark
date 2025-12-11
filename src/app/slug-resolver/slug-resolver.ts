@@ -17,6 +17,9 @@ import { ThermoFisherScientific } from '../general-laboratory-instruments/brand/
 import { ScasSumicaChemicalAnalysisService } from '../general-laboratory-instruments/brand/scas-sumica-chemical-analysis-service/scas-sumica-chemical-analysis-service';
 import { PolyLc } from '../general-laboratory-instruments/brand/poly-lc/poly-lc';
 import { ShinwaChemicalIndustries } from '../general-laboratory-instruments/brand/shinwa-chemical-industries/shinwa-chemical-industries';
+import { SielcTechnologies } from '../general-laboratory-instruments/brand/sielc-technologies/sielc-technologies';
+import { NanoChrom } from '../general-laboratory-instruments/brand/nano-chrom/nano-chrom';
+import { UctUnitedChemTechnologies } from '../general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 
 @Component({
   selector: 'app-slug-resolver',
@@ -89,13 +92,13 @@ export class SlugResolver implements OnInit {
             this.componentToRender = ShinwaChemicalIndustries;
             break;
           case 'sielc-technologies':
-            this.componentToRender = Shodex;
+            this.componentToRender = SielcTechnologies;
             break;
           case 'nanochrom':
-            this.componentToRender = Shodex;
+            this.componentToRender = NanoChrom;
             break;
           case 'uct':
-            this.componentToRender = Shodex;
+            this.componentToRender = UctUnitedChemTechnologies;
             break;
           case 'nano-micro':
             this.componentToRender = Shodex;
