@@ -26,6 +26,7 @@ import { ShinwaChemicalIndustries } from './general-laboratory-instruments/brand
 import { SielcTechnologies } from './general-laboratory-instruments/brand/sielc-technologies/sielc-technologies';
 import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nano-chrom';
 import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
+import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
 
 const routes: Routes = [
   {

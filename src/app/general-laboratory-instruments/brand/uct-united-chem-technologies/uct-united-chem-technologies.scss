@@ -20,7 +20,7 @@
       text-align: justify;
     }
 
-   .nav-tabs {
+    .nav-tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 20px;
@@ -33,7 +33,7 @@
         display: flex; /* prevents full width background */
         align-items: center;
         border-radius: 8px;
-         padding: 6px 6px;
+        padding: 6px 6px;
         /* REMOVE width:auto and margin-right */
         margin-right: 0;
         h3 {
@@ -140,13 +140,17 @@
       background-color: rgba(0, 0, 0, 0.03); // Lighter stripe color
     }
   }
-
+  img#manifod {
+    width: 300px;
+  }
+  .image, .images{
+    margin: 20px auto;
+  }
   /* ---------- MOBILE ---------- */
   @media (max-width: 768px) {
     h1.main-title {
       font-size: 25px !important;
     }
-
 
     .nav-tabs .list-inline-item {
       flex: 1 1 100% !important; /* 1 per row */
@@ -156,6 +160,12 @@
     }
     h3 {
       font-size: 18px !important;
+    }
+    img#manifod {
+      width: 100%;
+    }
+    .image img{
+      width: 100%;
     }
   }
 }
