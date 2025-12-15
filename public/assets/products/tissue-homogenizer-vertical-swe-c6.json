@@ -11,15 +11,15 @@
   ],
   "product_images": [
     {
-      "src": "Gel-Casting-Stand-BVE-4-ZJ.png",
-      "alt": "Gel Casting Stand (BVE-4-ZJ)"
+      "src": "tissue-homogenizer-vertical-swe-c6.png",
+      "alt": "Tissue Homogenizer (Vertical) (SWE-C6)"
     }
   ],
   "features": [
     {
       "name": "applications",
       "image": {
-        "src": "/images/products/service-bio-application/Gel-Casting-Stand-BVE-4-ZJ.webp",
+        "src": "/images/products/service-bio-application/1_Tissue Homogenizer SWE-C6.webp",
         "alt": "Gel Casting Stand (BVE-4-ZJ)"
       }
     }
