@@ -2949,7 +2949,9 @@
       "gc-columns",
       "flash-chromatography",
       "hplc-accessories",
-      "gc-accessories"
+      "gc-accessories",
+      "all categories",
+      "macharey-nagel"
     ],
     "img_path": "macherey-nagel.jpg",
     "alt": "macherey-nagel",
@@ -2994,7 +2996,9 @@
       "all-categories",
       "hplc-uhplc-columns",
       "spe",
-      "gc-columns"
+      "gc-columns",
+      "biocomma",
+      "all categories"
     ],
     "img_path": "biocomma.png",
     "alt": "AFIAS-10",
@@ -3007,7 +3011,9 @@
     "sub_category_id": [
       "all-categories",
       "hplc-uhplc-columns",
-      "sec-gpc-columns"
+      "sec-gpc-columns",
+      "sepex-technologies",
+      "all categories"
     ],
     "img_path": "sepax.jpg",
     "alt": "sepax",
@@ -3094,8 +3100,10 @@
     "sub_category_id": [
       "all-categories",
       "hplc-uhplc-columns",
+      "all categories",
       "spe",
-      "gc-accessories"
+      "gc-accessories",
+      "uct"
     ],
     "img_path": "uct-logo.png",
     "alt": "UCT",
@@ -3105,7 +3113,9 @@
   {
     "id": "nano-micro",
     "name": "Nano Micro",
-    "sub_category_id": ["all-categories"],
+    "sub_category_id": ["all-categories",
+    "all categories",
+  "nano-micro"],
     "img_path": "Nano-micro.webp",
     "alt": "Nano-micro",
     "keywords": "ChromCore reversed-phase columns, ChromCore C18 columns, ChromCore AQ C18 column, ChromCore Polar C18 column, ChromCore 120 C18-T column,Normal phase HILIC columns, ChromCore NH2 HILIC column, High-purity porous silica particles, High-efficiency HPLC columns, Preparative chromatography columns, Semi-preparative LC columns, Chiral LC columns for enantiomer separation, Coated chiral chromatography column, Bonded chiral chromatography column, Sample preparation SPE products, Solid-phase extraction (SPE) columns",

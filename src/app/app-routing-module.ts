@@ -8,7 +8,6 @@ import { Blog } from './blog/blog';
 import { NotFound } from './not-found/not-found';
 import { Search } from './search/search';
 import { SlugResolver } from './slug-resolver/slug-resolver';
-import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { BlogDetail } from './blog-detail/blog-detail';
 import { ColumnsConsumables } from './columns-consumables/columns-consumables';
 import { CompanyDetail } from './company-detail/company-detail';
@@ -27,11 +26,17 @@ import { SielcTechnologies } from './general-laboratory-instruments/brand/sielc-
 import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nano-chrom';
 import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
+import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
+import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 
 const routes: Routes = [
   {
     path: 'home',
     component: Home,
+  },
+   {
+    path: 'bluk-media',
+    component: BlukMedia,
   },
   {
     path: 'about-us',

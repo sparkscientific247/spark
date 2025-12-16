@@ -1,5 +1,5 @@
 .home-page {
-  margin-top: 90px;
+  margin-top: 1px;
 
   .barnds-logos {
     h2 {
@@ -15,7 +15,7 @@
   .future {
     swiper-container {
       width: 100%;
-      height: 400px;
+      height: 100%;
       --swiper-navigation-color: #fff; // arrows
       // --swiper-pagination-color: #fff;
       --swiper-theme-color: #fff;
@@ -281,7 +281,7 @@
       transition: transform 0.3s ease;
       // display: flex;
       // flex-direction: column;
-      height: 360px;
+      height: 420px;
       // margin: 0px 10px;
       box-shadow: 0 0 20px #333333b5;
       // background-color: #000;
@@ -385,7 +385,31 @@
     }
   }
 }
+.fetured-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
 
+.image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  height: 220px; // SAME HEIGHT FOR ALL IMAGES
+  background: #f5f5f5;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // prevents stretching
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    animation: fadeUp 0.6s ease forwards;
+  }
+
+  &:hover img {
+    transform: scale(1.08);
+  }
+}
+}
 @media screen and (max-width: 765px) {
   .vertical-card {
     margin: 0px 20px;

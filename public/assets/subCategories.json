@@ -412,5 +412,41 @@
     "name": "SEC/ GPC Columns ",
     "category_id": "columns-consumables",
     "category_name": "Columns & Consumables"
+  },
+   {
+    "id": "all categories",
+    "name": "All Categories",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
+  },
+  {
+    "id": "macharey-nagel",
+    "name": "Macharey Nagel",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
+  },
+  {
+    "id": "biocomma",
+    "name": "Biocomma",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
+  },
+  {
+    "id": "sepex-technologies",
+    "name": "Sepax Bioscience",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
+  },
+  {
+    "id": "uct",
+    "name": "UCT",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
+  },
+  {
+    "id": "nano-micro",
+    "name": "Nano Micro",
+    "category_id": "bluk-media",
+    "category_name": "Bluk media"
   }
 ]

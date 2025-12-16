@@ -56,6 +56,7 @@ import { SielcTechnologies } from './general-laboratory-instruments/brand/sielc-
 import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nano-chrom';
 import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
+import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 @NgModule({
   declarations: [
     App,
@@ -101,7 +102,8 @@ import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nan
     SielcTechnologies,
     NanoChrom,
     UctUnitedChemTechnologies,
-    NanoMicro
+    NanoMicro,
+    BlukMedia
   ],
   imports: [
     BrowserModule,

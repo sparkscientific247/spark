@@ -83,7 +83,7 @@
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
- {
+  {
     "id": "instruments",
     "name": "Instruments",
     "img_path": "",
@@ -96,6 +96,12 @@
     "img_path": "",
     "type": "columns-consumables",
     "type_id": "columns-consumables"
-  }  
-
+  },
+   {
+    "id": "bluk-media",
+    "name": "Bluk media",
+    "img_path": "",
+    "type": "bluk-media",
+    "type_id": "bluk-media"
+  }
 ]
