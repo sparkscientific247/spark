@@ -14,37 +14,42 @@
       >
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img
-              src="/images/home-page/home-banner-1.png"
-              class="d-block w-100"
-            />
+            <img src="/images/home-page/banners/h-2.jpg" class="d-block w-100" />
             <h1 class="position-absolute banner-text">
-              Innovative Scientific Solutions for Every Laboratory Need.
+              <span>Reliable Lab Instruments</span>  <br /> Designed for Accuracy and
+              Performance.
             </h1>
           </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img
-              src="/images/home-page/home-banner-21.png"
-              class="d-block w-100"
-            />
+            <img src="/images/home-page/banners/h-1.jpg" class="d-block w-100" />
             <h1 class="position-absolute banner-text">
-              Reliable Lab Instruments Designed for Accuracy and Performance.
+              <span> Innovative Scientific Solutions </span>  <br /> for Every
+              Laboratory Need.
             </h1>
           </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img
-              src="/images/home-page/home-banner-3.png"
-              class="d-block w-100"
-            />
+            <img src="/images/home-page/banners/h-3.jpg" class="d-block w-100" />
             <h1 class="position-absolute banner-text">
-              Trusted Health-Care Solutions for Better Safety and Well-Being.
+              <span>Trusted Health-Care Solutions</span>  <br /> for Better Safety and
+              Well-Being.
             </h1>
+          </span>
+        </swiper-slide>
+        <swiper-slide class="position-relative">
+          <span class="banner-overlay">
+            <img src="/images/home-page/lyo.jpg" class="d-block w-100" />
+            <div class="position-absolute banner-text">
+              <span> Trusted Health-Care Solutions</span> for Better Safety and
+              Well-Being.
+          <br />
+              <button class="know-more">Know More</button>
+            </div>
           </span>
         </swiper-slide>
       </swiper-container>
@@ -76,9 +81,11 @@
         >
           <div class="icon accuracy mb-3"></div>
           <h5 class="h5_22 fw-bold">Accuracy</h5>
-          <p>
+          <p style="text-align: justify">
             Designed for superior precision, dependable performance, and
-            reproducible outcomes.
+            reproducible outcomes. Rigorous quality control and validation
+            processes ensure consistent and trustworthy results across
+            applications.
           </p>
         </div>
 
@@ -89,9 +96,10 @@
         >
           <div class="icon innovation mb-3"></div>
           <h5 class="h6_20 fw-bold">Innovation</h5>
-          <p>
+          <p style="text-align: justify">
             Advanced technologies and automation engineered to elevate research
-            efficiency.
+            efficiency. Continuous R&D drives the development of next-generation
+            solutions that keep laboratories ahead of evolving challenges.
           </p>
         </div>
 
@@ -102,9 +110,10 @@
         >
           <div class="icon support mb-3"></div>
           <h5 class="h6_20 fw-bold">Support</h5>
-          <p>
+          <p style="text-align: justify">
             End-to-end technical assistance, expert guidance, and comprehensive
-            training.
+            training. Dedicated specialists provide rapid response and tailored
+            solutions throughout the entire customer journey.
           </p>
         </div>
 
@@ -115,9 +124,10 @@
         >
           <div class="icon global-brands mb-3"></div>
           <h5 class="h6_20 fw-bold">Global Brands</h5>
-          <p>
+          <p style="text-align: justify">
             Strategic partnerships with world-leading manufacturers to ensure
-            top-tier product quality.
+            top-tier product quality. A globally curated portfolio delivers
+            proven reliability, compliance, and long-term value.
           </p>
         </div>
       </div>
@@ -259,27 +269,61 @@
       <div class="cards px-5 pb-5" data-aos="zoom-in" data-aos-delay="300">
         <div class="row">
           <div class="fetured-images">
-            <div class="image">
-              <img src="/images/home-page/DG1616-1.png" alt="" />
+            <div class="per-son">
+              <a [routerLink]="['/magnetic-hotplate-stirrer/ms-h-proa']">
+                <div class="image">
+                  <img src="/images/home-page/MS-H-ProA-1.png" alt="" />
+                </div>
+                <h3>MS-H-ProA</h3>
+              </a>
             </div>
-            <div class="image">
-              <img src="/images/home-page/DM1424.png" alt="" />
+            <div class="per-son">
+              <a [routerLink]="['/high-speed-centrifuges/dg1616']">
+                <div class="image">
+                  <img src="/images/home-page/DG1616-1.png" alt="DG1616" />
+                </div>
+                <h3>DG1616</h3>
+              </a>
             </div>
-            <div class="image">
-              <img src="/images/home-page/HB105-S1.png" alt="" />
-            </div>
-            <div class="image">
-              <img src="/images/home-page/HB60-S.png" alt="" />
-            </div>
-             <div class="image">
-              <img src="/images/home-page/home-banner-2.png" alt="" />
-            </div>
-            <div class="image">
-              <img src="/images/home-page/MS10-H500-Pro（1）.png" alt="" />
-            </div>
-             <!-- <div class="image">
-              <img src="/images/home-page/MS-H-ProA-1.png" alt="" />
+
+            <!-- <div class="per-son">
+              <a [routerLink]="['/high-speed-centrifuges/dm-1424']">
+                <div class="image">
+                  <img src="/images/home-page/DM1424.png" alt="DM1424" />
+                </div>
+                <h3>DM1424</h3>
+              </a>
             </div> -->
+
+            <div class="per-son">
+              <a [routerLink]="['/heating-blocks/hb105-s1']">
+                <div class="image">
+                  <img src="/images/home-page/HB105-S1.png" alt="HB105 S1" />
+                </div>
+                <h3>HB105 S1</h3>
+              </a>
+            </div>
+
+            <div class="per-son">
+              <a [routerLink]="['/digital-dry-baths/hb60-s']">
+                <div class="image">
+                  <img src="/images/home-page/HB60-S.png" alt="HB60 S" />
+                </div>
+                <h3>HB60 S</h3>
+              </a>
+            </div>
+
+            <div class="per-son">
+              <a [routerLink]="['/magnetic-hotplate-stirrer/ms-h-prot']">
+                <div class="image">
+                  <img
+                    src="/images/home-page/home-banner-2.png"
+                    alt="MS-H-ProT"
+                  />
+                </div>
+                <h3>MS-H-ProT</h3>
+              </a>
+            </div>
           </div>
           <!-- <div class="col-12 col-md-12 mb-4 mb-md-0 text-start"> -->
           <!-- <h2 class="fw-bold text-red">Sparkling Solutions for Growth</h2> -->

@@ -76,7 +76,11 @@
                 >
               </li>
               <li>
-                <a routerLink="/bluk-media" class="dropdown-item" routerLinkActive="active">
+                <a
+                  routerLink="/bluk-media"
+                  class="dropdown-item"
+                  routerLinkActive="active"
+                >
                   Bulk media</a
                 >
               </li>
@@ -138,7 +142,7 @@
             </a>
           </li> -->
         </ul>
-       <!-- <form class="d-flex search-form" role="search">
+        <!-- <form class="d-flex search-form" role="search">
   <input
     class="form-control me-2"
     type="search"
@@ -147,19 +151,17 @@
     (click)="goToSearch()"
   />
 </form> -->
-<form class="search-form" role="search" (submit)="goToSearch()">
-  <input
-    type="search"
-    placeholder="Search......"
-    aria-label="Search"
-    (click)="goToSearch()"
-  />
-  <div class="search-icon" (click)="goToSearch()">
-    <img src="/images/home-page/search.png" alt="Search" />
-  </div>
-</form>
-
-
+        <form class="search-form" role="search" (submit)="goToSearch()">
+          <input
+            type="search"
+            placeholder="Search......"
+            aria-label="Search"
+            (click)="goToSearch()"
+          />
+          <div class="search-icon" (click)="goToSearch()">
+            <img src="/images/home-page/search.png" alt="Search" />
+          </div>
+        </form>
       </div>
     </div>
   </nav>

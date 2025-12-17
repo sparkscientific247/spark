@@ -28,13 +28,14 @@ import { UctUnitedChemTechnologies } from './general-laboratory-instruments/bran
 import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
+import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
 
 const routes: Routes = [
   {
     path: 'home',
     component: Home,
   },
-   {
+  {
     path: 'bluk-media',
     component: BlukMedia,
   },
@@ -45,6 +46,10 @@ const routes: Routes = [
   {
     path: 'news-and-events',
     component: NewsAndEvents,
+  },
+  {
+    path: 'privacy-policy-statement',
+    component: PrivacyPolicyStatement,
   },
   {
     path: 'verticals',
@@ -92,9 +97,12 @@ const routes: Routes = [
   { path: 'thermo-fisher-scientific', component: ThermoFisherScientific },
   { path: 'poly-lc', component: PolyLc },
   { path: 'shinwa-chemical-industries', component: ShinwaChemicalIndustries },
- { path: 'sielc-technologies', component: SielcTechnologies },
+  { path: 'sielc-technologies', component: SielcTechnologies },
   { path: 'nano-chrom', component: NanoChrom },
-   { path: 'uct-united-chem-technologies', component: UctUnitedChemTechnologies },
+  {
+    path: 'uct-united-chem-technologies',
+    component: UctUnitedChemTechnologies,
+  },
   { path: 'search', component: Search },
   // Dynamic routes for subcategories and products
   // This will match any subcategory or product slug

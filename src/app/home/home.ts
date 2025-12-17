@@ -84,7 +84,14 @@ breakpointsConfig = {
 
   private hasStartedCounting = false;
 
-  ngOnInit(): void {
+ ngOnInit(): void {
+    // Scroll to top when page opens
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'smooth' // optional, remove if instant scroll is preferred
+    });
+
     Aos.init({
       duration: 1000,
       once: true,

@@ -25,39 +25,31 @@
               Who We Are
             </h1>
             <div class="para mt_20">
-                <div class="container">
-              <p class="text_color mb-2" data-aos="zoom-in" data-aos-delay="500">
-                Spark Scientific is a wholly owned subsidiary of an Indian
-                company that has over 35 years of presence in India. While the
-                parent company caters to the scientific research community to
-                meet their specialized instruments need, Spark Scientific will
-                focus on 4 specific markets verticals - Chromatography
-                consumables, In-Vitro Diagnostics, Life Sciences and General Lab
-                Instruments.
-              </p>
-              <p class="text_color mb-2" data-aos="zoom-in" data-aos-delay="600">
-                Customer expectations and deliverables are different for capital
-                equipments and off-the-shelf/ready-to-use instruments and
-                consumables and Spark Scientific operations aims to address the
-                demands of customers better as an independent entity.
-                Headquartered in Hyderabad, Central India, Spark Scientific has
-                presence in multiple cities across India offering sales and post
-                sales support.
-              </p>
-              <p class="text_color mb-3" data-aos="zoom-in" data-aos-delay="700">
-                Available for Qualified Purchasers only. Qualified Purchasers
-                purchasing an eligible Mac/iPad (“Eligible Product”) with
-                eligible AirPods/accessory (“Promotion Product”) from a
-                Qualifying Location through September 30, 2025 will receive
-                Promotion Savings (up to $199, not to exceed the price of the
-                Promotion Product). Customers will be charged for all items in
-                their cart, including the Promotion Product. Only one Promotion
-                Product per Eligible Product per Qualified Purchaser. Offer
-                subject to availability. While supplies last. Additional
-                restrictions apply. View full offer terms here.F
-              </p>
+              <div class="container">
+                <p
+                  class="text_color mb-2"
+                  data-aos="zoom-in"
+                  data-aos-delay="500"
+                >
+                  Spark Scientific Pvt Ltd is a fully owned subsidiary of an
+                  Indian company with more than 35 years of scientific history.
+                  Its headquarters are in Hyderabad, and it has branches all
+                  over India. We are experts in General Lab Instruments like
+                  centrifuges, thermal cyclers, gel systems, liquid handlers,
+                  dispensers, and bulk media prep that power workflows in
+                  chemistry, biology, the environment, forensics, food, and
+                  medicine. Life Sciences & Diagnostics sells PCR solutions,
+                  molecular reagents, cell culture, IVD kits, analyzers, and
+                  bulk culture media for research and healthcare that is very
+                  accurate. Columns & Consumables makes sure that chromatography
+                  is done well with HPLC/UHPLC columns, standards, vials,
+                  filters, solvents, and bulk media that give consistent
+                  results. Independent operations connect Indian labs with
+                  global innovation by providing fast service, expert support,
+                  bulk purchasing, nationwide installation, and post-sales care.
+                </p>
+              </div>
             </div>
-          </div>
           </div>
         </div>
       </div>
@@ -65,9 +57,7 @@
     <div class="our-team mt_20">
       <div class="heading text-center">
         <h4 class="text_color" data-aos="zoom-in">Meet Our Experts</h4>
-        <h2 class="h2_28 pt-2 color" data-aos="zoom-in">
-          Guiding You Forward
-        </h2>
+        <h2 class="h2_28 pt-2 color" data-aos="zoom-in">Guiding You Forward</h2>
       </div>
       <div class="team-members mt_20">
         <div class="container">
@@ -126,32 +116,35 @@
     </div>
 
     <div class="trusted">
-  <div class="container my-5">
-    <h2 class="text-center h2_28 mb-3" data-aos="zoom-in" data-aos-delay="200">
-      <strong>Trusted </strong>
-      <span style="color: red">Partners</span>
-    </h2>
-    <p class="text-center mb-5" data-aos="zoom-in" data-aos-delay="300">
-      Collaborating with industry leaders to deliver cutting-edge scientific solutions and drive innovation across multiple research domains.
-    </p>
+      <div class="container my-5">
+        <h2
+          class="text-center h2_28 mb-3"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          <strong>Trusted </strong>
+          <span style="color: red">Partners</span>
+        </h2>
+        <p class="text-center mb-5" data-aos="zoom-in" data-aos-delay="300">
+          Collaborating with industry leaders to deliver cutting-edge scientific
+          solutions and drive innovation across multiple research domains.
+        </p>
 
-    <div class="partners-container">
-      <div
-    *ngFor="let partner of partners; let i = index"
-    class="partner-card"
-    [ngClass]="{ 'active': hoveredIndex === i }"
-    (mouseenter)="onMouseEnter(i)"
-    (mouseleave)="onMouseLeave()"
-    data-aos="zoom-in"
-    data-aos-delay="500"
-
-  >
-        <img [src]="partner.img" alt="Icon" />
-        <p>{{ partner.description }}</p>
+        <div class="partners-container">
+          <div
+            *ngFor="let partner of partners; let i = index"
+            class="partner-card"
+            [ngClass]="{ 'active': hoveredIndex === i }"
+            (mouseenter)="onMouseEnter(i)"
+            (mouseleave)="onMouseLeave()"
+            data-aos="zoom-in"
+            data-aos-delay="500"
+          >
+            <img [src]="partner.img" alt="Icon" />
+            <p>{{ partner.description }}</p>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-
   </div>
 </section>

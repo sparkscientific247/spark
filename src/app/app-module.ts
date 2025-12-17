@@ -57,6 +57,7 @@ import { NanoChrom } from './general-laboratory-instruments/brand/nano-chrom/nan
 import { UctUnitedChemTechnologies } from './general-laboratory-instruments/brand/uct-united-chem-technologies/uct-united-chem-technologies';
 import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
+import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
 @NgModule({
   declarations: [
     App,
@@ -103,7 +104,8 @@ import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-medi
     NanoChrom,
     UctUnitedChemTechnologies,
     NanoMicro,
-    BlukMedia
+    BlukMedia,
+    PrivacyPolicyStatement
   ],
   imports: [
     BrowserModule,
