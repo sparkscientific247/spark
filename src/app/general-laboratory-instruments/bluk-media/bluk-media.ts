@@ -2,6 +2,7 @@ import { Component, AfterViewInit, OnInit, signal, computed } from '@angular/cor
 import Aos from 'aos';
 import { DataService } from '../../services/data-service';
 import { filter, map, Observable } from 'rxjs';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-bluk-media',
@@ -30,7 +31,8 @@ export class BlukMedia  implements OnInit, AfterViewInit{
   private allProducts = signal<any[]>([]);
 
   constructor(
-    private dataService: DataService
+    private dataService: DataService,
+    private router: Router
   ) { }
 
   ngOnInit(): void {
@@ -71,8 +73,9 @@ export class BlukMedia  implements OnInit, AfterViewInit{
     this.selectedCategory.set(categoryId);
   }
 
-  redirectTo(product_id: any): string {
-    return '/columns-and-consumables/' + product_id;
+  redirectTo(product_id: any): void {
+    // return '/columns-and-consumables/' + product_id;
+    this.router.navigate(['/columns-and-consumables/' + product_id], { fragment: 'bulk-media' });
   }
 
 }

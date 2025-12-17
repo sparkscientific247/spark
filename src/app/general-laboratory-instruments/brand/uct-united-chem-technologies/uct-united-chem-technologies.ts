@@ -1,4 +1,5 @@
 import { Component, ElementRef, ViewChild } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
 
 @Component({
   selector: 'app-uct-united-chem-technologies',
@@ -7,7 +8,12 @@ import { Component, ElementRef, ViewChild } from '@angular/core';
   styleUrl: './uct-united-chem-technologies.scss'
 })
 export class UctUnitedChemTechnologies {
-@ViewChild('reversedPhaseHilicSection') reversedPhaseHilicSection!: ElementRef;
+  @ViewChild('reversedPhaseHilicSection') reversedPhaseHilicSection!: ElementRef;
+
+  constructor(
+    private route: ActivatedRoute
+  ) { }
+
   ngOnInit(): void {
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -27,5 +33,26 @@ export class UctUnitedChemTechnologies {
 
   scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  ngAfterViewInit() {
+    this.route.fragment.subscribe(fragment => {
+      if (fragment) {
+        setTimeout(() => {
+          const el = document.getElementById(fragment);
+          if (el) {
+            const headerOffset = 70; // 👈 your sticky header height
+            const elementPosition = el.getBoundingClientRect().top;
+            const offsetPosition =
+              elementPosition + window.pageYOffset - headerOffset;
+
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      }
+    });
   }
 }

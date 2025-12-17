@@ -35,7 +35,7 @@
           <div class="row">
             @for (product of getCCProducts(); track $index) {
             <div class="col-12 col-md-4 mb-4">
-              <a [routerLink]="redirectTo(product.id)" class="text-decoration-none text-dark">
+              <a (click)="redirectTo(product.id)" class="text-decoration-none text-dark cursor-pointer">
                 <div class="partner-card">
                   <img [src]="'/images/columns-consumables/C&C/bulk-media/' + product.img_path" [alt]="product.name" class="img-fluid mb-2" />
                   <p>{{ product.description }}</p>
