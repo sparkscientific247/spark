@@ -58,6 +58,7 @@ import { UctUnitedChemTechnologies } from './general-laboratory-instruments/bran
 import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nano-micro';
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
+import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions';
 @NgModule({
   declarations: [
     App,
@@ -105,7 +106,8 @@ import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-polic
     UctUnitedChemTechnologies,
     NanoMicro,
     BlukMedia,
-    PrivacyPolicyStatement
+    PrivacyPolicyStatement,
+    TermsAndConditions
   ],
   imports: [
     BrowserModule,

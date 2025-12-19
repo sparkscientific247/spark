@@ -6,7 +6,7 @@
         slides-per-view="1"
         space-between="20"
         loop="false"
-        autoplay-delay="3000"
+        autoplay-delay="5000"
         data-aos="zoom-in"
         data-aos-delay="300"
         navigation
@@ -14,40 +14,49 @@
       >
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img src="/images/home-page/banners/h-2.jpg" class="d-block w-100" />
-            <h1 class="position-absolute banner-text">
-              <span>Reliable Lab Instruments</span>  <br /> Designed for Accuracy and
-              Performance.
-            </h1>
+            <img
+              src="/images/home-page/banners/spark-home-1.jpeg"
+              class="d-block w-100"
+            />
+            <!-- <h1 class="position-absolute banner-text">
+              <span>Reliable Lab Instruments</span> <br />
+              Designed for Accuracy and Performance.
+            </h1> -->
           </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img src="/images/home-page/banners/h-1.jpg" class="d-block w-100" />
-            <h1 class="position-absolute banner-text">
-              <span> Innovative Scientific Solutions </span>  <br /> for Every
-              Laboratory Need.
-            </h1>
+            <img
+              src="/images/home-page/banners/spark-home-2.jpeg"
+              class="d-block w-100"
+            />
+            <!-- <h1 class="position-absolute banner-text">
+              <span> Innovative Scientific Solutions </span> <br />
+              for Every Laboratory Need.
+            </h1> -->
           </span>
         </swiper-slide>
 
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img src="/images/home-page/banners/h-3.jpg" class="d-block w-100" />
-            <h1 class="position-absolute banner-text">
-              <span>Trusted Health-Care Solutions</span>  <br /> for Better Safety and
-              Well-Being.
-            </h1>
+            <img
+              src="/images/home-page/banners/spark-home-3.jpeg"
+              class="d-block w-100"
+            />
+            <!-- <h1 class="position-absolute banner-text">
+              <span>Trusted Health-Care Solutions</span> <br />
+              for Better Safety and Well-Being.
+            </h1> -->
           </span>
         </swiper-slide>
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
-            <img src="/images/home-page/lyo.jpg" class="d-block w-100" />
+            <img
+              src="/images/home-page/banners/banner04.jpeg"
+              class="d-block w-100"
+            />
             <div class="position-absolute banner-text">
-              <span> Trusted Health-Care Solutions</span> for Better Safety and
-              Well-Being.
-          <br />
               <button class="know-more">Know More</button>
             </div>
           </span>
@@ -272,15 +281,29 @@
             <div class="per-son">
               <a [routerLink]="['/magnetic-hotplate-stirrer/ms-h-proa']">
                 <div class="image">
-                  <img src="/images/home-page/MS-H-ProA-1.png" alt="" />
+                  <img src="/images/home-page/banners/MS-H-ProA-1.png" alt="" />
                 </div>
                 <h3>MS-H-ProA</h3>
               </a>
             </div>
             <div class="per-son">
+              <a [routerLink]="['/magnetic-hotplate-stirrer/ms-h-prot']">
+                <div class="image">
+                  <img
+                    src="/images/home-page/banners/MS-H-Prot-1.png"
+                    alt="HB105 S1"
+                  />
+                </div>
+                <h3>MS-H-ProT</h3>
+              </a>
+            </div>
+            <div class="per-son">
               <a [routerLink]="['/high-speed-centrifuges/dg1616']">
                 <div class="image">
-                  <img src="/images/home-page/DG1616-1.png" alt="DG1616" />
+                  <img
+                    src="/images/home-page/banners/DG1616R-1.png"
+                    alt="DG1616"
+                  />
                 </div>
                 <h3>DG1616</h3>
               </a>
@@ -294,34 +317,28 @@
                 <h3>DM1424</h3>
               </a>
             </div> -->
-
             <div class="per-son">
-              <a [routerLink]="['/heating-blocks/hb105-s1']">
-                <div class="image">
-                  <img src="/images/home-page/HB105-S1.png" alt="HB105 S1" />
-                </div>
-                <h3>HB105 S1</h3>
-              </a>
-            </div>
-
-            <div class="per-son">
-              <a [routerLink]="['/digital-dry-baths/hb60-s']">
-                <div class="image">
-                  <img src="/images/home-page/HB60-S.png" alt="HB60 S" />
-                </div>
-                <h3>HB60 S</h3>
-              </a>
-            </div>
-
-            <div class="per-son">
-              <a [routerLink]="['/magnetic-hotplate-stirrer/ms-h-prot']">
+              <a [routerLink]="['/li-cor-bio/d-digit-gel-scanner']">
                 <div class="image">
                   <img
-                    src="/images/home-page/home-banner-2.png"
+                    src="/images/home-page/banners/d-digit-gel-scanner.png"
                     alt="MS-H-ProT"
                   />
                 </div>
-                <h3>MS-H-ProT</h3>
+                <h3>D-DiGit® Gel Scanner</h3>
+              </a>
+            </div>
+            <div class="per-son">
+              <a
+                [routerLink]="['/rwd/m1324r-high-speed-refrigerated-microcentrifuge']"
+              >
+                <div class="image">
+                  <img
+                    src="/images/home-page/banners/M1324R High-Speed.png"
+                    alt="HB60 S"
+                  />
+                </div>
+                <h3>M1324R High-Speed Refrigerated Microcentrifuge</h3>
               </a>
             </div>
           </div>
@@ -389,12 +406,27 @@
       <h2 class="color h2_28 pb-3" data-aos="zoom-in">
         <span class="text-black">Our</span> Brands
       </h2>
-      <img
+      <!-- <img
         src="/images/home-page/home-page-brands-banner.webp"
         class="img-fluid w-100"
         alt="Brands Banner"
         data-aos="zoom-in"
-      />
+      /> -->
+      <div class="video">
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          style="max-width: 100%; height: auto"
+        >
+          <source
+            src="/images/home-page/banners/our-brand-1.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
     </div>
   </div>
 
@@ -408,12 +440,11 @@
               News & Events
             </h2>
             <p class="text mb-4" data-aos="zoom-in" data-aos-delay="600">
-              Stay informed with the latest updates from Spark. From new product
-              launches and technological advancements to our participation in
-              industry events and exhibitions, this section brings you all the
-              important news. Discover how Spark continues to innovate and
-              engage with the scientific community through impactful events and
-              announcements.
+              Stay connected with Spark for the latest product launches,
+              technological advancements, and highlights from key industry
+              events and exhibitions. Discover how we continue to innovate,
+              collaborate, and support the scientific community through
+              meaningful progress and impactful updates.
             </p>
             <button
               class="btn btn-primary"
@@ -427,12 +458,12 @@
             <div class="card mb-3 p-4 shadow-sm border-0">
               <div class="card-body" data-aos="zoom-in" data-aos-delay="600">
                 <p class="card-text mb-2">
-                  <small class="month">● June 2025</small>
+                  <small class="month">● Jan 2026</small>
                 </p>
                 <div class="inline-content">
                   <h5 class="card-title fw-bold" (click)="goToNewsEvents()">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                    do eiusmod tempor incididunt ut labore et dolore magna.
+                    Join us at Pharmalab Chem Expo 2026, Vizag, from 6th–8th
+                    January at Stall D09A.
                   </h5>
                   <span
                     class="float-end text-secondary fs-4 arrow-icon"
@@ -446,12 +477,12 @@
             <div class="card mb-3 p-4 shadow-sm border-0">
               <div class="card-body" data-aos="zoom-in" data-aos-delay="700">
                 <p class="card-text mb-2">
-                  <small class="month">● June 2025</small>
+                  <small class="month">● Feb 2026</small>
                 </p>
                 <div class="inline-content">
                   <h5 class="card-title fw-bold" (click)="goToNewsEvents()">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                    do eiusmod tempor incididunt ut labore et dolore magna.
+                    Visit us at Pharmalab Chem Expo 2026, Indore, scheduled from
+                    5th–7th February, at Stall C-2.
                   </h5>
                   <span
                     class="float-end text-orange fs-4 arrow-icon-highlight"

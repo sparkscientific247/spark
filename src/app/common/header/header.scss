@@ -12,7 +12,6 @@
       border: 1px solid #eee;
     }
 
-
     .navbar-brand img {
       width: 120px;
       height: auto;
@@ -40,11 +39,9 @@
             color: #ff0000;
           }
         }
-        i.fa{
+        i.fa {
           font-size: 22px;
         }
-
-
 
         // 👉 Show dropdown on hover
         &.dropdown:hover .dropdown-menu {
@@ -79,63 +76,61 @@
     }
   }
 
-.search-form {
-  position: relative;
-  display: flex;
-  align-items: center;
-  width: 280px;
-}
+  .search-form {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 280px;
+  }
 
-.search-form input {
-  border: 2px solid #ff0000;        /* Red border */
-  border-radius: 20px;               /* Rounded corners */
-  padding: 8px 50px 8px 16px;       /* Right padding for icon space */
-  background-color: #fff;
-  box-shadow: none;
-  font-size: 16px;
-  font-weight: 700;                  /* Bold text */
-  width: 100%;
-  cursor: pointer;
-  transition: width 0.3s ease;
-  color: #000;
-}
+  .search-form input {
+    border: 2px solid #ff0000; /* Red border */
+    border-radius: 20px; /* Rounded corners */
+    padding: 8px 50px 8px 16px; /* Right padding for icon space */
+    background-color: #fff;
+    box-shadow: none;
+    font-size: 16px;
+    font-weight: 700; /* Bold text */
+    width: 100%;
+    cursor: pointer;
+    transition: width 0.3s ease;
+    color: #000;
+  }
 
-.search-form input::placeholder {
-  font-weight: 700;                  /* Bold placeholder */
-  color: #000;
-}
-// .search-form input { border: 2px solid #ff0000; /* Red border */ border-radius: 20px; /* Rounded corners */ padding: 8px 40px 8px 12px; /* Right padding for icon */ background-color: #fff; box-shadow: none; font-size: 16px; width: 220px; cursor: pointer; transition: width 0.3s ease; /* Search icon */ background-image: url('/images/home-page/search.png'); background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px; }
-/* Search icon container */
-.search-icon {
-  position: absolute;
-  top: 50%;
-  right: 0px;
-  transform: translateY(-50%);
-  background-color: #ff0000;         /* Red circle */
-  width: 41px;
-  height: 40px;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  cursor: pointer;
-}
+  .search-form input::placeholder {
+    font-weight: 700; /* Bold placeholder */
+    color: #000;
+  }
+  // .search-form input { border: 2px solid #ff0000; /* Red border */ border-radius: 20px; /* Rounded corners */ padding: 8px 40px 8px 12px; /* Right padding for icon */ background-color: #fff; box-shadow: none; font-size: 16px; width: 220px; cursor: pointer; transition: width 0.3s ease; /* Search icon */ background-image: url('/images/home-page/search.png'); background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px; }
+  /* Search icon container */
+  .search-icon {
+    position: absolute;
+    top: 50%;
+    right: 0px;
+    transform: translateY(-50%);
+    background-color: #ff0000; /* Red circle */
+    width: 41px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
 
-/* Search icon image */
-.search-icon img {
-  width: 18px;
-  height: 18px;
-  filter: brightness(0) invert(1); /* Make icon white */
-}
+  /* Search icon image */
+  .search-icon img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1); /* Make icon white */
+  }
 
-
-.search-form input:focus {
-  outline: none;
-  /* Optional focus styles */
-  /* border-color: #ff0000; */
-  /* box-shadow: 0 0 5px #ff0000; */
-}
-
+  .search-form input:focus {
+    outline: none;
+    /* Optional focus styles */
+    /* border-color: #ff0000; */
+    /* box-shadow: 0 0 5px #ff0000; */
+  }
 }
 
 // Mobile text alignment
@@ -149,11 +144,15 @@
   .navi-bar .navbar .nav-link {
     text-align: left !important;
     padding-left: 16px;
+    font-size: 16px !important;
   }
 
   .navi-bar .navbar .dropdown-menu .dropdown-item {
     text-align: left !important;
     padding-left: 20px;
+          color: #000;
+    font-size: 16px;
+    font-weight: 600;
   }
   .navi-bar .navbar .navbar-nav .nav-item:not(:first-child)::before {
     content: none !important; /* Remove the divider on mobile */
@@ -162,5 +161,29 @@
 @media (max-width: 768px) {
   .search-form input {
     width: 180px;
+    margin: 0px 20px;
+  }
+  .navi-bar .navbar-collapse {
+    background-color: #fff; // Navbar bg when expanded
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .navi-bar .navbar-nav {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navi-bar .nav-item {
+    width: 100%;
+    border-bottom: 1px solid #ccc; // Underline color
+    margin-bottom: 5px; // Optional spacing
+    padding-bottom: 5px;
+  }
+
+  .navi-bar .nav-link {
+    padding: 10px 20px;
+  }
+  .navi-bar .search-icon {
+    right: 20px;
   }
 }

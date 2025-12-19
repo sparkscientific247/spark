@@ -29,6 +29,7 @@ import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nan
 import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/general-laboratory-instruments/general-laboratory-instruments';
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
+import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions';
 
 const routes: Routes = [
   {
@@ -50,6 +51,10 @@ const routes: Routes = [
   {
     path: 'privacy-policy-statement',
     component: PrivacyPolicyStatement,
+  },
+  {
+    path: 'terms-and-conditions',
+    component: TermsAndConditions,
   },
   {
     path: 'verticals',
