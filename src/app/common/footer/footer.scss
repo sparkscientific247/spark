@@ -161,3 +161,17 @@
 p {
   color: #fff;
 }
+.bottom-footer {
+  position: relative;
+  background: #363739;
+  color: #fff;
+  padding: 20px 0px 19px 0px;
+  .copyright {
+    color: #fff;
+    a,
+  span {
+    color: #ff0000;
+    font-weight: 500;
+  }
+}
+}
