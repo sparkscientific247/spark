@@ -104,7 +104,7 @@
       font-family: Arial, sans-serif;
       user-select: none;
 
-      i.fas.fa-map-marker-alt {
+      i.fas.fa-satellite {
         color: #f13d3d;
         font-size: 24px;
         position: relative;
@@ -153,7 +153,50 @@
         z-index: 5;
       }
     }
+    /* Tooltip */
+    .location-tooltip {
+      position: absolute;
+      bottom: 150%;
+      left: 50%;
+      transform: translateX(-50%);
+      display: block;
+      background: white;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-top: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      position: relative;
+      z-index: 20;
+      line-height: 1.5;
+      border-radius: 8px;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s;
+      z-index: 10;
+    }
 
+    .location-tooltip strong {
+      color: #ff0000;
+    }
+
+    .location-tooltip::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 8px solid transparent;
+      border-top-color: #fff;
+    }
+
+    .location-marker:hover .location-tooltip {
+      opacity: 1;
+      visibility: visible;
+      bottom: 105%;
+    }
     /* Ping animation */
     @keyframes ping {
       0% {
@@ -168,14 +211,14 @@
     }
 
     .stats {
-      padding: 3rem 1rem;
+      padding: 0rem 0rem;
 
       .stats-container {
-        max-width: 1005px;
+        max-width: 100%;
         margin: 0 auto;
         display: flex;
         flex-direction: column;
-        gap: 1.5rem;
+        gap: 2rem;
         position: relative;
 
         &::before {
@@ -184,7 +227,7 @@
           left: 38px;
           top: 0;
           bottom: 0;
-          border-left: 2px dashed #f0b6b6;
+          border-left: 2px dashed #ff0000;
         }
       }
 
@@ -221,7 +264,7 @@
 
         .content {
           h3 {
-            font-size: 27px;
+            font-size: 25px;
             font-weight: 700;
             color: #222;
 
@@ -233,13 +276,13 @@
           h4 {
             color: #ff0000;
             font-weight: 700;
-            font-size: 19px;
+            font-size: 17px;
             margin: 0.25rem 0;
           }
 
           p {
             color: #333;
-            font-size: 18px;
+            font-size: 16px;
           }
         }
       }
@@ -264,6 +307,35 @@
       box-shadow: 0 8px 20px #ff0000;
     }
   }
+  .office-cards {
+  .office-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+
+    h5 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #ff0000;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      margin: 0;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+  }
+}
+
   @media screen and (max-width: 765px) {
     .about-us-banner img {
       height: 200px;

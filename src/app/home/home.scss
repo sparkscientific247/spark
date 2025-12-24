@@ -5,6 +5,9 @@
     h2 {
       color: #ff0000;
       text-align: center;
+      margin-bottom: 0px;
+      padding-top: 15px;
+      background-color:#f9f9f9 ;
     }
   }
 
@@ -183,7 +186,7 @@
     }
 
     .support {
-      background-image: url("/images/home-page/Support.svg");
+      background-image: url("/images/home-page/End to End.svg");
     }
 
     .global-brands {
@@ -272,6 +275,7 @@
   }
 
   .Contact-us {
+    display: none;
     .contact-us-text {
       display: flex;
       justify-content: space-around;
@@ -412,8 +416,7 @@
     }
   }
 }
-.fetured-images {
-  display: grid;
+.featured-swiper {
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 16px;
 
