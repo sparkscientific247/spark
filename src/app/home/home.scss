@@ -2,12 +2,13 @@
   margin-top: 1px;
 
   .barnds-logos {
+    background-color:#f9f9f9 ;
     h2 {
       color: #ff0000;
       text-align: center;
       margin-bottom: 0px;
       padding-top: 15px;
-      background-color:#f9f9f9 ;
+
     }
   }
 
@@ -451,6 +452,59 @@
     text-align: center;
   }
 }
+.barnds-logos {
+  margin-top: 48px;
+
+  h2 {
+    // font-size: 28px;
+    font-weight: 600;
+    padding-bottom: 12px;
+
+    span {
+      color: #000;
+    }
+  }
+
+.slick-slider
+{
+ padding: 5px;           /* horizontal & vertical spacing */
+  box-sizing: border-box;  /* padding included in width */
+  display: flex;           /* align image inside the slide */
+  justify-content: center; /* horizontal alignment */
+  align-items: center;
+
+  div img {
+   width: 220px;          /* responsive width */
+  height:100px;        /* fixed height */
+  // object-fit: cover;    /* image crop cheyyi proportionally */
+  display: block;
+  padding:8px 12px;
+  margin-bottom: 10px;
+    margin-top: 10px;
+}
+}
+}
+
+// Responsive adjustments
+@media (max-width: 1024px) {
+  .barnds-logos .slick-slide img {
+    max-height: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .barnds-logos .slick-slide img {
+    max-height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .barnds-logos .slick-slide img {
+    max-height: 50px;
+  }
+}
+
+
 @media screen and (max-width: 765px) {
   .vertical-card {
     margin: 0px 20px;
@@ -562,11 +616,11 @@
 @keyframes slideInRTL {
   0% {
     opacity: 0;
-    transform: translateX(150px);
+    transform: translateY(150px);
   }
   100% {
     opacity: 1;
-    transform: translateX(0);
+    transform: translateY(0);
   }
 }
 

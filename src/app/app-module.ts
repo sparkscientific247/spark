@@ -14,6 +14,7 @@ import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
 import { Blog } from './blog/blog';
+import { SlickCarouselModule } from 'ngx-slick-carousel';
 import {
   provideHttpClient,
   withInterceptorsFromDi,
@@ -116,6 +117,7 @@ import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions'
     CustomCommonModule,
     FormsModule,
     ReactiveFormsModule,
+     SlickCarouselModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

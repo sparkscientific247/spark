@@ -27,14 +27,13 @@
         <swiper-slide class="position-relative">
           <span class="banner-overlay">
             <img
-              src="/images/home-page/Spark home 2.jpeg"
+              src="/images/home-page/banners/home page banner-1.jpeg"
               class="d-block w-100"
             />
             <h1 class="position-absolute banner-text">
               <span> Innovative Scientific Solutions </span> <br />
               for Every Laboratory Need.
             </h1>
-
           </span>
         </swiper-slide>
 
@@ -45,13 +44,11 @@
               class="d-block w-100"
             />
             <h1 class="position-absolute banner-text">
-              <span> Innovative Scientific Solutions </span> <br />
-              for Every Laboratory Need.
+              <span>Trusted Health-Care Solutions </span> <br />
+              for Better Safety and Well-Being.
             </h1>
           </span>
         </swiper-slide>
-
-
       </swiper-container>
     </div>
   </div>
@@ -65,7 +62,7 @@
           data-aos-delay="500"
         >
           <div class="icon accuracy mb-3"></div>
-          <h5 class="h5_22 fw-bold">Precision-Driven Solutions</h5>
+          <h5 class="h6_20 fw-bold">Precision-Driven Solutions</h5>
           <p style="text-align: center">
             Reliable, high-performance scientific instruments designed for
             accuracy and reproducibility across applications.
@@ -139,7 +136,10 @@
                 </p>
               </div> -->
               <div class="card-image-section">
-                <img src="/images/GLI.jpg" alt="Personalized Medicine" />
+                <img
+                  src="/images/home-page/banners/GLI 3.jpg"
+                  alt="Personalized Medicine"
+                />
               </div>
               <div
                 class="card-text py-3"
@@ -340,6 +340,17 @@
                 </a>
               </div>
             </swiper-slide>
+            <!-- Slide 8 -->
+            <swiper-slide>
+              <div class="per-son">
+                <a [routerLink]="['/columns-and-consumables/macharey-nagel']">
+                  <div class="image">
+                    <img src="/images/home-page/banners/HPLC Columns.png" alt="VC100" />
+                  </div>
+                  <h3>Macharey Nagel</h3>
+                </a>
+              </div>
+            </swiper-slide>
           </swiper-container>
         </div>
       </div>
@@ -348,34 +359,16 @@
 
   <div class="barnds-logos mt_48">
     <div class="container-fluid px-0">
-      <h2 class="color h2_28 pb-3" data-aos="zoom-in">
+      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
         <span class="text-black">Trusted Global</span> Brand Partners
       </h2>
-      <!-- <img
-        src="/images/home-page/home-page-brands-banner.webp"
-        class="img-fluid w-100"
-        alt="Brands Banner"
-        data-aos="zoom-in"
-      /> -->
-      <div class="video">
-        <video
-          class="hero-video"
-          style="max-width: 100%; height: auto"
-          src="/images/home-page/banners/logos D.mp4"
-          autoplay
-          muted
-          loop
-          playsinline
-        ></video>
-         <!-- <video
-          class="hero-video"
-          style="max-width: 100%; height: auto"
-          src="/images/home-page/brand-logos.mp4"
-          autoplay
-          muted
-          loop
-          playsinline
-        ></video> -->
+
+      <div class="brands-slider">
+        <ngx-slick-carousel class="slick-slider" [config]="slideConfig">
+          <div ngxSlickItem *ngFor="let brand of brands">
+            <img [src]="brand" alt="brand logo" />
+          </div>
+        </ngx-slick-carousel>
       </div>
     </div>
   </div>
@@ -438,12 +431,12 @@
             <div class="card mb-3 shadow-sm border-0">
               <div class="card-body" data-aos="zoom-in" data-aos-delay="700">
                 <p class="card-text mb-2">
-                  <small class="month">● March 2026</small>
+                  <small class="month">● April from 22nd–24th 2026</small>
                 </p>
                 <div class="inline-content">
                   <h5 class="card-title fw-bold" (click)="goToNewsEvents()">
-                    Visit us at Pharmalab Chem Expo 2026, Indore, scheduled from
-                    5th–7th February, at Stall C-2.
+                    Visit us at Analytica Lab India 2026, Mumbai, scheduled from
+                    22nd–24th April, at Stall D041
                   </h5>
                   <span
                     class="float-end text-orange fs-4 arrow-icon-highlight"

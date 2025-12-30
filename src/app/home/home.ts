@@ -7,6 +7,7 @@ import {
 } from '@angular/core';
 import { Router } from '@angular/router';
 import Aos from 'aos';
+
 declare var $: any; // jQuery
 
 @Component({
@@ -82,6 +83,63 @@ breakpointsConfig = {
   992: { slidesPerView: 3, spaceBetween: 30 },
 };
 
+  // New Brands array for slider
+  brands: string[] = [
+    '/images/about-us/brands/DLAB.webp',
+    '/images/about-us/brands/Licor bio.webp',
+    '/images/about-us/brands/Precision.webp',
+    '/images/about-us/brands/Milabs.webp',
+    '/images/about-us/brands/Biotech.webp',
+    '/images/about-us/brands/Lambert.webp',
+    '/images/about-us/brands/RWD.webp',
+    '/images/about-us/brands/HUAYON.jpg',
+    '/images/about-us/brands/Service bio.webp',
+    '/images/about-us/brands/Zybio.webp',
+    '/images/about-us/brands/RAYto.png',
+    '/images/about-us/brands/shodex.webp',
+    '/images/about-us/brands/MN.webp',
+    '/images/about-us/brands/Advion Interchim Scientific.png',
+    '/images/about-us/brands/VDS logo.png',
+    '/images/about-us/brands/scas.webp',
+    '/images/about-us/brands/Nano micro.webp',
+    '/images/about-us/brands/biocomma.png',
+    '/images/about-us/brands/Sepax.webp',
+    '/images/about-us/brands/Polylc.webp',
+    '/images/about-us/Logos/polyscience-logo.png',
+    '/images/about-us/brands/Nanochrom.webp',
+    '/images/about-us/brands/Thermo Fisher.webp',
+    '/images/about-us/brands/shinva chemical Industries.webp',
+    '/images/about-us/brands/Sielc.webp',
+    '/images/about-us/brands/UCT.webp'
+  ];
+  // Brands slider config
+  slideConfig = {
+   slidesToShow: 6,
+  slidesToScroll: 1,
+  rows: 3,
+  autoplay: true,
+  autoplaySpeed: 0,      // 0 or very low for smooth effect
+  speed: 5000,           // total speed for scroll
+  cssEase: "linear",     // smooth continuous scroll
+  infinite: true,
+  arrows: false,
+  dots: false,
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: { slidesToShow: 3, rows: 3 }
+      },
+      {
+        breakpoint: 768,
+        settings: { slidesToShow: 2, rows: 2 }
+      },
+      {
+        breakpoint: 480,
+        settings: { slidesToShow: 1, rows: 1 }
+      }
+    ]
+  };
+
   private hasStartedCounting = false;
 
  ngOnInit(): void {
@@ -101,11 +159,12 @@ breakpointsConfig = {
   }
 
   ngAfterViewInit(): void {
-    // Refresh AOS after DOM is ready
-    setTimeout(() => Aos.refresh(), 900);
-
-
-
+    // Initialize AOS if used
+    setTimeout(() => {
+      if ((window as any).AOS) {
+        (window as any).AOS.refresh();
+      }
+    }, 500);
   }
 
 
