@@ -2,13 +2,12 @@
   margin-top: 1px;
 
   .barnds-logos {
-    background-color:#f9f9f9 ;
+    background-color: #f9f9f9;
     h2 {
       color: #ff0000;
       text-align: center;
       margin-bottom: 0px;
       padding-top: 15px;
-
     }
   }
 
@@ -101,35 +100,50 @@
     }
   }
 
-  .featured-section {
-    // background-color: #f9f9f9 !important;
-    // border: 1px solid #eee;
-
-    swiper-container {
-      --swiper-navigation-color: #ff0000;
-      --swiper-navigation-size: 34px;
-    }
-
-    .product-card {
-      background-image: url("/images/home-Product-images/spark product design.png");
-      width: 100%;
-      height: 100%;
-      background-size: cover;
-      background-repeat: no-repeat;
-      background-position: center;
-    }
+.featured-section {
+  ::ng-deep .swiper-button-next,
+  ::ng-deep .swiper-button-prev {
+    color: #000; /* arrow color */
+    top: 50%;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
   }
-  .why{
- margin-top: 30px;
-   h2 {
+
+  ::ng-deep .swiper-button-next {
+    right: -20px; /* outside the slides */
+  }
+
+  ::ng-deep .swiper-button-prev {
+    left: -20px;
+  }
+
+  ::ng-deep swiper-container {
+    --swiper-navigation-color: #ff0000;
+    --swiper-navigation-size: 34px;
+  }
+
+  .product-card {
+    background-image: url("/images/home-Product-images/spark product design.png");
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+
+  .why {
+    margin-top: 30px;
+    h2 {
       margin-bottom: 20px;
       text-align: center;
     }
-    p{
+    p {
       color: #000;
     }
   }
-
 
   .why-spark {
     color: #000;
@@ -465,24 +479,23 @@
     }
   }
 
-.slick-slider
-{
- padding: 5px;           /* horizontal & vertical spacing */
-  box-sizing: border-box;  /* padding included in width */
-  display: flex;           /* align image inside the slide */
-  justify-content: center; /* horizontal alignment */
-  align-items: center;
+  .slick-slider {
+    padding: 5px; /* horizontal & vertical spacing */
+    box-sizing: border-box; /* padding included in width */
+    display: flex; /* align image inside the slide */
+    justify-content: center; /* horizontal alignment */
+    align-items: center;
 
-  div img {
-   width: 220px;          /* responsive width */
-  height:100px;        /* fixed height */
-  // object-fit: cover;    /* image crop cheyyi proportionally */
-  display: block;
-  padding:8px 12px;
-  margin-bottom: 10px;
-    margin-top: 10px;
-}
-}
+    div img {
+      width: 220px; /* responsive width */
+      height: 100px; /* fixed height */
+      // object-fit: cover;    /* image crop cheyyi proportionally */
+      display: block;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      margin-top: 10px;
+    }
+  }
 }
 
 // Responsive adjustments
@@ -503,7 +516,6 @@
     max-height: 50px;
   }
 }
-
 
 @media screen and (max-width: 765px) {
   .vertical-card {
@@ -602,6 +614,7 @@
 
       .card-text {
         font-size: 14px;
+        padding-left: 20px;
       }
     }
   }

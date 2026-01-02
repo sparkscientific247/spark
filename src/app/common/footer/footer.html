@@ -12,16 +12,15 @@
       </div>
       <div class="col-md-6">
         <div class="subscribe-container mb-3">
+          <input
+            type="email"
+            class="email-input form-control"
+            placeholder="Enter email address"
+            aria-label="Enter email address"
+            aria-describedby="button-addon2"
+          />
 
-            <input
-              type="email"
-              class="email-input form-control"
-              placeholder="Enter email address"
-              aria-label="Enter email address"
-              aria-describedby="button-addon2"
-            />
-
-          <button class="btn subscribe-button" type="button" id="button-addon2">
+          <button class="btn subscribe-button" type="button" (click)="downloadProfile()" id="button-addon2">
             Company Profile <i class="fa-solid fa-download"></i>
           </button>
         </div>
@@ -121,7 +120,7 @@
               href="mailto:sales@sparksci.in"
               class="text-decoration-none my-class text-dark"
             >
-             sales@sparksci.in
+              sales&#64;sparksci.in
             </a>
           </li>
         </ul>
@@ -144,15 +143,11 @@
 
     <div class="floating-contact">
       <a
-        href="https://wa.me/919999999999"
-        target="_blank"
-        class="icon whatsapp"
-        aria-label="WhatsApp"
-      >
+        href="https://wa.me/918121248484"  target="_blank"  class="icon whatsapp"  aria-label="WhatsApp">
         <i class="fab fa-whatsapp"></i>
       </a>
 
-      <a href="tel:+919999999999" class="icon phone" aria-label="Call">
+      <a href="tel:+918121248484" class="icon phone" aria-label="Call">
         <i class="fas fa-phone"></i>
       </a>
     </div>

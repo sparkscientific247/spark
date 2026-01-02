@@ -11,34 +11,11 @@ import Aos from 'aos';
 export class ContactUs {
   contactForm: FormGroup;
 
-  departments = [
-    {
-      icon: 'fa-user-group',
-      title: 'Sales Team',
-      description:
-        'Ready to discuss your needs and find the right solutions for your business.',
-      email: 'sales@bwilson.com',
-      phone: '+1 (555) 456-7891',
-      button: 'Contact Sales',
-    },
-    {
-      icon: 'fa-headphones',
-      title: 'Technical Support',
-      description:
-        'Available 24/7 to solve your technical issues and answer questions.',
-      email: 'support@bwilson.com',
-      phone: '+1 (800) 123-4567',
-      button: 'Get Support',
-    },
-    {
-      icon: 'fa-clipboard',
-      title: 'Human Resources',
-      description: 'For career opportunities and employment-related inquiries.',
-      email: 'careers@bwilson.com',
-      phone: '+1 (555) 456-7892',
-      button: 'View Open Positions',
-    },
-  ];
+
+
+  sendEmail(email: string, department: string) {
+  window.location.href = `mailto:${email}?subject=Inquiry about ${department}`;
+}
 
   constructor(private fb: FormBuilder) {
     this.contactForm = this.fb.group({

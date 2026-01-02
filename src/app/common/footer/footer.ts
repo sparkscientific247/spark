@@ -7,5 +7,11 @@ import { Component } from '@angular/core';
   styleUrl: './footer.scss'
 })
 export class Footer {
+  downloadProfile() {
+  const link = document.createElement('a');
+  link.href = '/images/SSPL-Company-Profile-file.pdf';
+  link.download = 'SSPL-Company-Profile-file.pdf';
+  link.click();
+}
 
 }

@@ -6,7 +6,7 @@
         slides-per-view="1"
         space-between="20"
         loop="false"
-        autoplay-delay="5000"
+        autoplay-delay="10000"
         data-aos="zoom-in"
         data-aos-delay="300"
         navigation
@@ -114,7 +114,7 @@
   <!-- Verticals -->
   <div class="container-fluid">
     <div class="verticals-section mt_48 text-center">
-      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
+      <h2 class="color h2_27 pt-4 pb-4" data-aos="zoom-in">
         <span class="text-black">Business</span> Verticals
       </h2>
       <div class="cards pb-4">
@@ -123,102 +123,83 @@
           <!-- Card 1 -->
           <div class="col-md-3 col-sm-12 mb-4 px-2" data-aos="zoom-in">
             <div class="vertical-card">
-              <!-- <div class="card-text-section">
-                <h5
-                  class="card-title pb-1"
+              <a
+                [routerLink]="'/general-lab-instruments'"
+                class="text-decoration-none"
+              >
+                <div class="card-image-section">
+                  <img
+                    src="/images/home-page/banners/GLI 3.jpg"
+                    alt="Personalized Medicine"
+                  />
+                </div>
+                <div
+                  class="card-text py-3"
                   data-aos="zoom-in"
-                  data-aos-delay="200"
+                  data-aos-delay="300"
                 >
                   General Lab Instruments
-                </h5>
-                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                  Cutting-edge lab gear for precision in science.
-                </p>
-              </div> -->
-              <div class="card-image-section">
-                <img
-                  src="/images/home-page/banners/GLI 3.jpg"
-                  alt="Personalized Medicine"
-                />
-              </div>
-              <div
-                class="card-text py-3"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                General Lab Instruments
-              </div>
+                </div>
+              </a>
             </div>
           </div>
 
           <!-- Card 2 -->
           <div class="col-md-3 col-sm-12 mb-4 px-2" data-aos="zoom-in">
             <div class="vertical-card">
-              <!-- <div class="card-text-section">
-                <h5
-                  class="card-title pb-1"
+              <a
+                [routerLink]="'/columns-and-consumables'"
+                class="text-decoration-none"
+              >
+                <div class="card-image-section">
+                  <img src="/images/Columns.jpg" alt="Gene Editing" />
+                </div>
+                <div
+                  class="card-text py-3"
                   data-aos="zoom-in"
-                  data-aos-delay="200"
+                  data-aos-delay="300"
                 >
                   Columns & Consumables
-                </h5>
-                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                  Quality columns for reliable chromatography.
-                </p>
-              </div> -->
-              <div class="card-image-section">
-                <img src="/images/Columns.jpg" alt="Gene Editing" />
-              </div>
-              <div
-                class="card-text py-3"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                Columns & Consumables
-              </div>
+                </div>
+              </a>
             </div>
           </div>
 
           <!-- Card 3 -->
           <div class="col-md-3 col-sm-12 mb-4 px-2" data-aos="zoom-in">
             <div class="vertical-card">
-              <div class="card-image-section">
-                <img src="/images/Life Science.jpg" alt="Gene Editing" />
-              </div>
-              <div
-                class="card-text py-3"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                Life Sciences
-              </div>
+              <a [routerLink]="'/life-sciences'" class="text-decoration-none">
+                <div class="card-image-section">
+                  <img src="/images/Life Science.jpg" alt="Gene Editing" />
+                </div>
+                <div
+                  class="card-text py-3"
+                  data-aos="zoom-in"
+                  data-aos-delay="300"
+                >
+                  Life Sciences
+                </div>
+              </a>
             </div>
           </div>
           <!-- Card 4 -->
           <div class="col-md-3 col-sm-12 mb-4 px-2" data-aos="zoom-in">
             <div class="vertical-card">
-              <!-- <div class="card-text-section">
-                <h5
-                  class="card-title pb-1"
+              <a [routerLink]="'/bluk-media'" class="text-decoration-none">
+                <div class="card-image-section">
+                  <img
+                    src="/images/home-page/Screen-4.png"
+                    alt="Gene Editing"
+                  />
+                </div>
+                <div
+                  class="card-text py-3"
                   data-aos="zoom-in"
-                  data-aos-delay="200"
+                  data-aos-delay="300"
                 >
                   Bulk Media
-                </h5>
-                <p class="card-text" data-aos="zoom-in" data-aos-delay="300">
-                  Tools driving genomics, proteomics breakthroughs.
-                </p>
-              </div> -->
-              <div class="card-image-section">
-                <img src="/images/home-page/Screen-4.png" alt="Gene Editing" />
-              </div>
-              <div
-                class="card-text py-3"
-                data-aos="zoom-in"
-                data-aos-delay="300"
-              >
-                Bulk Media
-              </div>
+                </div>
+              </a>
             </div>
           </div>
         </div>
@@ -228,10 +209,10 @@
   <!-- </div> -->
   <div class="container-fluid">
     <div class="featured-section mt_48 text-center">
-      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
+      <h2 class="color h2_27 pt-4 pb-4" data-aos="zoom-in">
         Featured <span class="text-black">Products</span>
       </h2>
-      <div class="cards px-5 pb-5" data-aos="zoom-in" data-aos-delay="300">
+      <div class="cards px-3 pb-5" data-aos="zoom-in" data-aos-delay="300">
         <div class="row">
           <swiper-container
             slides-per-view="4"
@@ -345,7 +326,10 @@
               <div class="per-son">
                 <a [routerLink]="['/columns-and-consumables/macharey-nagel']">
                   <div class="image">
-                    <img src="/images/home-page/banners/HPLC_Columns-removebg-preview.png" alt="VC100" />
+                    <img
+                      src="/images/home-page/banners/HPLC_Columns-removebg-preview.png"
+                      alt="VC100"
+                    />
                   </div>
                   <h3>Macharey Nagel</h3>
                 </a>
@@ -359,7 +343,7 @@
 
   <div class="barnds-logos mt_48">
     <div class="container-fluid px-0">
-      <h2 class="color h2_28 pt-4 pb-4" data-aos="zoom-in">
+      <h2 class="color h2_27 pt-4 pb-4" data-aos="zoom-in">
         <span class="text-black">Trusted Global</span> Brand Partners
       </h2>
 
@@ -379,7 +363,7 @@
       <div class="container">
         <div class="row">
           <div class="col-md-4">
-            <h2 class="h2_28 mb-3" data-aos="zoom-in" data-aos-delay="300">
+            <h2 class="h2_27 mb-3" data-aos="zoom-in" data-aos-delay="300">
               News & Events
             </h2>
             <div class="image">
@@ -454,7 +438,7 @@
   <!-- linkedin ppost feed -->
 
   <div class="linkedin-post mt_48">
-    <h4 class="mb-4 h2_28 color" data-aos="zoom-in" data-aos-delay="300">
+    <h4 class="mb-4 h2_27 color" data-aos="zoom-in" data-aos-delay="300">
       <span class="text-black">Social</span> Spark
     </h4>
     <div
