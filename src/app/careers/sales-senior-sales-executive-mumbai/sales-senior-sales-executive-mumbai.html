@@ -1,0 +1,226 @@
+<div class="sales-senior-sales-executive-hyderabad">
+  <div class="container-fluid">
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt=" Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Top Header Row -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <!-- Include the reusable modal -->
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            >
+            </app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+
+              <span>
+                <i class="fa-solid fa-building"></i> {{ job.company }}
+              </span>
+
+              <span>
+                <i class="fa-solid fa-location-dot"></i> {{ job.location }}
+              </span>
+
+              <span>
+                <i class="fa-solid fa-clock"></i> {{ job.Experience }}
+              </span>
+
+              <span>
+                <i class="fa-solid fa-user-tie"></i> {{ job.Reports }}
+              </span>
+
+              <span>
+                <i class="fa-solid fa-briefcase"></i> {{ job.type }}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role Overview -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About Spark Scientific Pvt. Ltd.</h2>
+            <p>
+              Spark Scientific Pvt. Ltd. is a trusted distributor and solutions
+              provider of advanced laboratory and analytical equipment across
+              academic, research, pharmaceutical, and industrial sectors. We
+              partner with globally recognized brands such as DLAB Scientific,
+              offering a wide range of high-quality general laboratory
+              instruments known for precision, reliability, and innovation.
+            </p>
+            <h3 class="section-title"><strong> Role Overview </strong></h3>
+            <p>
+              We are looking for Sales Executive / Senior Sales Executive
+              professionals to promote and sell DLAB General Laboratory
+              Instruments such as centrifuges, mixers, magnetic stirrers,
+              shakers, dry baths, and pipettes in the Mumbai region.
+              Senior-level candidates will independently manage key accounts and
+              larger territories.
+            </p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-md-12">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Promote and sell DLAB general lab instruments to research labs,
+                academic institutions, CROs, pharmaceutical companies, and
+                industrial clients
+              </li>
+              <li>
+                Identify and pursue new sales opportunities in the assigned
+                territory
+              </li>
+              <li>
+                Conduct product demonstrations and technical presentations to
+                prospective customers
+              </li>
+              <li>
+                Build and maintain strong relationships with existing clients
+                and channel partners
+              </li>
+              <li>
+                Collaborate with the technical team to offer post-sales support
+                and ensure customer satisfaction
+              </li>
+              <li>
+                Negotiate pricing, terms, and close sales in alignment with
+                company guidelines
+              </li>
+              <li>
+                Provide market feedback, including competitor analysis, product
+                performance, and customer needs
+              </li>
+              <li>Meet or exceed monthly and quarterly sales targets</li>
+              <li>
+                Maintain accurate records of client interactions and sales
+                activities using CRM tools
+              </li>
+              <li>
+                Participate in exhibitions, seminars, and promotional events as
+                required
+              </li>
+            </ul>
+          </div>
+
+          <!-- Qualifications -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Qualifications & Skills</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                Bachelor’s degree in Science, Biotechnology, Chemistry, or
+                related field (MBA Marketing is an added advantage)
+              </li>
+              <li>
+                1–3 years of experience in laboratory instruments or scientific
+                equipment sales
+              </li>
+              <li>
+                Strong communication, negotiation, and customer relationship
+                skills
+              </li>
+              <li>
+                Technical aptitude to understand and explain product features
+              </li>
+              <li>Proficiency in MS Office and CRM tools</li>
+              <li>
+                Willingness to travel extensively within the assigned territory
+              </li>
+            </ul>
+          </div>
+
+          <!-- What We Offer -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>What We Offer</strong></h3>
+            <ul class="list">
+              <li>Competitive salary with performance-based incentives</li>
+              <li>Travel and communication allowances</li>
+              <li>
+                Product training and professional development opportunities
+              </li>
+              <li>Supportive and collaborative work environment</li>
+            </ul>
+          </div>
+
+          <!-- Buttons -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+            >
+              Apply for This Position
+            </button>
+
+            <!-- <app-apply-modal [jobTitle]="job.title"></app-apply-modal> -->
+            <div class="share-section">
+              <!-- Share Button -->
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+              <!-- Social Icons -->
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  target="_blank"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  target="_blank"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/sparkscientific/"
+                  target="_blank"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a
+                  href="https://wa.me/918121248484"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,108 @@
+<div class="modal fade" id="applyModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Apply for {{ jobTitle }}</h5>
+        <button type="button" class="btn-close" (click)="closeModal()">x</button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="applyForm" (ngSubmit)="submitForm()">
+
+          <!-- Full Name -->
+          <div class="mb-3">
+            <label>Full Name *</label>
+            <input class="form-control" formControlName="fullName" placeholder="Enter your full name"/>
+            <small class="text-danger" *ngIf="applyForm.get('fullName')?.touched && applyForm.get('fullName')?.invalid">
+              Full Name is required
+            </small>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label>Email Address *</label>
+            <input class="form-control" formControlName="email" placeholder="Enter your email"/>
+            <small class="text-danger" *ngIf="applyForm.get('email')?.touched && applyForm.get('email')?.invalid">
+              Valid Email is required
+            </small>
+          </div>
+
+          <!-- Phone -->
+          <div class="mb-3">
+            <label>Phone Number *</label>
+            <input class="form-control" formControlName="phone" placeholder="Enter your phone"/>
+            <small class="text-danger" *ngIf="applyForm.get('phone')?.touched && applyForm.get('phone')?.invalid">
+              Phone is required
+            </small>
+          </div>
+
+          <!-- Designation -->
+          <div class="mb-3">
+            <label>Current Designation *</label>
+            <input class="form-control" formControlName="designation" placeholder="Enter your designation"/>
+            <small class="text-danger" *ngIf="applyForm.get('designation')?.touched && applyForm.get('designation')?.invalid">
+              Designation is required
+            </small>
+          </div>
+
+          <!-- Department -->
+          <div class="mb-3">
+            <label>Department / Role Applied For *</label>
+            <input class="form-control" formControlName="department" placeholder="Enter department/role"/>
+            <small class="text-danger" *ngIf="applyForm.get('department')?.touched && applyForm.get('department')?.invalid">
+              Department/Role is required
+            </small>
+          </div>
+
+          <!-- Experience -->
+          <div class="mb-3">
+            <label>Total Years of Experience *</label>
+            <input class="form-control" formControlName="experience" placeholder="Enter experience"/>
+            <small class="text-danger" *ngIf="applyForm.get('experience')?.touched && applyForm.get('experience')?.invalid">
+              Experience is required
+            </small>
+          </div>
+
+          <!-- Location -->
+          <div class="mb-3">
+            <label>Current Location (City) *</label>
+            <input class="form-control" formControlName="location" placeholder="Enter your location"/>
+            <small class="text-danger" *ngIf="applyForm.get('location')?.touched && applyForm.get('location')?.invalid">
+              Location is required
+            </small>
+          </div>
+
+          <!-- State & Country (Optional) -->
+          <div class="mb-3">
+            <label>State</label>
+            <input class="form-control" formControlName="state" placeholder="Enter your state"/>
+          </div>
+          <div class="mb-3">
+            <label>Country</label>
+            <input class="form-control" formControlName="country" placeholder="Enter your country"/>
+          </div>
+
+          <!-- Resume Upload -->
+          <div class="mb-3">
+            <label>Upload Resume / CV *</label>
+            <input type="file" class="form-control" (change)="onFileChange($event)"/>
+            <small class="text-danger" *ngIf="!resumeFile">Resume is required</small>
+          </div>
+
+          <!-- Message (Optional) -->
+          <div class="mb-3">
+            <label>Message</label>
+            <textarea class="form-control" formControlName="message" placeholder="Tell us how we can help you..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100" [disabled]="applyForm.invalid || !resumeFile">
+            Submit Application
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

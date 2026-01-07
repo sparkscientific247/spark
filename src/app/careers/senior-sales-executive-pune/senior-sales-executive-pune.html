@@ -1,0 +1,213 @@
+<div class="senior-sales-executive-pune">
+  <div class="container-fluid">
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Top Header Row -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            >
+            </app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+              <span
+                ><i class="fa-solid fa-building"></i> {{ job.company }}</span
+              >
+              <!-- Company -->
+              <span
+                ><i class="fa-solid fa-location-dot"></i> {{ job.location
+                }}</span
+              >
+              <!-- Location -->
+              <span><i class="fa-solid fa-clock"></i> Full-Time | On-Site</span>
+              <!-- Job type / schedule -->
+              <span
+                ><i class="fa-solid fa-hourglass-half"></i> {{ job.Experience
+                }}</span
+              >
+              <!-- Experience -->
+            </div>
+          </div>
+        </div>
+
+        <!-- About & Role Overview -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About Spark Scientific Pvt. Ltd.</h2>
+            <p>
+              Spark Scientific Pvt. Ltd. is a leading distributor of analytical
+              instruments, HPLC columns, chromatography consumables, general lab
+              equipment, and life science products across India. We partner with
+              pharmaceutical, biotech, research, and academic institutions to
+              deliver reliable laboratory solutions backed by strong technical
+              expertise. To support our expanding chromatography business, we
+              are hiring a Senior Sales Executive for the Pune region.
+            </p>
+
+            <h3 class="section-title"><strong>Role Overview</strong></h3>
+            <p>
+              The Senior Sales Executive will take ownership of key accounts in
+              the Pune territory, drive new business development, and contribute
+              to regional sales strategy. This role demands strong technical
+              understanding, independent territory management, and the ability
+              to build long-term customer relationships while achieving
+              consistent revenue growth.
+            </p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-12">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Own and expand key accounts across pharma, biotech, CROs, and
+                research institutions
+              </li>
+              <li>
+                Develop and execute territory-specific sales strategies aligned
+                with business objectives
+              </li>
+              <li>
+                Conduct in-depth technical and application-focused discussions
+                with senior lab stakeholders
+              </li>
+              <li>
+                Drive closure of high-value opportunities and long-term customer
+                engagements
+              </li>
+              <li>
+                Track market trends, customer requirements, and competitor
+                positioning
+              </li>
+              <li>
+                Collaborate with internal teams for forecasting, order
+                execution, and customer satisfaction
+              </li>
+              <li>
+                Mentor junior sales team members and support regional
+                initiatives
+              </li>
+              <li>
+                Represent the company at customer meetings, seminars,
+                exhibitions, and industry events
+              </li>
+            </ul>
+          </div>
+
+          <!-- Desired Candidate Profile -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Desired Candidate Profile</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                Education: B.Sc / M.Sc in Chemistry, Biotechnology,
+                Biochemistry, or Life Sciences
+              </li>
+              <li>
+                Experience: 3–5 years in sales of HPLC columns, chromatography
+                products, or analytical consumables
+              </li>
+              <li>
+                Strong technical knowledge of HPLC and chromatography
+                applications
+              </li>
+              <li>
+                Proven ability to manage key accounts and close complex deals
+              </li>
+              <li>
+                High level of ownership, professionalism, and result orientation
+              </li>
+            </ul>
+          </div>
+
+          <!-- What We Offer -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>What We Offer</strong></h3>
+            <ul class="list">
+              <li>
+                Competitive compensation with performance-linked incentives
+              </li>
+              <li>Ongoing technical and professional development</li>
+              <li>Opportunity to work with reputed global brands</li>
+              <li>
+                Supportive, performance-driven, and growth-focused culture
+              </li>
+            </ul>
+          </div>
+
+          <!-- Buttons & Share -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply for This Position
+            </button>
+
+            <div class="share-section">
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  target="_blank"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  target="_blank"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/sparkscientific/"
+                  target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  href="https://wa.me/918121248484"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

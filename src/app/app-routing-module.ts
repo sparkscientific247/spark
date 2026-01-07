@@ -37,7 +37,7 @@ const routes: Routes = [
     component: Home,
   },
   {
-    path: 'bluk-media',
+    path: 'bulk-media',
     component: BlukMedia,
   },
   {

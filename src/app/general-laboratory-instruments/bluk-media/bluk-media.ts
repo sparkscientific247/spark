@@ -56,7 +56,7 @@ export class BlukMedia  implements OnInit, AfterViewInit{
 
   getSubCateogories() {
     this.dataService.getSubCategories().pipe(
-      map(subcategories => subcategories.filter((sc: any) => sc.category_id === 'bluk-media'))
+      map(subcategories => subcategories.filter((sc: any) => sc.category_id === 'bulk-media'))
     ).subscribe(filteredSubcategories => {
       this.columns_consumables_categories = filteredSubcategories;
       this.selectedCategory.set(filteredSubcategories[0]?.id || 'all categories');

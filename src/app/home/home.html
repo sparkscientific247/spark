@@ -1,6 +1,47 @@
 <section class="home-page">
   <div class="future">
     <div class="container-fluid px-0">
+      <!-- Banner Slider -->
+<!-- <section class="home-banner">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="banner-slide" style="background-image: url('https://spincotech.com/wp-content/uploads/2025/03/Spincotech-Banner-Bg-Image.jpg');">
+          <div class="carousel-caption text-start">
+            <img src="https://spincotech.com/wp-content/uploads/2025/03/Spincotech-Building-Image.png" alt="Spincotech Building" class="animated-top">
+            <a href="#products" class="btn btn-hero">Explore Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="banner-slide" style="background-image: url('https://spincotech.com/wp-content/uploads/2025/03/Shimadzu-Background-Image-spincotech.jpg');">
+          <div class="carousel-caption text-start">
+            <img src="https://spincotech.com/wp-content/uploads/2025/03/Spincotech-Building-Image.png" alt="Spincotech Building" class="animated-top">
+          </div>
+        </div>
+      </div>
+       <div class="carousel-item">
+        <div class="banner-slide" style="background-image: url('images/home-page/banners/bulk-media.png');">
+          <div class="carousel-caption text-start">
+            <img src="images/home-page/banners/bulk-media-inner.png" alt="Spincotech Building" class="animated-top">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section> -->
+
+
       <swiper-container
         class="future"
         slides-per-view="1"
@@ -57,7 +98,7 @@
     <div class="container">
       <div class="row">
         <div
-          class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+          class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
           data-aos="zoom-in"
           data-aos-delay="500"
         >
@@ -70,7 +111,7 @@
         </div>
 
         <div
-          class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+          class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
           data-aos="zoom-in"
           data-aos-delay="500"
         >
@@ -83,7 +124,7 @@
         </div>
 
         <div
-          class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+          class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
           data-aos="zoom-in"
           data-aos-delay="500"
         >
@@ -96,7 +137,7 @@
         </div>
 
         <div
-          class="col-6 col-lg-3 d-flex flex-column align-items-center text-center"
+          class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
           data-aos="zoom-in"
           data-aos-delay="500"
         >
@@ -185,10 +226,10 @@
           <!-- Card 4 -->
           <div class="col-md-3 col-sm-12 mb-4 px-2" data-aos="zoom-in">
             <div class="vertical-card">
-              <a [routerLink]="'/bluk-media'" class="text-decoration-none">
+              <a [routerLink]="'/bulk-media'" class="text-decoration-none">
                 <div class="card-image-section">
                   <img
-                    src="/images/home-page/Screen-4.png"
+                    src="/images/home-page/bulk media.jpg"
                     alt="Gene Editing"
                   />
                 </div>
@@ -341,19 +382,65 @@
     </div>
   </div>
 
-  <div class="barnds-logos mt_48">
-    <div class="container-fluid px-0">
-      <h2 class="color h2_27 pt-4 pb-4" data-aos="zoom-in">
-        <span class="text-black">Trusted Global</span> Brand Partners
+  <div class="brands-section py-5">
+    <div class="container">
+      <h2 data-aos="zoom-in" class="color h2_27 pt-4">
+        <span class="text-black">Our Trusted</span> Brand Partners
       </h2>
 
-      <div class="brands-slider">
-        <ngx-slick-carousel class="slick-slider" [config]="slideConfig">
-          <div ngxSlickItem *ngFor="let brand of brands">
-            <img [src]="brand" alt="brand logo" />
+      <!-- Top row: scroll left → right -->
+      <swiper-container
+        #topSwiper
+        slides-per-view="5"
+        space-between="20"
+        loop="true"
+        speed="2000"
+        free-mode="true"
+        autoplay='{"delay":0,"disableOnInteraction":false,"reverseDirection":true}'
+        (mouseenter)="pauseAutoplay(topSwiper)"
+        (mouseleave)="resumeAutoplay(topSwiper)"
+        [breakpoints]="{
+        '0': { 'slidesPerView': 2, 'spaceBetween': 0 },
+        '576': { 'slidesPerView': 2, 'spaceBetween': 15 },
+        '768': { 'slidesPerView': 3, 'spaceBetween': 20 },
+        '992': { 'slidesPerView': 5, 'spaceBetween': 20 }
+      }"
+      >
+        <swiper-slide *ngFor="let brand of topBrands">
+          <div class="brand-item">
+            <img [src]="brand" alt="Brand" class="img-fluid" />
           </div>
-        </ngx-slick-carousel>
-      </div>
+        </swiper-slide>
+      </swiper-container>
+
+      <!-- Bottom row: scroll right → left -->
+      <swiper-container
+        #bottomSwiper
+        slides-per-view="5"
+        space-between="20"
+        loop="true"
+        speed="2000"
+        free-mode="true"
+        autoplay='{"delay":0,"disableOnInteraction":false,"reverseDirection":false}'
+        (mouseenter)="pauseAutoplay(bottomSwiper)"
+        (mouseleave)="resumeAutoplay(bottomSwiper)"
+        [breakpoints]="{
+        '0': { 'slidesPerView': 2, 'spaceBetween': 0 },
+        '576': { 'slidesPerView': 2, 'spaceBetween': 15 },
+        '768': { 'slidesPerView': 3, 'spaceBetween': 20 },
+        '992': { 'slidesPerView': 5, 'spaceBetween': 20 }
+      }"
+      >
+        <ng-container *ngFor="let brand of bottomBrands">
+          <swiper-slide>
+            <div
+              class="brand-item d-flex justify-content-center align-items-center"
+            >
+              <img [src]="brand" alt="Brand logo" class="img-fluid" />
+            </div>
+          </swiper-slide>
+        </ng-container>
+      </swiper-container>
     </div>
   </div>
 

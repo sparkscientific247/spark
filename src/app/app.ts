@@ -32,6 +32,7 @@ constructor(private router: Router, private renderer: Renderer2) {
         '/blog',
         '/careers',
         '/careers/sales-senior-sales-executive-hyderabad',
+        '/careers/sales-senior-sales-executive-mumbai',
         '/news-and-events'
       ];
 

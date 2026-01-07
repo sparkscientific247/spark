@@ -1,0 +1,51 @@
+import { Component, OnInit, AfterViewInit } from '@angular/core';
+import Aos from 'aos';
+
+@Component({
+  selector: 'app-sales-executive-hplc-pune',
+  standalone: false,
+  templateUrl: './sales-executive-hplc-pune.html',
+  styleUrl: './sales-executive-hplc-pune.scss'
+})
+export class SalesExecutiveHplcPune implements OnInit, AfterViewInit {
+showShareIcons: boolean = false;
+  selectedJobTitle: string = '';
+
+  job = {
+    title: 'Sales Executive – HPLC Columns & Chromatography Consumables',
+    company: 'Spark Scientific Pvt. Ltd.',
+    location: 'Pune',
+  };
+
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh();
+    }, 100);
+  }
+
+  apply() {
+    alert('Apply action');
+  }
+
+  toggleShare() {
+    this.showShareIcons = !this.showShareIcons;
+  }
+
+  share() {
+    this.toggleShare();
+  }
+
+  onApplicationSubmit(formData: any) {
+    console.log('Application Submitted:', formData);
+  }
+}

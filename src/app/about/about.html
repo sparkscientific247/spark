@@ -153,7 +153,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Lucknow</div>
             </div>
 
@@ -164,7 +164,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Patna</div>
             </div>
 
@@ -175,7 +175,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Guwahati</div>
             </div>
 
@@ -186,7 +186,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Indore</div>
             </div>
 
@@ -197,7 +197,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Bhubaneshwar</div>
             </div>
 
@@ -208,7 +208,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Nashik</div>
             </div>
 
@@ -219,7 +219,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-              <i class="fas fa-satellite"></i>
+            <img src="images/about-us/icon.png" alt="location icon">
               <div class="location-tooltip">Kochi</div>
             </div>
 
@@ -589,21 +589,28 @@
           solutions and drive innovation across multiple research domains.
         </p>
 
-        <div class="partners-container">
-          <div
-            *ngFor="let partner of partners; let i = index"
-            class="partner-card"
-            [ngClass]="{ 'active': hoveredIndex === i }"
-            (mouseenter)="onMouseEnter(i)"
-            (mouseleave)="onMouseLeave()"
-            data-aos="zoom-in"
-            data-aos-delay="500"
-          >
-            <img [src]="partner.img" alt="Icon" />
-            <!-- <h4>{{ partner.title }}</h4> -->
-            <p>{{ partner.description }}</p>
-          </div>
-        </div>
+      <div class="partners-container">
+  <div
+    *ngFor="let partner of partners; let i = index"
+    class="partner-card"
+    [ngClass]="{ 'active': hoveredIndex === i }"
+    (mouseenter)="onMouseEnter(i)"
+    (mouseleave)="onMouseLeave()"
+    data-aos="zoom-in"
+    data-aos-delay="500"
+  >
+       <a *ngIf="partner.link" [routerLink]="partner.link">
+      <img [src]="partner.img" [alt]="partner.title" />
+      <p>{{ partner.description }}</p>
+    </a>
+
+    <ng-container *ngIf="!partner.link">
+      <img [src]="partner.img" [alt]="partner.title" />
+      <p>{{ partner.description }}</p>
+    </ng-container>
+  </div>
+</div>
+
       </div>
     </div>
   </div>

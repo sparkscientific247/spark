@@ -18,7 +18,34 @@ declare var $: any; // jQuery
 })
 export class Home implements OnInit, AfterViewInit {
   constructor(private router: Router) {}
+
+
+  // Swiper references
+  @ViewChild('topSwiper', { static: false }) topSwiperEl!: any;
+  @ViewChild('bottomSwiper', { static: false }) bottomSwiperEl!: any;
   @ViewChild('counterSection') counterSection!: ElementRef;
+
+  slides = [
+    {
+      img: '/assets/banner1.jpg',
+      title: 'Innovative Solutions for Life Science',
+      subtitle: 'Advanced lab instruments & technologies',
+      link: '/products'
+    },
+    {
+      img: '/assets/banner2.jpg',
+      title: 'Precision Instruments for Research',
+      subtitle: 'Empowering scientists worldwide',
+      link: '/services'
+    },
+    {
+      img: '/assets/banner3.jpg',
+      title: 'Accelerate Your Discovery',
+      subtitle: 'Cutting-edge tools & support',
+      link: '/about-us'
+    }
+  ];
+
 products = [
   {
     img: '/images/home-Product-images/spark product design-01.png',
@@ -84,7 +111,8 @@ breakpointsConfig = {
 };
 
   // New Brands array for slider
-  brands: string[] = [
+// Split brands into two arrays
+  topBrands: string[] = [
     '/images/about-us/brands/DLAB.webp',
     '/images/about-us/brands/Licor bio.webp',
     '/images/about-us/brands/Precision.webp',
@@ -96,7 +124,10 @@ breakpointsConfig = {
     '/images/about-us/brands/Service bio.webp',
     '/images/about-us/brands/Zybio.webp',
     '/images/about-us/brands/RAYto.png',
-    '/images/about-us/brands/shodex.webp',
+    '/images/about-us/brands/shodex.webp'
+  ];
+
+  bottomBrands: string[] = [
     '/images/about-us/brands/MN.webp',
     '/images/about-us/brands/Advion Interchim Scientific.png',
     '/images/about-us/brands/VDS logo.png',
@@ -112,35 +143,15 @@ breakpointsConfig = {
     '/images/about-us/brands/Sielc.webp',
     '/images/about-us/brands/UCT.webp'
   ];
-  // Brands slider config
-  slideConfig = {
-   slidesToShow: 6,
-  slidesToScroll: 1,
-  rows: 3,
-  autoplay: true,
-  autoplaySpeed: 0,      // 0 or very low for smooth effect
-  speed: 5000,           // total speed for scroll
-  cssEase: "linear",     // smooth continuous scroll
-  infinite: true,
-  arrows: false,
-  dots: false,
-    responsive: [
-      {
-        breakpoint: 1024,
-        settings: { slidesToShow: 3, rows: 3 }
-      },
-      {
-        breakpoint: 768,
-        settings: { slidesToShow: 2, rows: 2 }
-      },
-      {
-        breakpoint: 480,
-        settings: { slidesToShow: 1, rows: 1 }
-      }
-    ]
-  };
+  pauseAutoplay(swiperEl: any) {
+    swiperEl.swiper.autoplay.stop();
+  }
 
-  private hasStartedCounting = false;
+  // Resume autoplay
+  resumeAutoplay(swiperEl: any) {
+    swiperEl.swiper.autoplay.start();
+  }
+
 
  ngOnInit(): void {
     // Scroll to top when page opens

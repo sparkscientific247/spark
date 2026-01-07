@@ -1,0 +1,248 @@
+<div class="senior-sales-executive-hyderabad">
+  <div class="container-fluid">
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Top Header Row -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            ></app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+              <span>
+                <i class="fa-solid fa-building"></i> {{ job.company }}
+                <!-- Company -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-location-dot"></i> {{ job.location }}
+                <!-- Location -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-clock"></i> Full-Time | On-Site
+                <!-- Job type (time/location) -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-hourglass-half"></i> {{ job.Experience }}
+                <!-- Experience -->
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About & Job Overview -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About Spark Scientific Pvt. Ltd.</h2>
+            <p>
+              Spark Scientific Pvt. Ltd. is a fast-growing supplier of life
+              science instruments, molecular biology equipment, and advanced
+              laboratory imaging systems across India. We serve research
+              institutions, biotechnology companies, pharmaceutical R&D labs,
+              CROs, and academic institutions with high-end laboratory solutions
+              backed by strong technical expertise and dependable after-sales
+              support.
+            </p>
+
+            <h3 class="section-title"><strong>Job Overview</strong></h3>
+            <p>
+              The Senior Sales Executive – Life Science Products will take
+              end-to-end ownership of the Hyderabad territory, driving business
+              growth across pharmaceutical R&D labs, biotechnology companies,
+              CROs, and academic research institutions. This role involves
+              managing strategic and key accounts, executing regional sales
+              strategies, and expanding Spark Scientific’s footprint in life
+              science instrumentation. The position requires strong technical
+              expertise, solution-based selling capability, and the ability to
+              independently close high-value opportunities while contributing to
+              regional planning and team development.
+            </p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-12">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Own and manage key and strategic accounts across pharma,
+                biotech, CROs, and research institutions
+              </li>
+              <li>
+                Drive regional revenue growth through new business development,
+                account expansion, and repeat business
+              </li>
+              <li>
+                Develop and execute territory-specific sales plans aligned with
+                organizational goals
+              </li>
+              <li>
+                Lead complex technical, application-based, and solution-oriented
+                discussions with senior lab stakeholders
+              </li>
+              <li>
+                Conduct advanced product demonstrations, workflow discussions,
+                and solution positioning for life science instruments
+              </li>
+              <li>
+                Identify, qualify, and develop high-potential accounts and
+                long-term business opportunities
+              </li>
+              <li>
+                Lead pricing discussions, negotiations, and closure of medium to
+                high-value deals
+              </li>
+              <li>
+                Monitor competitor offerings, pricing strategies, and regional
+                market trends
+              </li>
+              <li>
+                Support forecasting, budgeting, and pipeline planning through
+                accurate opportunity tracking and reporting
+              </li>
+              <li>
+                Mentor and guide junior sales executives through joint customer
+                visits, knowledge sharing, and field coaching
+              </li>
+              <li>
+                Collaborate closely with application specialists, service teams,
+                and internal stakeholders to ensure customer satisfaction
+              </li>
+              <li>
+                Represent Spark Scientific at regional scientific events,
+                exhibitions, seminars, and conferences
+              </li>
+            </ul>
+          </div>
+
+          <!-- Qualifications & Experience -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Qualifications & Experience</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                B.Sc / M.Sc in Biotechnology, Life Sciences, Biochemistry,
+                Microbiology, or related disciplines
+              </li>
+              <li>
+                3–5 years of proven experience in life science instrumentation
+                sales or application-driven technical sales
+              </li>
+              <li>
+                Strong hands-on exposure to molecular biology instruments and
+                laboratory imaging systems
+              </li>
+              <li>
+                Demonstrated ability to manage key accounts and close complex or
+                long-cycle sales opportunities
+              </li>
+              <li>
+                Excellent negotiation, presentation, stakeholder management, and
+                leadership skills
+              </li>
+              <li>
+                High level of ownership, accountability, and result orientation
+              </li>
+              <li>
+                Willingness to travel extensively within the assigned region
+              </li>
+            </ul>
+          </div>
+
+          <!-- What We Offer -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>What We Offer</strong></h3>
+            <ul class="list">
+              <li>
+                Competitive compensation package with performance-based
+                incentives
+              </li>
+              <li>
+                Opportunity to work with advanced imaging technologies and
+                high-end scientific instruments
+              </li>
+              <li>Supportive, collaborative, and fast-growing work culture</li>
+              <li>
+                Continuous product training, skill enhancement, and long-term
+                career growth opportunities
+              </li>
+            </ul>
+          </div>
+
+          <!-- Buttons & Share -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply for This Position
+            </button>
+
+            <div class="share-section">
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  target="_blank"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  target="_blank"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/sparkscientific/"
+                  target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  href="https://wa.me/918121248484"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

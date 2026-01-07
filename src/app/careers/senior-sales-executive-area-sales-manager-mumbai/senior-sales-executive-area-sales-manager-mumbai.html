@@ -1,0 +1,268 @@
+<div class="senior-sales-executive-mumbai">
+  <div class="container-fluid">
+    <!-- Banner -->
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Header -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <!-- Include the reusable modal -->
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            >
+            </app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+              <span>
+                <i class="fa-solid fa-building"></i> {{ job.company }}
+                <!-- Company name: building is correct -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-location-dot"></i> {{ job.location }}
+                <!-- Location: location-dot is correct -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-clock"></i> {{ job.Experience }}
+                <!-- Experience: clock is fine -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-user"></i> {{ job.Reports }}
+                <!-- Number of reports: user is better than user-tie -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-briefcase"></i> Full-Time | On-Site
+                <!-- Job type: briefcase is fine -->
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Company -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About Spark Scientific Pvt. Ltd.</h2>
+            <p>
+              Spark Scientific Pvt. Ltd. is a trusted distributor and solutions
+              provider of advanced laboratory and analytical equipment across
+              academic, research, pharmaceutical, and industrial sectors. The
+              company partners with globally recognized principals such as DLAB
+              Scientific, offering a comprehensive portfolio of high-quality
+              general laboratory instruments known for precision, reliability,
+              and innovation. Spark Scientific focuses on delivering
+              application-driven solutions supported by strong technical
+              expertise and dependable after-sales service.
+            </p>
+
+            <!-- Role Overview -->
+            <h3 class="section-title"><strong>Role Overview</strong></h3>
+            <p>
+              The Senior Sales Executive / Area Sales Manager will take
+              ownership of the Mumbai territory and drive business growth for
+              DLAB General Laboratory Instruments, including centrifuges,
+              mixers, magnetic stirrers, shakers, dry baths, pipettes, and
+              related products. This role involves managing key and strategic
+              accounts, executing territory-level sales strategies, and
+              expanding market presence. The position requires independent
+              handling of larger opportunities, leadership in customer
+              engagements, and contribution to regional sales planning.
+            </p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-12">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Own and manage sales operations for DLAB General Lab Instruments
+                across the Mumbai territory
+              </li>
+              <li>
+                Drive revenue growth through new business development, account
+                expansion, and repeat business
+              </li>
+              <li>
+                Manage key academic, research, pharmaceutical, CRO, and
+                industrial customer accounts
+              </li>
+              <li>
+                Develop and execute territory-level sales plans aligned with
+                regional targets
+              </li>
+              <li>
+                Lead advanced product demonstrations, technical discussions, and
+                solution-based selling
+              </li>
+              <li>
+                Identify high-value opportunities and close medium to large
+                ticket deals
+              </li>
+              <li>
+                Build and strengthen long-term relationships with
+                decision-makers, lab heads, and procurement teams
+              </li>
+              <li>
+                Guide and support junior sales executives through joint visits,
+                mentoring, and field coaching
+              </li>
+              <li>
+                Coordinate with application, service, and internal teams to
+                ensure smooth installations and customer satisfaction
+              </li>
+              <li>
+                Monitor competitor activities, pricing trends, and market
+                developments and share insights with management
+              </li>
+              <li>
+                Prepare accurate sales forecasts, pipeline reviews, and
+                performance reports
+              </li>
+              <li>
+                Represent Spark Scientific and DLAB at exhibitions, seminars,
+                conferences, and promotional events
+              </li>
+            </ul>
+          </div>
+
+          <!-- Qualifications -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Qualifications & Skills</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                Bachelor’s degree in Science, Biotechnology, Chemistry, or
+                related field (MBA Marketing preferred)
+              </li>
+              <li>
+                3–5 years of experience in laboratory instruments or scientific
+                equipment sales
+              </li>
+              <li>
+                Proven experience in territory management and key account
+                handling
+              </li>
+              <li>
+                Strong technical understanding of general lab instruments and
+                laboratory workflows
+              </li>
+              <li>
+                Excellent communication, negotiation, and stakeholder management
+                skills
+              </li>
+              <li>
+                Leadership mindset with the ability to work independently and
+                take ownership of targets
+              </li>
+              <li>Proficiency in MS Office and CRM tools</li>
+              <li>
+                Willingness to travel extensively within the assigned territory
+              </li>
+            </ul>
+          </div>
+
+          <!-- What We Offer -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>What We Offer</strong></h3>
+            <ul class="list">
+              <li>
+                Competitive salary package with performance-based incentives
+              </li>
+              <li>Travel and communication allowances</li>
+              <li>
+                Advanced product training and continuous professional
+                development
+              </li>
+              <li>
+                Opportunity to work with a globally recognized principal brand
+                (DLAB Scientific)
+              </li>
+              <li>
+                Supportive, performance-driven, and collaborative work culture
+              </li>
+            </ul>
+          </div>
+
+          <!-- Buttons -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply for This Position
+            </button>
+            <div class="share-section">
+              <!-- Share Button -->
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+
+              <!-- Social Icons -->
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  target="_blank"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  target="_blank"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/sparkscientific/"
+                  target="_blank"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a
+                  href="https://wa.me/918121248484"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

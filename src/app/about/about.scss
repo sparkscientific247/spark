@@ -70,6 +70,9 @@
         box-shadow: none; // No shadow by default
         transition: all 0.3s ease-in-out;
         cursor: pointer;
+        a{
+          text-decoration: none;
+        }
 
         img {
           width: 150px;
@@ -104,10 +107,12 @@
       font-family: Arial, sans-serif;
       user-select: none;
 
-      i.fas.fa-satellite {
+      img {
         color: #f13d3d;
         font-size: 24px;
         position: relative;
+        width: 26px;
+        height: 20px;
         z-index: 10;
         filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.3));
       }

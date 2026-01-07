@@ -13,8 +13,8 @@ export class Careers implements OnInit, AfterViewInit {
   departments = [
     'All Departments',
     'General Lab Instruments',
-    'Columns & Consumables',
-    'Life Sciences',
+    'HPLC Columns & Chromatography Consumables',
+    'Life Science Products',
   ];
 
   locations = [
@@ -24,6 +24,8 @@ export class Careers implements OnInit, AfterViewInit {
     'Ahmedabad',
     'Hyderabad',
     'Delhi',
+    'Pune',
+    'Mumbai',
   ];
 
   jobTypes = [
@@ -44,58 +46,123 @@ export class Careers implements OnInit, AfterViewInit {
   // Job list
   jobs = [
     {
-      title: 'Sales/Senior Sales Executive',
-      location: 'Hyderabad, TS',
+      title: 'Sales Executive / Senior Sales Executive',
+      location: ' Mumbai',
       type: 'Full-Time ',
       department: 'General Lab Instruments',
       description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/sales-senior-sales-executive-hyderabad',
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of advanced laboratory and analytical equipment across academic, research, pharmaceutical, and industrial sectors. We partner with globally ',
+      link: '/careers/sales-senior-sales-executive-mumbai',
     },
     {
-      title: 'Data Analyst',
-      location: 'Indore, MP',
-      type: 'Full-Time ',
-      department: 'Columns & Consumables',
-      description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/data-analyst-indore',
-    },
-    {
-      title: 'Laboratory Technician',
-      location: 'Bhopal, MP',
-      type: 'Full-Time ',
-      department: 'Life Sciences',
-      description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/laboratory-technician-bhopal',
-    },
-    {
-      title: 'Sales/Senior Sales Executive',
-      location: 'Hyderabad, TS',
+      title: ' Sales Executive – General Lab Instruments',
+      location: ' Ahmedabad',
       type: 'Full-Time ',
       department: 'General Lab Instruments',
       description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/sales-senior-sales-executive-hyderabad',
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of advanced laboratory and analytical ',
+      link: '/careers/sales-executive-ahmedabad',
     },
     {
-      title: 'Data Analyst',
-      location: 'Indore, MP',
+      title: 'Senior Sales Executive / Area Sales Manager',
+      location: ' Mumbai',
       type: 'Full-Time ',
-      department: 'Columns & Consumables',
+      department: 'General Lab Instruments',
       description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/data-analyst-indore',
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of advanced laboratory and analytical ',
+      link: '/careers/senior-sales-executive-area-sales-manager-mumbai',
     },
     {
-      title: 'Laboratory Technician',
-      location: 'Bhopal, MP',
+      title: 'Sales Executive – HPLC Columns & Chromatography Consumables',
+      location: 'Delhi',
       type: 'Full-Time ',
-      department: 'Life Sciences',
+      department: ' HPLC Columns & Chromatography Consumables',
       description:
-        'Spark Scientific Pvt. Ltd. is seeking a dynamic and motivated Sales/Senior Sales Executive for the Hyderabad region.',
-      link: '/careers/laboratory-technician-bhopal',
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of analytical instruments, HPLC ',
+      link: '/careers/sales-executive-hplc-columns-chromatography-consumables',
+    },
+    {
+      title: 'Sales Executive – HPLC Columns & Chromatography Consumables',
+      location: 'Pune',
+      type: 'Full-Time',
+      department: 'HPLC Columns & Chromatography Consumables',
+      description:
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of analytical instruments, HPLC ',
+      link: '/careers/sales-executive-hplc-pune',
+    },
+    {
+      title:
+        'Senior Sales Executive – HPLC Columns & Chromatography Consumables',
+      location: 'Delhi',
+      type: 'Full-Time',
+      department: 'HPLC Columns & Chromatography Consumables',
+      description:
+        'Spark Scientific Pvt. Ltd. is a trusted distributor and solutions provider of analytical instruments, HPLC ',
+      link: '/careers/senior-sales-executive-delhi',
+    },
+    {
+      title:
+        'Senior Sales Executive – HPLC Columns & Chromatography Consumables',
+      location: 'Pune',
+      type: 'Full-Time',
+      department: 'HPLC Columns & Chromatography Consumables',
+      description:
+        'Spark Scientific Pvt. Ltd. is a leading distributor of analytical instruments, HPLC columns, ',
+      link: '/careers/senior-sales-executive-pune',
+    },
+    {
+      title: 'Sales Executive – Life Science Products (1–3 Years)',
+      location: 'Hyderabad',
+      type: 'Full-Time',
+      department: 'Life Science Products',
+      description:
+        'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments, molecular biology equipment,',
+      link: '/careers/sales-executive-life-science-hyderabad',
+    },
+    {
+      title: 'Sales Executive – Life Science Products  (1–3 Years)',
+      location: 'Mumbai',
+      type: 'Full-Time',
+      department: 'Life Science Products',
+      description:
+        'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments, molecular biology equipment, ',
+      link: '/careers/sales-executive-life-science-mumbai',
+    },
+    {
+      title: 'Sales Executive – Life Science Products (1–3 Years)',
+      location: 'Kolkata',
+      type: 'Full-Time',
+      department: 'Life Science Products',
+      description:
+        'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments, molecular biology equipment, ',
+      link: '/careers/sales-executive-life-science-kolkata',
+    },
+    {
+      title: 'Senior Sales Executive – Life Science Products (3–5 Years)',
+      location: 'Hyderabad',
+      type: 'Full-Time',
+      department: 'Life Science Products',
+      description:
+        'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments, molecular biology equipment, ',
+      link: '/careers/senior-sales-executive-life-science-hyderabad',
+    },
+    {
+      title: 'Senior Sales Executive – Life Science Products (3–5 Years)',
+      location: 'Kolkata (East India Region)',
+      type: 'Full-Time',
+      department: 'Life Science Instruments ',
+      description:
+        'Spark Scientific Pvt. Ltd. is a leading distributor and solutions provider of life science instruments, molecular biology equipment, and advanced laboratory imaging systems across India.',
+      link: '/careers/senior-sales-executive-life-science-kolkata',
+    },
+    {
+      title: 'Senior Sales Executive – Life Science Products (3–5 Years)',
+      location: 'Mumbai',
+      type: 'Full-Time',
+      department: 'Life Science Instruments ',
+      description:
+        'Spark Scientific Pvt. Ltd. is a fast-growing organization specializing in advanced life science instruments, molecular biology equipment, and laboratory imaging systems.',
+      link: '/careers/senior-sales-executive-life-science-mumbai',
     },
   ];
 

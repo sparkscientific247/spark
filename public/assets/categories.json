@@ -98,10 +98,10 @@
     "type_id": "columns-consumables"
   },
    {
-    "id": "bluk-media",
+    "id": "bulk-media",
     "name": "Bluk media",
     "img_path": "",
-    "type": "bluk-media",
-    "type_id": "bluk-media"
+    "type": "bulk-media",
+    "type_id": "bulk-media"
   }
 ]

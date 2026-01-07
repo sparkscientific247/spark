@@ -1,0 +1,226 @@
+<div class="senior-sales-executive-delhi">
+  <div class="container-fluid">
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        class="rounded-4"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Top Header Row -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            >
+            </app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+
+              <span>
+                <i class="fa-solid fa-building"></i> {{ job.company }}
+                <!-- Company -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-location-dot"></i> {{ job.location }}
+                <!-- Location -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-clock"></i> Full-Time | On-Site
+                <!-- Job type: clock makes sense for time -->
+              </span>
+
+              <span>
+                <i class="fa-solid fa-hourglass-half"></i> {{ job.Experience }}
+                <!-- Experience: hourglass is better than briefcase -->
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About & Role Overview -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About Spark Scientific Pvt. Ltd.</h2>
+            <p>
+              Spark Scientific Pvt. Ltd. is a trusted distributor and solutions
+              provider of analytical instruments, HPLC columns, chromatography
+              consumables, general laboratory equipment, and life science
+              products across India. We support pharmaceutical companies, CROs,
+              research laboratories, and academic institutions by delivering
+              high-quality, application-driven laboratory solutions. As part of
+              our continued expansion in chromatography products, we are
+              strengthening our senior sales presence in the Delhi–Ghaziabad
+              region.
+            </p>
+
+            <h3 class="section-title"><strong>Role Overview</strong></h3>
+            <p>
+              The Senior Sales Executive – HPLC Columns & Chromatography
+              Consumables will be responsible for independently managing key
+              accounts, driving strategic business growth, and strengthening
+              Spark Scientific’s market position in the Delhi–Ghaziabad
+              territory. This role requires strong technical sales expertise,
+              relationship management, and the ability to close high-value
+              opportunities while mentoring junior team members when required.
+            </p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-12">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Manage and grow key and strategic accounts across pharma,
+                biotech, CRO, and research segments
+              </li>
+              <li>
+                Drive territory-level sales planning and execution to achieve
+                revenue and growth targets
+              </li>
+              <li>
+                Lead advanced technical discussions, application-based
+                presentations, and solution positioning
+              </li>
+              <li>
+                Identify high-value opportunities and expand product penetration
+                within existing accounts
+              </li>
+              <li>
+                Lead negotiations, pricing discussions, and closure of complex
+                or large-value deals
+              </li>
+              <li>
+                Monitor competitor activity, pricing strategies, and market
+                trends
+              </li>
+              <li>
+                Support and guide junior sales executives through joint customer
+                visits and knowledge sharing
+              </li>
+              <li>
+                Provide sales forecasts, pipeline updates, and market insights
+                to management
+              </li>
+            </ul>
+          </div>
+
+          <!-- Desired Candidate Profile -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Desired Candidate Profile</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                Education: B.Sc / M.Sc in Chemistry, Biotechnology,
+                Biochemistry, or Life Sciences
+              </li>
+              <li>
+                Experience: 3–5 years of proven experience in sales of HPLC
+                columns, chromatography consumables, or analytical instruments
+              </li>
+              <li>
+                Strong understanding of chromatography workflows and laboratory
+                applications
+              </li>
+              <li>
+                Excellent negotiation, presentation, and account management
+                skills
+              </li>
+              <li>
+                Ability to work independently with high ownership of territory
+                performance
+              </li>
+            </ul>
+          </div>
+
+          <!-- What We Offer -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>What We Offer</strong></h3>
+            <ul class="list">
+              <li>
+                Competitive salary with attractive performance-based incentives
+              </li>
+              <li>Continuous technical and commercial training</li>
+              <li>
+                Opportunity to represent leading global analytical and life
+                science brands
+              </li>
+              <li>
+                A professional, growth-driven, and collaborative work
+                environment
+              </li>
+            </ul>
+          </div>
+
+          <!-- Buttons & Share -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply for This Position
+            </button>
+
+            <div class="share-section">
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  target="_blank"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  target="_blank"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/sparkscientific/"
+                  target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  href="https://wa.me/918121248484"
+                  target="_blank"
+                  aria-label="WhatsApp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
