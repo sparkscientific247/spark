@@ -337,23 +337,6 @@
     .vertical-card:hover {
       transform: translateY(-5px);
     }
-
-    // .card-text-section {
-    //   padding: 30px;
-    //   background-color: #000;
-    //   color: #fff;
-    //   flex: 1;
-    //   min-height: 100px;
-    // }
-
-    // .card-title {
-    //   font-size: 20px;
-    //   font-weight: 600;
-    //   color: #fff;
-    //   margin-bottom: 10px;
-    //   // text-align: left;
-    // }
-
     .card-text {
       font-size: 18px;
       font-weight: 600;
@@ -546,54 +529,93 @@
       position: absolute;
       inset: 0;
       background: rgba(0, 0, 0, 0.25);
+      z-index: 1;
+    }
+
+    img {
+      position: absolute;
+      bottom: 5%;
+      left: 18%;
+      width: 900px !important;
+      height: auto;
+      object-fit: contain !important;
+      opacity: 0;
+      filter: blur(30px);
+      transform: scale(1.08);
+      z-index: 2;
+      transition: opacity 2.2s ease, filter 2.2s ease, transform 2.2s ease;
     }
   }
+  // Slide-specific initial positions for animation
+  .blur-top {
+    transform: translateY(-180px) scale(1.08);
+  }
 
-  // Default image state (hidden + blur)
-  .banner img {
-    position: absolute;
-    bottom: 5%;
-    left: 18%;
-    width: 900px !important;
-    height: auto;
-    object-fit: contain;
+  .blur-left {
+    transform: translateX(-180px) scale(1.08);
+  }
+
+  .blur-right {
+    transform: translateX(180px) scale(1.08);
+  }
+
+  // Animate only the active slide's image
+  .swiper-slide-active img.blur-top {
+    animation: blurTopFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .swiper-slide-active img.blur-left {
+    animation: blurLeftFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .swiper-slide-active img.blur-right {
+    animation: blurRightFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  // Reset inactive slides
+  .swiper-slide:not(.swiper-slide-active) img {
     opacity: 0;
-    object-fit: contain !important;
     filter: blur(30px);
-    transform: scale(1.08);
-  }
-
-  /* -------------------------------
-     SLIDE-WISE DIRECTION CONTROL
-  --------------------------------*/
-
-  // 1st slide → TOP
-  .swiper-slide:nth-child(1) img {
-    transform: translateY(-160px) scale(1.08);
-  }
-
-  // 2nd slide → LEFT
-  .swiper-slide:nth-child(2) img {
-    transform: translateX(-160px) scale(1.08);
-  }
-
-  // 3rd slide → RIGHT
-  .swiper-slide:nth-child(3) img {
-    transform: translateX(160px) scale(1.08);
-  }
-
-  // Animate ONLY active slide
-  .swiper-slide-active img {
-    animation: blurFade 2.2s ease forwards;
   }
 }
 
-// Animation (clears blur + moves to center)
-@keyframes blurFade {
-  to {
+// Animations
+@keyframes blurTopFade {
+  0% {
+    opacity: 0;
+    filter: blur(30px);
+    transform: translateY(-180px) scale(1.08);
+  }
+  100% {
     opacity: 1;
     filter: blur(0);
-    transform: translate(0, 0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes blurLeftFade {
+  0% {
+    opacity: 0;
+    filter: blur(30px);
+    transform: translateX(-180px) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes blurRightFade {
+  0% {
+    opacity: 0;
+    filter: blur(30px);
+    transform: translateX(180px) scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0) scale(1);
   }
 }
 
@@ -659,21 +681,21 @@
       font-size: 34px;
     }
     .future {
-      swiper-container {
-        height: 300px !important;
+      // swiper-container {
+      //   height: 300px !important;
 
-        .banner-text {
-          span {
-            font-size: 20px;
-          }
-          font-size: 18px;
-        }
-      }
+      //   .banner-text {
+      //     span {
+      //       font-size: 20px;
+      //     }
+      //     font-size: 18px;
+      //   }
+      // }
     }
     .future {
-      .right-column {
-        margin-top: 20px;
-      }
+      // .right-column {
+      //   margin-top: 20px;
+      // }
     }
 
     .verticals-section {
