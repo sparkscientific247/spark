@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import Aos from 'aos';
+import { HttpClient, HttpParams } from '@angular/common/http';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-contact-us',
@@ -11,38 +13,20 @@ import Aos from 'aos';
 export class ContactUs {
   contactForm: FormGroup;
 
-
-
-  sendEmail(email: string, department: string) {
-  window.location.href = `mailto:${email}?subject=Inquiry about ${department}`;
-}
-
-  constructor(private fb: FormBuilder) {
+  constructor(
+    private fb: FormBuilder,
+    private http: HttpClient,
+    private router: Router
+  ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
       organization: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
       country: ['', Validators.required],
       state: [''],
-      phone: [
-        '',
-        [
-          Validators.required,
-          Validators.pattern(/^[0-9]{10,15}$/), // 10–15 digits
-        ],
-      ],
+      phone: ['', [Validators.required, Validators.pattern(/^[0-9]{10,15}$/)]],
       message: [''],
     });
-  }
-
-  //  This is the missing method
-  onSubmit() {
-    if (this.contactForm.valid) {
-      console.log('Form Submitted:', this.contactForm.value);
-      // You can send this.contactForm.value to your backend here
-    } else {
-      this.contactForm.markAllAsTouched();
-    }
   }
 
   ngOnInit(): void {
@@ -56,9 +40,38 @@ export class ContactUs {
 
   ngAfterViewInit(): void {
     setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' }); //  Scrolls to top
-
-      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh();
     }, 100);
+  }
+
+  onSubmit() {
+    if (this.contactForm.invalid) {
+      this.contactForm.markAllAsTouched();
+      return;
+    }
+
+    const formData = new FormData();
+    Object.keys(this.contactForm.value).forEach((key) => {
+      formData.append(key, this.contactForm.value[key]);
+    });
+
+    // Post form to PHP backend
+    this.http
+      .post('php/formvalidation.php', formData, { responseType: 'text' })
+      .subscribe({
+        next: (res: any) => {
+          // After successful submission, redirect to thank you page
+          this.router.navigate(['/contact-us']); // Replace with your actual page
+        },
+        error: (err) => {
+          alert('Something went wrong. Please try again.');
+          console.error(err);
+        },
+      });
+  }
+
+  sendEmail(email: string, department: string) {
+    window.location.href = `mailto:${email}?subject=Inquiry about ${department}`;
   }
 }

@@ -156,6 +156,12 @@
       .card {
         padding: 16px;
       }
+        h1{
+        font-size: 20px !important;
+      }
+      .share-section {
+        flex-direction: column !important;
+      }
     }
   }
 }

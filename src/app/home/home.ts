@@ -176,6 +176,7 @@ breakpointsConfig = {
         (window as any).AOS.refresh();
       }
     }, 500);
+
   }
 
 

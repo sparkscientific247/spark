@@ -11,16 +11,15 @@
         />
       </div>
       <div class="col-md-6">
-        <div class="subscribe-container mb-3">
-          <input
-            type="email"
-            class="email-input form-control"
-            placeholder="Enter email address"
-            aria-label="Enter email address"
-            aria-describedby="button-addon2"
-
-            />
-            <i class="fa fa-paper-plane" aria-hidden="true"></i>
+    <div class="subscribe-container mb-3">
+    <input
+      type="email"
+      class="email-input form-control"
+      placeholder="Enter email address"
+      aria-label="Enter email address"
+      [(ngModel)]="subscriberEmail"
+    />
+    <i class="fa fa-paper-plane send-icon" (click)="sendEmailToSales()"></i>
 
           <button class="btn subscribe-button" type="button" (click)="downloadProfile()" id="button-addon2">
             Company Profile <i class="fa-solid fa-download"></i>

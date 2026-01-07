@@ -532,73 +532,68 @@
     }
   }
 }
-.home-banner {
-  .carousel {
+.hero-swiper {
+  height: 600px;
+
+  .banner {
+    height: 100%;
+    background-size: cover;
+    background-position: center;
     position: relative;
 
-    .carousel-inner {
-      .carousel-item {
-        .banner-slide {
-          height: 600px;
-          background-size: cover;
-          background-position: center;
-          background-repeat: no-repeat;
-          position: relative;
-
-          &::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.25); // lighter overlay
-          }
-
-          .carousel-caption {
-            position: absolute;
-            bottom: 10%;
-            left: 5%;
-            text-align: left;
-            z-index: 2;
-
-            img.animated-top {
-              max-width: 1000px;
-              transform: translateY(-100px);
-              opacity: 0;
-              animation: slideFromTop 1.2s forwards;
-            }
-
-            .btn-hero {
-              margin-top: 1rem;
-              background-color: #ff0000;
-              color: #fff;
-              padding: 0.8rem 1.8rem;
-              border: none;
-              font-weight: 600;
-              transition: 0.3s ease;
-              &:hover {
-                background-color: darkred;
-              }
-            }
-          }
-        }
-      }
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.25);
     }
+  }
 
-    .carousel-control-prev,
-    .carousel-control-next {
-      width: 5%;
-    }
+  // Default image state (hidden + blur)
+  .banner img {
+    position: absolute;
+    bottom: 5%;
+    left: 18%;
+    width: 900px !important;
+    height: auto;
+    object-fit: contain;
+    opacity: 0;
+    object-fit: contain !important;
+    filter: blur(30px);
+    transform: scale(1.08);
+  }
+
+  /* -------------------------------
+     SLIDE-WISE DIRECTION CONTROL
+  --------------------------------*/
+
+  // 1st slide → TOP
+  .swiper-slide:nth-child(1) img {
+    transform: translateY(-160px) scale(1.08);
+  }
+
+  // 2nd slide → LEFT
+  .swiper-slide:nth-child(2) img {
+    transform: translateX(-160px) scale(1.08);
+  }
+
+  // 3rd slide → RIGHT
+  .swiper-slide:nth-child(3) img {
+    transform: translateX(160px) scale(1.08);
+  }
+
+  // Animate ONLY active slide
+  .swiper-slide-active img {
+    animation: blurFade 2.2s ease forwards;
   }
 }
 
-// Animation for image sliding from top
-@keyframes slideFromTop {
-  0% {
-    transform: translateY(-100px);
-    opacity: 0;
-  }
-  100% {
-    transform: translateY(0);
+// Animation (clears blur + moves to center)
+@keyframes blurFade {
+  to {
     opacity: 1;
+    filter: blur(0);
+    transform: translate(0, 0) scale(1);
   }
 }
 
