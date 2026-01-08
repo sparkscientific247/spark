@@ -5,42 +5,52 @@
       <swiper-container
         slides-per-view="1"
         space-between="20"
-        loop="false"
-        autoplay-delay="1000"
-        autoplay-disable-on-interaction="false"
+        loop="true"
         navigation="true"
         pagination="true"
         pagination-clickable="true"
         effect="fade"
-        speed="1500"
-        data-aos="zoom-in"
-        data-aos-delay="300"
+        speed="3000"
+        autoplay='{"delay":3000,"disableOnInteraction":false}'
         class="hero-swiper"
       >
         <swiper-slide>
           <div
             class="banner"
-            style="background-image: url('images/home-page/banners/bulk-media.png')"
+            style="
+              background-image: url('images/home-page/banners/bulk-media.png');
+            "
           >
-            <img src="images/home-page/banners/bulk-media-inner.png" class="animated blur-top" />
+            <img
+              src="images/home-page/banners/bulk-media-inner.png"
+              class="animated blur-top"
+            />
           </div>
         </swiper-slide>
 
         <swiper-slide>
           <div
             class="banner"
-            style="background-image: url('images/home-page/banners/DLAB BG-2.png')"
+            style="
+              background-image: url('images/home-page/banners/DLAB BG-2.png');
+            "
           >
-            <img src="images/home-page/banners/DLAB ALL-2-1.png" class="animated blur-left" />
+            <img
+              src="images/home-page/banners/DLAB ALL-2-1.png"
+              class="animated blur-left"
+            />
           </div>
         </swiper-slide>
 
         <swiper-slide>
           <div
             class="banner"
-            style="background-image: url('images/home-page/banners/3-1.png')"
+            style="background-image: url('images/home-page/banners/GLI (2).png')"
           >
-            <img src="images/home-page/banners/3-2.png" class="animated blur-right" />
+            <img
+              src="images/home-page/banners/3-2.png"
+              class="animated blur-right"
+            />
           </div>
         </swiper-slide>
       </swiper-container>
@@ -384,68 +394,33 @@
       </div>
     </div>
   </div>
+<div class="brands-section py-5">
+  <div class="container">
 
-  <div class="brands-section py-5">
-    <div class="container">
-      <h2 data-aos="zoom-in" class="color h2_27 pt-4">
-        <span class="text-black">Our Trusted</span> Brand Partners
-      </h2>
+    <h2 class="color h2_27 pt-4 pb-4 ">
+      <span class="text-black">Our Trusted</span> Brand Partners
+    </h2>
 
-      <!-- Top row: scroll left → right -->
-      <swiper-container
-        #topSwiper
-        slides-per-view="5"
-        space-between="20"
-        loop="true"
-        speed="2000"
-        free-mode="true"
-        autoplay='{"delay":0,"disableOnInteraction":false,"reverseDirection":true}'
-        (mouseenter)="pauseAutoplay(topSwiper)"
-        (mouseleave)="resumeAutoplay(topSwiper)"
-        [breakpoints]="{
-        '0': { 'slidesPerView': 2, 'spaceBetween': 0 },
-        '576': { 'slidesPerView': 2, 'spaceBetween': 15 },
-        '768': { 'slidesPerView': 3, 'spaceBetween': 20 },
-        '992': { 'slidesPerView': 5, 'spaceBetween': 20 }
-      }"
-      >
-        <swiper-slide *ngFor="let brand of topBrands">
-          <div class="brand-item">
-            <img [src]="brand" alt="Brand" class="img-fluid" />
-          </div>
-        </swiper-slide>
-      </swiper-container>
-
-      <!-- Bottom row: scroll right → left -->
-      <swiper-container
-        #bottomSwiper
-        slides-per-view="5"
-        space-between="20"
-        loop="true"
-        speed="2000"
-        free-mode="true"
-        autoplay='{"delay":0,"disableOnInteraction":false,"reverseDirection":false}'
-        (mouseenter)="pauseAutoplay(bottomSwiper)"
-        (mouseleave)="resumeAutoplay(bottomSwiper)"
-        [breakpoints]="{
-        '0': { 'slidesPerView': 2, 'spaceBetween': 0 },
-        '576': { 'slidesPerView': 2, 'spaceBetween': 15 },
-        '768': { 'slidesPerView': 3, 'spaceBetween': 20 },
-        '992': { 'slidesPerView': 5, 'spaceBetween': 20 }
-      }"
-      >
-        <ng-container *ngFor="let brand of bottomBrands">
-          <swiper-slide>
-            <div
-              class="brand-item d-flex justify-content-center align-items-center"
-            >
-              <img [src]="brand" alt="Brand logo" class="img-fluid" />
-            </div>
-          </swiper-slide>
-        </ng-container>
-      </swiper-container>
+ <ngx-slick-carousel class="brand-slider" [config]="topSliderConfig">
+  <div ngxSlickItem *ngFor="let brand of topBrands">
+    <div class="brand-item">
+      <img [src]="brand" alt="Brand" />
     </div>
   </div>
+</ngx-slick-carousel>
+
+<ngx-slick-carousel class="brand-slider bottom-slider mt-4" [config]="bottomSliderConfig">
+  <div ngxSlickItem *ngFor="let brand of bottomBrands">
+    <div class="brand-item">
+      <img [src]="brand" alt="Brand" />
+    </div>
+  </div>
+</ngx-slick-carousel>
+
+
+
+  </div>
+</div>
 
   <!-- news & EVENTS -->
   <div class="container-fluid px-0">

@@ -110,8 +110,7 @@ breakpointsConfig = {
   992: { slidesPerView: 3, spaceBetween: 30 },
 };
 
-  // New Brands array for slider
-// Split brands into two arrays
+
   topBrands: string[] = [
     '/images/about-us/brands/DLAB.webp',
     '/images/about-us/brands/Licor bio.webp',
@@ -127,6 +126,7 @@ breakpointsConfig = {
     '/images/about-us/brands/shodex.webp'
   ];
 
+  // Bottom brands
   bottomBrands: string[] = [
     '/images/about-us/brands/MN.webp',
     '/images/about-us/brands/Advion Interchim Scientific.png',
@@ -143,42 +143,51 @@ breakpointsConfig = {
     '/images/about-us/brands/Sielc.webp',
     '/images/about-us/brands/UCT.webp'
   ];
-  pauseAutoplay(swiperEl: any) {
-    swiperEl.swiper.autoplay.stop();
-  }
 
-  // Resume autoplay
-  resumeAutoplay(swiperEl: any) {
-    swiperEl.swiper.autoplay.start();
-  }
+  // Top slider (scroll left → right)
+topSliderConfig = {
+  slidesToShow: 5,
+  slidesToScroll: 1,
+  autoplay: true,
+  autoplaySpeed: 0,   // start immediately
+  speed: 15000,       // total scroll duration for full loop
+  cssEase: 'linear',  // smooth continuous scroll
+  infinite: true,
+  arrows: false,
+  dots: false,
+  pauseOnHover: true, // key: do NOT stop when hovering
+  swipe: false,
+  draggable: false,
+  rtl: false,
+  responsive: [
+    { breakpoint: 1024, settings: { slidesToShow: 5 } },
+    { breakpoint: 768, settings: { slidesToShow: 4 } },
+    { breakpoint: 640, settings: { slidesToShow: 2 } }
+  ]
+};
 
+// Bottom slider (scroll right → left)
+bottomSliderConfig = {
+  ...this.topSliderConfig,
+  rtl: true,
+};
 
- ngOnInit(): void {
-    // Scroll to top when page opens
-    window.scrollTo({
-      top: 0,
-      left: 0,
-      behavior: 'smooth' // optional, remove if instant scroll is preferred
-    });
-
+  ngOnInit(): void {
     Aos.init({
       duration: 1000,
       once: true,
       mirror: true,
-      easing: 'ease-out-cubic',
+      easing: 'ease-out-cubic'
     });
   }
 
   ngAfterViewInit(): void {
-    // Initialize AOS if used
     setTimeout(() => {
-      if ((window as any).AOS) {
-        (window as any).AOS.refresh();
-      }
+       if ((window as any).AOS) (window as any).AOS.refresh();
+    if (this.bottomSwiperEl) this.bottomSwiperEl.unslick(); // reset
+      if ((window as any).AOS) (window as any).AOS.refresh();
     }, 500);
-
   }
-
 
   goToNewsEvents() {
     this.router.navigate(['/news-and-events']);

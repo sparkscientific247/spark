@@ -1,6 +1,6 @@
 .footer {
   position: relative;
-  background: #363739;
+  background: #494b4f;
   color: #eee;
   padding: 133px 0px 60px 0px;
   // background-color: #5c5d60;
@@ -169,7 +169,7 @@ p {
 }
 .bottom-footer {
   position: relative;
-  background: #363739;
+  background: #494b4f;
   color: #fff;
   padding: 20px 0px 19px 0px;
   .copyright {
@@ -183,6 +183,13 @@ p {
 }
 @media (max-width: 766px) {
   .footer {
+    .container-fluid::before {
+    top: 0;
+    min-height: 200px;
+    background-size: auto 70%;
+    animation-duration: 60s;
+    opacity: 0.25;
+  }
   .subscribe-container {
     flex-direction: column;
     align-items: stretch;

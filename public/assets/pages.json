@@ -28846,7 +28846,7 @@
             {
                 "name": "Applications",
                 "image": {
-                    "src": "\/images\/Life-Sciences-PRECISION\/Odyssey-XF\/coomassie-red-gel.webp",
+                     "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® F.jpg",
                     "alt": "Applications Image"
                 },
                 "value": [
@@ -28963,7 +28963,7 @@
             {
                 "name": "Applications",
                 "image": {
-                    "src": "\/images\/Life-Sciences-PRECISION\/Odyssey-XF\/coomassie-red-gel.webp",
+                    "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® M.jpg",
                     "alt": "Applications Image"
                 },
                 "value": [
@@ -29088,7 +29088,7 @@
             {
                 "name": "Applications",
                 "image": {
-                    "src": "\/images\/Life-Sciences-PRECISION\/Odyssey-XF\/coomassie-red-gel.webp",
+                    "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® XF.jpg",
                     "alt": "Applications Image"
                 },
                 "value": [

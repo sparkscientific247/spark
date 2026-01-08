@@ -241,6 +241,7 @@
 
     .card {
       margin-left: 30px;
+      border-radius: 0px !important;
 
       .card-body {
         .month {
@@ -491,30 +492,9 @@
     margin-bottom: 2rem;
   }
 
-  swiper-container {
-    width: 100%;
 
-    .brand-item {
-      width: 200px; // fixed width for logos
-      height: 160px; // fixed height for logos
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      transition: transform 0.3s ease;
-
-      img {
-        width: 100% !important; // fill the container width
-        height: 100% !important; // fill the container height
-        object-fit: contain; // maintain aspect ratio
-        display: block;
-      }
-
-      &:hover {
-        transform: scale(1.1); // slight zoom on hover
-      }
-    }
   }
-}
+
 .hero-swiper {
   height: 600px;
 
@@ -570,12 +550,6 @@
 
   .swiper-slide-active img.blur-right {
     animation: blurRightFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-
-  // Reset inactive slides
-  .swiper-slide:not(.swiper-slide-active) img {
-    opacity: 0;
-    filter: blur(30px);
   }
 }
 
@@ -637,6 +611,9 @@
 }
 
 @media (max-width: 768px) {
+  .hero-swiper .banner img {
+    width: 300px !important;
+  }
   .banner-slide {
     height: 350px;
     .carousel-caption {
@@ -751,6 +728,7 @@
 
       .card {
         margin-left: 0px;
+
       }
     }
     .verticals-section {
@@ -770,6 +748,80 @@
   }
   .featured-swiper .image img {
     width: 200px;
+  }
+}
+/* Container for brand sliders */
+.brands-section {
+  padding: 3rem 0;
+
+  .brand-slider {
+    overflow: hidden; // hide extra part of slides
+    margin: 0 -10px; // optional spacing adjustment
+
+    .slick-slide {
+      display: flex !important;
+      justify-content: center;
+      align-items: center;
+      padding: 0 10px; // space between slides
+    }
+
+    .brand-item {
+      width: 180px;
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        display: block;
+       transition: transform 0.3s ease-in-out; // smooth zoom
+    }
+
+    img:hover {
+      transform: scale(1.2); // zoom on hover
+    }
+    }
+
+  }
+}
+.brand-slider.bottom-slider {
+  direction: rtl !important;
+}
+/* Optional: remove focus outline on slick arrows/dots */
+.slick-slide:focus {
+  outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .brand-item {
+    width: 140px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-item {
+    width: 120px;
+    height: 60px;
+  }
+  .hero-swiper{
+    height: 300px !important;
+  }
+  .brands-section{
+    h2{
+      // font-size: 22px !important;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-item {
+    width: 100px;
+    height: 50px;
   }
 }
 

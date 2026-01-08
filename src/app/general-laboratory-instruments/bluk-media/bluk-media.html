@@ -1,30 +1,44 @@
 <div class="columns-consumables-page">
-  <div class="container-fluid">
+  <div class="container-fluid px-0">
     <div class="columns-consumables-banner position-relative">
-      <img src="/images/columns-consumables/columns-consumables-banner.jpeg" width="100%" class="rounded-4" alt=""
-        data-aos="zoom-in" data-aos-delay="300" />
+      <img
+        src="/images/columns-consumables/columns-consumables-banner.jpeg"
+        width="100%"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+        class="d-none d-md-block desktop-banner"
+        alt="columns-consumables"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+        alt=""
+      />
+     <img
+    src="/images/Columns.jpg"
+    width="100%"
+    class="d-block d-md-none"
+    alt="Laboratory Banner"
+    data-aos="zoom-in"
+    data-aos-delay="300"
+  />
     </div>
-    <!-- <div class="container">
-      <h1 class="text-center h2_28 mt-3 mb-3" data-aos="zoom-in" data-aos-delay="200">
-        <strong>Our </strong>
-        <span style="color: red">Brands</span>
-      </h1>
-      <p class="text-center mb-5" data-aos="zoom-in" data-aos-delay="300">
-        Spark Scientific delivers trusted life science solutions with advanced
-      </p>
-    </div> -->
 
-    <div class="container-fluid  mt-5">
+    <div class="container-fluid mt-5">
       <div class="row">
         <!-- SIDEBAR -->
         <div class="col-lg-3 col-md-12 col-sm-12 sidebar-side">
           <div class="sidebar">
             @for (category of columns_consumables_categories; track category.id)
             {
-            <div class="menu-item" [ngClass]="{'active': selectedCategory() === category.id}"
-              (click)="filterCategory(category.id)">
+            <div
+              class="menu-item"
+              [ngClass]="{'active': selectedCategory() === category.id}"
+              (click)="filterCategory(category.id)"
+            >
               <div class="left"><span>{{category.name}}</span></div>
-              <img class="arrow-icon" src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg" />
+              <img
+                class="arrow-icon"
+                src="/images/vertical/vertical-categ-icons/arrow-icon-black.svg"
+              />
             </div>
             }
           </div>
@@ -35,9 +49,16 @@
           <div class="row">
             @for (product of getCCProducts(); track $index) {
             <div class="col-12 col-md-4 mb-4">
-              <a (click)="redirectTo(product.id)" class="text-decoration-none text-dark cursor-pointer">
+              <a
+                (click)="redirectTo(product.id)"
+                class="text-decoration-none text-dark cursor-pointer"
+              >
                 <div class="partner-card">
-                  <img [src]="'/images/columns-consumables/C&C/bulk-media/' + product.img_path" [alt]="product.name" class="img-fluid mb-2" />
+                  <img
+                    [src]="'/images/columns-consumables/C&C/bulk-media/' + product.img_path"
+                    [alt]="product.name"
+                    class="img-fluid mb-2"
+                  />
                   <p>{{ product.description }}</p>
                 </div>
               </a>
