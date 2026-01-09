@@ -146,7 +146,7 @@ breakpointsConfig = {
 
   // Top slider (scroll left → right)
 topSliderConfig = {
-  slidesToShow: 5,
+  slidesToShow: 6,
   slidesToScroll: 1,
   autoplay: true,
   autoplaySpeed: 0,   // start immediately
