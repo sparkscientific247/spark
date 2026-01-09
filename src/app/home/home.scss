@@ -20,11 +20,7 @@
       --swiper-navigation-color: #fff; // arrows
       // --swiper-pagination-color: #fff;
       --swiper-theme-color: #fff;
-
-
-
     }
-
 
     .swiper-pagination-bullet {
       background-color: #fff; // default bullet white
@@ -359,6 +355,7 @@
     position: relative;
     overflow: hidden;
     border-radius: 12px;
+    width: 100%;
     height: 220px; // SAME HEIGHT FOR ALL IMAGES
     // background: #f5f5f5;
 
@@ -450,7 +447,7 @@
       position: absolute;
       bottom: 15%;
       left: 10%;
-      width:1300px !important;
+      width: 1300px !important;
       height: auto;
       object-fit: contain !important;
       opacity: 0;
