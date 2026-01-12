@@ -43,17 +43,13 @@
       border-radius: 50%;
     }
 
-    ::ng-deep .swiper-button-next {
-      right: -20px; /* outside the slides */
-    }
-
-    ::ng-deep .swiper-button-prev {
-      left: -20px;
-    }
-
+.swiper-button-prev,
+ .swiper-button-disabled{
+  left: 0px !important;
+ }
     ::ng-deep swiper-container {
       --swiper-navigation-color: #ff0000;
-      --swiper-navigation-size: 34px;
+      --swiper-navigation-size: 24px;
     }
 
     .product-card {
@@ -63,6 +59,9 @@
       background-size: cover;
       background-repeat: no-repeat;
       background-position: center;
+    }
+    .per-son{
+      margin: 0px 30px !important;
     }
   }
 
@@ -426,6 +425,11 @@
   }
 }
 
+.hero-section {
+  width: 100%;
+  overflow: hidden;
+}
+
 .hero-swiper {
   height: 500px;
 
@@ -445,82 +449,68 @@
 
     img {
       position: absolute;
-      bottom: 15%;
+      bottom: 20%;
       left: 10%;
-      width: 1300px !important;
-      height: auto;
-      object-fit: contain !important;
+      width: 85%;
       opacity: 0;
       filter: blur(30px);
-      transform: scale(1.08);
+      transform: scale(1.1);
       z-index: 2;
-      transition: opacity 2.2s ease, filter 2.2s ease, transform 2.2s ease;
+      transition: opacity 1s ease, transform 1.5s ease, filter 1.5s ease;
     }
-  }
-  // Slide-specific initial positions for animation
-  .blur-top {
-    transform: translateY(-180px) scale(1.08);
-  }
-
-  .blur-left {
-    transform: translateX(-180px) scale(1.08);
-  }
-
-  .blur-right {
-    transform: translateX(180px) scale(1.08);
-  }
-
-  // Animate only the active slide's image
-  .swiper-slide-active img.blur-top {
-    animation: blurTopFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-
-  .swiper-slide-active img.blur-left {
-    animation: blurLeftFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-
-  .swiper-slide-active img.blur-right {
-    animation: blurRightFade 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
 }
 
-// Animations
+/* Active Slide Animation */
+.swiper-slide-active img.blur-top {
+  animation: blurTopFade 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.swiper-slide-active img.blur-left {
+  animation: blurLeftFade 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.swiper-slide-active img.blur-right {
+  animation: blurRightFade 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+/* Keyframes */
 @keyframes blurTopFade {
-  0% {
+  from {
     opacity: 0;
-    filter: blur(30px);
-    transform: translateY(-180px) scale(1.08);
+    transform: translateY(-150px) scale(1.1);
+    filter: blur(40px);
   }
-  100% {
+  to {
     opacity: 1;
-    filter: blur(0);
     transform: translateY(0) scale(1);
+    filter: blur(0);
   }
 }
 
 @keyframes blurLeftFade {
-  0% {
+  from {
     opacity: 0;
-    filter: blur(30px);
-    transform: translateX(-180px) scale(1.08);
+    transform: translateX(-150px) scale(1.1);
+    filter: blur(40px);
   }
-  100% {
+  to {
     opacity: 1;
-    filter: blur(0);
     transform: translateX(0) scale(1);
+    filter: blur(0);
   }
 }
 
 @keyframes blurRightFade {
-  0% {
+  from {
     opacity: 0;
-    filter: blur(30px);
-    transform: translateX(180px) scale(1.08);
+    transform: translateX(-150px) scale(1.1);
+    filter: blur(40px);
   }
-  100% {
+  to {
     opacity: 1;
-    filter: blur(0);
     transform: translateX(0) scale(1);
+    filter: blur(0);
   }
 }
 
@@ -542,10 +532,18 @@
 }
 
 @media (max-width: 768px) {
-  .hero-swiper .banner img {
-    width: 300px !important;
-    bottom: 35% !important;
+  .hero-swiper {
+    height: 400px;
+  /* swiper container variables */
+
+  --swiper-navigation-size: 26px;
+  .banner img {
+      bottom: 9%;
+    left: 2%;
+    width: 100%;
   }
+
+}
   .banner-slide {
     height: 350px;
     .carousel-caption {
@@ -586,27 +584,6 @@
   }
 
   .home-page {
-    .h2_28 {
-      font-size: 34px;
-    }
-    .future {
-      // swiper-container {
-      //   height: 300px !important;
-
-      //   .banner-text {
-      //     span {
-      //       font-size: 20px;
-      //     }
-      //     font-size: 18px;
-      //   }
-      // }
-    }
-    .future {
-      // .right-column {
-      //   margin-top: 20px;
-      // }
-    }
-
     .verticals-section {
       .single-img {
         height: 100%;
@@ -654,7 +631,7 @@
     }
 
     .new-and-event {
-      .image{
+      .image {
         margin-bottom: 30px !important;
       }
       .btn {
@@ -702,7 +679,7 @@
     }
 
     .brand-item {
-      width: 180px;
+      width: 100%;
       height: 100px;
       display: flex;
       justify-content: center;
@@ -743,9 +720,7 @@
     width: 120px;
     height: 60px;
   }
-  .hero-swiper {
-    height: 300px !important;
-  }
+
   .brands-section {
     h2 {
       // font-size: 22px !important;

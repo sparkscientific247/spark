@@ -5,7 +5,9 @@
 
   <div class="container product-slider">
     <ng-container *ngIf="!isLifeSciencePage">
-      <div *ngFor="let category of categories" class="slider-item">
+      <!-- <div *ngFor="let category of categories" class="slider-item"> -->
+        <div *ngFor="let category of filteredCategories" class="slider-item">
+
         <div class="card-box p-3" (click)="navigateToCategory(category)">
            <div class="card-slider align-items-center">
             <div class="icon-box rounded-3 ">

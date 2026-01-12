@@ -3,7 +3,6 @@
     <img
       data-aos="zoom-in"
       data-aos-delay="300"
-
       src="/images/about-us/About us bg.jpg"
       class="w-100"
       alt="About Us Banner"
@@ -154,7 +153,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Lucknow</div>
             </div>
 
@@ -165,7 +164,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Patna</div>
             </div>
 
@@ -176,7 +175,7 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Guwahati</div>
             </div>
 
@@ -187,40 +186,40 @@
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Indore</div>
             </div>
 
             <!-- Bhubaneshwar -->
             <div
               class="absolute location-marker satellite"
-              style="top: 62%; left: 51%"
+              style="top: 61%; left: 50%"
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Bhubaneshwar</div>
             </div>
 
             <!-- Nashik -->
             <div
               class="absolute location-marker satellite"
-              style="top: 62%; left: 23%"
+              style="top: 62%; left: 25%"
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Nashik</div>
             </div>
 
             <!-- Kochi -->
             <div
               class="absolute location-marker satellite"
-              style="top: 86%; left: 32%"
+              style="top: 86%; left: 34%"
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
-            <img src="images/about-us/icons-03.png" alt="location icon">
+              <img src="images/about-us/icons-03.png" alt="location icon" />
               <div class="location-tooltip">Kochi</div>
             </div>
 
@@ -249,7 +248,7 @@
             <!-- Chandigarh -->
             <div
               class="absolute location-marker branch"
-              style="top: 24%;left: 30%;"
+              style="top: 24%; left: 30%"
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
@@ -282,7 +281,7 @@
             <!-- Mumbai -->
             <div
               class="absolute location-marker branch"
-              style="top: 61%;left: 31%;"
+              style="top: 61%; left: 31%"
             >
               <span class="location-ping"></span>
               <span class="location-dot"></span>
@@ -590,28 +589,27 @@
           solutions and drive innovation across multiple research domains.
         </p>
 
-      <div class="partners-container">
-  <div
-    *ngFor="let partner of partners; let i = index"
-    class="partner-card"
-    [ngClass]="{ 'active': hoveredIndex === i }"
-    (mouseenter)="onMouseEnter(i)"
-    (mouseleave)="onMouseLeave()"
-    data-aos="zoom-in"
-    data-aos-delay="500"
-  >
-       <a *ngIf="partner.link" [routerLink]="partner.link">
-      <img [src]="partner.img" [alt]="partner.title" />
-      <p>{{ partner.description }}</p>
-    </a>
+        <div class="partners-container">
+          <div
+            *ngFor="let partner of partners; let i = index"
+            class="partner-card"
+            [ngClass]="{ 'active': hoveredIndex === i }"
+            (mouseenter)="onMouseEnter(i)"
+            (mouseleave)="onMouseLeave()"
+            data-aos="zoom-in"
+            data-aos-delay="500"
+          >
+            <a *ngIf="partner.link" [routerLink]="partner.link">
+              <img [src]="partner.img" [alt]="partner.title" />
+              <p>{{ partner.description }}</p>
+            </a>
 
-    <ng-container *ngIf="!partner.link">
-      <img [src]="partner.img" [alt]="partner.title" />
-      <p>{{ partner.description }}</p>
-    </ng-container>
-  </div>
-</div>
-
+            <ng-container *ngIf="!partner.link">
+              <img [src]="partner.img" [alt]="partner.title" />
+              <p>{{ partner.description }}</p>
+            </ng-container>
+          </div>
+        </div>
       </div>
     </div>
   </div>

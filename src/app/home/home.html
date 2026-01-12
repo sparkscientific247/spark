@@ -2,59 +2,27 @@
   <div class="future">
     <div class="container-fluid px-0">
       <!-- Banner Slider -->
-      <swiper-container
-        slides-per-view="1"
-        space-between="20"
-        loop="true"
-        navigation="true"
-        pagination="true"
-        pagination-clickable="true"
-        effect="fade"
-        speed="3000"
-        autoplay='{"delay":3000,"disableOnInteraction":false}'
-        class="hero-swiper"
-      >
-        <swiper-slide>
-          <div
-            class="banner"
-            style="
-              background-image: url('images/home-page/banners/bulk-media.png');
-            "
-          >
-            <img
-              src="images/home-page/banners/bulk-media-inner.png"
-              class="animated blur-top"
-            />
-          </div>
-        </swiper-slide>
-
-        <swiper-slide>
-          <div
-            class="banner"
-            style="
-              background-image: url('images/home-page/banners/updated dlab bg.jpg');
-            "
-          >
-            <img
-              src="images/home-page/banners/Updated_GLI.png"
-              class="animated blur-left"
-            />
-          </div>
-        </swiper-slide>
+ <swiper-container
+  class="hero-swiper"
+  [slidesPerView]="1"
+  loop="true"
+  effect="fade"
+  speed="3500"
+  autoplay="true"
+  autoplay-delay="4000"
+  autoplay-disable-on-interaction="false"
+  navigation="true"
+>
+  <swiper-slide *ngFor="let slide of heroSlides">
+    <div class="banner"
+         [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'">
+      <img [src]="isMobile ? slide.mobile.img : slide.desktop.img"
+           [class]="isMobile ? slide.mobile.animation : slide.desktop.animation" />
+    </div>
+  </swiper-slide>
+</swiper-container>
 
 
-        <swiper-slide>
-          <div
-            class="banner"
-            style="background-image: url('images/home-page/banners/updated Licor bg.jpg')"
-          >
-            <img
-              src="images/home-page/banners/Updated_Life science -09.png"
-              class="animated blur-right"
-            />
-          </div>
-        </swiper-slide>
-      </swiper-container>
 
       <!-- <swiper-container
         class="future"
@@ -108,7 +76,7 @@
     </div>
   </div>
 
-  <section class="why-spark mt_48" data-aos="zoom-in">
+  <section class="why-spark mt_48" >
     <div class="container">
       <div class="row">
         <div

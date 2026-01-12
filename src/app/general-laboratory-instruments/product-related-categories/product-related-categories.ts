@@ -14,6 +14,7 @@ export class ProductRelatedCategories implements AfterViewInit {
   @Input() categories: any[] = [];
   @Input() isLifeSciencePage: boolean = false;
   lifeScienceProducts: any[] = [];
+  filteredCategories: any[] = [];  // ✅ filtered list for General Lab
 
   constructor(private router: Router, private route: ActivatedRoute, private dataService: DataService) { }
 
@@ -22,7 +23,18 @@ export class ProductRelatedCategories implements AfterViewInit {
       // Load Life Science products
       this.loadLifeScienceProducts();
     }
+     this.filterCategories();
   }
+
+  private filterCategories() {
+    // Only for General Lab page, filter out unwanted categories
+    if (!this.isLifeSciencePage) {
+      this.filteredCategories = this.categories.filter(c =>
+        c.type_id === 'general-lab-instruments'
+      );
+    }
+  }
+
 
   loadLifeScienceProducts() {
     this.dataService.getSubCategories().subscribe((subCategories: any[]) => {
