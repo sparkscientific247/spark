@@ -159,6 +159,10 @@
   }
 }
 @media (max-width: 768px) {
+    .navbar-brand img {
+      width: 100px !important;
+      height: auto;
+    }
   .search-form input {
     width: 180px;
     margin: 0px 20px;

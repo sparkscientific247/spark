@@ -1,18 +1,12 @@
-<!-- <ul>
-    <li><a routerLink="home">Home</a></li>
-    <li><a routerLink="about-us">About US</a></li>
-    <li><a routerLink="contact-us">Contact</a></li>
-</ul> -->
-
 <header class="navi-bar fixed-top">
   <nav class="navbar navbar-expand-lg" [ngClass]="{'scrolled': isScrolled}">
     <div class="container-fluid">
+      <!-- Logo -->
       <a class="navbar-brand" routerLink="/">
-        <img
-          src="images/home-page/Spark_Logo.png"
-          alt="Spark Logo"
-        />
+        <img src="images/home-page/Spark_Logo.png" alt="Spark Logo" />
       </a>
+
+      <!-- Hamburger Button -->
       <button
         class="navbar-toggler"
         type="button"
@@ -25,18 +19,24 @@
         <span class="navbar-toggler-icon"></span>
       </button>
 
+      <!-- Navbar Links -->
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
           <li class="nav-item">
             <a class="nav-link" routerLink="/home" routerLinkActive="active"
-              >Home</a
-            >
+               data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+              Home
+            </a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" routerLink="/about-us" routerLinkActive="active"
-              >About Us</a
-            >
+               data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+              About Us
+            </a>
           </li>
+
+          <!-- Verticals Dropdown -->
           <li class="nav-item dropdown">
             <a
               class="nav-link dropdown-toggle"
@@ -50,47 +50,33 @@
             </a>
             <ul class="dropdown-menu" aria-labelledby="verticalsDropdown">
               <li>
-                <a
-                  class="dropdown-item"
-                  routerLink="/general-lab-instruments"
-                  routerLinkActive="active"
-                  >General Lab Instruments</a
-                >
-              </li>
-
-              <li>
-                <a
-                  class="dropdown-item"
-                  routerLink="/columns-and-consumables"
-                  routerLinkActive="active"
-                  >Columns & Consumables</a
-                >
+                <a class="dropdown-item" routerLink="/general-lab-instruments" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  General Lab Instruments
+                </a>
               </li>
               <li>
-                <a
-                  class="dropdown-item"
-                  routerLink="/life-sciences"
-                  routerLinkActive="active"
-                  >Life Sciences</a
-                >
+                <a class="dropdown-item" routerLink="/columns-and-consumables" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  Columns & Consumables
+                </a>
               </li>
               <li>
-                <a
-                  routerLink="/bulk-media"
-                  class="dropdown-item"
-                  routerLinkActive="active"
-                >
-                  Bulk Media</a
-                >
+                <a class="dropdown-item" routerLink="/life-sciences" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  Life Sciences
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" routerLink="/bulk-media" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  Bulk Media
+                </a>
               </li>
             </ul>
           </li>
 
-          <!-- <li class="nav-item">
-            <a class="nav-link" routerLink="/blog" routerLinkActive="active"
-              >Blog</a
-            >
-          </li> -->
+          <!-- Insights & Updates Dropdown -->
           <li class="nav-item dropdown">
             <a
               class="nav-link dropdown-toggle"
@@ -104,47 +90,38 @@
             </a>
             <ul class="dropdown-menu" aria-labelledby="insightsDropdown">
               <li>
-                <a
-                  class="dropdown-item"
-                  routerLink="/blog"
-                  routerLinkActive="active"
-                  >Blog</a
-                >
+                <a class="dropdown-item" routerLink="/blog" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  Blog
+                </a>
               </li>
               <li>
-                <a
-                  class="dropdown-item"
-                  routerLink="/news-and-events"
-                  routerLinkActive="active"
-                  >News & Events</a
-                >
+                <a class="dropdown-item" routerLink="/news-and-events" routerLinkActive="active"
+                   data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+                  News & Events
+                </a>
               </li>
             </ul>
           </li>
 
           <li class="nav-item">
             <a class="nav-link" routerLink="/careers" routerLinkActive="active"
-              >Careers</a
-            >
-          </li>
-          <li class="nav-item">
-            <a
-              class="nav-link"
-              routerLink="/contact-us"
-              routerLinkActive="active"
-              >Contact Us</a
-            >
+               data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+              Careers
+            </a>
           </li>
 
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/contact-us" routerLinkActive="active"
+               data-bs-toggle="collapse" data-bs-target=".navbar-collapse.show">
+              Contact Us
+            </a>
+          </li>
         </ul>
 
+        <!-- Search Form -->
         <form class="search-form" role="search" (submit)="goToSearch()">
-          <input
-            type="search"
-            placeholder="Search..."
-            aria-label="Search"
-            (click)="goToSearch()"
-          />
+          <input type="search" placeholder="Search..." aria-label="Search" (click)="goToSearch()" />
           <div class="search-icon" (click)="goToSearch()">
             <img src="/images/home-page/search.png" alt="Search" />
           </div>
