@@ -1,5 +1,5 @@
 .magnetic-hotplate-stirrer {
-  margin-top: 90px;
+  // margin-top: 90px;
 
   .verticals-banner {
     position: relative;
@@ -7,7 +7,7 @@
     img {
       width: 100%;
       display: block;
-      border-radius: 16px;
+      border-radius: 0px;
     }
 
     .banner-text {
@@ -17,7 +17,7 @@
       transform: translate(-50%, -50%);
       background-color: rgba(0, 0, 0, 0.5);
       padding: 20px 30px;
-      border-radius: 12px;
+      // border-radius: 12px;
       text-align: center;
       color: white;
       width: 900px;
@@ -44,6 +44,7 @@
   .magnetic-hotplate-stirrer-page {
     // background-color: #f8f9fa;
     margin-top: 10px;
+    margin-bottom: 30px;
 
     p {
       color: #333;
@@ -63,7 +64,7 @@
         background-color: #ff0000;
         color: white;
         padding: 8px 12px;
-        border-radius: 6px;
+        // border-radius: 6px;
         font-size: 16px;
         display: inline-block;
       }
@@ -139,7 +140,7 @@
 
     .product-card {
       background: #ffffff;
-      border-radius: 12px;
+      border-radius: 0px;
       border: 1px solid #eee;
       padding: 20px;
       margin-bottom: 0px;

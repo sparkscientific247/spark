@@ -36,15 +36,23 @@ export class ApplyModal {
   }
 
   // Close the modal manually
-  closeModal() {
-    const modal = document.getElementById('applyModal');
-    if (modal) {
-      modal.classList.remove('show');
-      modal.style.display = 'none';
-      document.body.classList.remove('modal-open');
-      document.querySelector('.modal-backdrop')?.remove();
-    }
+ closeModal() {
+  const modal = document.getElementById('applyModal');
+
+  if (modal) {
+    modal.classList.remove('show');
+    modal.style.display = 'none';
   }
+
+  // ✅ VERY IMPORTANT: enable background scroll
+  document.body.classList.remove('modal-open');
+  document.body.style.overflow = 'auto';
+
+  // ✅ Remove all backdrops (safe)
+  document.querySelectorAll('.modal-backdrop')
+    .forEach(el => el.remove());
+}
+
 
   // Submit the form
   submitForm() {

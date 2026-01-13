@@ -7,7 +7,7 @@
 
       .sidebar {
         background: #fff;
-        border-radius: 12px;
+        // border-radius: 12px;
         padding: 20px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
         .widget-title {
@@ -20,7 +20,7 @@
           gap: 2px;
           padding: 10px 10px;
           margin-bottom: 10px;
-          border-radius: 8px;
+          // border-radius: 8px;
           cursor: pointer;
           transition: background 0.2s ease;
           color: #333;
@@ -111,7 +111,7 @@
 
         .category-card {
           background: #ffffff;
-          border-radius: 12px;
+          // border-radius: 12px;
           border: 1px solid #eee;
           padding: 20px;
           margin-bottom: 24px;
@@ -170,7 +170,7 @@
             &:hover {
               color: #ff0000;
               background-color: #fdecec;
-              border-radius: 10px;
+              // border-radius: 10px;
               padding-top: 5px;
               padding-bottom: 5px;
 
@@ -198,7 +198,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        border-radius: 10px;
+        // border-radius: 10px;
         position: relative;
 
         img {

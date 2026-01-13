@@ -1,5 +1,5 @@
 .company-details {
-  margin-top: 90px;
+  // margin-top: 90px;
   p {
     color: #333 !important;
   }
@@ -82,7 +82,7 @@
         flex: 0 1 calc(33% - 20px); /* 4 per row */
         display: flex; /* prevents full width background */
         align-items: center;
-        border-radius: 8px;
+        border-radius: 0px;
         padding: 6px 6px;
         /* REMOVE width:auto and margin-right */
         margin-right: 0;

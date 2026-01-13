@@ -47,7 +47,7 @@
             .sidebar {
                 background: #f9f9f9;
                 border: 1px solid #eee;
-                border-radius: 12px;
+                // border-radius: 12px;
                 padding: 20px;
                 box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 
@@ -62,7 +62,7 @@
                     gap: 2px;
                     padding: 4px 6px;
                     margin-bottom: 9px;
-                    border-radius: 8px;
+                    // border-radius: 8px;
                     cursor: pointer;
                     transition: background 0.2s ease;
                     color: #333;
@@ -161,7 +161,7 @@
 
             .content {
                 // background: #fff;
-                border-radius: 12px;
+                // border-radius: 12px;
                 padding: 20px;
                 flex-grow: 1;
                 // box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
@@ -169,7 +169,7 @@
                 .category-card {
                     background: #f9f9f9 !important;
                     // background-color: #fff;
-                    border-radius: 12px;
+                    // border-radius: 12px;
                     border: 1px solid #eee;
                     padding: 20px;
                     margin-bottom: 24px;
@@ -285,7 +285,7 @@
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                border-radius: 10px;
+                // border-radius: 10px;
                 position: relative;
 
                 img {
@@ -305,7 +305,7 @@
     li.highlight-sub {
         color: #ff0000 !important;
         background-color: #fdecec;
-        border-radius: 10px;
+        // border-radius: 10px;
         padding-top: 5px;
         padding-bottom: 5px;
 

@@ -71,7 +71,6 @@
               font-size: 30px;
               font-weight: 500;
             }
-
           }
 
           .nav {
@@ -108,6 +107,7 @@
             background-color: #ff0020;
             color: #fff;
             white-space: nowrap;
+            border-radius: 0px !important;
           }
         }
 
@@ -136,13 +136,13 @@
 
           .slick-current img {
             border: 2px solid #ff0020;
-            border-radius: 6px;
+            // border-radius: 6px;
           }
 
           .thumb-img {
             border: 2px solid transparent;
             cursor: pointer;
-            border-radius: 6px;
+            // border-radius: 6px;
             height: 90px;
             width: 90px;
 
@@ -161,6 +161,7 @@
           background-color: #ff0020 !important;
           color: white !important;
           border: 1px solid #ff0020;
+          border-radius: 0px;
         }
       }
     }
@@ -182,8 +183,7 @@
       .row {
         margin: 0 1px !important;
       }
-      .button-group
-      {
+      .button-group {
         margin-bottom: 40px;
       }
       .product-detail-page {
@@ -241,12 +241,12 @@
           }
         }
       }
-      .slick-prev{
+      .slick-prev {
         left: 0% !important;
       }
 
       .slick-next {
-           right: 0px !important;
+        right: 0px !important;
       }
 
       .mySwiper2 img {

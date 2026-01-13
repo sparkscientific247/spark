@@ -25,7 +25,9 @@
     top: 0%;
   }
 }
-
+body.modal-open {
+  overflow: hidden;
+}
 .modal-body {
   padding-top: 1rem;
 
@@ -53,7 +55,7 @@
         padding: 0.5rem 0.75rem;
         font-size: 15px;
         border: 1.5px solid #ccc;
-        border-radius: 8px;
+        border-radius: 0px;
         background-color: #fafafa;
         transition: border-color 0.3s ease;
 

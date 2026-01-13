@@ -19,7 +19,7 @@
     width: 60%;
     max-width: 600px;
     background: white;
-    border-radius: 10px;
+    // border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 
@@ -38,7 +38,7 @@
       padding: 0 24px;
       font-size: 16px;
       font-weight: 500;
-      border-radius: 8px;
+      // border-radius: 8px;
       cursor: pointer;
       margin: 5px 0px;
     }
@@ -50,7 +50,7 @@
       top: 20px;
       background: #fff;
       padding: 15px;
-      border-radius: 10px;
+      // border-radius: 10px;
       display: flex;
       flex-direction: column;
 
@@ -68,7 +68,7 @@
           justify-content: space-between;
           padding: 0px 6px;
           margin-bottom: 5px;
-          border-radius: 8px;
+          // border-radius: 8px;
           font-family: Roboto, "Helvetica Neue", sans-serif;
 
           span {
@@ -85,7 +85,7 @@
     }
 
     .card {
-      border-radius: 10px;
+      // border-radius: 10px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -134,7 +134,7 @@
         display: inline-block;
         font-size: 12px;
         padding: 5px 10px;
-        border-radius: 8px;
+        // border-radius: 8px;
         color: #ff0000;
         background-color: #fdecec;
         white-space: nowrap;
@@ -155,7 +155,7 @@
       .btn-color {
         color: #fff;
         background-color: #ff0000;
-        border-radius: 8px;
+        // border-radius: 8px;
         border: #ff0000;
       }
 

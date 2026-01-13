@@ -18,7 +18,7 @@ export class SeniorSalesExecutiveLifeScienceMumbai
     company: 'Spark Scientific Pvt. Ltd.',
     location: ' Mumbai',
     experience: '3–5 Years',
-    Industry:'Industry: Life Science Instruments | Molecular Biology | Imaging Systems',
+    // Industry:'Industry: Life Science Instruments | Molecular Biology | Imaging Systems',
     Reporting: 'Regional Sales Manager / Business Head'
   };
 
