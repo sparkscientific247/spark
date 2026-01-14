@@ -198,27 +198,34 @@
                 Share This Job
               </button>
               <div class="social-icons mt-2" *ngIf="showShareIcons">
-                <a
-                  href="https://www.facebook.com/profile.php?id=61580323092169"
+                  <a
+                  [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
                   target="_blank"
-                  ><i class="fab fa-facebook-f"></i
-                ></a>
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- LinkedIn -->
                 <a
-                  href="https://www.linkedin.com/company/sparkscientificpvtltd/"
+                  [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl"
                   target="_blank"
-                  ><i class="fab fa-linkedin-in"></i
-                ></a>
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <!-- Instagram (copy link) -->
                 <a
                   href="https://www.instagram.com/sparkscientific/"
                   target="_blank"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-                <a
-                  href="https://wa.me/918121248484"
-                  target="_blank"
-                  aria-label="WhatsApp"
-                  ><i class="fab fa-whatsapp"></i
-                ></a>
+                  (click)="copyLink()"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
               </div>
             </div>
           </div>

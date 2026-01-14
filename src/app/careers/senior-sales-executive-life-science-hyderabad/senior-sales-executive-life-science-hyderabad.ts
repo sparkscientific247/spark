@@ -53,5 +53,11 @@ export class SeniorSalesExecutiveLifeScienceHyderabad implements OnInit, AfterVi
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
+   currentUrl = encodeURIComponent(window.location.href);
+
+  copyLink() {
+    navigator.clipboard.writeText(window.location.href);
+    alert('Job link copied!');
+  }
 }
 

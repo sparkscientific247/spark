@@ -55,4 +55,10 @@ onApplicationSubmit(formData: any) {
   console.log('Application Submitted:', formData);
   // Here you can call your API to submit the form
 }
+  currentUrl = encodeURIComponent(window.location.href);
+
+  copyLink() {
+    navigator.clipboard.writeText(window.location.href);
+    alert('Job link copied!');
+  }
 }
