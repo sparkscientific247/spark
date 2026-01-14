@@ -1,168 +1,144 @@
+:root {
+  --primary-color: #ff0000;
+  --primary-bg: #fff;
+  --text-muted: #333;
+  --card-title-color: #333;
+  --pagination-bg: #f1f1f5;
+  --pagination-hover: #ff0000;
+}
+
 .news-and-events {
   // margin-top: 90px;
-
   .banner {
     position: relative;
 
     img {
       width: 100%;
-      // border-radius: 12px;
+      border-radius: 0px;
+      object-fit: cover;
     }
   }
 
-  .search-bar {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+  .sidebar {
+    position: sticky;
+    top: 20px;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    padding: 15px;
+    border-radius: 0px;
     display: flex;
-    width: 60%;
-    max-width: 600px;
-    background: white;
-    // border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    flex-direction: column;
 
-    input {
-      flex: 1;
-      padding: 12px 16px;
-      border: none;
-      outline: none;
-      font-size: 16px;
+    h5 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
     }
 
-    button {
-      background: #ff0000;
-      color: #fff;
-      border: none;
-      padding: 0 24px;
-      font-size: 16px;
-      font-weight: 500;
-      // border-radius: 8px;
-      cursor: pointer;
-      margin: 5px 0px;
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
+        font-size: 16px;
+        padding: 8px 6px;
+        margin-bottom: 5px;
+        border-radius: 0px;
+        transition: 0.3s;
+
+        span {
+          margin-left: 10px;
+        }
+
+        &.active {
+          background-color: #fdecec;
+          color: #ff0000;
+        }
+
+        &:hover:not(.active) {
+          background-color: #fdecec;
+        }
+      }
     }
   }
 
-  .news-events {
-    .sidebar {
-      position: sticky;
-      top: 20px;
-      background: #fff;
-      padding: 15px;
-      // border-radius: 10px;
-      display: flex;
-      flex-direction: column;
+  .card {
+    border-radius: 0px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 
-      ul {
-        list-style: none;
-        padding: 0;
-
-        li {
-          cursor: pointer;
-          padding: 8px 0;
-          font-weight: 500;
-          font-size: 16px;
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: 0px 6px;
-          margin-bottom: 5px;
-          // border-radius: 8px;
-          font-family: Roboto, "Helvetica Neue", sans-serif;
-
-          span {
-            margin-left: 30px;
-          }
-
-          &.active {
-            color: #ff0000;
-            background-color: #fdecec;
-            padding: 4px 6px;
-          }
-        }
-      }
+    img {
+      height: 500px;
+      width: 100%;
+      object-fit: cover;
     }
 
-    .card {
-      // border-radius: 10px;
-      overflow: hidden;
+    .card-body {
       display: flex;
       flex-direction: column;
-
-      img {
-        height: 200px;
-        object-fit: cover;
-      }
-
-      .card-body {
-        display: flex;
-        flex-direction: column;
-        flex: 1;
-
-        h5 {
-          min-height: 40px;
-          font-weight: 600;
-          font-size: 17px;
-          margin-bottom: 8px;
-        }
-
-        .card-text {
-          flex: 1;
-          min-height: 60px;
-          color: #555;
-        }
-
-        .up-new {
-          font-size: 14px;
-          color: #555;
-
-          span {
-            font-weight: 600;
-            color: #333;
-          }
-        }
-
-        .location {
-          font-size: 15px;
-          font-weight: 600;
-          color: #333;
-        }
-      }
+      flex: 1;
+      padding: 12px;
 
       .category {
         display: inline-block;
-        font-size: 12px;
+        font-size: 15px;
         padding: 5px 10px;
-        // border-radius: 8px;
-        color: #ff0000;
+        border-radius: 0px;
+        color: red;
         background-color: #fdecec;
         white-space: nowrap;
         width: fit-content;
       }
 
-      .authors {
-        display: flex;
-        justify-content: space-between;
-        font-size: 15px;
-        color: #555;
+      h5.card-title {
+        min-height: 40px;
+        font-weight: 600;
+        font-size: 19px;
+        margin-bottom: 8px;
+        color: var(--card-title-color);
+      }
 
-        i {
-          margin-right: 5px;
-        }
+      .card-text {
+        flex: 1;
+        min-height: 60px;
+        color: var(--text-muted);
+        margin-bottom: 10px;
+      }
+
+      .location {
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--card-title-color);
+        margin-bottom: 10px;
       }
 
       .btn-color {
         color: #fff;
-        background-color: #ff0000;
-        // border-radius: 8px;
-        border: #ff0000;
+        background-color: var(--primary-color);
+        border: none;
+        border-radius: 0px;
+        padding: 8px 0;
+        cursor: pointer;
+        margin-top: 10px;
+
+        &:hover {
+          opacity: 0.9;
+        }
       }
 
       .share-icon {
         display: flex;
         align-items: baseline;
-        // justify-content: space-between;
 
         button {
           padding: 5px 50px;
@@ -171,23 +147,39 @@
       }
     }
 
-    .custom-pagination {
+    .authors {
       display: flex;
-      justify-content: center;
-      margin: 20px 0;
-
-      .pagination {
-        display: flex;
-        gap: 8px;
-        align-items: center;
+      justify-content: space-between;
+      font-size: 15px;
+      color: #333;
+      span {
+        color: #333;
       }
+      i {
+        margin-right: 5px;
+      }
+    }
+  }
+
+  /* -----------------------------
+       Pagination
+    ----------------------------- */
+  .custom-pagination {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+
+    .pagination {
+      display: flex;
+      gap: 8px;
+      align-items: center;
 
       .page-item {
         list-style: none;
 
         .page-link {
           border: none;
-          border-radius: 10%;
+          border-radius: 0%;
           width: 36px;
           height: 36px;
           display: flex;
@@ -196,13 +188,18 @@
           font-weight: 500;
           font-size: 15px;
           color: #444;
-          background: #f1f1f5;
+          background: var(--pagination-bg);
           cursor: pointer;
           transition: 0.3s;
+
+          &:hover {
+            background: var(--pagination-hover);
+            color: #fff;
+          }
         }
 
         &.active .page-link {
-          background: #ff0000;
+          background: var(--primary-color);
           color: #fff;
         }
 
@@ -210,59 +207,50 @@
           pointer-events: none;
           opacity: 0.5;
         }
-
-        .page-link:hover {
-          background: #ff0000;
-          color: #fff;
-        }
       }
     }
   }
+}
 
-  /* 📱 Mobile Responsive Styles */
-  @media (max-width: 768px) {
-    .banner {
+/* =============================
+     Mobile Responsive
+  ============================= */
+@media (max-width: 768px) {
+  .banner img {
+    height: 200px;
+  }
+
+  .search-bar {
+    width: 90%;
+    flex-direction: column;
+
+    input {
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      margin: 10px 0;
+      padding: 8px 0;
+    }
+  }
+
+  .news-events {
+    margin-top: 10px !important;
+
+    .sidebar {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .card {
       img {
-        height: 200px;
-      }
-    }
-    .search-bar {
-      width: 90%;
-      flex-direction: column;
-
-      input {
-        padding: 10px;
-        font-size: 14px;
+        height: 160px;
       }
 
-      button {
-        width: 100%;
-        margin: 0;
-        margin: 10px 0px;
-        padding: 5px 0px;
-      }
-    }
-
-    .news-events {
-      margin-top: 10px !important;
-      .sidebar {
-        position: relative;
-        margin-bottom: 20px;
-      }
-      .least-news h4 {
-        margin: 15px 0px;
-      }
-      .upcoming h4{
-        margin-bottom: 17px;
-      }
-      .card {
-        img {
-          height: 160px;
-        }
-
-        .share-icon button {
-          padding: 5px 20px;
-        }
+      .share-icon button {
+        padding: 5px 20px;
       }
     }
 
@@ -271,5 +259,45 @@
       height: 30px;
       font-size: 13px;
     }
+  }
+}
+
+/* Make active page red background with white text */
+.pagination .page-item.active .page-link {
+  background-color: #ff0000;
+  border-color: #ff0000;
+  color: white;
+  cursor: pointer;
+}
+.pagination{
+  border-radius: 0px !important;
+}
+/* Hover effect for non-active pages */
+.pagination .page-item .page-link:hover {
+  background-color: #ffcccc; /* light red on hover */
+  color: #333;
+  cursor: pointer;
+}
+
+/* Optional: previous/next disabled links color */
+.pagination .page-item.disabled .page-link,
+.page-item:first-child .page-link {
+  color: #333; /* gray when disabled */
+}
+.page-item .page-link {
+  color: #333 !important;
+}
+
+@media (max-width: 480px) {
+  .banner img {
+    height: 150px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .search-bar input {
+    font-size: 13px;
   }
 }

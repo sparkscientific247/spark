@@ -26,6 +26,7 @@
     /* Style for select options */
     .form-select{
       cursor: pointer;
+      border-radius: 0px !important;
     }
     .form-select:focus {
       border-color: #fdecec;

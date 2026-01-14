@@ -27,7 +27,7 @@
       .form-control,
       .form-select {
         padding: 10px;
-        border-radius: 8px;
+        border-radius: 0px;
       }
 
       .error {
@@ -38,7 +38,7 @@
       button {
         background: #ff0000;
         border: 1px solid #ff0000;
-        border-radius: 8px;
+        border-radius: 0px;
         padding: 10px 20px;
         color: #fff;
       }
@@ -164,6 +164,7 @@
         // border-radius: 6px;
         color: #ff0000;
         border: 1px solid #ff0000;
+        border-radius: 0px;
         a{
            color: #ff0000;
            text-decoration: none;
