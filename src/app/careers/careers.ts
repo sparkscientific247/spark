@@ -26,7 +26,7 @@ export class Careers implements OnInit, AfterViewInit {
     'Delhi',
     'Pune',
     'Mumbai',
-    'Kolkata'
+    'Kolkata',
   ];
 
   jobTypes = [
@@ -47,11 +47,21 @@ export class Careers implements OnInit, AfterViewInit {
   // Job list
   jobs = [
     {
+      title: 'Sales/ Senior Sales Executive',
+      location: 'Hyderabad',
+      type: 'Full-Time',
+      department: 'General Lab Instruments',
+      description:
+        'We are looking for professionals with 2–6 years of Liquid handling instruments sales experience to manage accounts, support applications, and drive growth.',
+      link: '/careers/sales-senior-sales-executive',
+    },
+    {
       title: 'Sales / Sr. Sales Executive',
       location: ' Mumbai',
       type: 'Full-Time ',
       department: 'General Lab Instruments',
-      description:'We are looking for professionals with 1–3 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
+      description:
+        'We are looking for professionals with 1–3 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
       link: '/careers/sales-senior-sales-executive-mumbai',
     },
     {
@@ -59,7 +69,8 @@ export class Careers implements OnInit, AfterViewInit {
       location: ' Ahmedabad',
       type: 'Full-Time ',
       department: 'General Lab Instruments',
-      description:'We are looking for professionals with 1–3 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
+      description:
+        'We are looking for professionals with 1–3 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
       link: '/careers/sales-executive-ahmedabad',
     },
     {
@@ -67,7 +78,8 @@ export class Careers implements OnInit, AfterViewInit {
       location: ' Mumbai',
       type: 'Full-Time ',
       department: 'General Lab Instruments',
-      description: 'We are looking for professionals with 3-5 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
+      description:
+        'We are looking for professionals with 3-5 years of lab instruments sales experience to manage accounts, conduct demos, and drive business growth.',
       link: '/careers/senior-sales-executive-area-sales-manager-mumbai',
     },
     {
@@ -89,7 +101,7 @@ export class Careers implements OnInit, AfterViewInit {
       link: '/careers/sales-executive-hplc-pune',
     },
     {
-      title:'Senior Sales Executive',
+      title: 'Senior Sales Executive',
       location: 'Delhi',
       type: 'Full-Time',
       department: 'Columns & Consumables',
@@ -98,8 +110,7 @@ export class Careers implements OnInit, AfterViewInit {
       link: '/careers/senior-sales-executive-delhi',
     },
     {
-      title:
-        'Senior Sales Executive',
+      title: 'Senior Sales Executive',
       location: 'Pune',
       type: 'Full-Time',
       department: 'Columns & Consumables',
@@ -148,7 +159,8 @@ export class Careers implements OnInit, AfterViewInit {
       location: 'Kolkata',
       type: 'Full-Time',
       department: 'Life Sciences ',
-      description:'We are looking for professionals with 3–5 years of life science instrument sales experience to manage accounts, support applications, and drive growth.',
+      description:
+        'We are looking for professionals with 3–5 years of life science instrument sales experience to manage accounts, support applications, and drive growth.',
       link: '/careers/senior-sales-executive-life-science-kolkata',
     },
     {
@@ -156,7 +168,8 @@ export class Careers implements OnInit, AfterViewInit {
       location: 'Mumbai',
       type: 'Full-Time',
       department: 'Life Sciences',
-      description:'We are looking for professionals with 3–5 years of life science instrument sales experience to manage accounts, support applications, and drive growth.',
+      description:
+        'We are looking for professionals with 3–5 years of life science instrument sales experience to manage accounts, support applications, and drive growth.',
       link: '/careers/senior-sales-executive-life-science-mumbai',
     },
   ];

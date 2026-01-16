@@ -35,7 +35,7 @@
   .featured-section {
     ::ng-deep .swiper-button-next,
     ::ng-deep .swiper-button-prev {
-      color: #000; /* arrow color */
+      color: #333; /* arrow color */
       top: 50%;
       width: 40px;
       height: 40px;
@@ -43,10 +43,10 @@
       border-radius: 50%;
     }
 
-.swiper-button-prev,
- .swiper-button-disabled{
-  left: 0px !important;
- }
+    .swiper-button-prev,
+    .swiper-button-disabled {
+      left: 0px !important;
+    }
     ::ng-deep swiper-container {
       --swiper-navigation-color: #ff0000;
       --swiper-navigation-size: 24px;
@@ -60,7 +60,7 @@
       background-repeat: no-repeat;
       background-position: center;
     }
-    .per-son{
+    .per-son {
       margin: 0px 30px !important;
     }
   }
@@ -72,12 +72,12 @@
       text-align: center;
     }
     p {
-      color: #000;
+      color: #333;
     }
   }
 
   .why-spark {
-    color: #000;
+    color: #333;
 
     h2 {
       color: #ff0000;
@@ -85,7 +85,7 @@
     }
 
     h5 {
-      color: #000;
+      color: #333;
     }
 
     p {
@@ -251,7 +251,7 @@
   .verticals-section {
     width: 100%;
     background-color: #f9f9f9 !important;
-
+    padding-bottom: 20px;
     // border: 1px solid #eee;
     .vertical-card {
       // border-radius: 15px;
@@ -262,7 +262,7 @@
       height: 420px;
       // margin: 0px 10px;
       box-shadow: 0 0 20px #333333b5;
-      // background-color: #000;
+      // background-color: #333;
       /* for top text section */
     }
 
@@ -273,8 +273,9 @@
       font-size: 18px;
       font-weight: 600;
       margin: 0;
-      color: #000;
+      color: #333;
       text-align: left;
+      font-family: "Poppins", sans-serif;
     }
 
     .card-image-section {
@@ -315,7 +316,7 @@
       position: absolute;
       top: 20px;
       left: 4px;
-      color: #000;
+      color: #333;
       text-align: left;
       padding-left: 14px;
       padding-right: 14px;
@@ -391,7 +392,7 @@
     padding-bottom: 12px;
 
     span {
-      color: #000;
+      color: #333;
     }
   }
 
@@ -534,16 +535,15 @@
 @media (max-width: 768px) {
   .hero-swiper {
     height: 400px;
-  /* swiper container variables */
+    /* swiper container variables */
 
-  --swiper-navigation-size: 26px;
-  .banner img {
+    --swiper-navigation-size: 26px;
+    .banner img {
       bottom: 9%;
-    left: 2%;
-    width: 100%;
+      left: 2%;
+      width: 100%;
+    }
   }
-
-}
   .banner-slide {
     height: 350px;
     .carousel-caption {

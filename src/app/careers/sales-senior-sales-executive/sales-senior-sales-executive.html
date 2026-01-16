@@ -1,0 +1,171 @@
+<div class="sales-senior-sales-executive-hyderabad">
+  <div class="container-fluid px-0">
+    <!-- Banner -->
+    <div class="banner">
+      <img
+        src="/images/career-page-banner.jpeg"
+        width="100%"
+        alt="Banner"
+        data-aos="zoom-in"
+        data-aos-delay="300"
+      />
+    </div>
+
+    <!-- Job Content -->
+    <div class="job-content">
+      <section class="job-wrap container">
+        <!-- Top Header Row -->
+        <div class="row align-items-center mb-2">
+          <div class="col-md-9">
+            <h1 class="fs_25 job-title mb-0">{{ job.title }}</h1>
+          </div>
+          <div class="col-md-3 text-md-end mt-2 mt-md-0">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+              (click)="selectedJobTitle = job.title"
+            >
+              Apply Now
+            </button>
+
+            <!-- Reusable modal -->
+            <app-apply-modal
+              [jobTitle]="selectedJobTitle"
+              (submitted)="onApplicationSubmit($event)"
+            >
+            </app-apply-modal>
+          </div>
+        </div>
+
+        <!-- Meta Info -->
+        <div class="row mb-3">
+          <div class="col">
+            <div class="location">
+              <span
+                ><i class="fa-solid fa-building"></i> {{ job.company }}</span
+              >
+              <span
+                ><i class="fa-solid fa-location-dot"></i> {{ job.location
+                }}</span
+              >
+              <span
+                ><i class="fa-solid fa-user-tie"></i> {{ job.reports }}</span
+              >
+              <span><i class="fa-solid fa-briefcase"></i> {{ job.type }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About & Role Overview -->
+        <div class="row card p-4 mb-3">
+          <div class="col-12">
+            <h2>About {{ job.company }}</h2>
+            <p>{{ job.about }}</p>
+
+            <h3 class="section-title"><strong>Role Overview</strong></h3>
+            <p>{{ job.roleOverview }}</p>
+          </div>
+
+          <!-- Key Responsibilities -->
+          <div class="col-md-12 mb-4">
+            <h3 class="section-title"><strong>Key Responsibilities</strong></h3>
+            <ul class="list">
+              <li>
+                Drive sales of DLAB liquid handling products across assigned
+                territories
+              </li>
+              <li>Achieve monthly, quarterly, and annual revenue targets</li>
+              <li>
+                Develop new customers in pharma, biotech, research, diagnostics,
+                and CRO segments
+              </li>
+              <li>
+                Conduct product demonstrations and technical presentations
+              </li>
+              <li>Manage distributors and expand channel coverage</li>
+              <li>Provide pre- and post-sales technical support</li>
+              <li>Maintain customer data, pipeline, and sales reports</li>
+              <li>Coordinate with service, logistics, and finance teams</li>
+            </ul>
+          </div>
+
+          <!-- Qualifications & Experience -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title">
+              <strong>Qualification & Experience</strong>
+            </h3>
+            <ul class="list">
+              <li>
+                <strong>Education:</strong> BSc in Life Sciences, Biotech,
+                Chemistry, Microbiology, or equivalent; MBA preferred
+              </li>
+              <li>
+                <strong>Experience:</strong> 2–6 years in laboratory instruments
+                sales
+              </li>
+              <li>
+                Experience with liquid handling brands such as DLAB, Eppendorf,
+                Gilson, Microlit, Thermo, Tarsons is preferred
+              </li>
+            </ul>
+          </div>
+          <!-- Why Join Us -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>Key KPIs</strong></h3>
+            <ul class="list">
+              <li>Sales target achievement</li>
+              <li>Channel partner performance</li>
+              <li>New customer acquisition</li>
+              <li>Repeat business and account retention</li>
+            </ul>
+          </div>
+          <!-- Why Join Us -->
+          <div class="col-12 mb-4">
+            <h3 class="section-title"><strong>Why Join Us</strong></h3>
+            <ul class="list">
+              <li>Strong knowledge of liquid handling products</li>
+              <li>Excellent communication and negotiation skills</li>
+              <li>Willingness to travel extensively</li>
+              <li>Ability to manage targets and work independently</li>
+            </ul>
+          </div>
+
+          <!-- Buttons -->
+          <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
+            <button
+              class="btn btn-apply"
+              data-bs-toggle="modal"
+              data-bs-target="#applyModal"
+            >
+              Apply for This Position
+            </button>
+
+            <div class="share-section">
+              <button class="btn btn-share" (click)="share()">
+                Share This Job
+              </button>
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                <a
+                  [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
+                  target="_blank"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl"
+                  target="_blank"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>

@@ -15,12 +15,17 @@ import { SalesExecutiveLifeScienceMumbai } from './sales-executive-life-science-
 import { SeniorSalesExecutiveLifeScienceHyderabad } from './senior-sales-executive-life-science-hyderabad/senior-sales-executive-life-science-hyderabad';
 import { SeniorSalesExecutiveLifeScienceMumbai } from './senior-sales-executive-life-science-mumbai/senior-sales-executive-life-science-mumbai';
 import { SeniorSalesExecutiveLifeScienceKolkata } from './senior-sales-executive-life-science-kolkata/senior-sales-executive-life-science-kolkata';
+import { SalesSeniorSalesExecutive } from './sales-senior-sales-executive/sales-senior-sales-executive';
 
 const routes: Routes = [
   { path: '', component: Careers },
   {
     path: 'senior-sales-executive-life-science-mumbai',
     component: SeniorSalesExecutiveLifeScienceMumbai,
+  },
+   {
+    path: 'sales-senior-sales-executive',
+    component: SalesSeniorSalesExecutive,
   },
   {
     path: 'senior-sales-executive-life-science-kolkata',

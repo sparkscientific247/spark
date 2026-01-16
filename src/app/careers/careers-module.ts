@@ -20,6 +20,7 @@ import { SalesExecutiveLifeScienceMumbai } from './sales-executive-life-science-
 import { SeniorSalesExecutiveLifeScienceHyderabad } from './senior-sales-executive-life-science-hyderabad/senior-sales-executive-life-science-hyderabad';
 import { SeniorSalesExecutiveLifeScienceMumbai } from './senior-sales-executive-life-science-mumbai/senior-sales-executive-life-science-mumbai';
 import { SeniorSalesExecutiveLifeScienceKolkata } from './senior-sales-executive-life-science-kolkata/senior-sales-executive-life-science-kolkata';
+import { SalesSeniorSalesExecutive } from './sales-senior-sales-executive/sales-senior-sales-executive';
 
 @NgModule({
   declarations: [
@@ -37,7 +38,8 @@ import { SeniorSalesExecutiveLifeScienceKolkata } from './senior-sales-executive
      SalesExecutiveLifeScienceMumbai,
      SeniorSalesExecutiveLifeScienceHyderabad,
      SeniorSalesExecutiveLifeScienceMumbai,
-     SeniorSalesExecutiveLifeScienceKolkata
+     SeniorSalesExecutiveLifeScienceKolkata,
+     SalesSeniorSalesExecutive
   ],
   imports: [
     CommonModule,
