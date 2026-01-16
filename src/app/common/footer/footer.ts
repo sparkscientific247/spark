@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
 
 @Component({
   selector: 'app-footer',
@@ -8,9 +8,9 @@ import { HttpClient } from '@angular/common/http';
   styleUrl: './footer.scss'
 })
 export class Footer {
-    subscriberEmail: string = '';
+  subscriberEmail: string = '';
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) { }
 
   sendEmailToSales() {
     if (!this.subscriberEmail) {
@@ -18,10 +18,14 @@ export class Footer {
       return;
     }
 
-    const formData = new FormData();
-    formData.append('email', this.subscriberEmail);
-
-    this.http.post('php/formvalidation.php', formData, { responseType: 'text' }).subscribe({
+    // const formData = new FormData();
+    // formData.append('email', this.subscriberEmail);
+     const headers = new HttpHeaders({
+      'Content-Type': 'application/json'
+    });
+    // const url = 'http://localhost/spark/php/enquiry.php';
+    const url = 'https://api.sparksci.in/enquiry.php';
+    this.http.post(url, { email: this.subscriberEmail }, { headers }).subscribe({
       next: (res) => {
         alert('Thank you! Your request has been sent.');
         this.subscriberEmail = ''; // Clear input
@@ -33,10 +37,10 @@ export class Footer {
     });
   }
   downloadProfile() {
-  const link = document.createElement('a');
-  link.href = '/images/SSPL-Company-Profile-file.pdf';
-  link.download = 'SSPL-Company-Profile-file.pdf';
-  link.click();
-}
+    const link = document.createElement('a');
+    link.href = '/images/SSPL-Company-Profile-file.pdf';
+    link.download = 'SSPL-Company-Profile-file.pdf';
+    link.click();
+  }
 
 }

@@ -74,15 +74,17 @@ export class ApplyModal {
     formData.append('jobTitle', this.jobTitle);
     formData.append('resume', this.resumeFile);
 
-    this.http.post('php/formvalidation.php', formData)
+    // const url = 'http://localhost/spark/php/career.php';
+    const url = 'https://api.sparksci.in/career.php';
+    this.http.post(url, formData)
       .subscribe({
         next: () => {
-          alert('Application submitted successfully!');
+          // alert('Application submitted successfully!');
           this.applyForm.reset();
           this.resumeFile = undefined;
           this.closeModal();
         },
-        error: () => alert('Something went wrong. Please try again.')
+        error: () => console.log('Something went wrong. Please try again.')
       });
   }
 }

@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import Aos from 'aos';
-import { HttpClient, HttpParams } from '@angular/common/http';
+import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
 import { Router } from '@angular/router';
 
 @Component({
@@ -51,21 +51,29 @@ export class ContactUs {
       return;
     }
 
-    const formData = new FormData();
-    Object.keys(this.contactForm.value).forEach((key) => {
-      formData.append(key, this.contactForm.value[key]);
-    });
+    // const formData = new FormData();
+    // Object.keys(this.contactForm.value).forEach((key) => {
+    //   formData.append(key, this.contactForm.value[key]);
+    // });
 
+    const headers = new HttpHeaders({
+      'Content-Type': 'application/json'
+    });
     // Post form to PHP backend
+    // const url = 'http://localhost/spark/php/index.php';
+    const url = 'https://api.sparksci.in/index.php';
     this.http
-      .post('php/formvalidation.php', formData, { responseType: 'text' })
+      .post(url, this.contactForm.value, { headers })
       .subscribe({
         next: (res: any) => {
+          this.contactForm.reset();
+          console.log('Form submitted successfully', res);
+
           // After successful submission, redirect to thank you page
-          this.router.navigate(['/contact-us']); // Replace with your actual page
+          // this.router.navigate(['/contact-us']); // Replace with your actual page
         },
         error: (err) => {
-          alert('Something went wrong. Please try again.');
+          // alert('Something went wrong. Please try again.');
           console.error(err);
         },
       });
