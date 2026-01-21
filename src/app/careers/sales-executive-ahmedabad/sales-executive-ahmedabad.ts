@@ -2,6 +2,7 @@ import { Component, OnInit, AfterViewInit, Inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { DOCUMENT } from '@angular/common';
 import Aos from 'aos';
+import { Meta } from '@angular/platform-browser';
 @Component({
   selector: 'app-sales-executive-ahmedabad',
   standalone: false,
@@ -25,7 +26,8 @@ export class SalesExecutiveAhmedabad
 
   constructor(
     private router: Router,
-    @Inject(DOCUMENT) private document: Document
+    @Inject(DOCUMENT) private document: Document,
+    private meta: Meta
   ) {}
 
   ngOnInit(): void {
@@ -37,9 +39,16 @@ export class SalesExecutiveAhmedabad
       easing: 'ease-out-cubic',
     });
 
-    // ✅ Correct URL for share + canonical
+    //  Current page URL
     this.currentUrl = window.location.href;
+
+    //  Canonical URL
     this.setCanonical(this.currentUrl);
+
+    // ✅ Open Graph (Facebook & LinkedIn)
+    this.meta.updateTag({ property: 'og:url', content: this.currentUrl });
+    this.meta.updateTag({ property: 'og:title', content: this.job.title });
+    this.meta.updateTag({ property: 'og:type', content: 'website' });
 
     console.log('Sharing URL:', this.currentUrl);
   }
