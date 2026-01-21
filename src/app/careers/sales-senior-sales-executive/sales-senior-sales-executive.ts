@@ -10,7 +10,6 @@ import * as Aos from 'aos';
 export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
   selectedJobTitle: string = '';
-  currentUrl = encodeURIComponent(window.location.href);
 
   job = {
     title: 'Sales / Senior Sales Executive – General Lab Instruments (DLAB)',
@@ -24,11 +23,11 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
             we deliver advanced liquid handling solutions nationwide.`,
     roleOverview: `This role is responsible for driving Pan-India sales of DLAB liquid handling products such as pipettes, dispensers, and controllers.
                   The position requires strong technical understanding, distributor management, and the ability to grow key accounts.`,
-
   };
 
   constructor() {}
 
+  currentUrl = '';
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
@@ -36,6 +35,7 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
+    this.currentUrl = window.location.href;
   }
 
   ngAfterViewInit(): void {

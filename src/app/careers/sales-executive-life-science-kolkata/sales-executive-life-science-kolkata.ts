@@ -21,14 +21,17 @@ export class SalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
     description:
       'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments across India.',
   };
-  ngOnInit(): void {
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-  }
+   currentUrl = '';
+    ngOnInit(): void {
+      Aos.init({
+        duration: 1000,
+        once: true,
+        mirror: true,
+        easing: 'ease-out-cubic',
+      });
+       this.currentUrl = window.location.href;
+    }
+
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -52,7 +55,6 @@ export class SalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-    currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

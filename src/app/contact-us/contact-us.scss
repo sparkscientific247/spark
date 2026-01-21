@@ -175,6 +175,11 @@
   .gmb-location {
     margin-top: 30px;
   }
+  .form-select:focus, .form-control:focus{
+    border-color: #ff0000;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem #ff0000;
+  }
   @media (max-width: 766px) {
     .conatct-banner {
       img {

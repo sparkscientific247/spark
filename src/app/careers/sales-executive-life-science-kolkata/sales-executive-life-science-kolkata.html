@@ -128,20 +128,23 @@
             <div class="share-section">
               <button class="btn btn-share" (click)="share()">Share This Job</button>
               <div class="social-icons mt-2" *ngIf="showShareIcons">
-               <a
-                  [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
-                  target="_blank"
-                >
-                  <i class="fab fa-facebook-f"></i>
-                </a>
+                <!-- Facebook -->
+  <a
+    [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
+    target="_blank"
+    rel="noopener"
+  >
+    <i class="fab fa-facebook-f"></i>
+  </a>
 
-                <!-- LinkedIn -->
-                <a
-                  [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl"
-                  target="_blank"
-                >
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
+  <!-- LinkedIn -->
+  <a
+    [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl"
+    target="_blank"
+    rel="noopener"
+  >
+    <i class="fab fa-linkedin-in"></i>
+  </a>
 
                 <!-- WhatsApp -->
                 <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">

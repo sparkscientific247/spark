@@ -356,14 +356,17 @@
     overflow: hidden;
     border-radius: 12px;
     width: 100%;
-    height: 220px; // SAME HEIGHT FOR ALL IMAGES
+    // height: 220px;
+    height: 100%;
     // background: #f5f5f5;
 
     img {
       width: 100%;
       height: 100%;
       object-fit: cover; // prevents stretching
-      transition: transform 0.4s ease, opacity 0.4s ease;
+      transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
       animation: fadeUp 0.6s ease forwards;
     }
 
@@ -439,12 +442,16 @@
     background-size: cover;
     background-position: center;
     position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 
     &::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: rgba(0, 0, 0, 0.25);
+      // background: rgba(0, 0, 0, 0.25);
       z-index: 1;
     }
 
@@ -457,7 +464,10 @@
       filter: blur(30px);
       transform: scale(1.1);
       z-index: 2;
-      transition: opacity 1s ease, transform 1.5s ease, filter 1.5s ease;
+      transition:
+        opacity 1s ease,
+        transform 1.5s ease,
+        filter 1.5s ease;
     }
   }
 }

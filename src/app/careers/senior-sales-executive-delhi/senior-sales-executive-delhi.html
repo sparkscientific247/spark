@@ -4,7 +4,7 @@
       <img
         src="/images/career-page-banner.jpeg"
         width="100%"
-         class=""
+        class=""
         alt="Banner"
         data-aos="zoom-in"
         data-aos-delay="300"
@@ -40,7 +40,6 @@
         <div class="row mb-3">
           <div class="col">
             <div class="location">
-
               <span>
                 <i class="fa-solid fa-building"></i> {{ job.company }}
                 <!-- Company -->
@@ -195,15 +194,26 @@
                 Share This Job
               </button>
               <div class="social-icons mt-2" *ngIf="showShareIcons">
-                <a [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl" target="_blank">
-      <i class="fab fa-facebook-f"></i>
-    </a>
-    <a [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl" target="_blank">
-      <i class="fab fa-linkedin-in"></i>
-    </a>
-    <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
-      <i class="fab fa-whatsapp"></i>
-    </a>
+                <!-- Facebook -->
+                <a
+                  [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- LinkedIn -->
+                <a
+                  [href]="'https://www.linkedin.com/sharing/share-offsite/?url=' + currentUrl"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
               </div>
             </div>
           </div>

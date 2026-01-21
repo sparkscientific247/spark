@@ -1,7 +1,7 @@
 import { Component, Input } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
-
+declare var bootstrap: any;
 @Component({
   selector: 'app-apply-modal',
   standalone: false,
@@ -35,24 +35,17 @@ export class ApplyModal {
     this.resumeFile = event.target.files[0];
   }
 
-  // Close the modal manually
- closeModal() {
-  const modal = document.getElementById('applyModal');
+closeModal() {
+  const modalEl = document.getElementById('applyModal');
 
-  if (modal) {
-    modal.classList.remove('show');
-    modal.style.display = 'none';
+  if (modalEl) {
+    const modal =
+      bootstrap.Modal.getInstance(modalEl) ||
+      new bootstrap.Modal(modalEl);
+
+    modal.hide();
   }
-
-  // ✅ VERY IMPORTANT: enable background scroll
-  document.body.classList.remove('modal-open');
-  document.body.style.overflow = 'auto';
-
-  // ✅ Remove all backdrops (safe)
-  document.querySelectorAll('.modal-backdrop')
-    .forEach(el => el.remove());
 }
-
 
   // Submit the form
   submitForm() {

@@ -20,27 +20,8 @@
       "name": "Applications",
       "image": {
         "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® F.jpg",
-        "alt": "Applications Image"
-      },
-      "value": [
-        "EMSA/Gel Shift Assay",
-        "Glycoprotein Staining",
-        "In-Gel Western",
-        "Nucleic Acid Gel Imaging",
-        "Fluorescent Gel Staining",
-        "Near-Infrared Fluorescent Western Blot",
-        "Visible Fluorescent Western Blot",
-        "Protein Arrays",
-        "In-Cell Western™ Assay",
-        "On-Cell Western Assay",
-        "RNAi Analysis",
-        "Fluorescent Proteins",
-        "Cell Health Assays",
-        "Virology",
-        "Tissue Section Imaging",
-        "Protein Arrays",
-        "Fluorescent Proteins"
-      ]
+        "alt": "Odyssey® F"
+      }
     }
   ],
   "specifications": [

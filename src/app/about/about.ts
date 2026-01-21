@@ -30,7 +30,7 @@ export class About implements OnInit, AfterViewInit {
     link: '/instruments',
   },
   {
-    img: '/images/about-us/brands/Milabs.webp',
+    img: '/images/about-us/L_milabs.webp',
     title: 'MILabs',
     description: 'Visualizing life at molecular scale',
     link: '/instruments',

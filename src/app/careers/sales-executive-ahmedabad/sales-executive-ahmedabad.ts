@@ -9,6 +9,8 @@ import Aos from 'aos';
 })
 export class SalesExecutiveAhmedabad {
   showShareIcons: boolean = false; // controls visibility of icons
+  currentUrl = '';
+
 job = {
   title: 'Sales Executive – General Lab Instruments',
   company: 'Spark Scientific Pvt. Ltd.',
@@ -25,6 +27,7 @@ job = {
         mirror: true,
         easing: 'ease-out-cubic',
       });
+       this.currentUrl = window.location.href;
     }
 
     ngAfterViewInit(): void {
@@ -32,6 +35,7 @@ job = {
         window.scrollTo({ top: 0, behavior: 'smooth' });
         Aos.refresh(); // Ensure AOS recalculates positions after view loads
       }, 100);
+
     }
      apply() {
     alert('Apply action');
@@ -50,9 +54,6 @@ onApplicationSubmit(formData: any) {
   console.log('Application Submitted:', formData);
   // Here you can call your API to submit the form
 }
-
-
-  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

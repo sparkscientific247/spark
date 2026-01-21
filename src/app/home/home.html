@@ -2,27 +2,29 @@
   <div class="future">
     <div class="container-fluid px-0">
       <!-- Banner Slider -->
- <swiper-container
-  class="hero-swiper"
-  [slidesPerView]="1"
-  loop="true"
-  effect="fade"
-  speed="4000"
-  autoplay="true"
-  autoplay-delay="4000"
-  autoplay-disable-on-interaction="false"
-  navigation="true"
->
-  <swiper-slide *ngFor="let slide of heroSlides">
-    <div class="banner"
-         [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'">
-      <img [src]="isMobile ? slide.mobile.img : slide.desktop.img"
-           [class]="isMobile ? slide.mobile.animation : slide.desktop.animation" />
-    </div>
-  </swiper-slide>
-</swiper-container>
-
-
+      <swiper-container
+        class="hero-swiper"
+        [slidesPerView]="1"
+        loop="true"
+        effect="fade"
+        speed="1000"
+        [autoplay]="{ delay: 4000, disableOnInteraction: false }"
+        navigation="true"
+        preloadImages="true"
+        lazy="true"
+      >
+        <swiper-slide *ngFor="let slide of heroSlides">
+          <div
+            class="banner"
+            [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'"
+          >
+            <img
+              [src]="isMobile ? slide.mobile.img : slide.desktop.img"
+              [class]="isMobile ? slide.mobile.animation : slide.desktop.animation"
+            />
+          </div>
+        </swiper-slide>
+      </swiper-container>
 
       <!-- <swiper-container
         class="future"
@@ -76,12 +78,11 @@
     </div>
   </div>
 
-  <section class="why-spark mt_48" >
+  <section class="why-spark mt_48">
     <div class="container">
       <div class="row">
         <div
           class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
-
         >
           <div class="icon accuracy mb-3"></div>
           <h5 class="h6_20 fw-bold">Precision Solutions</h5>
@@ -93,7 +94,6 @@
 
         <div
           class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
-
         >
           <div class="icon innovation mb-3"></div>
           <h5 class="h6_20 fw-bold">Innovation at the Core</h5>
@@ -105,7 +105,6 @@
 
         <div
           class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
-
         >
           <div class="icon support mb-3"></div>
           <h5 class="h6_20 fw-bold">End-to-End Expertise</h5>
@@ -117,7 +116,6 @@
 
         <div
           class="col-12 col-lg-3 d-flex flex-column align-items-center text-center"
-
         >
           <div class="icon global-brands mb-3"></div>
           <h5 class="h6_20 fw-bold">Global Partnerships</h5>
@@ -266,9 +264,12 @@
               <div class="per-son">
                 <a [routerLink]="['/lambert/hicatt']">
                   <div class="image">
-                    <img src="/images/home-page/featured/UF__Hicatt (Lambert Instruments) -.png" alt="Hicatt" />
+                    <img
+                      src="/images/home-page/featured/UF__Hicatt (Lambert Instruments) -.png"
+                      alt="Hicatt"
+                    />
                   </div>
-                  <h3>Hicatt </h3>
+                  <h3>Hicatt</h3>
                 </a>
               </div>
             </swiper-slide>
@@ -293,7 +294,10 @@
               <div class="per-son">
                 <a [routerLink]="['/pipette-controller/mini-pipette']">
                   <div class="image">
-                    <img src="/images/home-page/featured/UF__Mini Pipette -.png" alt="Mini Pipette" />
+                    <img
+                      src="/images/home-page/featured/UF__Mini Pipette -.png"
+                      alt="Mini Pipette"
+                    />
                   </div>
                   <h3>Mini Pipette</h3>
                 </a>
@@ -303,9 +307,7 @@
             <!-- Slide 5 -->
             <swiper-slide>
               <div class="per-son">
-                <a
-                  [routerLink]="['/li-cor-bio/odyssey-m']"
-                >
+                <a [routerLink]="['/li-cor-bio/odyssey-m']">
                   <div class="image">
                     <img
                       src="/images/home-page/featured/UF__Odyssey M (LicorBio) -.png"
@@ -322,7 +324,10 @@
               <div class="per-son">
                 <a [routerLink]="['/industrial-rotary-evaporator/re1000-e']">
                   <div class="image">
-                    <img src="/images/home-page/featured/UF__RE1000-E -.png" alt="RE1000-E" />
+                    <img
+                      src="/images/home-page/featured/UF__RE1000-E -.png"
+                      alt="RE1000-E"
+                    />
                   </div>
                   <h3>RE1000-E</h3>
                 </a>
@@ -334,7 +339,10 @@
               <div class="per-son">
                 <a [routerLink]="['/columns-and-consumables/shodex-standards']">
                   <div class="image">
-                    <img src="/images/home-page/featured/UF__Shodex - IEC QA - 825.png" alt="Shodex" />
+                    <img
+                      src="/images/home-page/featured/UF__Shodex - IEC QA - 825.png"
+                      alt="Shodex"
+                    />
                   </div>
                   <h3>Shodex</h3>
                 </a>
@@ -350,13 +358,15 @@
                       alt="Smart + (Precision X Ray)"
                     />
                   </div>
-                  <h3>Smart + (Precision X Ray) </h3>
+                  <h3>Smart + (Precision X Ray)</h3>
                 </a>
               </div>
             </swiper-slide>
-             <swiper-slide>
+            <swiper-slide>
               <div class="per-son">
-                <a [routerLink]="['/rwd/taiji-small-animal-anesthesia-machine']">
+                <a
+                  [routerLink]="['/rwd/taiji-small-animal-anesthesia-machine']"
+                >
                   <div class="image">
                     <img
                       src="/images/home-page/featured/UF__TAIJI .png"
@@ -367,7 +377,7 @@
                 </a>
               </div>
             </swiper-slide>
-             <swiper-slide>
+            <swiper-slide>
               <div class="per-son">
                 <a [routerLink]="['/thermal-cyclers/tc2000-g3']">
                   <div class="image">
@@ -380,9 +390,11 @@
                 </a>
               </div>
             </swiper-slide>
-              <swiper-slide>
+            <swiper-slide>
               <div class="per-son">
-                <a [routerLink]="['/mi-labs/ultra-high-definition-focused-and-whole-body-pet']">
+                <a
+                  [routerLink]="['/mi-labs/ultra-high-definition-focused-and-whole-body-pet']"
+                >
                   <div class="image">
                     <img
                       src="/images/home-page/featured/UF__Ultra High Definition Focused & Whole Body PET (MI Labs).png"
@@ -398,33 +410,32 @@
       </div>
     </div>
   </div>
-<div class="brands-section py-5">
-  <div class="container-fluid">
+  <div class="brands-section py-5">
+    <div class="container-fluid">
+      <h2 class="color h2_27 pt-4 pb-4">
+        <span class="text-black">Our Trusted</span> Brand Partners
+      </h2>
 
-    <h2 class="color h2_27 pt-4 pb-4 ">
-      <span class="text-black">Our Trusted</span> Brand Partners
-    </h2>
+      <ngx-slick-carousel class="brand-slider" [config]="topSliderConfig">
+        <div ngxSlickItem *ngFor="let brand of topBrands">
+          <div class="brand-item">
+            <img [src]="brand" alt="Brand" />
+          </div>
+        </div>
+      </ngx-slick-carousel>
 
- <ngx-slick-carousel class="brand-slider" [config]="topSliderConfig">
-  <div ngxSlickItem *ngFor="let brand of topBrands">
-    <div class="brand-item">
-      <img [src]="brand" alt="Brand" />
+      <ngx-slick-carousel
+        class="brand-slider bottom-slider mt-4"
+        [config]="bottomSliderConfig"
+      >
+        <div ngxSlickItem *ngFor="let brand of bottomBrands">
+          <div class="brand-item">
+            <img [src]="brand" alt="Brand" />
+          </div>
+        </div>
+      </ngx-slick-carousel>
     </div>
   </div>
-</ngx-slick-carousel>
-
-<ngx-slick-carousel class="brand-slider bottom-slider mt-4" [config]="bottomSliderConfig">
-  <div ngxSlickItem *ngFor="let brand of bottomBrands">
-    <div class="brand-item">
-      <img [src]="brand" alt="Brand" />
-    </div>
-  </div>
-</ngx-slick-carousel>
-
-
-
-  </div>
-</div>
 
   <!-- news & EVENTS -->
   <div class="container-fluid px-0">
@@ -432,12 +443,10 @@
       <div class="container">
         <div class="row">
           <div class="col-md-4">
-            <h2 class="h2_27 mb-3">
-              News & Events
-            </h2>
+            <h2 class="h2_27 mb-3">News & Events</h2>
             <div class="image">
               <img
-                src="/images/home-page/News and Event.jpg"
+                src="/images/new-banner/Home_Page_newsevent small image.jpg"
                 width="100%"
                 alt="News & Events"
               />
@@ -522,8 +531,11 @@
           <div class="linkedin-widget-wrapper">
             <!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
             <!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-a38c00ee-2a00-43ee-b301-f079d6075ecf" data-elfsight-app-lazy></div>
+            <script src="https://elfsightcdn.com/platform.js" async></script>
+            <div
+              class="elfsight-app-a38c00ee-2a00-43ee-b301-f079d6075ecf"
+              data-elfsight-app-lazy
+            ></div>
           </div>
         </div>
         <!-- this div should match -->

@@ -65,6 +65,32 @@ export class Home implements OnInit, AfterViewInit {
         animation: 'blur-top',
       },
     },
+    // Slide 4
+    {
+      desktop: {
+        bg: 'images/home-page/banners/columns-and-consumables-bg.png',
+        img: 'images/home-page/banners/columns-and-consumables-content.png',
+        animation: 'blur-top',
+      },
+      mobile: {
+        bg: 'images/home-page/banners/candc-bg.png',
+        img: 'images/home-page/banners/candc-content-m.png',
+        animation: 'blur-top',
+      },
+    },
+     // Slide 5
+    {
+      desktop: {
+        bg: 'images/home-page/banners/ly-bg.png',
+        img: 'images/home-page/banners/ly-content.png',
+        animation: 'blur-left',
+      },
+      mobile: {
+        bg: 'images/home-page/banners/ly-bg-m.png',
+        img: 'images/home-page/banners/ly-content-m.png',
+        animation: 'blur-top',
+      },
+    },
   ];
 
   slides = [

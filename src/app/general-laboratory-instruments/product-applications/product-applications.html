@@ -1,48 +1,69 @@
-<div *ngIf="applicationsFeature" id="applications" class="applications-specs py-4">
+<div
+  *ngIf="applicationsFeature?.image"
+  id="applications"
+  class="applications-specs py-4"
+>
+  <!-- 1️⃣ Odyssey XF -->
+  <ng-container
+ *ngIf="
+    product?.id === 'odyssey-xf' ||
+    product?.id === 'odyssey-m' ||
+    product?.id === 'odyssey-f';
+    else serviceBio
+  ">
 
-  <!-- If service-bio, show full-width image -->
-  <div *ngIf="product?.sub_category_id === 'service-bio'; else defaultLayout">
-    <div class="container-fluid" data-aos-delay="400">
-      <!-- <h2 class="text-center h2_20 mb-5">Applications</h2> -->
+    <div class="container-fluid px-0" data-aos-delay="400">
       <img
-        [src]="applicationsFeature.image?.src"
-        [alt]="applicationsFeature.image?.alt || 'Applications Image'"
-        class="w-100"
-        style="max-width:100%;height:auto;border-radius:6px;"
+        [src]="applicationsFeature.image.src"
+        [alt]="applicationsFeature.image.alt || 'Applications Image'"
+        class="img-fluid w-100 applications-full-image"
       />
     </div>
-  </div>
+  </ng-container>
 
-  <!-- Default layout for other sub-categories -->
+  <!-- 2️⃣ Service Bio -->
+  <ng-template #serviceBio>
+    <ng-container
+      *ngIf="product?.sub_category_id === 'service-bio'; else defaultLayout"
+    >
+      <div class="container-fluid px-0" data-aos-delay="400">
+        <img
+          [src]="applicationsFeature.image.src"
+          [alt]="applicationsFeature.image.alt || 'Applications Image'"
+          class="img-fluid w-100 applications-full-image"
+        />
+      </div>
+    </ng-container>
+  </ng-template>
+
+  <!-- 3️⃣ Default layout -->
   <ng-template #defaultLayout>
     <div class="container" data-aos-delay="400">
       <h2 class="text-center h2_20 mb-5">Applications</h2>
 
       <div class="row justify-content-center text-start align-items-stretch">
-
-        <!-- Image Column -->
+        <!-- Image -->
         <div class="col-12 col-md-6 d-flex" *ngIf="applicationsFeature.image">
-          <div class="image w-100 h-100">
-            <img
-              [src]="applicationsFeature.image.src"
-              [alt]="applicationsFeature.image.alt || 'Applications Image'"
-              class="w-100"
-              id="image-life-science-application"
-            />
-          </div>
+          <img
+            [src]="applicationsFeature.image.src"
+            [alt]="applicationsFeature.image.alt || 'Applications Image'"
+            class="w-100"
+            id="image-life-science-application"
+          />
         </div>
 
-        <!-- Text Column -->
-        <div class="col-12 col-md-6 d-flex">
-          <div class="applications-list-wrapper w-100 h-100 d-flex">
-            <ul class="applications-list m-auto">
+        <!-- List -->
+        <div
+          class="col-12 col-md-6 d-flex"
+          *ngIf="applicationsFeature.value?.length"
+        >
+          <div class="applications-list-wrapper m-auto">
+            <ul class="applications-list">
               <li *ngFor="let item of applicationsFeature.value">{{ item }}</li>
             </ul>
           </div>
         </div>
-
       </div>
     </div>
   </ng-template>
-
 </div>

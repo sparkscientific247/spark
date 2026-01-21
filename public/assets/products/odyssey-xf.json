@@ -20,17 +20,8 @@
       "name": "Applications",
       "image": {
         "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® XF.jpg",
-        "alt": "Applications Image"
-      },
-      "value": [
-        "Glycoprotein Staining",
-        "Nucleic Acid Gel Imaging",
-        "Fluorescent Gel Staining",
-        "Quantitative Western Blots",
-        "Chemiluminescent Western Blots",
-        "Protein Arrays",
-        "Fluorescent Proteins"
-      ]
+        "alt": "Odyssey® XF"
+      }
     }
   ],
   "specifications": [

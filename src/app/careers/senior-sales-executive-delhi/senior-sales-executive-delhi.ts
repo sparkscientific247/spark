@@ -18,14 +18,17 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
     Experience: '3–5 Years'
   };
 
-  ngOnInit(): void {
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-  }
+    currentUrl = '';
+     ngOnInit(): void {
+       Aos.init({
+         duration: 1000,
+         once: true,
+         mirror: true,
+         easing: 'ease-out-cubic',
+       });
+        this.currentUrl = window.location.href;
+     }
+
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -49,7 +52,7 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-   currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

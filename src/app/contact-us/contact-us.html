@@ -3,15 +3,15 @@
   <div class="container-fluid px-0">
     <div class="conatct-banner position-relative mb-4">
       <img
-        src="/images/new-banner/updated_Contact Us page.jpg"
+        src="/images/new-banner/Contact Us page.jpg"
         width="100%"
         class=""
         alt="contact us"
-          class="d-none d-md-block desktop-banner"
+        class="d-none d-md-block desktop-banner"
         data-aos="zoom-in"
         data-aos-delay="300"
       />
-       <!-- Mobile Image -->
+      <!-- Mobile Image -->
       <img
         src="/images/new-banner/M_Contact us .png"
         width="100%"
@@ -22,7 +22,7 @@
       />
     </div>
     <div class="container">
-    <div class="contact-container">
+      <div class="contact-container">
         <h1 class="h2_20 text-center pt-5 m-auto">Get in Touch</h1>
         <form
           [formGroup]="contactForm"
@@ -137,6 +137,25 @@
                 Enter a valid phone number (10–15 digits)
               </small>
             </div>
+            <!-- Country Dropdown -->
+            <div class="col-12">
+              <label>Country *</label>
+              <select class="form-select" formControlName="country">
+                <!-- Default placeholder -->
+                <option value="" disabled selected>Select your country</option>
+
+                <!-- All countries -->
+                <option *ngFor="let country of countries" [value]="country">
+                  {{ country }}
+                </option>
+              </select>
+              <small
+                *ngIf="contactForm.get('country')?.touched && contactForm.get('country')?.invalid"
+                class="error"
+              >
+                Country is required
+              </small>
+            </div>
 
             <!-- Message -->
             <div class="col-12">
@@ -167,71 +186,76 @@
     <div class="container department-contacts">
       <h4 class="text-center h2_20 mb-5">Department Contacts</h4>
 
-   <div class="row g-4 justify-content-center">
+      <div class="row g-4 justify-content-center">
+        <!-- Sales Team -->
+        <div class="col-md-4">
+          <div class="contact-card p-4 text-center h-100">
+            <div class="icon-circle mx-auto mb-3">
+              <i class="fas fa-user-group"></i>
+            </div>
+            <h5 class="h5_22">Sales Team</h5>
+            <p>
+              Ready to discuss your needs and find the right solutions for your
+              business.
+            </p>
+            <p class="email fw-semibold">
+              <a href="mailto:sales@sparksci.in">sales&#64;sparksci.in</a>
+            </p>
+            <p>
+              <a href="tel:+914027172293">040 2717 2293</a> ,
+              <a href="tel:+917331143278">+91 7331143278</a>
+            </p>
+            <button class="btn w-100">
+              <a href="tel:7331143278"> Contact Sales</a>
+            </button>
+          </div>
+        </div>
 
-  <!-- Sales Team -->
-  <div class="col-md-4">
-    <div class="contact-card p-4 text-center h-100">
-      <div class="icon-circle mx-auto mb-3">
-        <i class="fas fa-user-group"></i>
+        <!-- Technical Support -->
+        <div class="col-md-4">
+          <div class="contact-card p-4 text-center h-100">
+            <div class="icon-circle mx-auto mb-3">
+              <i class="fas fa-headphones"></i>
+            </div>
+            <h5 class="h5_22">Technical Support</h5>
+            <p>
+              Available 24/7 to solve your technical issues and answer
+              questions.
+            </p>
+            <p class="email fw-semibold">
+              <a href="mailto:customersupport@sparksci.in"
+                >customersupport&#64;sparksci.in</a
+              >
+            </p>
+            <p>
+              <a href="tel:+919030341414">+91 90303 41414</a>
+            </p>
+            <button class="btn w-100">
+              <a href="tel:9030341414">Get Support</a>
+            </button>
+          </div>
+        </div>
+
+        <!-- Human Resources -->
+        <div class="col-md-4">
+          <div class="contact-card p-4 text-center h-100">
+            <div class="icon-circle mx-auto mb-3">
+              <i class="fas fa-clipboard"></i>
+            </div>
+            <h5 class="h5_22">Human Resources</h5>
+            <p>For career opportunities and employment-related inquiries.</p>
+            <p class="email fw-semibold">
+              <a href="mailto:hrd@sparksci.in">hrd&#64;sparksci.in</a>
+            </p>
+            <p>
+              <a href="tel:+918978604161">+91 8978604161</a>
+            </p>
+            <button class="btn w-100">
+              <a [routerLink]="['/careers']">View Open Positions</a>
+            </button>
+          </div>
+        </div>
       </div>
-      <h5 class="h5_22">Sales Team</h5>
-      <p>Ready to discuss your needs and find the right solutions for your business.</p>
-      <p class="email fw-semibold">
-        <a href="mailto:sales@sparksci.in">sales&#64;sparksci.in</a>
-      </p>
-      <p>
-        <a href="tel:+914027172293">040 2717 2293</a> ,
-        <a href="tel:+917331143278">+91 7331143278</a>
-      </p>
-      <button class="btn w-100">
-       <a href="tel:7331143278"> Contact Sales</a>
-      </button>
-    </div>
-  </div>
-
-  <!-- Technical Support -->
-  <div class="col-md-4">
-    <div class="contact-card p-4 text-center h-100">
-      <div class="icon-circle mx-auto mb-3">
-        <i class="fas fa-headphones"></i>
-      </div>
-      <h5 class="h5_22">Technical Support</h5>
-      <p>Available 24/7 to solve your technical issues and answer questions.</p>
-      <p class="email fw-semibold">
-        <a href="mailto:customersupport@sparksci.in">customersupport&#64;sparksci.in</a>
-      </p>
-      <p>
-        <a href="tel:+919030341414">+91 90303 41414</a>
-      </p>
-      <button class="btn w-100">
-        <a href="tel:9030341414">Get Support</a>
-      </button>
-    </div>
-  </div>
-
-  <!-- Human Resources -->
-  <div class="col-md-4">
-    <div class="contact-card p-4 text-center h-100">
-      <div class="icon-circle mx-auto mb-3">
-        <i class="fas fa-clipboard"></i>
-      </div>
-      <h5 class="h5_22">Human Resources</h5>
-      <p>For career opportunities and employment-related inquiries.</p>
-      <p class="email fw-semibold">
-        <a href="mailto:hrd@sparksci.in">hrd&#64;sparksci.in</a>
-      </p>
-      <p>
-        <a href="tel:+918978604161">+91 8978604161</a>
-      </p>
-      <button class="btn w-100">
-       <a [routerLink]="['/careers']">View Open Positions</a>
-      </button>
-    </div>
-  </div>
-
-</div>
-
     </div>
     <div class="gmb-location">
       <div class="container-fluid px-0" data-aos="zoom-in" data-aos-delay="700">

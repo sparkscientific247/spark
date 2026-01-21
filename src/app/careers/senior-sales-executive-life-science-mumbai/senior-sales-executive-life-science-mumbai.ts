@@ -22,14 +22,17 @@ export class SeniorSalesExecutiveLifeScienceMumbai
     Reporting: 'Regional Sales Manager / Business Head'
   };
 
-  ngOnInit(): void {
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-  }
+    currentUrl = '';
+     ngOnInit(): void {
+       Aos.init({
+         duration: 1000,
+         once: true,
+         mirror: true,
+         easing: 'ease-out-cubic',
+       });
+        this.currentUrl = window.location.href;
+     }
+
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -53,7 +56,7 @@ export class SeniorSalesExecutiveLifeScienceMumbai
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-   currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
