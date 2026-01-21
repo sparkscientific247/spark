@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import Aos from 'aos';
-
+import { Router } from '@angular/router'
 @Component({
   selector: 'app-sales-executive-ahmedabad',
   standalone: false,
@@ -19,7 +19,7 @@ job = {
   Experience: '1–3 Years',
   Reports: 'Sales Manager / Regional Head',
 };
-
+ constructor(private router: Router) {}
     ngOnInit(): void {
       Aos.init({
         duration: 1000,
@@ -27,7 +27,8 @@ job = {
         mirror: true,
         easing: 'ease-out-cubic',
       });
-       this.currentUrl = window.location.href;
+       this.currentUrl = window.location.origin + this.router.url;
+    console.log('Sharing URL:', this.currentUrl);
     }
 
     ngAfterViewInit(): void {
