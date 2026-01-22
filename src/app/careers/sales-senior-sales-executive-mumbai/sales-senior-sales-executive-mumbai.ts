@@ -41,6 +41,12 @@ export class SalesSeniorSalesExecutiveMumbai {
         mirror: true,
         easing: 'ease-out-cubic',
       });
+       const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/sales-senior-sales-executive-mumbai'
+        : href,
+    );
       //  this.currentUrl = window.location.href;
     }
 
@@ -60,6 +66,6 @@ onApplicationSubmit(formData: any) {
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+
   }
 }

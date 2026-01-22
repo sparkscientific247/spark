@@ -35,6 +35,12 @@ apply() {
         mirror: true,
         easing: 'ease-out-cubic',
       });
+       const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/sales-executive-hplc-columns-chromatography-consumables'
+        : href
+    );
     }
 
     ngAfterViewInit(): void {
@@ -53,6 +59,6 @@ onApplicationSubmit(formData: any) {
    currentUrl = encodeURIComponent(window.location.href);
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+    // alert('Job link copied!');
   }
 }

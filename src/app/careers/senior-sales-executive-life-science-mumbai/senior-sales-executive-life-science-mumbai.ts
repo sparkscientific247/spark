@@ -19,49 +19,51 @@ export class SeniorSalesExecutiveLifeScienceMumbai
     location: ' Mumbai',
     experience: '3–5 Years',
     // Industry:'Industry: Life Science Instruments | Molecular Biology | Imaging Systems',
-    Reporting: 'Regional Sales Manager / Business Head'
+    Reporting: 'Regional Sales Manager / Business Head',
   };
 
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+      const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/senior-sales-executive-life-science-mumbai'
+        : href,
+    );
+  }
 
-       ngOnInit(): void {
-         Aos.init({
-           duration: 1000,
-           once: true,
-           mirror: true,
-           easing: 'ease-out-cubic',
-         });
-       }
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+    }, 100);
+  }
+  apply() {
+    alert('Apply action');
+  }
+  toggleShare() {
+    this.showShareIcons = !this.showShareIcons;
+  }
 
-       ngAfterViewInit(): void {
-         setTimeout(() => {
-           window.scrollTo({ top: 0, behavior: 'smooth' });
-           Aos.refresh(); // Ensure AOS recalculates positions after view loads
-         }, 100);
-       }
-        apply() {
-       alert('Apply action');
-     }
-     toggleShare() {
-       this.showShareIcons = !this.showShareIcons;
-     }
+  share() {
+    this.toggleShare(); // toggles visibility
+  }
+  selectedJobTitle: string = '';
 
-     share() {
-       this.toggleShare(); // toggles visibility
+  onApplicationSubmit(formData: any) {
+    console.log('Application Submitted:', formData);
+    // Here you can call your API to submit the form
+  }
 
-     }
-     selectedJobTitle: string = '';
+  currentUrl = encodeURIComponent(window.location.href);
 
-   onApplicationSubmit(formData: any) {
-     console.log('Application Submitted:', formData);
-     // Here you can call your API to submit the form
-   }
-
-
-     currentUrl = encodeURIComponent(window.location.href);
-
-     copyLink() {
-       navigator.clipboard.writeText(window.location.href);
-       alert('Job link copied!');
-     }
-   }
-
+  copyLink() {
+    navigator.clipboard.writeText(window.location.href);
+    // alert('Job link copied!');
+  }
+}

@@ -182,6 +182,10 @@
         }
       }
     }
+    .btn-copy-link{
+cursor: pointer;
+}
+
     // responsive tweaks
     @media (max-width: 640px) {
       .job-top .job-title {
@@ -198,4 +202,7 @@
       }
     }
   }
+}
+.btn-copy-link{
+cursor: pointer;
 }

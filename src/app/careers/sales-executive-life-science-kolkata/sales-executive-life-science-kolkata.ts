@@ -59,6 +59,6 @@ export class SalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
      currentUrl = encodeURIComponent(window.location.href);
     copyLink() {
       navigator.clipboard.writeText(window.location.href);
-      alert('Job link copied!');
+      // alert('Job link copied!');
     }
   }

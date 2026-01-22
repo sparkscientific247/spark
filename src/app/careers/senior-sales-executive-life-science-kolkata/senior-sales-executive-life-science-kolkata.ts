@@ -26,7 +26,13 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
         mirror: true,
         easing: 'ease-out-cubic',
       });
-       this.currentUrl = window.location.href;
+          // this.currentUrl = window.location.href;
+    const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/senior-sales-executive-life-science-kolkata'
+        : href,
+    );
     }
 
   ngAfterViewInit(): void {
@@ -55,6 +61,6 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+    // alert('Job link copied!');
   }
 }

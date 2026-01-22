@@ -197,7 +197,7 @@
               <button class="btn btn-share" (click)="share()">
                 Share This Job
               </button>
-              <div class="social-icons mt-2" *ngIf="showShareIcons">
+                 <div class="social-icons mt-2" *ngIf="showShareIcons">
                 <!-- Facebook -->
                 <a
                   [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
@@ -215,11 +215,17 @@
                 >
                   <i class="fab fa-linkedin-in"></i>
                 </a>
-
                 <!-- WhatsApp -->
                 <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
                   <i class="fab fa-whatsapp"></i>
                 </a>
+                <a
+                  class="btn-copy-link"
+                  (click)="copyLink()"
+                  title="Copy Job Link"
+                >
+                  <i class="fas fa-link"></i>
+              </a>
               </div>
             </div>
           </div>

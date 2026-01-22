@@ -32,6 +32,12 @@ export class SeniorSalesExecutiveAreaSalesManagerMumbai
       mirror: true,
       easing: 'ease-out-cubic',
     });
+    const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/senior-sales-executive-area-sales-manager-mumbai'
+        : href,
+    );
     // this.currentUrl = window.location.href;
   }
 
@@ -63,6 +69,6 @@ export class SeniorSalesExecutiveAreaSalesManagerMumbai
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+    // alert('Job link copied!');
   }
 }

@@ -27,6 +27,12 @@ export class SalesExecutiveAhmedabad {
       mirror: true,
       easing: 'ease-out-cubic',
     });
+     const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
+        : href
+    );
   }
 
   ngAfterViewInit(): void {
@@ -54,8 +60,9 @@ export class SalesExecutiveAhmedabad {
 
   currentUrl = encodeURIComponent(window.location.href);
 
-  copyLink() {
-    navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+   copyLink() {
+    navigator.clipboard.writeText(
+      'https://sparksci.in/careers/sales-executive-ahmedabad',
+    );
   }
 }

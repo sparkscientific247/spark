@@ -25,6 +25,13 @@ showShareIcons: boolean = false;
         easing: 'ease-out-cubic',
       });
       //  this.currentUrl = window.location.href;
+
+       const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/sales-executive-hplc-pune'
+        : href
+    );
     }
 
   ngAfterViewInit(): void {
@@ -53,6 +60,6 @@ showShareIcons: boolean = false;
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+    // alert('Job link copied!');
   }
 }

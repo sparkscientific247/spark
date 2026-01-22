@@ -26,6 +26,12 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
          easing: 'ease-out-cubic',
        });
         // this.currentUrl = window.location.href;
+         const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/senior-sales-executive-delhi'
+        : href,
+    );
      }
 
 
@@ -55,6 +61,6 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+    // alert('Job link copied!');
   }
 }

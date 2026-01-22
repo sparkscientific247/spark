@@ -173,12 +173,12 @@
             >
               Apply for This Position
             </button>
-
-            <div class="share-section">
+  <div class="share-section">
+              <!-- Share Button -->
               <button class="btn btn-share" (click)="share()">
                 Share This Job
               </button>
-              <div class="social-icons mt-2" *ngIf="showShareIcons">
+             <div class="social-icons mt-2" *ngIf="showShareIcons">
                 <!-- Facebook -->
                 <a
                   [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
@@ -200,9 +200,16 @@
                 <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
                   <i class="fab fa-whatsapp"></i>
                 </a>
+                <a
+                  class="btn-copy-link"
+                  (click)="copyLink()"
+                  title="Copy Job Link"
+                >
+                  <i class="fas fa-link"></i>
+                </a>
               </div>
-            </div>
           </div>
+        </div>
         </div>
       </section>
     </div>
