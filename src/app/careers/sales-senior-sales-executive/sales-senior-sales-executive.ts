@@ -10,7 +10,7 @@ import * as Aos from 'aos';
 export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
   selectedJobTitle: string = '';
-
+currentUrl: string = '';
   job = {
     title: 'Sales / Senior Sales Executive – General Lab Instruments (DLAB)',
     company: 'Spark Scientific Private Limited',
@@ -35,7 +35,13 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-    // this.currentUrl = window.location.href;
+    // Use window location only if it's not localhost
+    const href = window.location.href;
+    this.currentUrl = encodeURIComponent(
+      href.includes('localhost')
+        ? 'https://sparksci.in/careers/sales-senior-sales-executive'
+        : href,
+    );
   }
 
   ngAfterViewInit(): void {
@@ -48,7 +54,7 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
   toggleShare() {
     this.showShareIcons = !this.showShareIcons;
   }
- currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
   share() {
     this.toggleShare();
   }

@@ -9,7 +9,7 @@ import Aos from 'aos';
 })
 export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  // selectedJobTitle: string = '';
+  selectedJobTitle: string = '';
 
   job = {
     title: 'Senior Sales Executive – Life Science Products (3–5 Years)',

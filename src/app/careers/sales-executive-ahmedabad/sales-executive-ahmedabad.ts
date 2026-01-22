@@ -1,40 +1,41 @@
 import { Component } from '@angular/core';
 import Aos from 'aos';
-import { Router } from '@angular/router'
+
 @Component({
   selector: 'app-sales-executive-ahmedabad',
   standalone: false,
   templateUrl: './sales-executive-ahmedabad.html',
-  styleUrl: './sales-executive-ahmedabad.scss'
+  styleUrl: './sales-executive-ahmedabad.scss',
 })
 export class SalesExecutiveAhmedabad {
   showShareIcons: boolean = false; // controls visibility of icons
+  selectedJobTitle: string = '';
 
-job = {
-  title: 'Sales Executive – General Lab Instruments',
-  company: 'Spark Scientific Pvt. Ltd.',
-  location: 'Ahmedabad',
-  Industry: 'Scientific Equipment / Laboratory Instruments',
-  Experience: '1–3 Years',
-  Reports: 'Sales Manager / Regional Head',
-};
+  job = {
+    title: 'Sales Executive – General Lab Instruments',
+    company: 'Spark Scientific Pvt. Ltd.',
+    location: 'Ahmedabad',
+    Industry: 'Scientific Equipment / Laboratory Instruments',
+    Experience: '1–3 Years',
+    Reports: 'Sales Manager / Regional Head',
+  };
 
-    ngOnInit(): void {
-      Aos.init({
-        duration: 1000,
-        once: true,
-        mirror: true,
-        easing: 'ease-out-cubic',
-      });
-    }
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+  }
 
-    ngAfterViewInit(): void {
-      setTimeout(() => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        Aos.refresh(); // Ensure AOS recalculates positions after view loads
-      }, 100);
-    }
-     apply() {
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+    }, 100);
+  }
+  apply() {
     alert('Apply action');
   }
   toggleShare() {
@@ -43,15 +44,13 @@ job = {
 
   share() {
     this.toggleShare(); // toggles visibility
-
   }
-  selectedJobTitle: string = '';
 
-onApplicationSubmit(formData: any) {
-  console.log('Application Submitted:', formData);
-  // Here you can call your API to submit the form
-}
 
+  onApplicationSubmit(formData: any) {
+    console.log('Application Submitted:', formData);
+    // Here you can call your API to submit the form
+  }
 
   currentUrl = encodeURIComponent(window.location.href);
 

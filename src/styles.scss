@@ -373,3 +373,27 @@ h1, .fs_30 { font-size: 30px; }
   font-weight: 600;
   font-size: 22px;
 }
+
+.white-spinner circle {
+  stroke: #fff !important;
+}
+
+/* styles.scss */
+.cdk-overlay-container {
+    z-index: 9999;
+}
+
+.success-snackbar .mat-mdc-snackbar-surface {
+  background: #27ae60 !important;
+  color: #fff !important;
+}
+
+.error-snackbar .mat-mdc-snackbar-surface{
+  background: #ff0000 !important;
+  color: #fff !important;
+}
+
+.mat-mdc-snack-bar-container .mat-mdc-snackbar-surface {
+  border-radius: 8px !important;
+}
+

@@ -9,7 +9,7 @@ import Aos from 'aos';
 })
 export class SalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  selectedJobTitle: string = '';
+
   job = {
     title: 'Sales Executive – Life Science Products (1–3 Years)',
     company: 'Spark Scientific Pvt. Ltd.',
@@ -21,44 +21,44 @@ export class SalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
     description:
       'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments across India.',
   };
-  //  currentUrl = '';
-    ngOnInit(): void {
-      Aos.init({
-        duration: 1000,
-        once: true,
-        mirror: true,
-        easing: 'ease-out-cubic',
-      });
-      //  this.currentUrl = window.location.href;
-    }
-
-
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh();
-    }, 100);
-  }
 
   apply() {
-    alert('Apply action');
-  }
+      alert('Apply action');
+    }
+    toggleShare() {
+      this.showShareIcons = !this.showShareIcons;
+    }
 
-  toggleShare() {
-    this.showShareIcons = !this.showShareIcons;
-  }
+    share() {
+      this.toggleShare(); // toggles visibility
 
-  share() {
-    this.toggleShare();
-  }
-   currentUrl = encodeURIComponent(window.location.href);
+    }
+      ngOnInit(): void {
+        Aos.init({
+          duration: 1000,
+          once: true,
+          mirror: true,
+          easing: 'ease-out-cubic',
+        });
+      }
+
+      ngAfterViewInit(): void {
+        setTimeout(() => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          Aos.refresh(); // Ensure AOS recalculates positions after view loads
+        }, 100);
+      }
+        selectedJobTitle: string = '';
+
 
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
-  }
+    //
+    }
 
-  copyLink() {
-    navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+     currentUrl = encodeURIComponent(window.location.href);
+    copyLink() {
+      navigator.clipboard.writeText(window.location.href);
+      alert('Job link copied!');
+    }
   }
-}

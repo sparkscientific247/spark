@@ -1,6 +1,7 @@
 import { Component, Input } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
+import { NotificationService } from '../../services/notification-service';
 declare var bootstrap: any;
 @Component({
   selector: 'app-apply-modal',
@@ -13,8 +14,10 @@ export class ApplyModal {
 
   applyForm: FormGroup;            // Angular form
  resumeFile: File | undefined;             // Uploaded resume file
-
-  constructor(private fb: FormBuilder, private http: HttpClient) {
+isLoading: boolean = false;
+  constructor(private fb: FormBuilder, private http: HttpClient,
+    private notificationService: NotificationService
+  ) {
     // Initialize the form with required validators
     this.applyForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -59,7 +62,7 @@ closeModal() {
       alert('Please upload your resume.');
       return;
     }
-
+    this.isLoading = true;
     const formData = new FormData();
     Object.keys(this.applyForm.value).forEach(key => {
       formData.append(key, this.applyForm.value[key]);
@@ -71,13 +74,19 @@ closeModal() {
     const url = 'https://api.sparksci.in/career.php';
     this.http.post(url, formData)
       .subscribe({
-        next: () => {
+        next: (res:any) => {
           // alert('Application submitted successfully!');
           this.applyForm.reset();
           this.resumeFile = undefined;
           this.closeModal();
+          this.isLoading = false;
+           this.notificationService.success(res.message);
         },
-        error: () => console.log('Something went wrong. Please try again.')
+        error: (err) => {console.log('Something went wrong. Please try again.');
+          this.isLoading = false;
+          this.notificationService.error(err.error?.message || err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+
+        }
       });
   }
 }

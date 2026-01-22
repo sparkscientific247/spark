@@ -10,12 +10,12 @@ import { SalesExecutiveHplcPune } from './sales-executive-hplc-pune/sales-execut
 import { SeniorSalesExecutiveDelhi } from './senior-sales-executive-delhi/senior-sales-executive-delhi';
 import { SeniorSalesExecutivePune } from './senior-sales-executive-pune/senior-sales-executive-pune';
 import { SalesExecutiveLifeScienceHyderabad } from './sales-executive-life-science-hyderabad/sales-executive-life-science-hyderabad';
-import { SalesExecutiveLifeScienceKolkata } from './sales-executive-life-science-kolkata/sales-executive-life-science-kolkata';
 import { SalesExecutiveLifeScienceMumbai } from './sales-executive-life-science-mumbai/sales-executive-life-science-mumbai';
 import { SeniorSalesExecutiveLifeScienceHyderabad } from './senior-sales-executive-life-science-hyderabad/senior-sales-executive-life-science-hyderabad';
 import { SeniorSalesExecutiveLifeScienceMumbai } from './senior-sales-executive-life-science-mumbai/senior-sales-executive-life-science-mumbai';
 import { SeniorSalesExecutiveLifeScienceKolkata } from './senior-sales-executive-life-science-kolkata/senior-sales-executive-life-science-kolkata';
 import { SalesSeniorSalesExecutive } from './sales-senior-sales-executive/sales-senior-sales-executive';
+import { SalesExecutiveLifeScienceKolkata } from './sales-executive-life-science-kolkata/sales-executive-life-science-kolkata';
 
 const routes: Routes = [
   { path: '', component: Careers },
@@ -27,6 +27,10 @@ const routes: Routes = [
     path: 'sales-senior-sales-executive',
     component: SalesSeniorSalesExecutive,
   },
+     {
+    path: 'sales-executive-life-science-kolkata',
+    component: SalesExecutiveLifeScienceKolkata,
+  },
   {
     path: 'senior-sales-executive-life-science-kolkata',
     component: SeniorSalesExecutiveLifeScienceKolkata,
@@ -34,10 +38,6 @@ const routes: Routes = [
   {
     path: 'sales-executive-life-science-hyderabad',
     component: SalesExecutiveLifeScienceHyderabad,
-  },
-  {
-    path: 'sales-executive-life-science-kolkata',
-    component: SalesExecutiveLifeScienceKolkata,
   },
   {
     path: 'sales-executive-life-science-mumbai',

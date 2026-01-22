@@ -19,7 +19,7 @@
             <h1 class="fs_25 job-title mb-0">{{ job.title}}</h1>
           </div>
           <div class="col-md-3 text-md-end mt-2 mt-md-0">
-            <button
+                 <button
               class="btn btn-apply"
               data-bs-toggle="modal"
               data-bs-target="#applyModal"
@@ -28,7 +28,6 @@
               Apply Now
             </button>
 
-            <!-- Include the reusable modal -->
             <app-apply-modal
               [jobTitle]="selectedJobTitle"
               (submitted)="onApplicationSubmit($event)"

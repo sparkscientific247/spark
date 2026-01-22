@@ -101,17 +101,17 @@
               </select>
               <!-- <select class="form-select" formControlName="country">
                 <option value="">Select your country</option>
-                <option value="India">India</option>
-                <option value="USA">USA</option>
-                <option value="UK">UK</option>
-              </select> -->
+                 <option *ngFor="let country of countries" [value]="country">
+                  {{ country }}
+                </option>
+              </select>
               <small
                 *ngIf="contactForm.get('country')?.touched && contactForm.get('country')?.invalid"
                 class="error"
               >
                 Country is required
               </small>
-            </div>
+            </div>-->
 
             <!-- State -->
             <div class="col-md-6">
@@ -159,18 +159,22 @@
 
             <!-- Submit -->
             <div class="col-12 text-center mt-3">
-              <button
-                type="submit"
-                class="btn btn-primary px-4"
-                [disabled]="contactForm.invalid"
-              >
-                <i class="fa-solid fa-paper-plane me-2"></i> Send Message
+              <button type="submit" class="btn btn-primary px-4 d-inline-flex align-items-center" [disabled]="contactForm.invalid || isLoading">
+
+                @if (isLoading) {
+                <mat-spinner class="white-spinner me-2" [diameter]="20"></mat-spinner>
+                } @else {
+                  <i class="fa-solid fa-paper-plane me-2"></i>
+                }
+                Send Message
               </button>
-            </div>
-          </div>
+
+        </div>
+        </div>
+        </div>
         </form>
-      </div>
-    </div>
+        </div>
+        </div>
 
     <div class="container department-contacts">
       <h4 class="text-center h2_20 mb-5">Department Contacts</h4>

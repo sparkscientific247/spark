@@ -1,0 +1,12 @@
+/* snackbar.component.scss */
+.snackbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+}
+
+.message {
+    font-size: 14px;
+}

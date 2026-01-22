@@ -60,6 +60,11 @@ import { NanoMicro } from './general-laboratory-instruments/brand/nano-micro/nan
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
 import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions';
+import {MatProgressSpinnerModule} from '@angular/material/progress-spinner';
+import {MatSnackBarModule} from '@angular/material/snack-bar';
+import { Snackbar } from './shared/snackbar/snackbar';
+import {MatIconModule} from '@angular/material/icon';
+import {MatButtonModule} from '@angular/material/button';
 @NgModule({
   declarations: [
     App,
@@ -108,7 +113,8 @@ import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions'
     NanoMicro,
     BlukMedia,
     PrivacyPolicyStatement,
-    TermsAndConditions
+    TermsAndConditions,
+    Snackbar
   ],
   imports: [
     BrowserModule,
@@ -117,7 +123,11 @@ import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions'
     CustomCommonModule,
     FormsModule,
     ReactiveFormsModule,
-     SlickCarouselModule
+     SlickCarouselModule,
+     MatProgressSpinnerModule,
+     MatSnackBarModule,
+     MatIconModule,
+     MatButtonModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

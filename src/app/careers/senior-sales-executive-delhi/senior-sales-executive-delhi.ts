@@ -9,8 +9,7 @@ import Aos from 'aos';
 })
 export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  // selectedJobTitle: string = '';
-
+  selectedJobTitle: string = '';
   job = {
     title: 'Senior Sales Executive – HPLC Columns & Chromatography Consumables',
     company: 'Spark Scientific Pvt. Ltd.',
