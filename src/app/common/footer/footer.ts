@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
+import { NotificationService } from '../../services/notification-service';
 
 @Component({
   selector: 'app-footer',
@@ -10,7 +11,9 @@ import { HttpClient, HttpHeaders } from '@angular/common/http';
 export class Footer {
   subscriberEmail: string = '';
 
-  constructor(private http: HttpClient) { }
+  constructor(private http: HttpClient,
+    private notificationService: NotificationService
+  ) { }
 
   sendEmailToSales() {
     if (!this.subscriberEmail) {
@@ -27,12 +30,15 @@ export class Footer {
     const url = 'https://api.sparksci.in/enquiry.php';
     this.http.post(url, { email: this.subscriberEmail }, { headers }).subscribe({
       next: (res) => {
-        alert('Thank you! Your request has been sent.');
+        // alert('Thank you! Your request has been sent.');
+        this.notificationService.success('Thank you! Your request has been sent.');
         this.subscriberEmail = ''; // Clear input
       },
       error: (err) => {
         console.error(err);
-        alert('Something went wrong. Please try again.');
+        // alert('Something went wrong. Please try again.');
+        this.notificationService.error(err.error?.message ||err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+
       }
     });
   }
