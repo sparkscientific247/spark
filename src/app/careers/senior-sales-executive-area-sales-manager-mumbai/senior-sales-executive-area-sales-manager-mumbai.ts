@@ -5,32 +5,35 @@ import * as Aos from 'aos';
   selector: 'app-senior-sales-executive-area-sales-manager-mumbai',
   standalone: false,
   templateUrl: './senior-sales-executive-area-sales-manager-mumbai.html',
-  styleUrl: './senior-sales-executive-area-sales-manager-mumbai.scss'
+  styleUrl: './senior-sales-executive-area-sales-manager-mumbai.scss',
 })
-export class SeniorSalesExecutiveAreaSalesManagerMumbai implements OnInit, AfterViewInit{
+export class SeniorSalesExecutiveAreaSalesManagerMumbai
+  implements OnInit, AfterViewInit
+{
   showShareIcons: boolean = false; // controls visibility of icons
 
   job = {
-    title: 'Senior Sales Executive / Area Sales Manager – General Lab Instruments',
+    title:
+      'Senior Sales Executive / Area Sales Manager – General Lab Instruments',
     company: 'Spark Scientific Pvt. Ltd.',
     location: 'Mumbai',
     Industry: 'Scientific Equipment / Laboratory Instruments',
     Experience: '3–5 Years',
-    Reports: 'Regional Head'
+    Reports: 'Regional Head',
   };
 
-  constructor() { }
+  constructor() {}
 
-    currentUrl = '';
-     ngOnInit(): void {
-       Aos.init({
-         duration: 1000,
-         once: true,
-         mirror: true,
-         easing: 'ease-out-cubic',
-       });
-        this.currentUrl = window.location.href;
-     }
+  // currentUrl = '';
+  ngOnInit(): void {
+    Aos.init({
+      duration: 1000,
+      once: true,
+      mirror: true,
+      easing: 'ease-out-cubic',
+    });
+    // this.currentUrl = window.location.href;
+  }
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -48,16 +51,15 @@ export class SeniorSalesExecutiveAreaSalesManagerMumbai implements OnInit, After
 
   share() {
     this.toggleShare(); // toggles visibility
-
   }
 
   selectedJobTitle: string = '';
 
-onApplicationSubmit(formData: any) {
-  console.log('Application Submitted:', formData);
-  // Here you can call your API to submit the form
-}
-  // currentUrl = encodeURIComponent(window.location.href);
+  onApplicationSubmit(formData: any) {
+    console.log('Application Submitted:', formData);
+    // Here you can call your API to submit the form
+  }
+  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

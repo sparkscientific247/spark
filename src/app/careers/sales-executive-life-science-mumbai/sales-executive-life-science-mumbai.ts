@@ -30,7 +30,7 @@ apply() {
     this.toggleShare(); // toggles visibility
 
   }
-     currentUrl = '';
+    //  currentUrl = '';
       ngOnInit(): void {
         Aos.init({
           duration: 1000,
@@ -38,7 +38,7 @@ apply() {
           mirror: true,
           easing: 'ease-out-cubic',
         });
-         this.currentUrl = window.location.href;
+        //  this.currentUrl = window.location.href;
       }
 
 
@@ -54,7 +54,7 @@ onApplicationSubmit(formData: any) {
   console.log('Application Submitted:', formData);
   //
   }
-  // currentUrl = encodeURIComponent(window.location.href);
+  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

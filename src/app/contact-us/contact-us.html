@@ -91,11 +91,20 @@
             <div class="col-md-6">
               <label>Country *</label>
               <select class="form-select" formControlName="country">
+                <!-- Default placeholder -->
+                <option value="" disabled selected>Select your country</option>
+
+                <!-- All countries -->
+                <option *ngFor="let country of countries" [value]="country">
+                  {{ country }}
+                </option>
+              </select>
+              <!-- <select class="form-select" formControlName="country">
                 <option value="">Select your country</option>
                 <option value="India">India</option>
                 <option value="USA">USA</option>
                 <option value="UK">UK</option>
-              </select>
+              </select> -->
               <small
                 *ngIf="contactForm.get('country')?.touched && contactForm.get('country')?.invalid"
                 class="error"
@@ -137,26 +146,6 @@
                 Enter a valid phone number (10–15 digits)
               </small>
             </div>
-            <!-- Country Dropdown -->
-            <div class="col-12">
-              <label>Country *</label>
-              <select class="form-select" formControlName="country">
-                <!-- Default placeholder -->
-                <option value="" disabled selected>Select your country</option>
-
-                <!-- All countries -->
-                <option *ngFor="let country of countries" [value]="country">
-                  {{ country }}
-                </option>
-              </select>
-              <small
-                *ngIf="contactForm.get('country')?.touched && contactForm.get('country')?.invalid"
-                class="error"
-              >
-                Country is required
-              </small>
-            </div>
-
             <!-- Message -->
             <div class="col-12">
               <label>Message </label>

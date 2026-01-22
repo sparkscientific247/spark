@@ -22,7 +22,7 @@ export class SeniorSalesExecutiveLifeScienceHyderabad implements OnInit, AfterVi
   description: 'Manage key accounts and drive life science instrument sales in Hyderabad.'
 };
 
-   currentUrl = '';
+  //  currentUrl = '';
     ngOnInit(): void {
       Aos.init({
         duration: 1000,
@@ -30,7 +30,7 @@ export class SeniorSalesExecutiveLifeScienceHyderabad implements OnInit, AfterVi
         mirror: true,
         easing: 'ease-out-cubic',
       });
-       this.currentUrl = window.location.href;
+      //  this.currentUrl = window.location.href;
     }
 
 
@@ -56,7 +56,7 @@ export class SeniorSalesExecutiveLifeScienceHyderabad implements OnInit, AfterVi
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-  //  currentUrl = encodeURIComponent(window.location.href);
+   currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

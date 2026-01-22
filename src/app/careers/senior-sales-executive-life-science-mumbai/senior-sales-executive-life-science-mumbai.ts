@@ -11,7 +11,7 @@ export class SeniorSalesExecutiveLifeScienceMumbai
   implements OnInit, AfterViewInit
 {
   showShareIcons: boolean = false;
-  selectedJobTitle: string = '';
+  // selectedJobTitle: string = '';
 
   job = {
     title: 'Senior Sales Executive – Life Science Products (3–5 Years)',
@@ -22,44 +22,46 @@ export class SeniorSalesExecutiveLifeScienceMumbai
     Reporting: 'Regional Sales Manager / Business Head'
   };
 
-    currentUrl = '';
-     ngOnInit(): void {
-       Aos.init({
-         duration: 1000,
-         once: true,
-         mirror: true,
-         easing: 'ease-out-cubic',
-       });
-        this.currentUrl = window.location.href;
+
+       ngOnInit(): void {
+         Aos.init({
+           duration: 1000,
+           once: true,
+           mirror: true,
+           easing: 'ease-out-cubic',
+         });
+       }
+
+       ngAfterViewInit(): void {
+         setTimeout(() => {
+           window.scrollTo({ top: 0, behavior: 'smooth' });
+           Aos.refresh(); // Ensure AOS recalculates positions after view loads
+         }, 100);
+       }
+        apply() {
+       alert('Apply action');
+     }
+     toggleShare() {
+       this.showShareIcons = !this.showShareIcons;
      }
 
+     share() {
+       this.toggleShare(); // toggles visibility
 
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh();
-    }, 100);
-  }
+     }
+     selectedJobTitle: string = '';
 
-  apply() {
-    alert('Apply action');
-  }
+   onApplicationSubmit(formData: any) {
+     console.log('Application Submitted:', formData);
+     // Here you can call your API to submit the form
+   }
 
-  toggleShare() {
-    this.showShareIcons = !this.showShareIcons;
-  }
 
-  share() {
-    this.toggleShare();
-  }
+     currentUrl = encodeURIComponent(window.location.href);
 
-  onApplicationSubmit(formData: any) {
-    console.log('Application Submitted:', formData);
-  }
-  //  currentUrl = encodeURIComponent(window.location.href);
+     copyLink() {
+       navigator.clipboard.writeText(window.location.href);
+       alert('Job link copied!');
+     }
+   }
 
-  copyLink() {
-    navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
-  }
-}

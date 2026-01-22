@@ -27,7 +27,7 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
 
   constructor() {}
 
-  currentUrl = '';
+  // currentUrl = '';
   ngOnInit(): void {
     Aos.init({
       duration: 1000,
@@ -35,7 +35,7 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-    this.currentUrl = window.location.href;
+    // this.currentUrl = window.location.href;
   }
 
   ngAfterViewInit(): void {
@@ -48,7 +48,7 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
   toggleShare() {
     this.showShareIcons = !this.showShareIcons;
   }
-
+ currentUrl = encodeURIComponent(window.location.href);
   share() {
     this.toggleShare();
   }

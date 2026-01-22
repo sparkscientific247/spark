@@ -20,7 +20,7 @@ job = {
   Industry: 'Life Science Instruments / Molecular Biology Equipment',
   description: 'Spark Scientific Pvt. Ltd. is a fast-growing supplier of life science instruments across India.'
 };
-   currentUrl = '';
+  //  currentUrl = '';
     ngOnInit(): void {
       Aos.init({
         duration: 1000,
@@ -28,7 +28,7 @@ job = {
         mirror: true,
         easing: 'ease-out-cubic',
       });
-       this.currentUrl = window.location.href;
+      //  this.currentUrl = window.location.href;
     }
 
 
@@ -54,6 +54,7 @@ job = {
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
+   currentUrl = encodeURIComponent(window.location.href);
 
 
   copyLink() {

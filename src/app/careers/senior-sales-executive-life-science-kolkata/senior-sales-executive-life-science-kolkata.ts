@@ -9,7 +9,7 @@ import Aos from 'aos';
 })
 export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  selectedJobTitle: string = '';
+  // selectedJobTitle: string = '';
 
   job = {
     title: 'Senior Sales Executive – Life Science Products (3–5 Years)',
@@ -18,7 +18,7 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
     Experience: '3–5 Years'
   };
 
-   currentUrl = '';
+
     ngOnInit(): void {
       Aos.init({
         duration: 1000,
@@ -51,7 +51,7 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-  //  currentUrl = encodeURIComponent(window.location.href);
+   currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

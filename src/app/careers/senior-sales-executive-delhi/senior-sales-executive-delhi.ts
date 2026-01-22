@@ -9,7 +9,7 @@ import Aos from 'aos';
 })
 export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  selectedJobTitle: string = '';
+  // selectedJobTitle: string = '';
 
   job = {
     title: 'Senior Sales Executive – HPLC Columns & Chromatography Consumables',
@@ -18,7 +18,7 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
     Experience: '3–5 Years'
   };
 
-    currentUrl = '';
+    // currentUrl = '';
      ngOnInit(): void {
        Aos.init({
          duration: 1000,
@@ -26,7 +26,7 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
          mirror: true,
          easing: 'ease-out-cubic',
        });
-        this.currentUrl = window.location.href;
+        // this.currentUrl = window.location.href;
      }
 
 
@@ -52,7 +52,7 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-  //  currentUrl = encodeURIComponent(window.location.href);
+   currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

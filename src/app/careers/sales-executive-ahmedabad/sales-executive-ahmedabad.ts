@@ -1,99 +1,62 @@
-import { Component, OnInit, AfterViewInit, Inject } from '@angular/core';
-import { Router } from '@angular/router';
-import { DOCUMENT } from '@angular/common';
+import { Component } from '@angular/core';
 import Aos from 'aos';
-import { Meta } from '@angular/platform-browser';
+import { Router } from '@angular/router'
 @Component({
   selector: 'app-sales-executive-ahmedabad',
   standalone: false,
   templateUrl: './sales-executive-ahmedabad.html',
   styleUrl: './sales-executive-ahmedabad.scss'
 })
-export class SalesExecutiveAhmedabad
-   implements OnInit, AfterViewInit {
+export class SalesExecutiveAhmedabad {
+  showShareIcons: boolean = false; // controls visibility of icons
 
-  showShareIcons = false;
-  currentUrl = '';
+job = {
+  title: 'Sales Executive – General Lab Instruments',
+  company: 'Spark Scientific Pvt. Ltd.',
+  location: 'Ahmedabad',
+  Industry: 'Scientific Equipment / Laboratory Instruments',
+  Experience: '1–3 Years',
+  Reports: 'Sales Manager / Regional Head',
+};
 
-  job = {
-    title: 'Sales Executive – General Lab Instruments',
-    company: 'Spark Scientific Pvt. Ltd.',
-    location: 'Ahmedabad',
-    Industry: 'Scientific Equipment / Laboratory Instruments',
-    Experience: '1–3 Years',
-    Reports: 'Sales Manager / Regional Head',
-  };
+    ngOnInit(): void {
+      Aos.init({
+        duration: 1000,
+        once: true,
+        mirror: true,
+        easing: 'ease-out-cubic',
+      });
+    }
 
-  constructor(
-    private router: Router,
-    @Inject(DOCUMENT) private document: Document,
-    private meta: Meta
-  ) {}
-
-  ngOnInit(): void {
-
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-
-    //  Current page URL
-    this.currentUrl = window.location.href;
-
-    //  Canonical URL
-    this.setCanonical(this.currentUrl);
-
-    // ✅ Open Graph (Facebook & LinkedIn)
-    this.meta.updateTag({ property: 'og:url', content: this.currentUrl });
-    this.meta.updateTag({ property: 'og:title', content: this.job.title });
-    this.meta.updateTag({ property: 'og:type', content: 'website' });
-
-    console.log('Sharing URL:', this.currentUrl);
+    ngAfterViewInit(): void {
+      setTimeout(() => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        Aos.refresh(); // Ensure AOS recalculates positions after view loads
+      }, 100);
+    }
+     apply() {
+    alert('Apply action');
   }
-
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh();
-    }, 100);
-  }
-
   toggleShare() {
     this.showShareIcons = !this.showShareIcons;
   }
 
   share() {
-    this.toggleShare();
-  }
+    this.toggleShare(); // toggles visibility
 
-  apply() {
-    alert('Apply action');
   }
+  selectedJobTitle: string = '';
 
-  selectedJobTitle = '';
+onApplicationSubmit(formData: any) {
+  console.log('Application Submitted:', formData);
+  // Here you can call your API to submit the form
+}
 
-  onApplicationSubmit(formData: any) {
-    console.log('Application Submitted:', formData);
-  }
+
+  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
-    navigator.clipboard.writeText(this.currentUrl);
+    navigator.clipboard.writeText(window.location.href);
     alert('Job link copied!');
-  }
-
-  // ✅ Canonical URL setter
-  private setCanonical(url: string) {
-    let link =
-      this.document.querySelector("link[rel='canonical']") ||
-      this.document.createElement('link');
-
-    link.setAttribute('rel', 'canonical');
-    link.setAttribute('href', url);
-
-    if (!link.parentNode) {
-      this.document.head.appendChild(link);
-    }
   }
 }

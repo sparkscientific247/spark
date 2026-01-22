@@ -9,7 +9,6 @@ import Aos from 'aos';
 })
 export class SeniorSalesExecutivePune implements OnInit, AfterViewInit {
   showShareIcons: boolean = false;
-  selectedJobTitle: string = '';
 
   job = {
     title: 'Senior Sales Executive – HPLC Columns & Chromatography Consumables',
@@ -18,44 +17,45 @@ export class SeniorSalesExecutivePune implements OnInit, AfterViewInit {
     Experience: '3–5 Years'
   };
 
-    currentUrl = '';
-     ngOnInit(): void {
-       Aos.init({
-         duration: 1000,
-         once: true,
-         mirror: true,
-         easing: 'ease-out-cubic',
-       });
-        this.currentUrl = window.location.href;
-     }
+      ngOnInit(): void {
+        Aos.init({
+          duration: 1000,
+          once: true,
+          mirror: true,
+          easing: 'ease-out-cubic',
+        });
+      }
 
+      ngAfterViewInit(): void {
+        setTimeout(() => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          Aos.refresh(); // Ensure AOS recalculates positions after view loads
+        }, 100);
+      }
+       apply() {
+      alert('Apply action');
+    }
+    toggleShare() {
+      this.showShareIcons = !this.showShareIcons;
+    }
 
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh();
-    }, 100);
-  }
+    share() {
+      this.toggleShare(); // toggles visibility
 
-  apply() {
-    alert('Apply action');
-  }
-
-  toggleShare() {
-    this.showShareIcons = !this.showShareIcons;
-  }
-
-  share() {
-    this.toggleShare();
-  }
+    }
+    selectedJobTitle: string = '';
 
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
+    // Here you can call your API to submit the form
   }
-  //  currentUrl = encodeURIComponent(window.location.href);
 
-  copyLink() {
-    navigator.clipboard.writeText(window.location.href);
-    alert('Job link copied!');
+
+    currentUrl = encodeURIComponent(window.location.href);
+
+    copyLink() {
+      navigator.clipboard.writeText(window.location.href);
+      alert('Job link copied!');
+    }
   }
-}
+

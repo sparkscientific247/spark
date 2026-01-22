@@ -16,7 +16,7 @@ showShareIcons: boolean = false;
     company: 'Spark Scientific Pvt. Ltd.',
     location: 'Pune',
   };
-   currentUrl = '';
+
     ngOnInit(): void {
       Aos.init({
         duration: 1000,
@@ -24,7 +24,7 @@ showShareIcons: boolean = false;
         mirror: true,
         easing: 'ease-out-cubic',
       });
-       this.currentUrl = window.location.href;
+      //  this.currentUrl = window.location.href;
     }
 
   ngAfterViewInit(): void {
@@ -45,6 +45,7 @@ showShareIcons: boolean = false;
   share() {
     this.toggleShare();
   }
+   currentUrl = encodeURIComponent(window.location.href);
 
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
