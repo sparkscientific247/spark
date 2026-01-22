@@ -1,0 +1,8 @@
+<!-- snackbar.component.html -->
+<div class="snackbar-container">
+    <span class="message" [innerHTML]="data.message"></span>
+
+    <button matIconButton (click)="close()" class="text-white">
+        <mat-icon>close</mat-icon>
+    </button>
+</div>

@@ -3,6 +3,7 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import Aos from 'aos';
 import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
 import { Router } from '@angular/router';
+import { NotificationService } from '../services/notification-service';
 
 @Component({
   selector: 'app-contact-us',
@@ -12,7 +13,8 @@ import { Router } from '@angular/router';
 })
 export class ContactUs {
   contactForm: FormGroup;
- countries: string[] = [
+  isLoading: boolean = false;
+  countries: string[] = [
     "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda",
     "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain",
     "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia",
@@ -46,7 +48,7 @@ export class ContactUs {
   constructor(
     private fb: FormBuilder,
     private http: HttpClient,
-    private router: Router
+    private notificationService: NotificationService
   ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -80,6 +82,7 @@ export class ContactUs {
       this.contactForm.markAllAsTouched();
       return;
     }
+    this.isLoading = true;
 
     // const formData = new FormData();
     // Object.keys(this.contactForm.value).forEach((key) => {
@@ -96,15 +99,14 @@ export class ContactUs {
       .post(url, this.contactForm.value, { headers })
       .subscribe({
         next: (res: any) => {
+          this.isLoading = false;
           this.contactForm.reset();
-          console.log('Form submitted successfully', res);
-
-          // After successful submission, redirect to thank you page
-          // this.router.navigate(['/contact-us']); // Replace with your actual page
+          this.notificationService.success(res.message);
         },
         error: (err) => {
-          // alert('Something went wrong. Please try again.');
-          console.error(err);
+          this.notificationService.error(err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+          // console.error(err.error?.errors[0] || err);
+          this.isLoading = false;
         },
       });
   }
