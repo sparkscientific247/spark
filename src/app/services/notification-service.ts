@@ -20,7 +20,7 @@ export class NotificationService {
   private open(message: string, panelClass: string) {
     this.snackBar.openFromComponent(Snackbar, {
       data: { message },
-      duration: 300000,
+      duration: 5000,
       horizontalPosition: 'right',
       verticalPosition: 'top',
       panelClass,

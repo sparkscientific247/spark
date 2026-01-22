@@ -21,7 +21,7 @@ import { SeniorSalesExecutiveLifeScienceHyderabad } from './senior-sales-executi
 import { SeniorSalesExecutiveLifeScienceMumbai } from './senior-sales-executive-life-science-mumbai/senior-sales-executive-life-science-mumbai';
 import { SeniorSalesExecutiveLifeScienceKolkata } from './senior-sales-executive-life-science-kolkata/senior-sales-executive-life-science-kolkata';
 import { SalesSeniorSalesExecutive } from './sales-senior-sales-executive/sales-senior-sales-executive';
-
+import {MatProgressSpinnerModule} from '@angular/material/progress-spinner';
 @NgModule({
   declarations: [
      Careers,
@@ -45,7 +45,8 @@ import { SalesSeniorSalesExecutive } from './sales-senior-sales-executive/sales-
     CommonModule,
     FormsModule,
     CareersRoutingModule,
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    MatProgressSpinnerModule
   ]
 })
 export class CareersModule { }

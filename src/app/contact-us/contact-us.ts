@@ -104,7 +104,7 @@ export class ContactUs {
           this.notificationService.success(res.message);
         },
         error: (err) => {
-          this.notificationService.error(err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+          this.notificationService.error(err.error?.message ||err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
           // console.error(err.error?.errors[0] || err);
           this.isLoading = false;
         },
