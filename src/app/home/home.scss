@@ -546,8 +546,7 @@
   .hero-swiper {
     height: 400px;
     /* swiper container variables */
-
-    --swiper-navigation-size: 26px;
+    --swiper-navigation-size: 20px;
     .banner img {
       bottom: 9%;
       left: 2%;
@@ -607,14 +606,6 @@
     .verticals-section {
       .macbook-card {
         margin-top: 30px;
-      }
-    }
-
-    .future {
-      .left-first {
-        h3 {
-          width: 100%;
-        }
       }
     }
 
