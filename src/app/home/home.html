@@ -2,29 +2,27 @@
   <div class="future">
     <div class="container-fluid px-0">
       <!-- Banner Slider -->
-      <swiper-container
-        class="hero-swiper"
-        [slidesPerView]="1"
-        [loop]="true"
-        [effect]="'fade'"
-        [speed]="1000"
-        [autoplay]="{ delay: 4000, disableOnInteraction: false }"
-        [navigation]="true"
-        [preloadImages]="true"
-        [lazy]="true"
-      >
-        <swiper-slide *ngFor="let slide of heroSlides">
-          <div
-            class="banner"
-            [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'"
-          >
-            <img
-              [src]="isMobile ? slide.mobile.img : slide.desktop.img"
-              [class]="isMobile ? slide.mobile.animation : slide.desktop.animation"
-            />
+      <!-- Hero Slider using Slick -->
+      <div class="hero-slider">
+        <ngx-slick-carousel
+          #slickModal="slick-carousel"
+          [config]="slickConfig"
+          (afterChange)="onAfterChange($event)"
+        >
+          <div ngxSlickItem *ngFor="let slide of heroSlides" class="slide-item">
+            <div
+              class="banner"
+              [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'"
+            >
+              <img
+                [src]="isMobile ? slide.mobile.img : slide.desktop.img"
+                [attr.data-animation]="isMobile ? slide.mobile.animation : slide.desktop.animation"
+                alt="Hero Slide"
+              />
+            </div>
           </div>
-        </swiper-slide>
-      </swiper-container>
+        </ngx-slick-carousel>
+      </div>
     </div>
   </div>
 
@@ -465,7 +463,7 @@
   </div>
   <!-- linkedin ppost feed -->
 
-  <div class="linkedin-post mt_48">
+  <div class="linkedin-post mt_48 mb-5">
     <h4 class="mb-4 h2_27 color" data-aos="zoom-in" data-aos-delay="300">
       <span class="text-black">Social</span> Spark
     </h4>
