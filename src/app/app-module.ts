@@ -65,6 +65,9 @@ import {MatSnackBarModule} from '@angular/material/snack-bar';
 import { Snackbar } from './shared/snackbar/snackbar';
 import {MatIconModule} from '@angular/material/icon';
 import {MatButtonModule} from '@angular/material/button';
+import { RecaptchaModule } from 'ng-recaptcha';
+import { RecaptchaV3Module, RECAPTCHA_V3_SITE_KEY } from 'ng-recaptcha';
+
 @NgModule({
   declarations: [
     App,
@@ -127,11 +130,17 @@ import {MatButtonModule} from '@angular/material/button';
      MatProgressSpinnerModule,
      MatSnackBarModule,
      MatIconModule,
-     MatButtonModule
+     MatButtonModule,
+     RecaptchaModule,
+     RecaptchaV3Module
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideHttpClient(withInterceptorsFromDi()),
+     {
+      provide: RECAPTCHA_V3_SITE_KEY,
+      useValue: '6LeatlMsAAAAAJgyM-5mRimkoXjPSQ_wgQYPVLrk'
+    }
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   bootstrap: [App],

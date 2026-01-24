@@ -21,9 +21,12 @@
     />
     <i class="fa fa-paper-plane send-icon" (click)="sendEmailToSales()"></i>
 
-          <button class="btn subscribe-button" type="button" (click)="downloadProfile()" id="button-addon2">
+          <button class="btn subscribe-button"  data-bs-toggle="modal"
+              data-bs-target="#companyProfileModal" type="button" id="button-addon2">
             Company Profile <i class="fa-solid fa-download"></i>
           </button>
+
+          <app-company-profile-modal></app-company-profile-modal>
         </div>
       </div>
       <!-- Social Icons -->

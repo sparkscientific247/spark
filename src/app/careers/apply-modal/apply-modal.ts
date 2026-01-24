@@ -2,6 +2,8 @@ import { Component, Input } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 import { NotificationService } from '../../services/notification-service';
+import { ReCaptchaV3Service } from 'ng-recaptcha';
+import { FormService } from '../../services/form-service';
 declare var bootstrap: any;
 @Component({
   selector: 'app-apply-modal',
@@ -13,10 +15,12 @@ export class ApplyModal {
   @Input() jobTitle: string = '';  // Job title to display in modal
 
   applyForm: FormGroup;            // Angular form
- resumeFile: File | undefined;             // Uploaded resume file
-isLoading: boolean = false;
+  resumeFile: File | undefined;             // Uploaded resume file
+  isLoading: boolean = false;
   constructor(private fb: FormBuilder, private http: HttpClient,
-    private notificationService: NotificationService
+    private notificationService: NotificationService,
+    private recaptchaV3Service: ReCaptchaV3Service,
+    private formService: FormService
   ) {
     // Initialize the form with required validators
     this.applyForm = this.fb.group({
@@ -38,28 +42,28 @@ isLoading: boolean = false;
     this.resumeFile = event.target.files[0];
   }
 
-closeModal() {
-  const modalEl = document.getElementById('applyModal');
+  closeModal() {
+    const modalEl = document.getElementById('applyModal');
 
-  if (modalEl) {
-    const modal =
-      bootstrap.Modal.getInstance(modalEl) ||
-      new bootstrap.Modal(modalEl);
+    if (modalEl) {
+      const modal =
+        bootstrap.Modal.getInstance(modalEl) ||
+        new bootstrap.Modal(modalEl);
 
-    modal.hide();
+      modal.hide();
+    }
   }
-}
 
   // Submit the form
   submitForm() {
     if (this.applyForm.invalid) {
       this.applyForm.markAllAsTouched();
-      alert('Please fill all required fields.');
+      this.notificationService.error('Please fill all required fields.');
       return;
     }
 
     if (!this.resumeFile) {
-      alert('Please upload your resume.');
+      this.notificationService.error('Please upload your resume.');
       return;
     }
     this.isLoading = true;
@@ -67,26 +71,28 @@ closeModal() {
     Object.keys(this.applyForm.value).forEach(key => {
       formData.append(key, this.applyForm.value[key]);
     });
+
     formData.append('jobTitle', this.jobTitle);
     formData.append('resume', this.resumeFile);
 
-    // const url = 'http://localhost/spark/php/career.php';
-    const url = 'https://api.sparksci.in/career.php';
-    this.http.post(url, formData)
-      .subscribe({
-        next: (res:any) => {
-          // alert('Application submitted successfully!');
-          this.applyForm.reset();
-          this.resumeFile = undefined;
-          this.closeModal();
-          this.isLoading = false;
-           this.notificationService.success(res.message);
-        },
-        error: (err) => {console.log('Something went wrong. Please try again.');
-          this.isLoading = false;
-          this.notificationService.error(err.error?.message || err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
-
-        }
-      });
+    this.recaptchaV3Service.execute('submit').subscribe(token => {
+      formData.append('captchaToken', token);
+      this.formService.submitCareerForm(formData)
+        .subscribe({
+          next: (res: any) => {
+            // alert('Application submitted successfully!');
+            this.applyForm.reset();
+            this.resumeFile = undefined;
+            this.closeModal();
+            this.isLoading = false;
+            this.notificationService.success(res.message);
+          },
+          error: (err) => {
+            // console.log('Something went wrong. Please try again.');
+            this.isLoading = false;
+            this.notificationService.error(err.error?.message || err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+          }
+        });
+    });
   }
 }

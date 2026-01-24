@@ -4,6 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "start-p": "ng serve --configuration production",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
@@ -23,6 +24,7 @@
     "bootstrap": "^5.3.6",
     "fuse.js": "^7.1.0",
     "jquery": "^3.7.1",
+    "ng-recaptcha": "^13.2.1",
     "ngx-slick-carousel": "^19.0.0",
     "rxjs": "~7.8.0",
     "slick-carousel": "^1.8.1",

@@ -4,6 +4,9 @@ import Aos from 'aos';
 import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
 import { Router } from '@angular/router';
 import { NotificationService } from '../services/notification-service';
+import { environment } from '../../environments/environment';
+import { ReCaptchaV3Service } from 'ng-recaptcha';
+import { FormService } from '../services/form-service';
 
 @Component({
   selector: 'app-contact-us',
@@ -48,7 +51,9 @@ export class ContactUs {
   constructor(
     private fb: FormBuilder,
     private http: HttpClient,
-    private notificationService: NotificationService
+    private notificationService: NotificationService,
+    private recaptchaV3Service: ReCaptchaV3Service,
+    private formService: FormService
   ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -62,6 +67,7 @@ export class ContactUs {
   }
 
   ngOnInit(): void {
+    console.log('ContactUs component initialized', environment.apiUrl);
     Aos.init({
       duration: 1000,
       once: true,
@@ -83,32 +89,21 @@ export class ContactUs {
       return;
     }
     this.isLoading = true;
-
-    // const formData = new FormData();
-    // Object.keys(this.contactForm.value).forEach((key) => {
-    //   formData.append(key, this.contactForm.value[key]);
-    // });
-
-    const headers = new HttpHeaders({
-      'Content-Type': 'application/json'
+    this.recaptchaV3Service.execute('submit').subscribe(token => {
+      this.formService.submitContactForm({ ...this.contactForm.value, captchaToken: token })
+        .subscribe({
+          next: (res: any) => {
+            this.isLoading = false;
+            this.contactForm.reset();
+            this.notificationService.success(res.message);
+          },
+          error: (err) => {
+            this.notificationService.error(err.error?.message || err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
+            // console.error(err.error?.errors[0] || err);
+            this.isLoading = false;
+          },
+        });
     });
-    // Post form to PHP backend
-    // const url = 'http://localhost/spark/php/index.php';
-    const url = 'https://api.sparksci.in/index.php';
-    this.http
-      .post(url, this.contactForm.value, { headers })
-      .subscribe({
-        next: (res: any) => {
-          this.isLoading = false;
-          this.contactForm.reset();
-          this.notificationService.success(res.message);
-        },
-        error: (err) => {
-          this.notificationService.error(err.error?.message ||err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
-          // console.error(err.error?.errors[0] || err);
-          this.isLoading = false;
-        },
-      });
   }
 
   sendEmail(email: string, department: string) {

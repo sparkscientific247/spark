@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { NotificationService } from '../../services/notification-service';
+import { FormService } from '../../services/form-service';
 
 @Component({
   selector: 'app-footer',
@@ -12,33 +13,26 @@ export class Footer {
   subscriberEmail: string = '';
 
   constructor(private http: HttpClient,
-    private notificationService: NotificationService
+    private notificationService: NotificationService,
+    private formService: FormService
   ) { }
 
   sendEmailToSales() {
     if (!this.subscriberEmail) {
-      alert('Please enter your email!');
+      this.notificationService.error('Please enter your email!');
       return;
     }
 
-    // const formData = new FormData();
-    // formData.append('email', this.subscriberEmail);
-     const headers = new HttpHeaders({
-      'Content-Type': 'application/json'
-    });
-    // const url = 'http://localhost/spark/php/enquiry.php';
-    const url = 'https://api.sparksci.in/enquiry.php';
-    this.http.post(url, { email: this.subscriberEmail }, { headers }).subscribe({
-      next: (res) => {
+    this.formService.sendMail({ email: this.subscriberEmail }).subscribe({
+      next: (res: any) => {
         // alert('Thank you! Your request has been sent.');
-        this.notificationService.success('Thank you! Your request has been sent.');
+        this.notificationService.success(res.message);
         this.subscriberEmail = ''; // Clear input
       },
       error: (err) => {
-        console.error(err);
+        // console.error(err);
         // alert('Something went wrong. Please try again.');
-        this.notificationService.error(err.error?.message ||err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
-
+        this.notificationService.error(err.error?.message || err.error?.errors[0] || 'Failed to submit the form. Please try again later.');
       }
     });
   }
