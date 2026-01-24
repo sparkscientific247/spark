@@ -42,7 +42,7 @@ export class BlukMedia  implements OnInit, AfterViewInit{
       mirror: true,
       easing: 'ease-out-cubic',
     });
-
+this.setSEO();
     this.getSubCateogories();
     this.loadAllProducts();
   }
@@ -77,5 +77,10 @@ export class BlukMedia  implements OnInit, AfterViewInit{
     // return '/columns-and-consumables/' + product_id;
     this.router.navigate(['/columns-and-consumables/' + product_id], { fragment: 'bulk-media' });
   }
-
+  setSEO() {
+    const title = 'Bulk Media & Culture Media for Labs – Spark Scientific Pvt Ltd';
+    const description = 'High-quality bulk media products for microbiology, cell culture, and general laboratory use, supporting consistent and reliable experimental results.';
+    const keywords = 'bulk media, culture media supplier India, lab media products, microbiology media, Spark Scientific';
+    this.dataService.updatemeta(title, description, keywords);
+  }
 }

@@ -43,6 +43,7 @@ export class ColumnsAndConsumables implements OnInit, AfterViewInit {
 
     this.getSubCateogories();
     this.loadAllProducts();
+     this.setSEO();
   }
 
   ngAfterViewInit(): void {
@@ -75,4 +76,12 @@ export class ColumnsAndConsumables implements OnInit, AfterViewInit {
     return '/columns-and-consumables/' + product_id;
   }
 
+
+// ================= SEO =================
+  setSEO() {
+    const title = 'HPLC Columns & Lab Consumables – Chromatography Supplies | Spark Scientific Pvt Ltd';
+    const description = 'Find a wide selection of HPLC chromatography columns and laboratory consumables tailored to analytical testing and scientific workflows, from trusted global brands.';
+    const keywords = 'HPLC columns India, lab consumables, chromatography supplies, analytical lab accessories, Spark Scientific';
+    this.dataService.updatemeta(title, description, keywords);
+  }
 }

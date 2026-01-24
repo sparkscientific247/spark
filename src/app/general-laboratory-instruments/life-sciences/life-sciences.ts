@@ -1,6 +1,8 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import { Router, ActivatedRoute } from '@angular/router';
 import Aos from 'aos';
+import { Seo } from '../../services/seo';
+
 
 @Component({
   selector: 'app-life-sciences',
@@ -77,9 +79,24 @@ export class LifeSciences {
   selectBrand(brandTitle: string) {
     this.selectedBrand = brandTitle;
   }
-  constructor(public router: Router, private route: ActivatedRoute) {}
+  // constructor(public router: Router, private route: ActivatedRoute) {}
+
+constructor(
+  public router: Router,
+  private route: ActivatedRoute,
+  private seoService: Seo
+) {}
+
+
+    // ================= INIT =================
 
   ngOnInit(): void {
+         this.seoService.updateSeo(
+       'Life Sciences Research Tools & Imaging Systems – Spark Scientific Pvt Ltd',
+       'Advanced life sciences solutions including imaging systems, blot scanners, x-ray irradiators and other research tools designed for protein research and pre-clinical labs.',
+        'life sciences equipment, lab imaging systems, blot scanners, x-ray irradiators, research tools, Spark Scientific',
+        'https://sparksci.in/life-sciences'
+      );
     // Initialize AOS animations
     Aos.init({
       duration: 1000,

@@ -4,11 +4,12 @@
       <!-- Banner Slider -->
       <!-- Hero Slider using Slick -->
       <div class="hero-slider">
-        <ngx-slick-carousel
-          #slickModal="slick-carousel"
-          [config]="slickConfig"
-          (afterChange)="onAfterChange($event)"
-        >
+      <ngx-slick-carousel
+  #slickModal="slick-carousel"
+  [config]="slickConfig"
+  (init)="onSlickInit()"
+  (afterChange)="onAfterChange($event)"
+>
           <div ngxSlickItem *ngFor="let slide of heroSlides" class="slide-item">
             <div
               class="banner"

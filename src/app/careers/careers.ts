@@ -1,7 +1,7 @@
 import { AfterViewInit, Component, OnInit } from '@angular/core';
 import Aos from 'aos';
 import { Router } from '@angular/router';
-
+import { Seo } from '../services/seo';
 @Component({
   selector: 'app-careers',
   standalone: false,
@@ -174,9 +174,19 @@ export class Careers implements OnInit, AfterViewInit {
     },
   ];
 
-  constructor(private router: Router) {}
+  constructor(private router: Router,  private seoService: Seo
+  ) {}
+
 
   ngOnInit(): void {
+    // seo
+    this.seoService.updateSeo(
+  'Careers at Spark Scientific – Jobs in Scientific Equipment & Lab Solutions',
+  'Grow your career with Spark Scientific. Explore job openings in scientific sales, technical support, product management and more within the lab equipment industry.',
+  'lab careers India, scientific jobs, Spark Scientific careers, lab equipment jobs, Spark Scientific',
+  'https://sparksci.in/careers'
+);
+
     Aos.init({
       duration: 1000,
       once: true,

@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import Aos from 'aos';
-
+import { Router } from '@angular/router';
+import { Seo } from '../services/seo';
 @Component({
   selector: 'app-blog',
   standalone: false,
@@ -70,7 +71,21 @@ export class Blog implements OnInit {
   totalPages = 0;
   paginatedPosts: any[] = [];
 
+
+ constructor(
+    private router: Router,
+    private seoService: Seo
+  ) {}
+
+
   ngOnInit(): void {
+    this.seoService.updateSeo(
+  'Scientific Insights & Lab Technology Blog – Spark Scientific Pvt Ltd',
+  'Read the latest articles on laboratory technologies, instrument best practices, research tips, industry trends and innovations impacting scientific work.',
+  'lab blog, scientific articles, research insights, lab technology tips, Spark Scientific',
+  'https://sparksci.in/blog'
+);
+
     this.featuredPost = this.blogPosts.find((post) => post.featured);
     this.otherPosts = this.blogPosts.filter((post) => !post.featured);
 

@@ -463,6 +463,10 @@
   }
 
 }
+.hero-slider .slick-active img {
+  opacity: 1;
+}
+
 /* Slick slider next arrow */
 .slick-next.slick-arrow {
   right: 20px !important;   /* Move arrow 20px from the right edge */
@@ -481,7 +485,27 @@
   top: 50%;
   transform: translateY(-50%);
 }
+::ng-deep .slick-prev,
+::ng-deep .slick-next {
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
 
+}
+
+::ng-deep .slick-next {
+  right: 20px;
+}
+::ng-deep .slick-prev:before,
+::ng-deep .slick-next:before {
+  color: #ff0000;          // change arrow color (try #000 if bg is light)
+  font-size: 22px;      // optional: make arrows bigger
+  opacity: 1;           // ensure visible
+}
+
+::ng-deep .slick-prev {
+  left: 20px;
+}
 /* Animations */
 @keyframes blurTopFade {
   0% { opacity: 0; transform: translateY(-150px) scale(1.1); filter: blur(40px); }

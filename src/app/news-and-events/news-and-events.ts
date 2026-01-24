@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import Aos from 'aos';
-
+import { Router } from '@angular/router';
+import { Seo } from '../services/seo';
 export interface NewsEvent {
   id: number;
   title: string;
@@ -163,10 +164,24 @@ export class NewsAndEvents implements OnInit {
     },
   ];
 
-  constructor() {}
+ constructor(
+    private router: Router,
+    private seoService: Seo
+  ) {}
+
+
 
   ngOnInit(): void {
+    // seo
+    this.seoService.updateSeo(
+  'News & Events | Spark Scientific Updates & Exhibitions',
+  'Stay updated on the latest news, product launches, trade shows, and industry events featuring Spark Scientific and its scientific equipment solutions.',
+  'scientific events, lab industry news, Spark Scientific updates, exhibitions India, Spark Scientific',
+  'https://sparksci.in/news-and-events'
+);
+
     // Initialize AOS
+
     Aos.init({
       duration: 1000,
       once: true,

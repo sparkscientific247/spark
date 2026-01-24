@@ -1,6 +1,7 @@
 import { AfterViewInit, Component, OnInit } from '@angular/core';
 import Aos from 'aos';
-
+import { Router } from '@angular/router';
+import { Seo } from '../services/seo';
 @Component({
   selector: 'app-about',
   standalone: false,
@@ -168,6 +169,10 @@ export class About implements OnInit, AfterViewInit {
       link: '/columns-and-consumables/uct',
     },
   ];
+ constructor(
+    private router: Router,
+    private seoService: Seo
+  ) {}
 
   onMouseEnter(index: number): void {
     this.hoveredIndex = index;
@@ -178,6 +183,14 @@ export class About implements OnInit, AfterViewInit {
   }
 
   ngOnInit(): void {
+        // SEO
+    this.seoService.updateSeo(
+      'Trusted Scientific Equipment Provider in India | Spark Scientific Pvt Ltd',
+      'Learn about Spark Scientific, a Hyderabad-based supplier of laboratory equipment, chromatography consumables, life sciences tools, and diagnostic solutions backed by decades of industry expertise.',
+      'Spark Scientific profile, scientific equipment company India, lab instruments supplier, chromatography consumables, diagnostics solutions',
+      'https://sparksci.in/about-us'
+    );
+
     Aos.init({
       duration: 1000,
       once: true,
