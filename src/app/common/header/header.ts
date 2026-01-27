@@ -1,4 +1,4 @@
-import { Component, HostListener} from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -8,11 +8,11 @@ import { Router } from '@angular/router';
   styleUrl: './header.scss'
 })
 export class Header {
- isScrolled = false;
+  isScrolled = false;
+  searchText: string = '';
+  searchValue: string = '';
 
-   searchValue: string = '';
-
-  constructor(private router: Router) {}
+  constructor(private router: Router) { }
 
   onSearch() {
     const value = this.searchValue.trim().toLowerCase();
@@ -54,7 +54,12 @@ export class Header {
       this.isScrolled = false;
     }
   }
-   goToSearch() {
-    this.router.navigate(['/search']);
+  goToSearch() {
+    if (this.searchText.trim().length > 0) {
+      this.router.navigate(['/search'], { queryParams: { q: this.searchText.trim() } });
+      this.searchText = '';
+    } else {
+      this.router.navigate(['/search']);
+    }
   }
 }

@@ -1,6 +1,6 @@
-import { Component, OnInit, AfterViewInit } from '@angular/core';
+import { Component, OnInit, AfterViewInit, ElementRef, ViewChild } from '@angular/core';
 import Aos from 'aos';
-import { Router } from '@angular/router';
+import { ActivatedRoute, ParamMap, Router } from '@angular/router';
 import { DataService } from '../services/data-service';
 import Fuse from 'fuse.js'
 
@@ -11,6 +11,7 @@ import Fuse from 'fuse.js'
   styleUrl: './search.scss',
 })
 export class Search implements OnInit, AfterViewInit {
+  @ViewChild('searchSection') private searchSection!: ElementRef;
   query: string = '';
   isSearching: boolean = false;
   hasSearched: boolean = false;
@@ -42,8 +43,10 @@ export class Search implements OnInit, AfterViewInit {
   results: any[] = [];
 
   constructor(private router: Router,
-    private dataService: DataService
-  ) { }
+    private dataService: DataService,
+    private route: ActivatedRoute
+  ) {
+  }
 
 
   ngOnInit(): void {
@@ -68,6 +71,18 @@ export class Search implements OnInit, AfterViewInit {
     this.dataService.getAllProducts().subscribe({
       next: (products) => {
         this.products = products;
+        this.route.queryParamMap.subscribe((params: ParamMap) => {
+          let searchText = params.get('q') || '';
+          // You can use these values to fetch data or update component state
+          this.query = searchText;
+          this.onSearch();
+          setTimeout(() => {
+            this.searchSection.nativeElement.scrollIntoView({
+              behavior: 'smooth', // for a smooth animation
+              block: 'start'      // aligns the top of the element to the top of the viewport
+            });
+          }, 100);
+        })
       }
     });
   }

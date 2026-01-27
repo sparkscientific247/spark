@@ -121,7 +121,7 @@
 
         <!-- Search Form -->
         <form class="search-form" role="search" (submit)="goToSearch()">
-          <input type="search" placeholder="Search..." aria-label="Search" (click)="goToSearch()" />
+          <input type="search" placeholder="Search..." aria-label="Search" [(ngModel)]="searchText" [ngModelOptions]="{standalone: true}"/>
           <div class="search-icon" (click)="goToSearch()">
             <img src="/images/home-page/search.png" alt="Search" />
           </div>
