@@ -219,18 +219,42 @@ export class DataService {
     this.setCanonicalUrl(window.location.href);
   }
 
-  private setCanonicalUrl(url: string) {
-    let link: HTMLLinkElement | null = document.querySelector(
-      "link[rel='canonical']"
-    );
+  // private setCanonicalUrl(url: string) {
+  //   let link: HTMLLinkElement | null = document.querySelector(
+  //     "link[rel='canonical']"
+  //   );
 
+  //   if (!link) {
+  //     link = document.createElement('link');
+  //     link.setAttribute('rel', 'canonical');
+  //     document.head.appendChild(link);
+  //   }
+
+  //   link.setAttribute('href', url);
+  // }
+   public setCanonicalUrl(url: string) {
+    let link: HTMLLinkElement | null = document.querySelector("link[rel='canonical']");
     if (!link) {
       link = document.createElement('link');
       link.setAttribute('rel', 'canonical');
       document.head.appendChild(link);
     }
-
     link.setAttribute('href', url);
   }
+
+
+  // Add this inside DataService
+public setFixedCanonical(url: string) {
+  let link: HTMLLinkElement | null = document.querySelector("link[rel='canonical']");
+
+  if (!link) {
+    link = document.createElement('link');
+    link.setAttribute('rel', 'canonical');
+    document.head.appendChild(link);
+  }
+
+  link.setAttribute('href', url); // ✅ always fixed
+}
+
 }
 

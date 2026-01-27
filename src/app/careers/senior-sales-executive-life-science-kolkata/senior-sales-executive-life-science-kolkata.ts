@@ -1,5 +1,6 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import Aos from 'aos';
+import { Seo } from '../../services/seo';
 
 @Component({
   selector: 'app-senior-sales-executive-life-science-kolkata',
@@ -17,23 +18,31 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
     location: 'Kolkata (East India Region)',
     Experience: '3–5 Years'
   };
+currentUrl: string = '';
 
+ constructor(private seo: Seo) {}
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/senior-sales-executive-life-science-kolkata'
+    : href;
 
-    ngOnInit(): void {
-      Aos.init({
-        duration: 1000,
-        once: true,
-        mirror: true,
-        easing: 'ease-out-cubic',
-      });
-          // this.currentUrl = window.location.href;
-    const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/senior-sales-executive-life-science-kolkata'
-        : href,
-    );
-    }
+  // Set canonical + OG meta tags for Senior Sales Executive Life Science Kolkata page
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Senior Sales Executive – Life Science | Spark Scientific',
+    'Join Spark Scientific as a Senior Sales Executive in Kolkata for Life Science instruments. Advance your career in laboratory and scientific equipment sales.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
+
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
+
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -57,7 +66,7 @@ export class SeniorSalesExecutiveLifeScienceKolkata implements OnInit, AfterView
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-   currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

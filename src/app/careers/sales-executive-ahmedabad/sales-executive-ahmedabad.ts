@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import Aos from 'aos';
+import { Seo } from '../../services/seo';
 
 @Component({
   selector: 'app-sales-executive-ahmedabad',
@@ -20,20 +21,30 @@ export class SalesExecutiveAhmedabad {
     Reports: 'Sales Manager / Regional Head',
   };
 
-  ngOnInit(): void {
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-     const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
-        : href
-    );
-  }
+  currentUrl: string = '';
+
+constructor(private seo: Seo) {}
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
+    : href;
+
+  // Set canonical + OG meta tags only
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Sales Executive – Ahmedabad | Spark Scientific',
+    'Join Spark Scientific as a Sales Executive in Ahmedabad. Grow your career in lab instruments and scientific equipment.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
+
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -58,7 +69,7 @@ export class SalesExecutiveAhmedabad {
     // Here you can call your API to submit the form
   }
 
-  currentUrl = encodeURIComponent(window.location.href);
+  // currentUrl = encodeURIComponent(window.location.href);
 
    copyLink() {
     navigator.clipboard.writeText(

@@ -1,5 +1,6 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import Aos from 'aos';
+import { Seo } from '../../services/seo';
 
 @Component({
   selector: 'app-senior-sales-executive-delhi',
@@ -17,22 +18,29 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
     Experience: '3–5 Years'
   };
 
-    // currentUrl = '';
-     ngOnInit(): void {
-       Aos.init({
-         duration: 1000,
-         once: true,
-         mirror: true,
-         easing: 'ease-out-cubic',
-       });
-        // this.currentUrl = window.location.href;
-         const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/senior-sales-executive-delhi'
-        : href,
-    );
-     }
+  currentUrl: string = '';
+constructor(private seo: Seo) {}
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/senior-sales-executive-delhi'
+    : href;
+
+  // Set canonical + OG meta tags for Senior Sales Executive Delhi page
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Senior Sales Executive – Delhi | Spark Scientific',
+    'Join Spark Scientific as a Senior Sales Executive in Delhi. Drive sales of lab instruments and scientific equipment while growing your career.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
+
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
 
 
   ngAfterViewInit(): void {
@@ -57,7 +65,7 @@ export class SeniorSalesExecutiveDelhi implements OnInit, AfterViewInit {
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
   }
-   currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

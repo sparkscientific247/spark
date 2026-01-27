@@ -1,6 +1,6 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import Aos from 'aos';
-
+import { Seo } from '../../services/seo';
 @Component({
   selector: 'app-sales-executive-hplc-pune',
   standalone: false,
@@ -16,23 +16,30 @@ showShareIcons: boolean = false;
     company: 'Spark Scientific Pvt. Ltd.',
     location: 'Pune',
   };
+currentUrl: string = '';
+constructor(private seo: Seo) {}
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/sales-executive-hplc-pune'
+    : href;
 
-    ngOnInit(): void {
-      Aos.init({
-        duration: 1000,
-        once: true,
-        mirror: true,
-        easing: 'ease-out-cubic',
-      });
-      //  this.currentUrl = window.location.href;
+  // Set canonical + OG meta tags only
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Sales Executive – HPLC Columns & Chromatography Consumables | Spark Scientific',
+    'Join Spark Scientific as a Sales Executive in Pune for HPLC columns and chromatography consumables. Grow your career in lab instruments and scientific equipment.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
 
-       const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/sales-executive-hplc-pune'
-        : href
-    );
-    }
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
+
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -52,7 +59,7 @@ showShareIcons: boolean = false;
   share() {
     this.toggleShare();
   }
-   currentUrl = encodeURIComponent(window.location.href);
+  //  currentUrl = encodeURIComponent(window.location.href);
 
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);

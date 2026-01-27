@@ -1,6 +1,8 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import * as Aos from 'aos';
 import { Title, Meta } from '@angular/platform-browser';
+import { Seo } from '../../services/seo';
+
 @Component({
   selector: 'app-sales-senior-sales-executive',
   standalone: false,
@@ -26,57 +28,31 @@ export class SalesSeniorSalesExecutive implements OnInit, AfterViewInit {
                   The position requires strong technical understanding, distributor management, and the ability to grow key accounts.`,
   };
 
-   constructor(private titleService: Title, private metaService: Meta) {}
+   constructor(private titleService: Title, private metaService: Meta, private seo: Seo) {}
 
-  ngOnInit(): void {
-    // Initialize AOS animations
-    Aos.init({ duration: 1000, once: true, mirror: true, easing: 'ease-out-cubic' });
 
-    // Dynamic URL for sharing
-    const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/sales-senior-sales-executive'
-        : href
-    );
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/sales-senior-sales-executive'
+    : href;
 
-    // Set page title
-    this.titleService.setTitle(this.job.title);
+  // Set canonical + OG meta tags for Senior Sales Executive page
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Senior Sales Executive | Spark Scientific',
+    'Join Spark Scientific as a Senior Sales Executive. Drive sales of lab instruments and scientific equipment while growing your career.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
 
-    // Meta Description
-    this.metaService.updateTag({
-      name: 'description',
-      content: `Apply for ${this.job.title}. Join a growing team and build your career in scientific sales.`,
-    });
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
 
-    // Open Graph for Facebook / LinkedIn
-    this.metaService.updateTag({ property: 'og:title', content: this.job.title });
-    this.metaService.updateTag({
-      property: 'og:description',
-      content: `Apply for ${this.job.title}. Join a growing team and build your career in scientific sales.`,
-    });
-    this.metaService.updateTag({
-      property: 'og:image',
-      content: 'https://sparksci.in/images/career-page-banner.jpeg',
-    });
-    this.metaService.updateTag({
-      property: 'og:url',
-      content: 'https://sparksci.in/careers/sales-senior-sales-executive',
-    });
-    this.metaService.updateTag({ property: 'og:type', content: 'website' });
-
-    // Twitter Card
-    this.metaService.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
-    this.metaService.updateTag({ name: 'twitter:title', content: this.job.title });
-    this.metaService.updateTag({
-      name: 'twitter:description',
-      content: `Apply for ${this.job.title}. Join a growing team and build your career in scientific sales.`,
-    });
-    this.metaService.updateTag({
-      name: 'twitter:image',
-      content: 'https://sparksci.in/images/career-page-banner.jpeg',
-    });
-  }
   ngAfterViewInit(): void {
     setTimeout(() => {
       window.scrollTo({ top: 0, behavior: 'smooth' });

@@ -226,7 +226,10 @@ export class Careers implements OnInit, AfterViewInit {
   }
 
   // --- Navigate to job details ---
-  viewDetails(link: string) {
-    this.router.navigate([link]);
-  }
+//   viewDetails(link: string) {
+//     this.router.navigate([link]);
+//   }
+viewDetails(link: string) {
+  window.location.href = link; // This reloads the page
+}
 }

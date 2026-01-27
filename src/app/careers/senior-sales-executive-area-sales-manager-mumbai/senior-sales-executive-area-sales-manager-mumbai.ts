@@ -1,5 +1,6 @@
 import { Component, OnInit, AfterViewInit } from '@angular/core';
 import * as Aos from 'aos';
+import { Seo } from '../../services/seo';
 
 @Component({
   selector: 'app-senior-sales-executive-area-sales-manager-mumbai',
@@ -22,24 +23,29 @@ export class SeniorSalesExecutiveAreaSalesManagerMumbai
     Reports: 'Regional Head',
   };
 
-  constructor() {}
+currentUrl: string = '';
+constructor(private seo: Seo) {}
+ngOnInit(): void {
+  const href = window.location.href;
+  this.currentUrl = href.includes('localhost')
+    ? 'https://sparksci.in/careers/senior-sales-executive-area-sales-manager-mumbai'
+    : href;
 
-  // currentUrl = '';
-  ngOnInit(): void {
-    Aos.init({
-      duration: 1000,
-      once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
-    });
-    const href = window.location.href;
-    this.currentUrl = encodeURIComponent(
-      href.includes('localhost')
-        ? 'https://sparksci.in/careers/senior-sales-executive-area-sales-manager-mumbai'
-        : href,
-    );
-    // this.currentUrl = window.location.href;
-  }
+  // Set canonical + OG meta tags for Senior Sales Executive / Area Sales Manager Mumbai page
+  this.seo.setCareersOgTags(
+    this.currentUrl,
+    'Senior Sales Executive / Area Sales Manager – Mumbai | Spark Scientific',
+    'Join Spark Scientific as a Senior Sales Executive / Area Sales Manager in Mumbai. Lead sales of lab instruments and scientific equipment while growing your career.',
+    'https://sparksci.in/assets/images/career-banner.jpg'
+  );
+
+  Aos.init({
+    duration: 1000,
+    once: true,
+    mirror: true,
+    easing: 'ease-out-cubic',
+  });
+}
 
   ngAfterViewInit(): void {
     setTimeout(() => {
@@ -65,7 +71,7 @@ export class SeniorSalesExecutiveAreaSalesManagerMumbai
     console.log('Application Submitted:', formData);
     // Here you can call your API to submit the form
   }
-  currentUrl = encodeURIComponent(window.location.href);
+  // currentUrl = encodeURIComponent(window.location.href);
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);

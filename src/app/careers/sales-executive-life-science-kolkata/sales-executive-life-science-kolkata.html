@@ -29,7 +29,7 @@
             </button>
 
             <!-- Reusable Modal -->
-        <!-- Reusable Modal -->
+            <!-- Reusable Modal -->
             <app-apply-modal
               [jobTitle]="selectedJobTitle"
               (submitted)="onApplicationSubmit($event)"
@@ -184,7 +184,7 @@
 
           <!-- Buttons & Share -->
           <div class="col-12 mt-3 d-flex gap-2 flex-wrap">
-         <button
+            <button
               class="btn btn-apply"
               data-bs-toggle="modal"
               data-bs-target="#applyModal"
@@ -197,8 +197,7 @@
               <button class="btn btn-share" (click)="share()">
                 Share This Job
               </button>
-                 <div class="social-icons mt-2" *ngIf="showShareIcons">
-                <!-- Facebook -->
+              <div class="social-icons mt-2" *ngIf="showShareIcons">
                 <a
                   [href]="'https://www.facebook.com/sharer/sharer.php?u=' + currentUrl"
                   target="_blank"
@@ -215,17 +214,19 @@
                 >
                   <i class="fab fa-linkedin-in"></i>
                 </a>
+
                 <!-- WhatsApp -->
                 <a [href]="'https://wa.me/?text=' + currentUrl" target="_blank">
                   <i class="fab fa-whatsapp"></i>
                 </a>
+
                 <a
                   class="btn-copy-link"
                   (click)="copyLink()"
                   title="Copy Job Link"
                 >
                   <i class="fas fa-link"></i>
-              </a>
+                </a>
               </div>
             </div>
           </div>

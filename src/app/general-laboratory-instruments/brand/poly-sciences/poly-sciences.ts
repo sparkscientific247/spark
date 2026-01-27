@@ -1,5 +1,5 @@
 import { Component, ElementRef, ViewChild } from '@angular/core';
-
+import { DataService } from '../../../services/data-service';
 
 @Component({
   selector: 'app-poly-sciences',
@@ -9,7 +9,9 @@ import { Component, ElementRef, ViewChild } from '@angular/core';
 })
 export class PolySciences {
    @ViewChild('reversedPhaseHilicSection') reversedPhaseHilicSection!: ElementRef;
+  constructor(private dataService: DataService) {}
   ngOnInit(): void {
+    this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }

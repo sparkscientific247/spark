@@ -1,5 +1,6 @@
 import { Component, ElementRef, ViewChild } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { DataService } from '../../../services/data-service';
 
 @Component({
   selector: 'app-biocomma',
@@ -11,12 +12,15 @@ export class Biocomma {
  @ViewChild('reversedPhaseHilicSection') reversedPhaseHilicSection!: ElementRef;
 
  constructor(
-    private route: ActivatedRoute
+    private route: ActivatedRoute,
+  private dataService: DataService
   ) { }
+
 
   ngOnInit(): void {
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.dataService.setCanonicalUrl(window.location.href);
   }
 
   scrollTo(sectionId: string) {
