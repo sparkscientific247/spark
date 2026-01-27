@@ -74,6 +74,7 @@ export class Search implements OnInit, AfterViewInit {
         this.route.queryParamMap.subscribe((params: ParamMap) => {
           let searchText = params.get('q') || '';
           // You can use these values to fetch data or update component state
+          if (!searchText.trim()) return;
           this.query = searchText;
           this.onSearch();
           setTimeout(() => {
