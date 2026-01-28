@@ -31,7 +31,8 @@ ngOnInit(): void {
     : href;
 
   // Make sure this image URL is accessible in a browser
-  const shareImage = '/images/career-page-banner.jpeg';
+ const shareImage = 'https://sparksci.in/images/career-page-banner.jpeg';
+
 
   this.seo.setCareersOgTags(
     this.currentUrl,
