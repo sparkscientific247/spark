@@ -24,29 +24,18 @@ export class SalesExecutiveAhmedabad {
   currentUrl: string = '';
 
 constructor(private seo: Seo) {}
-ngOnInit(): void {
-  const href = window.location.href;
-  this.currentUrl = href.includes('localhost')
-    ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
-    : href;
-
-  // Make sure this image URL is accessible in a browser
- const shareImage = 'https://sparksci.in/images/career-page-banner.jpeg';
-
-
-  this.seo.setCareersOgTags(
-    this.currentUrl,
-    'Sales Executive – Ahmedabad | Spark Scientific',
-    'Join Spark Scientific as a Sales Executive in Ahmedabad. Grow your career in lab instruments and scientific equipment.',
-    shareImage
+  ngOnInit(): void {
+   this.seo.setOgTags(
+    'https://sparksci.in/careers/sales-executive-ahmedabad',
+    'Sales Executive – General Lab Instruments',
+    'https://sparksci.in/images/career-page-banner.jpeg'
   );
-
-  Aos.init({
-    duration: 1000,
-    once: true,
-    easing: 'ease-out-cubic',
-  });
-}
+    Aos.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-out-cubic',
+    });
+  }
 
   ngAfterViewInit(): void {
     setTimeout(() => {
