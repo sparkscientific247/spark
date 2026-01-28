@@ -30,18 +30,19 @@ ngOnInit(): void {
     ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
     : href;
 
-  // Set canonical + OG meta tags only
+  // Make sure this image URL is accessible in a browser
+  const shareImage = '/images/career-page-banner.jpeg';
+
   this.seo.setCareersOgTags(
     this.currentUrl,
     'Sales Executive – Ahmedabad | Spark Scientific',
     'Join Spark Scientific as a Sales Executive in Ahmedabad. Grow your career in lab instruments and scientific equipment.',
-    'https://sparksci.in/assets/images/career-banner.jpg'
+    shareImage
   );
 
   Aos.init({
     duration: 1000,
     once: true,
-    mirror: true,
     easing: 'ease-out-cubic',
   });
 }

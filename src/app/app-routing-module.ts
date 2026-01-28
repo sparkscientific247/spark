@@ -32,6 +32,7 @@ import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-polic
 import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions';
 
 const routes: Routes = [
+
   {
     path: 'home',
     component: Home,

@@ -77,6 +77,7 @@ export class DataService {
               { id: `/${category.type_id}`, name: category.type },
               { id: `/${category.type_id}`, name: category.name },
               { id: null, name: subCategory.name },
+
             ];
           })
         );
