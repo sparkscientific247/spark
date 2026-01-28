@@ -1,0 +1,135 @@
+.modal-content {
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: #fff;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.1);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+    position: relative;
+
+    .modal-title {
+        font-size: 20px;
+        color: #222;
+        text-align: left;
+    }
+
+    .btn-close {
+        background: none;
+        border: none;
+        font-size: 29px;
+        position: absolute;
+        color: #ff0000;
+        right: 0%;
+        top: 0%;
+    }
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.modal-body {
+    padding-top: 1rem;
+
+    form {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem 2rem;
+        align-items: start;
+
+        .mb-3 {
+            display: flex;
+            flex-direction: column;
+
+            label {
+                font-weight: 600;
+                font-size: 18px;
+                margin-bottom: 0.3rem;
+                color: #333;
+                text-align: left;
+            }
+
+            input.form-control,
+            select.form-control,
+            textarea.form-control {
+                padding: 0.5rem 0.75rem;
+                font-size: 15px;
+                border: 1.5px solid #ccc;
+                border-radius: 0px;
+                background-color: #fafafa;
+                transition: border-color 0.3s ease;
+
+                &:focus {
+                    outline: none;
+                    border-color: #ff0000;
+                    background-color: #fff;
+                    box-shadow: 0 0 6px #333;
+                }
+            }
+
+            textarea.form-control {
+                resize: vertical;
+                min-height: 80px;
+            }
+        }
+
+        // For Message field, span full width
+        .mb-3.message {
+            grid-column: 1 / -1;
+            /* Span all columns */
+            width: 100%;
+            /* Full width */
+        }
+
+        .mb-3.message textarea {
+            width: 100%;
+            /* Ensure textarea itself is 100% wide */
+            box-sizing: border-box;
+            /* Include padding and border in width */
+        }
+
+        button.btn-primary {
+            grid-column: 1 / -1;
+            padding: 0.85rem;
+            font-weight: 700;
+            color: #fafafa !important;
+            border-radius: 10px;
+            background-color: #ff0000;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background-color: #ff0000;
+            }
+        }
+    }
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 1rem;
+    }
+
+    .modal-body form {
+        grid-template-columns: 1fr !important; // single column on small screens
+        gap: 1rem !important;
+    }
+
+    .mb-3:last-child,
+    button.btn-primary {
+        grid-column: 1 / -1 !important;
+    }
+
+    input.form-control,
+    select.form-control,
+    textarea.form-control {
+        font-size: 0.95rem;
+        padding: 0.5rem 0.6rem;
+    }
+}

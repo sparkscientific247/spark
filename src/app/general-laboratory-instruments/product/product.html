@@ -118,18 +118,23 @@
   </ng-container>
 
   <!-- Download Brochure button is removed for specific sub_category_ids -->
-  <button
-    *ngIf="
-      productData?.sub_category_id !== 'boditech-med' &&
-      productData?.sub_category_id !== 'rwd' &&
-      productData?.sub_category_id !== 'huayon-biotech'
-    "
-    class="btn px-4 py-2"
-    [ngClass]="{ 'active-red': activeBtn === 'download' }"
-    (click)="setActiveBtn('download')"
-  >
-    Download Brochure
-  </button>
+   <div>
+
+     <button
+       *ngIf="
+         productData?.sub_category_id !== 'boditech-med' &&
+         productData?.sub_category_id !== 'rwd' &&
+         productData?.sub_category_id !== 'huayon-biotech'
+       "
+       class="btn px-4 py-2"
+       [ngClass]="{ 'active-red': activeBtn === 'download' }"
+        data-bs-toggle="modal"
+        data-bs-target="#downloadBrochureModal"
+     >
+       Download Brochure
+     </button>
+     <app-download-brochure-modal></app-download-brochure-modal>
+   </div>
 </div>
 
                 <!-- <div class="button-group mt-5 d-flex flex-wrap gap-3">

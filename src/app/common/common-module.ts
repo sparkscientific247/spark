@@ -6,13 +6,15 @@ import { RouterModule } from '@angular/router';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CompanyProfileModal } from './company-profile-modal/company-profile-modal';
 import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
+import { DownloadBrochureModal } from './download-brochure-modal/download-brochure-modal';
 
 
 @NgModule({
   declarations: [
     Header,
     Footer,
-    CompanyProfileModal
+    CompanyProfileModal,
+    DownloadBrochureModal
   ],
   imports: [
     CommonModule,
@@ -23,7 +25,8 @@ import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
   ],
   exports: [
     Header,
-    Footer
+    Footer,
+    DownloadBrochureModal
   ]
 })
 export class CustomCommonModule { }
