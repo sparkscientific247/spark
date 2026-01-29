@@ -56,7 +56,7 @@ export class CompanyProfileModal {
 
     const url = environment.apiUrl + '/companyProfile.php';
     this.recaptchaV3Service.execute('submit').subscribe(token => {
-      this.formService.companyProfileRequest({ ...this.companyProfileForm.value, captchaToken: token })
+      this.formService.companyProfileRequest({ ...this.companyProfileForm.value, title: 'Company Profile Form', captchaToken: token })
         .subscribe({
           next: (res: any) => {
             // alert('Application submitted successfully!');

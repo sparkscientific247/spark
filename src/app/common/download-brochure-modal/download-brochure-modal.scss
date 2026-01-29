@@ -1,134 +1,86 @@
-.modal-content {
-    border-radius: 12px;
-    padding: 1.5rem;
-    background: #fff;
-    box-shadow: 0 8px 24px rgb(0 0 0 / 0.1);
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-}
+ ::ng-deep .mat-mdc-dialog-container {
+     .mat-mdc-dialog-title {
+         font-size: 20px;
+         color: #222;
+         text-align: left;
+         font-family: "Inter", sans-serif;
+         font-weight: 600;
+     }
+ }
 
-.modal-header {
-    border-bottom: none;
-    padding-bottom: 0;
-    position: relative;
+ .mat-mdc-dialog-content {
+     form {
+        font-family: "Inter", sans-serif;
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+         gap: 1.5rem 2rem;
+         align-items: start;
 
-    .modal-title {
-        font-size: 20px;
-        color: #222;
-        text-align: left;
-    }
+         .mb-3 {
+             display: flex;
+             flex-direction: column;
 
-    .btn-close {
-        background: none;
-        border: none;
-        font-size: 29px;
-        position: absolute;
-        color: #ff0000;
-        right: 0%;
-        top: 0%;
-    }
-}
+             label {
+                 font-weight: 600;
+                 font-size: 18px;
+                 margin-bottom: 0.3rem;
+                 color: #333;
+                 text-align: left;
+             }
 
-body.modal-open {
-    overflow: hidden;
-}
+             input.form-control,
+             select.form-control,
+             textarea.form-control {
+                 padding: 0.5rem 0.75rem;
+                 font-size: 15px;
+                 border: 1.5px solid #ccc;
+                 border-radius: 0px;
+                 background-color: #fafafa;
+                 transition: border-color 0.3s ease;
 
-.modal-body {
-    padding-top: 1rem;
+                 &:focus {
+                     outline: none;
+                     border-color: #ff0000;
+                     background-color: #fff;
+                     box-shadow: 0 0 6px #333;
+                 }
+             }
 
-    form {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem 2rem;
-        align-items: start;
+             textarea.form-control {
+                 resize: vertical;
+                 min-height: 80px;
+             }
+         }
 
-        .mb-3 {
-            display: flex;
-            flex-direction: column;
+         // For Message field, span full width
+         .mb-3.message {
+             grid-column: 1 / -1;
+             /* Span all columns */
+             width: 100%;
+             /* Full width */
+         }
 
-            label {
-                font-weight: 600;
-                font-size: 18px;
-                margin-bottom: 0.3rem;
-                color: #333;
-                text-align: left;
-            }
+         .mb-3.message textarea {
+             width: 100%;
+             /* Ensure textarea itself is 100% wide */
+             box-sizing: border-box;
+             /* Include padding and border in width */
+         }
 
-            input.form-control,
-            select.form-control,
-            textarea.form-control {
-                padding: 0.5rem 0.75rem;
-                font-size: 15px;
-                border: 1.5px solid #ccc;
-                border-radius: 0px;
-                background-color: #fafafa;
-                transition: border-color 0.3s ease;
+         button.btn-primary {
+             grid-column: 1 / -1;
+             padding: 0.85rem;
+             font-weight: 700;
+             color: #fafafa !important;
+             border-radius: 10px;
+             background-color: #ff0000;
+             border: none;
+             cursor: pointer;
+             transition: background-color 0.3s ease;
 
-                &:focus {
-                    outline: none;
-                    border-color: #ff0000;
-                    background-color: #fff;
-                    box-shadow: 0 0 6px #333;
-                }
-            }
-
-            textarea.form-control {
-                resize: vertical;
-                min-height: 80px;
-            }
-        }
-
-        // For Message field, span full width
-        .mb-3.message {
-            grid-column: 1 / -1;
-            /* Span all columns */
-            width: 100%;
-            /* Full width */
-        }
-
-        .mb-3.message textarea {
-            width: 100%;
-            /* Ensure textarea itself is 100% wide */
-            box-sizing: border-box;
-            /* Include padding and border in width */
-        }
-
-        button.btn-primary {
-            grid-column: 1 / -1;
-            padding: 0.85rem;
-            font-weight: 700;
-            color: #fafafa !important;
-            border-radius: 10px;
-            background-color: #ff0000;
-            border: none;
-            cursor: pointer;
-            transition: background-color 0.3s ease;
-
-            &:hover {
-                background-color: #ff0000;
-            }
-        }
-    }
-}
-
-@media (max-width: 600px) {
-    .modal-content {
-        padding: 1rem;
-    }
-
-    .modal-body form {
-        grid-template-columns: 1fr !important; // single column on small screens
-        gap: 1rem !important;
-    }
-
-    .mb-3:last-child,
-    button.btn-primary {
-        grid-column: 1 / -1 !important;
-    }
-
-    input.form-control,
-    select.form-control,
-    textarea.form-control {
-        font-size: 0.95rem;
-        padding: 0.5rem 0.6rem;
-    }
-}
+             &:hover {
+                 background-color: #ff0000;
+             }
+         }
+     }
+ }

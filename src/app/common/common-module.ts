@@ -7,6 +7,8 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CompanyProfileModal } from './company-profile-modal/company-profile-modal';
 import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 import { DownloadBrochureModal } from './download-brochure-modal/download-brochure-modal';
+import { MatDialogModule } from '@angular/material/dialog';
+import { MatButtonModule } from '@angular/material/button';
 
 
 @NgModule({
@@ -21,7 +23,9 @@ import { DownloadBrochureModal } from './download-brochure-modal/download-brochu
     RouterModule,
     FormsModule,
     ReactiveFormsModule,
-    MatProgressSpinnerModule
+    MatProgressSpinnerModule,
+    MatDialogModule,
+    MatButtonModule
   ],
   exports: [
     Header,

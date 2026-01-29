@@ -1,68 +1,61 @@
-<div class="modal fade" id="downloadBrochureModal" tabindex="-1">
-    <div class="modal-dialog modal-lg modal-dialog-centered">
-        <div class="modal-content">
+<h2 mat-dialog-title class="d-flex justify-content-between py-3">
+    <div class="w-100">Download Our Brochure</div>
+    <button type="button" class="btn-close" (click)="closeModal()"></button>
+    <!-- <div class="d-flex justify-content-between">
+    </div> -->
+</h2>
+<mat-dialog-content>
+    <form [formGroup]="companyProfileForm" (ngSubmit)="submitForm()">
 
-            <div class="modal-header">
-                <h5 class="modal-title">Company Profile</h5>
-                <button type="button" class="btn-close" (click)="closeModal()">x</button>
-            </div>
-
-            <div class="modal-body">
-                <form [formGroup]="companyProfileForm" (ngSubmit)="submitForm()">
-
-                    <!-- Full Name -->
-                    <div class="mb-3">
-                        <label>Full Name *</label>
-                        <input class="form-control" formControlName="fullName" placeholder="Enter your full name" />
-                        <small class="text-danger"
-                            *ngIf="companyProfileForm.get('fullName')?.touched && companyProfileForm.get('fullName')?.invalid">
-                            Full Name is required
-                        </small>
-                    </div>
-
-                    <!-- Email -->
-                    <div class="mb-3">
-                        <label>Email Address *</label>
-                        <input class="form-control" formControlName="email" placeholder="Enter your email" />
-                        <small class="text-danger"
-                            *ngIf="companyProfileForm.get('email')?.touched && companyProfileForm.get('email')?.invalid">
-                            Valid Email is required
-                        </small>
-                    </div>
-
-                    <!-- Phone -->
-                    <div class="mb-3">
-                        <label>Phone Number *</label>
-                        <input class="form-control" formControlName="phone" placeholder="Enter your phone" />
-                        <small class="text-danger"
-                            *ngIf="companyProfileForm.get('phone')?.touched && companyProfileForm.get('phone')?.invalid">
-                            Phone is required
-                        </small>
-                    </div>
-
-                    <!-- Company Name -->
-                    <div class="mb-3">
-                        <label>Company Name</label>
-                        <input class="form-control" formControlName="companyName" placeholder="Enter your Company Name" />
-                    </div>
-
-                    <!-- City Name -->
-                    <div class="mb-3">
-                        <label>City</label>
-                        <input class="form-control" formControlName="city" placeholder="Enter your Company Name" />
-                    </div>
-
-                    <button type="submit" class="btn btn-primary w-100 d-flex align-items-center justify-content-center"
-                        [disabled]="companyProfileForm.invalid || isLoading">
-                        @if (isLoading) {
-                        <mat-spinner class="white-spinner me-2" [diameter]="20"></mat-spinner>
-                        }
-                        Submit Application
-                    </button>
-
-                </form>
-            </div>
-
+        <!-- Full Name -->
+        <div class="mb-3">
+            <label>Full Name *</label>
+            <input class="form-control" formControlName="fullName" placeholder="Enter your full name" />
+            <small class="text-danger"
+                *ngIf="companyProfileForm.get('fullName')?.touched && companyProfileForm.get('fullName')?.invalid">
+                Full Name is required
+            </small>
         </div>
-    </div>
-</div>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <label>Email Address *</label>
+            <input class="form-control" formControlName="email" placeholder="Enter your email" />
+            <small class="text-danger"
+                *ngIf="companyProfileForm.get('email')?.touched && companyProfileForm.get('email')?.invalid">
+                Valid Email is required
+            </small>
+        </div>
+
+        <!-- Phone -->
+        <div class="mb-3">
+            <label>Phone Number *</label>
+            <input class="form-control" formControlName="phone" placeholder="Enter your phone" />
+            <small class="text-danger"
+                *ngIf="companyProfileForm.get('phone')?.touched && companyProfileForm.get('phone')?.invalid">
+                Phone is required
+            </small>
+        </div>
+
+        <!-- Company Name -->
+        <div class="mb-3">
+            <label>Company Name</label>
+            <input class="form-control" formControlName="companyName" placeholder="Enter your Company Name" />
+        </div>
+
+        <!-- City Name -->
+        <div class="mb-3">
+            <label>City</label>
+            <input class="form-control" formControlName="city" placeholder="Enter your city" />
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 d-flex align-items-center justify-content-center"
+            [disabled]="companyProfileForm.invalid || isLoading">
+            @if (isLoading) {
+            <mat-spinner class="white-spinner me-2" [diameter]="20"></mat-spinner>
+            }
+            Submit Application
+        </button>
+
+    </form>
+</mat-dialog-content>

@@ -2,8 +2,9 @@ import { Component, AfterViewInit, OnInit, Inject } from '@angular/core';
 import Aos from 'aos';
 import { DataService } from '../../services/data-service';
 import { Router } from '@angular/router';
-import { MatDialog } from '@angular/material/dialog';
+import { MatDialog, MatDialogConfig } from '@angular/material/dialog';
 import { EnquiryForm } from '../../dialog/enquiry-form/enquiry-form';
+import { DownloadBrochureModal } from '../../common/download-brochure-modal/download-brochure-modal';
 declare var $: any;
 @Component({
   selector: 'app-product',
@@ -29,7 +30,7 @@ export class Product implements OnInit, AfterViewInit {
     private dialog: MatDialog,
     @Inject('subCategory') public subcategory_slug: string,
     @Inject('productId') public product_slug: string
-  ) {}
+  ) { }
 
   ngOnInit(): void {
     Aos.init({
@@ -111,7 +112,7 @@ export class Product implements OnInit, AfterViewInit {
     );
   }
 
-  initializeSliders() {}
+  initializeSliders() { }
   scrollTo(section: string): void {
     this.activeTab = section;
     const element = document.getElementById(section);
@@ -172,20 +173,20 @@ export class Product implements OnInit, AfterViewInit {
     link.click();
     document.body.removeChild(link);
   }
-openDownloadModal() {
-  const modalEl = document.getElementById('downloadBrochureModal');
-  if (!modalEl) return;
-
-  const modal = new (window as any).bootstrap.Modal(modalEl, {
-    backdrop: false,   // backdrop OFF
-    keyboard: false
-  });
-
-    modalEl?.addEventListener('shown.bs.modal', () => {
-    document.body.style.overflow = 'auto';
-    document.body.style.position = 'relative';
-  });
-
-  modal.show();
-}
+  openDownloadModal() {
+    const dialogConfig: MatDialogConfig = {
+      // Other configurations...
+      width: '80%', // Optional: set width to 100% to ensure it grows on smaller screens
+      maxWidth: '800px', // Set the maximum width
+      // or set to 'none' to remove any maximum width constraint
+      // maxWidth: 'none', 
+    };
+    const dialogRef = this.dialog.open(DownloadBrochureModal, dialogConfig);
+    dialogRef.afterClosed().subscribe(result => {
+      console.log(`Dialog result: ${result}`);
+      if (result) {
+        this.downloadBrochure();
+      }
+    });
+  }
 }

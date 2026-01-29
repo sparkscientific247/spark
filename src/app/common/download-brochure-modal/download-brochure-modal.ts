@@ -1,10 +1,11 @@
 import { HttpClient } from '@angular/common/http';
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { NotificationService } from '../../services/notification-service';
 import { environment } from '../../../environments/environment';
 import { ReCaptchaV3Service } from 'ng-recaptcha';
 import { FormService } from '../../services/form-service';
+import { MatDialogRef } from '@angular/material/dialog';
 declare var bootstrap: any;
 @Component({
   selector: 'app-download-brochure-modal',
@@ -13,11 +14,12 @@ declare var bootstrap: any;
   styleUrl: './download-brochure-modal.scss'
 })
 export class DownloadBrochureModal {
-isLoading: boolean = false;
+  readonly dialogRef = inject(MatDialogRef<DownloadBrochureModal>);
+
+  isLoading: boolean = false;
   companyProfileForm: FormGroup;
 
   constructor(private fb: FormBuilder,
-    private http: HttpClient,
     private notificationService: NotificationService,
     private recaptchaV3Service: ReCaptchaV3Service,
     private formService: FormService
@@ -31,16 +33,8 @@ isLoading: boolean = false;
     });
   }
 
-  closeModal() {
-    const modalEl = document.getElementById('downloadBrochureModal');
-
-    if (modalEl) {
-      const modal =
-        bootstrap.Modal.getInstance(modalEl) ||
-        new bootstrap.Modal(modalEl);
-
-      modal.hide();
-    }
+  closeModal(success: boolean = false) {
+    this.dialogRef.close(success);
   }
 
   // Submit the form
@@ -55,13 +49,12 @@ isLoading: boolean = false;
 
     const url = environment.apiUrl + '/companyProfile.php';
     this.recaptchaV3Service.execute('submit').subscribe(token => {
-      this.formService.companyProfileRequest({ ...this.companyProfileForm.value, captchaToken: token })
+      this.formService.companyProfileRequest({ ...this.companyProfileForm.value, title: 'Download Brochure', captchaToken: token })
         .subscribe({
           next: (res: any) => {
             // alert('Application submitted successfully!');
             this.companyProfileForm.reset();
-            this.downloadProfile();
-            this.closeModal();
+            this.closeModal(true);
             this.isLoading = false;
             this.notificationService.success(res.message);
           },
@@ -73,12 +66,5 @@ isLoading: boolean = false;
           }
         });
     });
-  }
-
-  downloadProfile() {
-    const link = document.createElement('a');
-    link.href = '/images/SSPL-Company-Profile-file.pdf';
-    link.download = 'SSPL-Company-Profile-file.pdf';
-    link.click();
   }
 }
