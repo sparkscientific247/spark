@@ -172,4 +172,15 @@ export class Product implements OnInit, AfterViewInit {
     link.click();
     document.body.removeChild(link);
   }
+openDownloadModal() {
+  const modalEl = document.getElementById('downloadBrochureModal');
+  if (!modalEl) return;
+
+  const modal = new (window as any).bootstrap.Modal(modalEl, {
+    backdrop: false,   // backdrop OFF
+    keyboard: false
+  });
+
+  modal.show();
+}
 }

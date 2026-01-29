@@ -129,7 +129,7 @@
        class="btn px-4 py-2"
        [ngClass]="{ 'active-red': activeBtn === 'download' }"
         data-bs-toggle="modal"
-        data-bs-target="#downloadBrochureModal"
+       (click)="openDownloadModal()"
      >
        Download Brochure
      </button>
