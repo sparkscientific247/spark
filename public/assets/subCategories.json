@@ -29,6 +29,12 @@
     "category_id": "hotplate-magnetic-stirrers",
     "category_name": "Hotplate & Magnetic Stirrers"
   },
+   {
+    "id": "hotplate-magnetic-stirrers-accessories",
+    "name": "Accessories",
+    "category_id": "hotplate-magnetic-stirrers",
+    "category_name": "Hotplate & Magnetic Stirrers"
+  },
   {
     "id": "overhead-stirrers-20-40-70l",
     "name": "Overhead Stirrers - 20,40,70L",
@@ -72,6 +78,13 @@
     "category_name": "Rotary Evaporators"
   },
   {
+    "id": "rotary-evaporators-accessories",
+    "name": "Accessories",
+    "category_id": "rotary-evaporators",
+    "category_name": "Rotary Evaporators"
+  },
+
+  {
     "id": "high-speed-centrifuges",
     "name": "High-Speed Centrifuges",
     "category_id": "centrifuges",
@@ -96,6 +109,12 @@
     "category_name": "Centrifuges"
   },
   {
+    "id": "centrifuges-accessories",
+    "name": "Accessories",
+    "category_id": "centrifuges",
+    "category_name": "Centrifuges"
+  },
+  {
     "id": "digital-dry-baths",
     "name": "Digital Dry Baths",
     "category_id": "thermal-control",
@@ -110,6 +129,12 @@
   {
     "id": "thermo-mix",
     "name": "Thermo Mix",
+    "category_id": "thermal-control",
+    "category_name": "Thermal Control"
+  },
+   {
+    "id": "thermal-control-accessories",
+    "name": "Accessories",
     "category_id": "thermal-control",
     "category_name": "Thermal Control"
   },
@@ -144,6 +169,12 @@
     "category_name": "Shakers"
   },
   {
+    "id": "shakers-accessories",
+    "name": "Accessories",
+    "category_id": "shakers",
+    "category_name": "Shakers"
+  },
+  {
     "id": "microplate-mixer",
     "name": "Microplate Mixer",
     "category_id": "mixers-rotators",
@@ -164,6 +195,12 @@
   {
     "id": "tube-rollers",
     "name": "Tube Rollers",
+    "category_id": "mixers-rotators",
+    "category_name": "Mixers & Rotators"
+  },
+   {
+    "id": "mixers-rotators-accessories",
+    "name": "Accessories",
     "category_id": "mixers-rotators",
     "category_name": "Mixers & Rotators"
   },
@@ -236,6 +273,12 @@
   {
     "id": "electrophoresis-tank",
     "name": "Electrophoresis Tank",
+    "category_id": "liquid-handling",
+    "category_name": "Liquid Handling"
+  },
+     {
+    "id": "liquid-handling-accessories",
+    "name": "Accessories",
     "category_id": "liquid-handling",
     "category_name": "Liquid Handling"
   },

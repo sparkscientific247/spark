@@ -23,13 +23,20 @@ export class SalesExecutiveAhmedabad {
 
   currentUrl: string = '';
 
-constructor(private seo: Seo) {}
+  constructor(private seo: Seo) {}
   ngOnInit(): void {
-   this.seo.setOgTags(
-    'https://sparksci.in/careers/sales-executive-ahmedabad',
-    'Sales Executive – General Lab Instruments',
-    'https://sparksci.in/images/career-page-banner.jpeg'
-  );
+    const href = window.location.href;
+    this.currentUrl = href.includes('localhost')
+      ? 'https://sparksci.in/careers/sales-executive-ahmedabad'
+      : href;
+
+    // Set canonical + OG meta tags only
+    this.seo.setCareersOgTags(
+      this.currentUrl,
+      'Sales Executive – General Lab Instruments',
+      'The Sales Executive – General Lab Instruments will be responsible for promoting and selling DLAB General Laboratory',
+      'https://sparksci.in/assets/images/career-banner.jpg',
+    );
     Aos.init({
       duration: 1000,
       once: true,
@@ -54,7 +61,6 @@ constructor(private seo: Seo) {}
     this.toggleShare(); // toggles visibility
   }
 
-
   onApplicationSubmit(formData: any) {
     console.log('Application Submitted:', formData);
     // Here you can call your API to submit the form
@@ -62,9 +68,9 @@ constructor(private seo: Seo) {}
 
   // currentUrl = encodeURIComponent(window.location.href);
 
-   copyLink() {
-    navigator.clipboard.writeText(
-      'https://sparksci.in/careers/sales-executive-ahmedabad',
-    );
+ copyLink() {
+    navigator.clipboard.writeText(window.location.href);
+    // alert('Job link copied!');
   }
+
 }

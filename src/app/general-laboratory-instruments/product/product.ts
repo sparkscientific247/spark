@@ -181,6 +181,11 @@ openDownloadModal() {
     keyboard: false
   });
 
+    modalEl?.addEventListener('shown.bs.modal', () => {
+    document.body.style.overflow = 'auto';
+    document.body.style.position = 'relative';
+  });
+
   modal.show();
 }
 }

@@ -1,26 +1,65 @@
-<div
+<!-- <div
   class="card h-100 product-card p-3"
   [ngClass]="{'active-card': activeProductId === product.id}"
   (click)="goToProduct(product, $event)"
   style="cursor: pointer"
->
-  <img
+> -->
+<!-- <img
     [src]="'images/products/'+ product.id + '/' +product.img_path"
     [alt]="product.alt"
     class="card-img-top mb-3 rounded-3 mx-auto"
     [ngStyle]="getImageStyle()"
+  /> -->
+
+<div
+  class="card h-100 product-card p-3"
+  [ngClass]="{'active-card': activeProductId === product.id}"
+  (click)="!hiddenSubCategories.includes(product.sub_category_id) && goToProduct(product, $event)"
+  [style.cursor]="
+    hiddenSubCategories.includes(product.sub_category_id) ? 'default' : 'pointer'
+  "
+>
+  <img
+    [src]="
+      hiddenSubCategories.includes(product.sub_category_id)
+        ? 'images/products/' + product.sub_category_id + '/' + product.img_path
+        : 'images/products/' + product.id + '/' + product.img_path
+    "
+    [alt]="product.alt"
+    class="card-img-top mb-3 rounded-3 mx-auto"
+    [ngStyle]="getImageStyle()"
   />
+
+
   <div class="text-content">
     <div class="product-content">
       <h5 class="h5_20 mb-0">{{ product.name }}</h5>
-      <p [innerHTML]="(product.description | slice:0:40) + '...'"></p>
+      <!-- Short description, only shown if not in hidden subcategories -->
+      <p
+        *ngIf="!hiddenSubCategories.includes(product.sub_category_id)"
+        [innerHTML]="(product.description | slice:0:40) + '...'"
+      ></p>
     </div>
-    <p class="underline"></p>
+    <p
+      class="underline"
+      *ngIf="!hiddenSubCategories.includes(product.sub_category_id)"
+    ></p>
+
     <a
+      *ngIf="!(
+      product.sub_category_id === 'hotplate-magnetic-stirrers-accessories' ||
+      product.sub_category_id === 'liquid-handling-accessories' ||
+      product.sub_category_id === 'thermal-control-accessories' ||
+      product.sub_category_id === 'shakers-accessories' ||
+      product.sub_category_id === 'mixers-rotators-accessories' ||
+       product.sub_category_id === 'centrifuges-accessories' ||
+         product.sub_category_id === 'rotary-evaporators-accessories'
+    )"
       class="text-decoration-none mt-2"
       (click)="goToProduct(product, $event); $event.stopPropagation();"
       style="cursor: pointer"
-      >Learn More</a
     >
+      Learn More
+    </a>
   </div>
 </div>

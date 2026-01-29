@@ -14,7 +14,15 @@ export class ProductCard {
   constructor(private router: Router) {
 
   }
-
+hiddenSubCategories = [
+  'hotplate-magnetic-stirrers-accessories',
+  'liquid-handling-accessories',
+  'thermal-control-accessories',
+  'shakers-accessories',
+  'mixers-rotators-accessories',
+  'centrifuges-accessories',
+  'rotary-evaporators-accessories'
+];
   // goToProduct(product: any, event?: MouseEvent) {
   //   const url = `/${product.sub_category_id}/${product.id}`;
   //   if (event?.ctrlKey || event?.metaKey) {
