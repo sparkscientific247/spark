@@ -7,6 +7,7 @@ import { NotificationService } from '../services/notification-service';
 import { environment } from '../../environments/environment';
 import { ReCaptchaV3Service } from 'ng-recaptcha';
 import { FormService } from '../services/form-service';
+import { Seo } from '../services/seo';
 
 @Component({
   selector: 'app-contact-us',
@@ -53,7 +54,8 @@ export class ContactUs {
     private http: HttpClient,
     private notificationService: NotificationService,
     private recaptchaV3Service: ReCaptchaV3Service,
-    private formService: FormService
+    private formService: FormService,
+    private seo: Seo
   ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -67,6 +69,7 @@ export class ContactUs {
   }
 
   ngOnInit(): void {
+    this.seo.setCanonical('https://sparksci.in/contact-us');
     console.log('ContactUs component initialized', environment.apiUrl);
     Aos.init({
       duration: 1000,

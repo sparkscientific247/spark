@@ -86,5 +86,17 @@ public setCareersOgTags(canonicalUrl: string, ogTitle: string, ogDescription: st
     element.setAttribute('content', tag.content);
   });
 }
+ setCanonical(canonicalUrl: string) {
+    let link: HTMLLinkElement =
+      this.document.querySelector("link[rel='canonical']") ||
+      this.document.createElement('link');
+
+    link.setAttribute('rel', 'canonical');
+    link.setAttribute('href', canonicalUrl);
+
+    if (!link.parentElement) {
+      this.document.head.appendChild(link);
+    }
+  }
 
 }
