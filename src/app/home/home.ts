@@ -72,11 +72,13 @@ export class Home implements OnInit {
       desktop: {
         bg: 'images/home-page/banners/ly-bg.png',
         img: 'images/home-page/banners/ly-content.png',
+        button: 'Know More',
         animation: 'blur-left'
       },
       mobile: {
         bg: 'images/home-page/banners/ly-bg-m.png',
         img: 'images/home-page/banners/ly-content-m.png',
+         button: 'Know More',
         animation: 'blur-top'
       }
     }

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="false" role="img">
+  <title>Benchtop Analyser</title>
+  <!-- main body -->
+  <rect x="2.5" y="3.5" width="19" height="12" rx="1.2"></rect>
+  <!-- screen -->
+  <rect x="5" y="5.5" width="9" height="6" rx="0.6"></rect>
+  <!-- small control buttons -->
+  <circle cx="16.5" cy="7" r="0.7"></circle>
+  <circle cx="18.2" cy="7" r="0.7"></circle>
+  <!-- sample tray/drawer -->
+  <rect x="4" y="16" width="16" height="3.5" rx="0.6"></rect>
+  <line x1="10" y1="16" x2="10" y2="19.5"></line>
+  <!-- front indicator -->
+  <rect x="6.2" y="10.5" width="3.5" height="1.6" rx="0.3"></rect>
+</svg>

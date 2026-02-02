@@ -4,12 +4,12 @@
       <!-- Banner Slider -->
       <!-- Hero Slider using Slick -->
       <div class="hero-slider">
-      <ngx-slick-carousel
-  #slickModal="slick-carousel"
-  [config]="slickConfig"
-  (init)="onSlickInit()"
-  (afterChange)="onAfterChange($event)"
->
+        <ngx-slick-carousel
+          #slickModal="slick-carousel"
+          [config]="slickConfig"
+          (init)="onSlickInit()"
+          (afterChange)="onAfterChange($event)"
+        >
           <div ngxSlickItem *ngFor="let slide of heroSlides" class="slide-item">
             <div
               class="banner"
@@ -21,6 +21,16 @@
                 alt="Hero Slide"
               />
             </div>
+          <button
+  *ngIf="(isMobile ? slide.mobile.button : slide.desktop.button)"
+  class="hero-btn"
+  routerLink="/lyo-series"
+  data-aos="flip-up"
+  data-aos-delay="500"
+>
+  {{ isMobile ? slide.mobile.button : slide.desktop.button }}
+</button>
+
           </div>
         </ngx-slick-carousel>
       </div>
@@ -183,7 +193,7 @@
           <swiper-container
             slides-per-view="4"
             space-between="20"
-            loop="false"
+            loop="true"
             navigation="true"
             breakpoints='{
         "0": { "slidesPerView": 1 },
@@ -307,7 +317,7 @@
                       alt="Smart + (Precision X Ray)"
                     />
                   </div>
-                  <h3>Smart + (Precision X Ray)</h3>
+                  <h3>Smart +</h3>
                 </a>
               </div>
             </swiper-slide>

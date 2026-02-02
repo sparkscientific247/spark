@@ -449,19 +449,39 @@
       bottom: 20%;
       left: 10%;
       width: 85%;
-      opacity: 0;           // start invisible
-      filter: blur(40px);   // start blurred
+      opacity: 0; // start invisible
+      filter: blur(40px); // start blurred
       transform: scale(1.1);
       z-index: 2;
       pointer-events: none;
 
-      &.animate.blur-top { animation: blurTopFade 3s ease forwards; }
-      &.animate.blur-bottom { animation: blurBottomFade 3s ease forwards; }
-      &.animate.blur-left { animation: blurLeftFade 3s ease forwards; }
-      &.animate.blur-right { animation: blurRightFade 3s ease forwards; }
+      &.animate.blur-top {
+        animation: blurTopFade 3s ease forwards;
+      }
+      &.animate.blur-bottom {
+        animation: blurBottomFade 3s ease forwards;
+      }
+      &.animate.blur-left {
+        animation: blurLeftFade 3s ease forwards;
+      }
+      &.animate.blur-right {
+        animation: blurRightFade 3s ease forwards;
+      }
     }
   }
-
+  .hero-btn {
+    position: absolute;
+    bottom: 14%;
+    right: 15%;
+    background-color: #ff0000;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 0px;
+    font-weight: 600;
+    padding: 8px 18px;
+    z-index: 3;
+  }
 }
 .hero-slider .slick-active img {
   opacity: 1;
@@ -469,8 +489,8 @@
 
 /* Slick slider next arrow */
 .slick-next.slick-arrow {
-  right: 20px !important;   /* Move arrow 20px from the right edge */
-  z-index: 10;              /* Make sure it's above the slides */
+  right: 20px !important; /* Move arrow 20px from the right edge */
+  z-index: 10; /* Make sure it's above the slides */
 }
 
 /* Optional: adjust top to vertically center the arrow */
@@ -490,7 +510,6 @@
   z-index: 10;
   top: 50%;
   transform: translateY(-50%);
-
 }
 
 ::ng-deep .slick-next {
@@ -498,9 +517,9 @@
 }
 ::ng-deep .slick-prev:before,
 ::ng-deep .slick-next:before {
-  color: #ff0000;          // change arrow color (try #000 if bg is light)
-  font-size: 22px;      // optional: make arrows bigger
-  opacity: 1;           // ensure visible
+  color: #ff0000; // change arrow color (try #000 if bg is light)
+  font-size: 22px; // optional: make arrows bigger
+  opacity: 1; // ensure visible
 }
 
 ::ng-deep .slick-prev {
@@ -508,23 +527,55 @@
 }
 /* Animations */
 @keyframes blurTopFade {
-  0% { opacity: 0; transform: translateY(-150px) scale(1.1); filter: blur(40px); }
-  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+  0% {
+    opacity: 0;
+    transform: translateY(-150px) scale(1.1);
+    filter: blur(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
 }
 
 @keyframes blurBottomFade {
-  0% { opacity: 0; transform: translateY(150px) scale(1.1); filter: blur(40px); }
-  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+  0% {
+    opacity: 0;
+    transform: translateY(150px) scale(1.1);
+    filter: blur(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
 }
 
 @keyframes blurLeftFade {
-  0% { opacity: 0; transform: translateX(-150px) scale(1.1); filter: blur(40px); }
-  100% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0); }
+  0% {
+    opacity: 0;
+    transform: translateX(-150px) scale(1.1);
+    filter: blur(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: blur(0);
+  }
 }
 
 @keyframes blurRightFade {
-  0% { opacity: 0; transform: translateX(150px) scale(1.1); filter: blur(40px); }
-  100% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0); }
+  0% {
+    opacity: 0;
+    transform: translateX(150px) scale(1.1);
+    filter: blur(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: blur(0);
+  }
 }
 
 /* Responsive */
@@ -539,8 +590,6 @@
     }
   }
 }
-
-
 
 @media (max-width: 480px) {
   .barnds-logos .slick-slide img {
@@ -558,6 +607,10 @@
 }
 
 @media screen and (max-width: 765px) {
+   .hero-slider .hero-btn {
+    bottom: 6%;
+    right: 35%;
+   }
   .vertical-card {
     margin: 0px 20px;
   }

@@ -15,7 +15,7 @@ foreach ($required as $field) {
     }
 }
 
-$to = "bhargaviprabhakar.bp@gmail.com";
+$to = "sales@sparksci.in";
 $subject = "Job Application - " . $_POST['jobTitle'];
 
 $message = "

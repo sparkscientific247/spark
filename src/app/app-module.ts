@@ -66,7 +66,8 @@ import { Snackbar } from './shared/snackbar/snackbar';
 import {MatIconModule} from '@angular/material/icon';
 import {MatButtonModule} from '@angular/material/button';
 import { RecaptchaModule } from 'ng-recaptcha';
-import { RecaptchaV3Module, RECAPTCHA_V3_SITE_KEY } from 'ng-recaptcha'
+import { RecaptchaV3Module, RECAPTCHA_V3_SITE_KEY } from 'ng-recaptcha';
+import { LyoSeries } from './lyo-series/lyo-series'
 
 @NgModule({
   declarations: [
@@ -117,7 +118,8 @@ import { RecaptchaV3Module, RECAPTCHA_V3_SITE_KEY } from 'ng-recaptcha'
     BlukMedia,
     PrivacyPolicyStatement,
     TermsAndConditions,
-    Snackbar
+    Snackbar,
+    LyoSeries
   ],
   imports: [
     BrowserModule,

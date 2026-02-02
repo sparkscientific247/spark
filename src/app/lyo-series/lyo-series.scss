@@ -1,0 +1,124 @@
+.lyo-series-page {
+  margin-top: 0px;
+  .lyo-series-banner {
+    position: relative;
+    text-align: center;
+  }
+  .company {
+    .main-title {
+      font-weight: 700;
+      color: #333;
+      font-size: 35px;
+      line-height: 1.2;
+      span {
+        font-size: 30px;
+      }
+    }
+    p {
+      font-size: 16px;
+      color: #333;
+      text-align: justify;
+    }
+
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 20px 30px;
+      background-color: #f9f9f9 !important;
+      border: 1px solid #eee;
+      .list-inline-item {
+        cursor: pointer;
+        flex: 0 1 calc(25% - 20px); /* 4 per row */
+        display: flex; /* prevents full width background */
+        align-items: center;
+        border-radius: 0px;
+        padding: 6px 6px;
+        /* REMOVE width:auto and margin-right */
+        margin-right: 0;
+        h3 {
+          font-size: 20px !important;
+          margin-bottom: 0px !important;
+        }
+
+        .inner-box {
+          display: inline-flex;
+          align-items: center;
+          padding: 6px 10px;
+          border-radius: 8px;
+          transition: 0.3s;
+        }
+
+        img {
+          height: 25px;
+          padding-right: 6px;
+          transition: filter 0.3s;
+        }
+
+        /* HOVER EFFECT */
+        &:hover {
+          background-color: #fdecec; /* parent background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover .inner-box {
+          background-color: #fdecec; /* inner background */
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &:hover img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+
+        /* ACTIVE STATE */
+        &.active {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active .inner-box {
+          background-color: #fdecec;
+          color: red;
+          padding: 6px 6px;
+        }
+
+        &.active img {
+          filter: invert(16%) sepia(100%) saturate(7500%) hue-rotate(0deg)
+            brightness(100%) contrast(100%);
+        }
+      }
+    }
+  }
+  .series-title {
+    .lyo {
+      scroll-margin-top: 20px;
+    }
+
+    h4 {
+      font-size: 27px !important;
+      margin: 10px 0px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+
+}
+  @media (max-width: 768px) {
+    h1.main-title {
+      font-size: 25px !important;
+    }
+
+
+    .nav-tabs .list-inline-item {
+      flex: 1 1 100% !important; /* 1 per row */
+    }
+    h3 {
+      font-size: 18px !important;
+    }
+  }

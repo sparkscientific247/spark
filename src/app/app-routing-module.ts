@@ -30,12 +30,17 @@ import { GeneralLaboratoryInstruments } from './general-laboratory-instruments/g
 import { BlukMedia } from './general-laboratory-instruments/bluk-media/bluk-media';
 import { PrivacyPolicyStatement } from './privacy-policy-statement/privacy-policy-statement';
 import { TermsAndConditions } from './terms-and-conditions/terms-and-conditions';
+import { LyoSeries } from './lyo-series/lyo-series';
 
 const routes: Routes = [
 
   {
     path: 'home',
     component: Home,
+  },
+  {
+    path: 'lyo-series',
+    component: LyoSeries,
   },
   {
     path: 'bulk-media',

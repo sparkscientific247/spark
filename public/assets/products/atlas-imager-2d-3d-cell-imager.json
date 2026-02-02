@@ -15,26 +15,13 @@
       "alt": "ATLAS IMAGER"
     }
   ],
-  "aplications": [
+"aplications": [
     {
       "name": "Applications",
       "image": {
-        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-        "alt": "Applications Image"
-      },
-      "value": [
-        "Monitor 3D Cell Culture",
-        "Single Well Imaging in Brightfield",
-        "Single Well Imaging in True RGB",
-        "Z-Stack and 2D Projections",
-        "Fluorescent Proteins Analysis",
-        "2D Fluorescence Imaging",
-        "Immunocytochemistry (ICC)",
-        "Cell Health Assays",
-        "Tissue Section Imaging",
-        "Tissue Section Analysis",
-        "Virology Research"
-      ]
+        "src": "/images/life-sciences-page-bg/atlas-imager-2d-3d-cell-imager-banner.jpeg",
+        "alt": "Odyssey® F"
+      }
     }
   ],
   "specifications": [

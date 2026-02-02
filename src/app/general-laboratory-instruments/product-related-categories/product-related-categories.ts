@@ -96,5 +96,13 @@ navigateToLifeScienceProduct(product: any) {
     },
   });
 }
+formatIconName(name: string): string {
+  return name
+    .replace(/\//g, '-')   // / → -
+    .replace(/\+/g, '-')   // + → -
+    .replace(/'/g, '-')    // ' → -
+    .replace(/:/g, '-');   // : → -
+}
+
 
 }
