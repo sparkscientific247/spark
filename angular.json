@@ -34,7 +34,8 @@
                 "input": "public",
                 "output": "/"
               },
-              "src/robots.txt"
+              "src/robots.txt",
+              "src/sitemap.xml"
             ],
             "styles": [
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
@@ -44,10 +45,9 @@
               "src/styles.scss"
             ],
             "scripts": [
-                "node_modules/jquery/dist/jquery.min.js",
+              "node_modules/jquery/dist/jquery.min.js",
               "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
-                "node_modules/slick-carousel/slick/slick.min.js"
-
+              "node_modules/slick-carousel/slick/slick.min.js"
             ]
           },
           "configurations": {
