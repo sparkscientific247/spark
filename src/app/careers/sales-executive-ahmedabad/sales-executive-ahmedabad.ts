@@ -70,7 +70,7 @@ export class SalesExecutiveAhmedabad {
 
  copyLink() {
     navigator.clipboard.writeText(window.location.href);
-    // alert('Job link copied!');
+    alert('link copied');
   }
 
 }

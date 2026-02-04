@@ -86,6 +86,6 @@ ngOnInit(): void {
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-
+     alert('link copied');
   }
 }

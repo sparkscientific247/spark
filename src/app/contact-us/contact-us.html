@@ -23,7 +23,15 @@
     </div>
     <div class="container">
       <div class="contact-container">
-        <h1 class="h2_20 text-center pt-5 m-auto">Get in Touch</h1>
+        <h1
+          _ngcontent-ng-c2320317091=""
+          data-aos="zoom-in"
+          data-aos-delay="300"
+          class="h2_28 pt-4 aos-init aos-animate"
+        >
+          <strong class="text-black"> Get in </strong><span>Touch</span>
+        </h1>
+
         <form
           [formGroup]="contactForm"
           (ngSubmit)="onSubmit()"
@@ -159,21 +167,25 @@
 
             <!-- Submit -->
             <div class="col-12 text-center mt-3">
-              <button type="submit" class="btn btn-primary px-4 d-inline-flex align-items-center" [disabled]="contactForm.invalid || isLoading">
-
+              <button
+                type="submit"
+                class="btn btn-primary px-4 d-inline-flex align-items-center"
+                [disabled]="contactForm.invalid || isLoading"
+              >
                 @if (isLoading) {
-                <mat-spinner class="white-spinner me-2" [diameter]="20"></mat-spinner>
+                <mat-spinner
+                  class="white-spinner me-2"
+                  [diameter]="20"
+                ></mat-spinner>
                 } @else {
-                  <i class="fa-solid fa-paper-plane me-2"></i>
-                }
-                Send Message
+                <i class="fa-solid fa-paper-plane me-2"></i>
+                } Send Message
               </button>
-
-        </div>
-        </div>
+            </div>
+          </div>
         </form>
-        </div>
-        </div>
+      </div>
+    </div>
 
     <div class="container department-contacts">
       <h4 class="text-center h2_20 mb-5">Department Contacts</h4>

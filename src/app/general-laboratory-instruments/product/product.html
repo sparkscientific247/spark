@@ -1,11 +1,11 @@
 <div class="product-page">
   <div class="container-fluid">
     <div class="product-detail-page">
-      <div class="bg-color" data-aos="zoom-in" data-aos-delay="300">
+      <div class="bg-color">
         <!-- Top Navigation Tabs -->
         <!--  BREADCRUMB SECTION -->
         <div class="breadcrumb-section">
-          <nav aria-label="breadcrumb" data-aos="zoom-in" data-aos-delay="400">
+          <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
               @for(breadCumb of breadCumbs; track breadCumb;) {
               <li
@@ -25,15 +25,13 @@
       </div>
       <!-- Only show this block for Overview -->
       <!-- Hero Section -->
-      <div class="hero-section" data-aos="zoom-in" data-aos-delay="300">
+      <div class="hero-section">
         <div class="container-fluid">
           <div class="row d-flex justify-content-between">
             <div class="col-12 p-0 p-md-3 col-md-6">
               <div class="product-cont text-center text-white">
                 <h1
                   class="display-4 text-start mb-5"
-                  data-aos="zoom-in"
-                  data-aos-delay="500"
                 >
                   {{productData?.heading}} <br />
                   <span>{{productData?.sub_heading}}</span>
@@ -81,8 +79,7 @@
 
                   @for(overview of productData?.overview; track overview;) {
                   <p
-                    data-aos="zoom-in"
-                    data-aos-delay="700"
+
                     style="text-align: justify"
                   >
                     {{overview}}

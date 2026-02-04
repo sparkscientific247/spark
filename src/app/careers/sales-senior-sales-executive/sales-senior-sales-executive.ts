@@ -76,5 +76,6 @@ ngOnInit(): void {
     navigator.clipboard.writeText(
       'https://sparksci.in/careers/sales-senior-sales-executive',
     );
+     alert('link copied');
   }
 }

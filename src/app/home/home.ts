@@ -1,7 +1,4 @@
-import {
-  Component,
-  OnInit
-} from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { Seo } from '../services/seo';
 import Aos from 'aos';
@@ -15,7 +12,6 @@ declare var $: any; // jQuery
   styleUrl: './home.scss',
 })
 export class Home implements OnInit {
-
   isMobile: boolean = window.innerWidth <= 768;
 
   // ================= HERO SLIDES =================
@@ -24,64 +20,82 @@ export class Home implements OnInit {
       desktop: {
         bg: 'images/home-page/banners/bulk-media.png',
         img: 'images/home-page/banners/bulk-media-inner.png',
-        animation: 'blur-top'
+        animation: 'blur-top',
+        button: 'Know More',
+        route: '/contact-us',
       },
       mobile: {
         bg: 'images/home-page/banners/mobile/bulku-media-bg.png',
         img: 'images/home-page/banners/mobile/bulku-media-text.png',
-        animation: 'blur-top'
-      }
+        animation: 'blur-top',
+        button: 'Know More',
+        route: '/contact-us',
+      },
     },
     {
       desktop: {
         bg: 'images/home-page/banners/updated-dlab-bg.jpg',
         img: 'images/home-page/banners/Updated_GLI.png',
-        animation: 'blur-left'
+        animation: 'blur-left',
+        button: 'Know More',
+        route: '/contact-us',
       },
       mobile: {
         bg: 'images/home-page/banners/mobile/dlab-bg.png',
         img: 'images/home-page/banners/mobile/dlab-text.png',
-        animation: 'blur-top'
-      }
+        animation: 'blur-top',
+        button: 'Know More',
+        route: '/contact-us',
+      },
     },
     {
       desktop: {
         bg: 'images/home-page/banners/updated-licor-bg.jpg',
         img: 'images/home-page/banners/updated_life-science-09.png',
-        animation: 'blur-right'
+        animation: 'blur-right',
+        button: 'Know More',
+        route: '/contact-us',
       },
       mobile: {
         bg: 'images/home-page/banners/mobile/ls-bg.png',
         img: 'images/home-page/banners/mobile/ls-text.png',
-        animation: 'blur-top'
-      }
+        animation: 'blur-top',
+        button: 'Know More',
+        route: '/contact-us',
+      },
     },
     {
       desktop: {
         bg: 'images/home-page/banners/columns-and-consumables-bg.png',
         img: 'images/home-page/banners/columns-and-consumables-content.png',
-        animation: 'blur-bottom'
+        animation: 'blur-bottom',
+        button: 'Know More',
+        route: '/contact-us',
       },
       mobile: {
         bg: 'images/home-page/banners/candc-bg.png',
         img: 'images/home-page/banners/candc-content-m.png',
-        animation: 'blur-top'
-      }
+        animation: 'blur-top',
+        button: 'Know More',
+        route: '/contact-us',
+      },
     },
     {
       desktop: {
         bg: 'images/home-page/banners/ly-bg.png',
         img: 'images/home-page/banners/ly-content.png',
         button: 'Know More',
-        animation: 'blur-left'
+        animation: 'blur-left',
+        route: '/lyo-series',
       },
       mobile: {
         bg: 'images/home-page/banners/ly-bg-m.png',
         img: 'images/home-page/banners/ly-content-m.png',
-         button: 'Know More',
-        animation: 'blur-top'
-      }
-    }
+        button: 'Know More',
+        animation: 'blur-top',
+        route: '/lyo-series',
+      },
+    },
   ];
 
   // ================= HERO SLICK CONFIG =================
@@ -155,24 +169,23 @@ export class Home implements OnInit {
 
   constructor(
     private router: Router,
-    private seoService: Seo
+    private seoService: Seo,
   ) {}
 
   // ================= INIT =================
   ngOnInit(): void {
-
     this.seoService.updateSeo(
       'Laboratory Instruments & Scientific Solutions in India | Spark Scientific Pvt Ltd',
       'Discover high-quality general lab instruments, HPLC consumables, life sciences solutions, and diagnostic products by Spark Scientific Pvt Ltd, serving research & clinical labs across India.',
       'lab instruments India, scientific instruments supplier, HPLC columns, life sciences solutions, general lab equipment, Spark Scientific',
-      'https://sparksci.in/home'
+      'https://sparksci.in/home',
     );
 
     Aos.init({
       duration: 1000,
       once: true,
       mirror: true,
-      easing: 'ease-out-cubic'
+      easing: 'ease-out-cubic',
     });
 
     window.addEventListener('resize', () => {
@@ -193,7 +206,8 @@ export class Home implements OnInit {
 
   // ================= HERO ANIMATION =================
   private animateCurrentSlide(index: number): void {
-    const images = document.querySelectorAll<HTMLImageElement>('.hero-slider img');
+    const images =
+      document.querySelectorAll<HTMLImageElement>('.hero-slider img');
 
     images.forEach((img, i) => {
       img.classList.remove(
@@ -201,7 +215,7 @@ export class Home implements OnInit {
         'blur-top',
         'blur-left',
         'blur-right',
-        'blur-bottom'
+        'blur-bottom',
       );
 
       if (i === index) {

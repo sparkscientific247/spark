@@ -21,16 +21,15 @@
                 alt="Hero Slide"
               />
             </div>
-          <button
-  *ngIf="(isMobile ? slide.mobile.button : slide.desktop.button)"
-  class="hero-btn"
-  routerLink="/lyo-series"
-  data-aos="flip-up"
-  data-aos-delay="500"
->
-  {{ isMobile ? slide.mobile.button : slide.desktop.button }}
-</button>
-
+            <button
+              *ngIf="(isMobile ? slide.mobile.button : slide.desktop.button)"
+              class="hero-btn"
+              [routerLink]="isMobile ? slide.mobile.route : slide.desktop.route"
+              data-aos="flip-up"
+              data-aos-delay="500"
+            >
+              {{ isMobile ? slide.mobile.button : slide.desktop.button }}
+            </button>
           </div>
         </ngx-slick-carousel>
       </div>

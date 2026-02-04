@@ -20,7 +20,6 @@
       text-align: justify;
     }
 
-
     .nav-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -107,18 +106,24 @@
       font-size: 16px;
     }
   }
-
-}
-  @media (max-width: 768px) {
-    h1.main-title {
-      font-size: 25px !important;
-    }
-
-
-    .nav-tabs .list-inline-item {
-      flex: 1 1 100% !important; /* 1 per row */
-    }
-    h3 {
-      font-size: 18px !important;
+  .lyo {
+    .image {
+      background-color: #f9f9f9;
+      margin-top: 30px;
+      border-radius: 12px;
+      border: 1px solid #eee;
     }
   }
+}
+@media (max-width: 768px) {
+  h1.main-title {
+    font-size: 25px !important;
+  }
+
+  .nav-tabs .list-inline-item {
+    flex: 1 1 100% !important; /* 1 per row */
+  }
+  h3 {
+    font-size: 18px !important;
+  }
+}

@@ -471,8 +471,9 @@
   }
   .hero-btn {
     position: absolute;
-    bottom: 14%;
-    right: 15%;
+    bottom:25%;
+    left: 19%;
+
     background-color: #ff0000;
     color: #fff;
     font-size: 16px;
@@ -607,10 +608,10 @@
 }
 
 @media screen and (max-width: 765px) {
-   .hero-slider .hero-btn {
+  .hero-slider .hero-btn {
     bottom: 6%;
     right: 35%;
-   }
+  }
   .vertical-card {
     margin: 0px 20px;
   }

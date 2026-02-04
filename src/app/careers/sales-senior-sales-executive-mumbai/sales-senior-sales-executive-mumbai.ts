@@ -74,6 +74,6 @@ onApplicationSubmit(formData: any) {
 
   copyLink() {
     navigator.clipboard.writeText(window.location.href);
-
+ alert('link copied');
   }
 }
