@@ -1,8 +1,7 @@
 <section class="search-bar-page">
   <div class="container-fluid">
     <div class="nf-banner position-relative">
-      <img src="/images/not-found-banner.jpeg" width="100%" class="" alt="" data-aos="zoom-in"
-        data-aos-delay="300" />
+      <img src="/images/not-found-banner.jpeg" width="100%" class="" alt="" data-aos="zoom-in" data-aos-delay="300" />
     </div>
     <div #searchSection class="py-2"></div>
     <div class="container py-5">
@@ -25,15 +24,14 @@
       @if(!isSearching && results.length > 0) {
       <div class="mt-4">
         <h4 class="mb-3">Results:</h4>
-        <div class="row">
+        <div class="search-results">
           @for(result of results; track result) {
-          <div class="col-12 col-lg-12">
+          <div class="result-item" [routerLink]="'/' +result.item.sub_category_id + '/' + result.item.id">
             <div class="h-100">
               <div class="body">
-                <a class="title" [routerLink]="'/' +result.item.sub_category_id + '/' + result.item.id"
-                  [innerHTML]="result.item.heading | highlightSearch: query"></a>
+                <a class="title" [innerHTML]="result.item.heading | highlightSearch: query"></a>
                 @if(result.matches) {
-                <p class="mb-2" [innerHTML]="result.matches[0].value | highlightSearch:query"></p>
+                <p class="mb-1" [innerHTML]="result.matches[0].value | highlightSearch:query"></p>
                 <!-- <div *ngFor="let match of result.matches">
                   <div [innerHTML]="highlightText(match.value, match.indices)"></div>
                 </div> -->

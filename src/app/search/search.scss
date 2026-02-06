@@ -31,17 +31,17 @@
       color: #333;
       cursor: pointer;
       text-decoration: none;
-      font-size: 20px;
-      font-weight: 500;
+      font-size: 16px;
+      font-weight: 600;
 
-      &:hover {
-        text-decoration: underline;
-      }
+      // &:hover {
+      //   text-decoration: underline;
+      // }
     }
 
     p {
       color: #333;
-      font-size: 18px;
+      font-size: 15px;
     }
 
     a mark,
@@ -58,4 +58,36 @@
 ::ng-deep .highlight {
   background-color: #fdecec;
   color: #ff0000;
+}
+
+.search-results {
+  padding: 0;
+  // border-radius: 8px;
+  background-color: #f9f9f9;
+
+  .result-item {
+    padding: 8px 12px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    border-left: 2px solid transparent;
+    box-sizing: border-box;
+
+    &:hover {
+      background-color: #f1f1f1;
+      border-left: 2px solid #ff0000;
+    }
+
+    &:first-child {
+      // border-radius: 8px 8px 0 0;
+    }
+
+    &:last-child {
+      border-bottom: none;
+      // border-radius: 0 0 8px 8px;
+    }
+
+    &:first-child:last-child {
+      // border-radius: 8px;
+    }
+  }
 }
