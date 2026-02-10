@@ -1938,7 +1938,7 @@
     "id": "odyssey-xf",
     "name": "Odyssey® XF",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-xf.webp",
+    "img_path": "Odyssey-xf.png",
     "alt": "Odyssey-xf",
     "description": "The Odyssey® XF Imaging System from LICORbio™ is the most flexible imaging system on the market",
     "keywords": "Odyssey XF, Odyssey XF Imaging System, LICORbio Odyssey XF, Near-Infrared (NIR) imaging, Chemiluminescent detection, FieldBrite™ technology, two-channel multiplex fluorescence, Chemiluminescent Western blots, nucleic acid gels, and fluorescent protein gels, Image Studio™ Software, Empiria Studio® Software, LI-COR® Acquisition Software, Workflow-driven image acquisition & analysis"
@@ -1947,7 +1947,7 @@
     "id": "odyssey-f",
     "name": "Odyssey® F",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-f.webp",
+    "img_path": "Odyssey-f.png",
     "alt": "Odyssey F",
     "description": "The Odyssey® F Imaging System from LICORbio™ is a state-of-the-art fluorescent imaging system that is built for advanced research and offers speed, sensitivity, and versatility.  It has near-infrared (NIR) lasers and visible fluorescence lasers, which make sure that it can accurately identify things in a wide range of situations.  Odyssey® F comes in both 10-channel imager and 3-channel model versions. This means it may be used for a wide range of investigations, such as quantitative Western blots, plate-based assays, slide imaging, tissue section imaging, and protein gels.  Its excellent optics and high dynamic range make it possible to do exact multiplex analysis, which gives dependable multiplex fluorescence results.  Odyssey® F is designed to be as efficient as possible and also supports high-throughput imaging, which gives researchers data that can be reproduced and published, allowing them to do more in every process.",
     "keywords": "Odyssey F, LICORbio Odyssey F, fluorescent imaging system, near-infrared (NIR) lasers, 10-channel imager, quantitative Western blots, high dynamic range, plate-based assays, slide imaging, 3-channel model, visible fluorescence lasers, high throughput imaging, tissue section imaging, protein gels, multiplex fluorescence"
@@ -1974,7 +1974,7 @@
     "id": "odyssey-m",
     "name": "Odyssey® M",
     "sub_category_id": "li-cor-bio",
-    "img_path": "Odyssey-m.webp",
+    "img_path": "Odyssey-m.png",
     "alt": "Odyssey M",
     "description": "The Odyssey® M Imaging System, produced by LI-COR, is capable of handling high-performance",
     "keywords": "Odyssey M Imaging System, LICORbio Odyssey M, Odyssey M multimodal imager, 19-channel multimodal imager, sCMOS image sensor, 5-micron resolution, line-scanning technology, true six-log dynamic range, onboard chemiluminescence module, Image Studio™ Software, Empiria Studio® Software, LI-COR Acquisition Software"
@@ -1992,7 +1992,7 @@
     "id": "licorbio-reagents-antibodies-consumables",
     "name": "Licor Reagents, Antibodies & Consumables",
     "sub_category_id": "li-cor-bio",
-    "img_path": "licorbio-reagents-consumables.webp",
+    "img_path": "licorbio-reagents-consumables.png",
     "alt": "Licor reagents, antibodies & consumables",
     "description": "The LICORbio Reagents Store has a full line of high-quality reagents that will help you get the",
     "keywords": "Reagents, Reagents Store, LICORbio Reagents Store, LICORbio Reagents, imaging system reagents, reagents for Odyssey and Pearl imaging systems, Antibody Diluents, Blocking Buffers, In-Cell Western Kits, IRDye Infrared Dyes, Secondary Antibodies, Protein Stains, Protein Ladders, Chemiluminescent Reagents, Click Chemistry Reagents"
@@ -2091,7 +2091,7 @@
     "id": "cellrad-plus",
     "name": "CellRad+",
     "sub_category_id": "precision-x-ray",
-    "img_path": "CellRad-plus.jpg",
+    "img_path": "CellRad-plus.png",
     "alt": "CellRad+",
     "keyword": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd",
     "description": "The CellRad+ by Spark Scientific Pvt Ltd is a breakthrough cabinet X-ray irradiator engineered for the modern laboratory."
@@ -2100,7 +2100,7 @@
     "id": "ultra-high-definition-focused-and-whole-body-pet",
     "name": "Ultra-High-Definition Focused and Whole-Body PET",
     "sub_category_id": "mi-labs",
-    "img_path": "Ultra-high-definition focused and whole-body PET.webp",
+    "img_path": "Ultra-high-definition focused and whole-body PET.png",
     "alt": "Ultra-high-definition focused and whole-body PET",
     "keyword": "U-PET system, Ultra-high-definition PET imaging, Focused and whole-body PET, Quantitative 3D functional imaging, High-resolution PET scanner, Sub-millimeter PET imaging (<0.6 mm resolution), Multi-isotope PET imaging, Preclinical PET imaging system, Spark Scientific Pvt Ltd",
     "description": "The future of molecular imaging is here with the MILabs U-PET system provided by Spark Scientific Pvt Ltd"
@@ -2118,7 +2118,7 @@
     "id": "ultra-high-resolution-spect",
     "name": "ultra-high-resolution-spect",
     "sub_category_id": "mi-labs",
-    "img_path": "Ultra-high-resolution SPECT.webp",
+    "img_path": "Ultra-high-resolution SPECT.png",
     "alt": "ultra-high-resolution-spect",
     "keyword": "SPECT system, Ultra-high-resolution SPECT, High-resolution SPECT imaging, Quantitative 3D SPECT imaging, Sub-millimeter SPECT system, Preclinical SPECT imaging, Small animal SPECT scanner, Spark Scientific Pvt Ltd",
     "description": "Preclinical SPECT imaging is redefined by Spark Scientific Pvt Ltd's U-SPECT technology."
@@ -2258,6 +2258,7 @@
     "keyword": "R811 / FR-11 Dual Color Multichannel Fiber Photometry System, dual color fiber photometry system, R811 fiber photometry, multichannel fiber photometry, in vivo fluorescence recording system, neural activity fiber photometry, dual wavelength photometry, buy fiber photometry system, Spark Scientific Pvt Ltd",
     "description": "The R811/FR-11 Dual Color Multichannel Fiber Photometry System from Spark Scientific Pvt Ltd "
   },
+
   {
     "id": "rwd-r821-fr21-tricolor-fiber-photometry-system",
     "name": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System",
@@ -2505,7 +2506,7 @@
     "id": "m1416r-high-speed-benchtop-refrigerated-centrifuge",
     "name": "M1416R High-Speed Benchtop Refrigerated Centrifuge",
     "sub_category_id": "rwd",
-    "img_path": "M1416R-High-Speed.jpg",
+    "img_path": "M1416R-High-Speed.png",
     "alt": "M1416R High-Speed Benchtop Refrigerated Centrifuge",
     "keywords": "M1416R High-Speed Benchtop Refrigerated Centrifuge, M1416R, M1416R benchtop refrigerated centrifuge, high speed benchtop refrigerated centrifuge, lab refrigerated centrifuge, benchtop centrifuge with cooling, buy benchtop refrigerated centrifuge, high performance refrigerated centrifuge, Spark Scientific Pvt Ltd",
     "description": "The M1416R High-Speed Benchtop Refrigerated Centrifuge is a high performance, multifunctional "
@@ -2523,7 +2524,7 @@
     "id": "mouse-tail-vein-injection-imaging",
     "name": "Mouse Tail-Vein Injection Imaging Equipment",
     "sub_category_id": "huayon-biotech",
-    "img_path": "Mouse-Tail-Vein-Injection-Imaging.webp",
+    "img_path": "Mouse-Tail-Vein-Injection-Imaging.png",
     "alt": "Mouse Tail-Vein Injection Imaging Equipment",
     "keywords": "Mouse Tail-vein Injection Imaging Equipment, rat tail vein injection system, tail vein injection apparatus, mouse restrainer for tail vein injection, LED tail vein injection device, small animal injection equipment, mouse vein imaging light, Spark Scientific Pvt Ltd",
     "description": "The Mouse Tail-Vein Injection Imaging Equipment (Model: TVI2100MT) will change the future of small"
@@ -2532,7 +2533,7 @@
     "id": "rodent-gait-analysis-system",
     "name": "Rodent Gait Analysis System",
     "sub_category_id": "huayon-biotech",
-    "img_path": "Rodent-Gait-Analysis-System.webp",
+    "img_path": "Rodent-Gait-Analysis-System.png",
     "alt": "Rodent Gait Analysis System",
     "keywords": "Rodents Gait, rodent gait analysis system, mouse gait analysis, rat gait analysis, rodent locomotion analysis, automated gait analysis for rodents, small animal gait analysis, gait analysis equipment, Spark Scientific Pvt Ltd",
     "description": "Spark Scientific Pvt Ltd’s Rodent Gait Analysis System provides advanced automated gait assessment for "
@@ -2550,7 +2551,7 @@
     "id": "rat-mouse-treadmill",
     "name": "Rat and Mouse Treadmill",
     "sub_category_id": "huayon-biotech",
-    "img_path": "Rat-Mouse-Treadmill.webp",
+    "img_path": "Rat-Mouse-Treadmill.png",
     "alt": "Rat and Mouse Treadmill",
     "keywords": "Rat and Mouse Treadmill, rodent treadmill, rat treadmill, mouse treadmill, animal treadmill, treadmill for rodents, small animal treadmill system, Spark Scientific Pvt Ltd",
     "description": "The Spark Scientific Pvt Ltd advanced Rat and Mouse Treadmill is designed for accurate data collection"
@@ -2577,7 +2578,7 @@
     "id": "heart-and-brain-perfusion-system",
     "name": "Heart and Brain Perfusion System",
     "sub_category_id": "huayon-biotech",
-    "img_path": "Heart-and-Brain-Perfusion-System.webp",
+    "img_path": "Heart-and-Brain-Perfusion-System.png",
     "alt": "Heart and Brain Perfusion System",
     "keywords": "Heart and Brain Perfusion System, heart and brain perfusion system, rodent perfusion system, mouse perfusion apparatus, rat perfusion system, cardiac perfusion system, brain perfusion setup, Spark Scientific Pvt Ltd",
     "description": "The Heart and Brain Perfusion System from Spark Scientific Pvt Ltd offers a complete, self-contained"
@@ -2586,7 +2587,7 @@
     "id": "sleep-deprivation",
     "name": "Sleep Deprivation",
     "sub_category_id": "huayon-biotech",
-    "img_path": "Sleep-Deprivation.webp",
+    "img_path": "Sleep-Deprivation.png",
     "alt": "Sleep Deprivation",
     "keywords": "sleep deprivation system, automated sleep deprivation system, rodent sleep deprivation apparatus, mouse sleep deprivation system, rat sleep deprivation system, sleep fragmentation system, animal sleep deprivation equipment, Spark Scientific Pvt Ltd",
     "description": "Spark Scientific Pvt Ltd has developed a one-of-a-kind Automated Sleep Deprivation System"
@@ -2901,7 +2902,7 @@
     "id": "ichroma-ii",
     "name": "ichroma™ II",
     "sub_category_id": "boditech-med",
-    "img_path": "ichroma-II.jpg",
+    "img_path": "ichroma-II.png",
     "alt": "ichroma™ II",
     "keywords": "ichroma™ II,compact immuno-analyzer, fluorescence and Europium nanoparticle scanning, point-of-care testing (POCT) immunoassay, single-cartridge immunoassay system, rapid biomarker detection, blood / urine specimen analyzer, Boditech,Spark Scientific Pvt",
     "description": "The ichroma™ II by Boditech, which is provided through Spark Scientific, is an innovative, compact immuno-analyzer"
@@ -2910,7 +2911,7 @@
     "id": "afias-1",
     "name": "AFIAS-1",
     "sub_category_id": "boditech-med",
-    "img_path": "afias-1.jpg",
+    "img_path": "afias-1.png",
     "alt": "AFIAS-",
     "keywords": "AFIAS-1, single-channel immunoassay analyzer, fluorescence lateral-flow immunoassay, point-of-care immuno-diagnostics, small clinic/POC lab instrument, capillary blood, serum or plasma sample, Boditech,Spark Scientific Pvt Ltd",
     "description": "Spark Scientific sells the AFIAS-1, a cutting-edge small immunoassay analyser made by Boditech"
@@ -2919,7 +2920,7 @@
     "id": "afias-6",
     "name": "AFIAS-6",
     "sub_category_id": "boditech-med",
-    "img_path": "afias-6.jpg",
+    "img_path": "afias-6.png",
     "alt": "AFIAS-6",
     "keywords": "AFIAS-6,six-channel immunoassay analyzer, six-channel immunoassay analyzer, multi-test simultaneous analysis, capillary blood/serum/plasma testing, Boditech,Spark Scientific Pvt Ltd",
     "description": "Boditech's AFIAS-6, which is sold by Spark Scientific, is a significant advancement in automated"

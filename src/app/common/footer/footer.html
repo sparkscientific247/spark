@@ -11,18 +11,26 @@
         />
       </div>
       <div class="col-md-6">
-    <div class="subscribe-container mb-3">
-    <input
-      type="email"
-      class="email-input form-control"
-      placeholder="Enter email address"
-      aria-label="Enter email address"
-      [(ngModel)]="subscriberEmail"
-    />
-    <i class="fa fa-paper-plane send-icon" (click)="sendEmailToSales()"></i>
+        <div class="subscribe-container mb-3">
+          <input
+            type="email"
+            class="email-input form-control"
+            placeholder="Enter email address"
+            aria-label="Enter email address"
+            [(ngModel)]="subscriberEmail"
+          />
+          <i
+            class="fa fa-paper-plane send-icon"
+            (click)="sendEmailToSales()"
+          ></i>
 
-          <button class="btn subscribe-button"  data-bs-toggle="modal"
-              data-bs-target="#companyProfileModal" type="button" id="button-addon2">
+          <button
+            class="btn subscribe-button"
+            data-bs-toggle="modal"
+            data-bs-target="#companyProfileModal"
+            type="button"
+            id="button-addon2"
+          >
             Company Profile <i class="fa-solid fa-download"></i>
           </button>
 
@@ -92,12 +100,14 @@
             >
           </li>
           <li>
-            <a  routerLink="/life-sciences" class="footer-link my-class"
+            <a routerLink="/life-sciences" class="footer-link my-class"
               >Life Sciences</a
             >
           </li>
           <li>
-            <a  routerLink="/bulk-media" class="footer-link my-class"> Bulk Media</a>
+            <a routerLink="/bulk-media" class="footer-link my-class">
+              Bulk Media</a
+            >
           </li>
         </ul>
       </div>
@@ -107,8 +117,11 @@
         <ul class="list-unstyled">
           <li>
             <p class="mb-1 my-class">
-              Plot No - 5A/10-11, Nacharam, Road-1, Uppal Mandal, Hyderabad -
-              500076
+                Plot No - 5A/10-11, 2nd Floor,
+               IDA Nacharam Road No. 1,<br />
+                Nacharam - Chilka Nagar Road<br />
+                Hyderabad – 500076<br />
+                Telangana
             </p>
           </li>
           <li>
@@ -147,7 +160,11 @@
 
     <div class="floating-contact">
       <a
-        href="https://wa.me/918121248484"  target="_blank"  class="icon whatsapp"  aria-label="WhatsApp">
+        href="https://wa.me/918121248484"
+        target="_blank"
+        class="icon whatsapp"
+        aria-label="WhatsApp"
+      >
         <i class="fab fa-whatsapp"></i>
       </a>
 

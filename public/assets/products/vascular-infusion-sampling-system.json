@@ -47,17 +47,11 @@
       ]
     }
   ],
-  "applications": [
-    {
-      "name": "Applications",
-      "value": [
-        "Pharmacokinetic/Pharmacodynamic (PK/PD) Studies",
-        "Toxicology Studies",
-        "Monitoring Hormonal Levels",
-        "Studies with Long-Duration Infusion"
-      ]
-    }
-  ],
+"specifications": [
+  { "value": ["Rodent Brain Research"] },
+  { "value": ["Fish and Frog Embryology"] },
+  { "value": ["Insect and Nematode Studies"] }
+],
   "id": "vascular-infusion-sampling-system",
   "sub_category_id": "rwd"
 }

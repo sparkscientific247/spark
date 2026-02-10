@@ -41,7 +41,8 @@
       ]
     }
   ],
-  "applications": [
+  "specifications": [
+
     { "value": ["Precision"] },
     { "value": ["Precise Positioning Without Leveling"] },
     { "value": ["Atlas Integration"] },
