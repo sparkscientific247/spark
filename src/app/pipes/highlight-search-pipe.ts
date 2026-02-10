@@ -14,6 +14,7 @@ export class HighlightSearchPipe implements PipeTransform {
       return text;
     }
 
+    text = text.length > 400 ? text.substring(0, 400) + '...' : text;
     // const escapedTerm = searchTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     // Split by commas, trim spaces, and escape regex characters
     const terms = searchTerm
