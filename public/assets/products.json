@@ -1,12 +1,12 @@
 [
   {
     "id": "ms-h-proa",
-    "name": "MS-H-ProA",
+    "name": "MS-H-Proᴬ",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-ProA-1.png",
     "alt": "MS-H-ProA Magnetic Hotplate Stirrer",
-    "keywords": "MS-H-ProA, Magnetic hotplate stirrer, hot plate and magnetic stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, laboratory equipment, digital hot plate, laboratory instruments",
-    "description": "The DLAB MS-H-ProA Magnetic Hotplate Stirrer is a strong digital magnetic stirrer that is "
+    "keywords": "MS-H-Proᴬ, Magnetic hotplate stirrer, hot plate and magnetic stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, laboratory equipment, digital hot plate, laboratory instruments",
+    "description": "The DLAB MS-H-Proᴬ Magnetic Hotplate Stirrer is a strong digital magnetic stirrer that is "
   },
   {
     "id": "ms-h280-pro",
@@ -19,21 +19,21 @@
   },
   {
     "id": "ms-h-pro+",
-    "name": "MS-H-Pro+",
+    "name": "MS-H-Pro⁺",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-Pro-plus-1.webp",
-    "alt": "MS-H-Pro+ Magnetic Hotplate Stirrer with LCD Display and Ceramic-Coated Work Plate",
-    "keywords": "MS-H-Pro+, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, digital control system physical-chemical analysis",
-    "description": "The MS-H-Pro+ Magnetic Hotplate Stirrer by DLAB, which is sold by Spark,"
+    "alt": "MS-H-Pro⁺ Magnetic Hotplate Stirrer with LCD Display and Ceramic-Coated Work Plate",
+    "keywords": "MS-H-Pro⁺, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, digital control system physical-chemical analysis",
+    "description": "The MS-H-Pro⁺ Magnetic Hotplate Stirrer by DLAB, which is sold by Spark,"
   },
   {
     "id": "ms-h-prot",
-    "name": "MS-H-ProT",
+    "name": "MS-H-Proᵀ",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-Prot-1.png",
-    "alt": "MS-H-ProT Magnetic Hotplate Stirrer",
-    "keywords": "MS-H-ProT Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H-ProT, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate",
-    "description": "The MS-H-ProT Magnetic Hotplate Stirrer from DLAB’s advanced laboratory solutions,  "
+    "alt": "MS-H-Proᵀ Magnetic Hotplate Stirrer",
+    "keywords": "MS-H-Proᵀ Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DLAB MS-H-Proᵀ, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate",
+    "description": "The MS-H-Proᵀ Magnetic Hotplate Stirrer from DLAB’s advanced laboratory solutions,  "
   },
   {
     "id": "ms-h-s",
@@ -552,7 +552,7 @@
     "id": "sk-r30s-e",
     "name": "SK-R30S-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30S-E.jpeg",
+    "img_path": "SK-R30S-E.png",
     "alt": "SK-R30S-E",
     "keywords": "SK-R30S-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30S-E is a dependable model from the Deck Rocking Shakers line."
@@ -561,7 +561,7 @@
     "id": "sk-r30l-e",
     "name": "SK-R30L-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30L-E.jpeg",
+    "img_path": "SK-R30L-E.png",
     "alt": "SK-R30L-E",
     "keywords": "SK-R30L-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30L-E is a high-capacity model from the Deck Rocking Shakers line"
@@ -570,7 +570,7 @@
     "id": "sk-r30d-e",
     "name": "SK-R30D-E",
     "sub_category_id": "deck-rocking-shakers",
-    "img_path": "SK-R30D-E.jpeg",
+    "img_path": "SK-R30D-E.png",
     "alt": "SK-R30D-E",
     "keywords": "SK-R30D-E, Deck Rocking Shakers,Diagnostic Labs,  Digital Rocking Shaker Machine, Rocking Shakers, DLAB shakers,  Shakers,laboratory shaker,  laboratory equipment, laboratory instruments",
     "description": "The SK-R30D-E is a high-end model from the Deck Rocking Shakers line. "
@@ -1106,15 +1106,15 @@
     "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
     "description": "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with"
   },
-  {
+{
     "id": "ms-h-prom",
-    "name": "MS-H-ProM",
+    "name": "MS-H-Proᴹ",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H-ProM.png",
-    "alt": "MS-H-ProM",
-    "keywords": "MS-H-ProM, LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H-ProM LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
-    "description": "The MS-H-ProM LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer gives professional"
-  },
+    "alt": "MS-H-Proᴹ",
+    "keywords": "MS-H-Proᴹ, LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H-Proᴹ LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H-Proᴹ LCD Digital Enhanced Magnetic Hotplate Stirrer with Timer gives professional"
+},
   {
     "id": "ms-h280-b100",
     "name": "MS-H280-B100",
@@ -1954,7 +1954,7 @@
   },
   {
     "id": "c-digit-blot-scanner",
-    "name": "C-DiGit Blot Scanner",
+    "name": "C-DiGit® Blot Scanner",
     "sub_category_id": "li-cor-bio",
     "img_path": "c-digit-blot-scanner.webp",
     "alt": "C-DiGit Blot Scanner",
@@ -1999,10 +1999,10 @@
   },
   {
     "id": "atlas-imager-2d-3d-cell-imager",
-    "name": "ATLAS IMAGER - 2D / 3D CELL IMAGER",
+    "name": "Atlas Imager – 2D / 3D Cell Imager",
     "sub_category_id": "li-cor-bio",
     "img_path": "atlas-imager.png",
-    "alt": "Atlas Imager",
+    "alt": "Atlas Imager – 2D / 3D Cell Imager",
     "description": "Experience the evolution in cellular analysis with the ATLAS IMAGER, the leading",
     "keywords": "Atlas Imaging System, LICORbio Atlas, 2D and 3D cell imaging, High-throughput cell imaging, Multiplexed fluorescence imaging, Z-stack imaging system, Whole-plate imaging, Spatial biology imaging, Cell-based screening instrument"
   },
@@ -2116,7 +2116,7 @@
   },
   {
     "id": "ultra-high-resolution-spect",
-    "name": "ultra-high-resolution-spect",
+    "name": "Ultra-High-Resolution-SPECT",
     "sub_category_id": "mi-labs",
     "img_path": "Ultra-high-resolution SPECT.png",
     "alt": "ultra-high-resolution-spect",

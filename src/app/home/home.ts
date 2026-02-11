@@ -18,15 +18,15 @@ export class Home implements OnInit {
   heroSlides = [
     {
       desktop: {
-        bg: 'images/home-page/banners/bulk-media.png',
-        img: 'images/home-page/banners/bulk-media-inner.png',
+        bg: 'images/h-slider/spark_bg_01.png',
+        img: 'images/h-slider/spark_info_01.png',
         animation: 'blur-top',
         button: 'Know More',
         route: '/contact-us',
       },
       mobile: {
-        bg: 'images/home-page/banners/mobile/bulku-media-bg.png',
-        img: 'images/home-page/banners/mobile/bulku-media-text.png',
+        bg: 'images/h-slider/spark_bg-mobile_01.png',
+        img: 'images/h-slider/spark_info_mobile_01.png',
         animation: 'blur-top',
         button: 'Know More',
         route: '/contact-us',
@@ -34,15 +34,15 @@ export class Home implements OnInit {
     },
     {
       desktop: {
-        bg: 'images/home-page/banners/updated-dlab-bg.jpg',
-        img: 'images/home-page/banners/Updated_GLI.png',
+        bg: 'images/h-slider/spark_bg_02.png',
+        img: 'images/h-slider/spark_info_02.png',
         animation: 'blur-left',
         button: 'Know More',
         route: '/contact-us',
       },
       mobile: {
-        bg: 'images/home-page/banners/mobile/dlab-bg.png',
-        img: 'images/home-page/banners/mobile/dlab-text.png',
+        bg: 'images/h-slider/spark_bg-mobile_02.png',
+        img: 'images/h-slider/spark_info_mobile_02.png',
         animation: 'blur-top',
         button: 'Know More',
         route: '/contact-us',
@@ -50,15 +50,15 @@ export class Home implements OnInit {
     },
     {
       desktop: {
-        bg: 'images/home-page/banners/updated-licor-bg.jpg',
-        img: 'images/home-page/banners/updated_life-science-09.png',
+        bg: 'images/h-slider/spark_bg_03.png',
+        img: 'images/h-slider/spark_info_03.png',
         animation: 'blur-right',
         button: 'Know More',
         route: '/contact-us',
       },
       mobile: {
-        bg: 'images/home-page/banners/mobile/ls-bg.png',
-        img: 'images/home-page/banners/mobile/ls-text.png',
+        bg: 'images/h-slider/spark_bg-mobile_03.png',
+        img: 'images/h-slider/spark_info_mobile_03.png',
         animation: 'blur-top',
         button: 'Know More',
         route: '/contact-us',
@@ -66,15 +66,15 @@ export class Home implements OnInit {
     },
     {
       desktop: {
-        bg: 'images/home-page/banners/columns-and-consumables-bg.png',
-        img: 'images/home-page/banners/columns-and-consumables-content.png',
+        bg: 'images/h-slider/spark_bg_04.png',
+        img: 'images/h-slider/spark_info_04.png',
         animation: 'blur-bottom',
         button: 'Know More',
         route: '/contact-us',
       },
       mobile: {
-        bg: 'images/home-page/banners/candc-bg.png',
-        img: 'images/home-page/banners/candc-content-m.png',
+        bg: 'images/h-slider/spark_bg-mobile_04.png',
+        img: 'images/h-slider/spark_info_mobile_04.png',
         animation: 'blur-top',
         button: 'Know More',
         route: '/contact-us',

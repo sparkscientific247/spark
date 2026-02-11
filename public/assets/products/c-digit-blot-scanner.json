@@ -1,14 +1,14 @@
 {
-  "meta": {
-    "title": "C-DiGit | Life Sciences | Spark Scientific Pvt Ltd",
-    "description": "C-DiGit Blot Scanner by Spark Scientific Pvt Ltd delivers compact, digital chemiluminescent imaging with film-free operation, providing quick, accurate Western blot results every time.",
-    "keywords": "C-DiGit Blot Scanner, LICORbio C-DiGit, C-DiGit Gel Scanner, C-DiGit Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
+ "meta": {
+    "title": "C-DiGit® | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "C-DiGit® Blot Scanner by Spark Scientific Pvt Ltd delivers compact, digital chemiluminescent imaging with film-free operation, providing quick, accurate Western blot results every time.",
+    "keywords": "C-DiGit® Blot Scanner, LI-COR® C-DiGit®, C-DiGit® Gel Scanner, C-DiGit® Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR® Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
   },
-  "heading": "C-DiGit Blot Scanner",
+  "heading": "C-DiGit® Blot Scanner",
   "sub_heading": "Imaging System",
   "overview": [
-    "The C-DiGit® Blot Scanner is made for labs who want to be efficient and stay within their budget. It lets you do advanced digital chemiluminescent blot imaging. The LICORbio™  C-DiGit®  system makes your digital blot-to-report workflow easier by giving you clear, high-quality Western blot data with a low-noise CCD detector that you can trust. Use it with the C-DiGit® Gel Scanner to take pictures of protein blots and nucleic acid gels in a flexible way. The C-DiGit® Western blot scanner works with Image Studio™, LI-COR™ Acquisition Software, and Empiria Studio® Software. It makes sure that every time you use it, you get accurate, publication-ready photos. This powerful, easy-to-use imaging solution from LICORbio™ will modernize your lab, give new users more power, and help you save money on lab expenditures. It's perfect for teaching labs, research groups, and any lab that needs reliable findings quickly and efficiently. Get digital blot imaging technology within reach today."
-   ],
+    "The C-DiGit® Blot Scanner is designed for labs that want efficiency while staying within budget. It enables advanced digital chemiluminescent blot imaging. The LI-COR® C-DiGit® system simplifies your digital blot-to-report workflow by delivering clear, high-quality Western blot data using a trusted low-noise CCD detector. Use it with the C-DiGit® Gel Scanner to capture protein blots and nucleic acid gels with flexibility. The C-DiGit® Western blot scanner integrates with Image Studio™, LI-COR® Acquisition Software, and Empiria Studio® Software to ensure accurate, publication-ready images every time. This powerful, easy-to-use imaging solution from LI-COR® modernizes your lab, empowers new users, and helps reduce lab expenditures. It is ideal for teaching labs, research groups, and any lab that requires reliable results quickly and efficiently. Bring digital blot imaging technology within reach today."
+  ],
   "product_images": [
     {
       "src": "c-digit-blot-scanner.webp",
@@ -23,12 +23,12 @@
       "alt": "Applications Image"
     },
       "value": [
-        "Digital Western blot imaging",
+       "Digital Western blot imaging",
         "Chemiluminescent blot imaging",
-        "Budget-friendly imaging for labs",
-        "Combined imaging of protein blots and nucleic acid gels (with DiGit Duo)",
+        "Cost-effective imaging for laboratories",
+        "Combined imaging of protein blots and nucleic acid gels (with C-DiGit® Gel Scanner or DiGit® Duo)",
         "Streamlined blot-to-report workflow",
-        "Suitable for teaching and research labs"
+        "Suitable for teaching and research laboratories"
       ]
     }
   ],

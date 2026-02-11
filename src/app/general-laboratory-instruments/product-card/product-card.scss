@@ -75,4 +75,17 @@
       }
     }
   }
+  /* Hide Read More by default */
+.read-more-link {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+/* Show on card hover */
+.product-card:hover .read-more-link {
+  opacity: 1;
+  visibility: visible;
+}
+
 }

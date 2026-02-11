@@ -11,68 +11,59 @@ import { Seo } from '../../services/seo';
   styleUrl: './life-sciences.scss',
 })
 export class LifeSciences {
-  brands = [
-    {
-      title: 'LI-COR Bio',
-      image: '/images/vertical/brand-logos/multirad-225.png',
-      description:
-        'Innovators in life science imaging and biosciences, known for precise protein and nucleic acid analysis systems.',
-    },
-    {
-      title: 'Precision X-Ray',
-      image: '/images/vertical/brand-logos/Precision-Logo-Dark.svg',
-      description:
-        'Leaders in preclinical X-ray and irradiation systems for advanced research and radiation studies.',
-    },
-    {
-      title: 'MI Labs',
-      image: '/images/vertical/brand-logos/MI-LABS.png',
-      description:
-        'Pioneers in multi-modality imaging solutions for molecular imaging and preclinical research.',
-    },
-    {
-      title: 'Lambert',
-      image: '/images/vertical/brand-logos/LAMBERT.png',
-      description:
-        'Specialists in fluorescence lifetime imaging and high-speed imaging technologies.',
-    },
-    {
-      title: 'RWD',
-      image: '/images/vertical/brand-logos/RWD.png',
-      description:
-        'Comprehensive provider of laboratory and animal research equipment with global recognition.',
-    },
-    {
-      title: 'Huayon Biotech',
-      image: '/images/vertical/brand-logos/HUAYON-BIOTECH.png',
-      description:
-        'Dedicated to developing advanced biomedical instruments for molecular diagnostics and life science research.',
-    },
-    {
-      title: 'ServiceBio',
-      image: '/images/vertical/brand-logos/SERVICE BIO.png',
-      description:
-        'Trusted manufacturer of laboratory instruments and consumables for histology, molecular biology, and imaging.',
-    },
-    {
-      title: 'Zybio',
-      image: '/images/vertical/brand-logos/ZYBIO.png',
-      description:
-        'Developer of cutting-edge in-vitro diagnostic solutions for clinical and molecular testing.',
-    },
-    {
-      title: 'Rayto',
-      image: '/images/vertical/brand-logos/RAY-TO.png',
-      description:
-        'Provider of reliable clinical diagnostic analyzers and laboratory automation systems.',
-    },
-    {
-      title: 'Boditech Med',
-      image: '/images/vertical/brand-logos/BODITECH.png',
-      description:
-        'Global leader in point-of-care diagnostic devices for rapid and accurate clinical testing.',
-    },
-  ];
+ brands = [
+  {
+    title: 'LI-COR Bio',
+    image: '/images/vertical/brand-logos/multirad-225.png',
+    description: 'Advanced imaging solutions for life sciences'
+  },
+  {
+    title: 'Precision X-Ray',
+    image: '/images/vertical/brand-logos/Precision-Logo-Dark.svg',
+    description: 'Precision X-ray irradiation for research'
+  },
+  {
+    title: 'MI Labs',
+    image: '/images/vertical/brand-logos/MI-LABS.png',
+    description: 'High-resolution preclinical molecular imaging systems'
+  },
+  {
+    title: 'Lambert',
+    image: '/images/vertical/brand-logos/LAMBERT.png',
+    description: 'Ultra-sensitive bioluminescence imaging technologies'
+  },
+  {
+    title: 'RWD',
+    image: '/images/vertical/brand-logos/RWD.png',
+    description: 'Advanced tools for neuroscience research'
+  },
+  {
+    title: 'Huayon Biotech',
+    image: '/images/vertical/brand-logos/HUAYON-BIOTECH.png',
+    description: 'Reliable biotech instruments for laboratories'
+  },
+  {
+    title: 'Servicebio',
+    image: '/images/vertical/brand-logos/SERVICE BIO.png',
+    description: 'Comprehensive histology and research services'
+  },
+  {
+    title: 'Zybio',
+    image: '/images/vertical/brand-logos/ZYBIO.png',
+    description: 'Intelligent automation for diagnostic laboratories'
+  },
+  {
+    title: 'Rayto',
+    image: '/images/vertical/brand-logos/RAY-TO.png',
+    description: 'Reliable instruments for clinical diagnostics'
+  },
+  {
+    title: 'Boditech Med',
+    image: '/images/vertical/brand-logos/BODITECH.png',
+    description: 'Rapid diagnostics for timely decisions'
+  }
+];
+
   activeBrand: string = '';
   selectedBrand: string = '';
 

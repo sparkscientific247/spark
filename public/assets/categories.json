@@ -7,16 +7,24 @@
     "type_id": "general-lab-instruments"
   },
   {
-    "id": "overhead-stirrers",
-    "name": "Overhead Stirrers",
-    "img_path": "Overhead-Stirrers.svg",
+    "id": "rotary-evaporators",
+    "name": "Rotary Evaporators",
+    "img_path": "Rotary-Evaporators.svg",
+    "type": "General Lab Instruments",
+    "type_id": "general-lab-instruments"
+  },
+
+  {
+    "id": "shakers",
+    "name": "Shakers",
+    "img_path": "Shakers.svg",
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
   {
-    "id": "rotary-evaporators",
-    "name": "Rotary Evaporators",
-    "img_path": "Rotary-Evaporators.svg",
+    "id": "liquid-handling",
+    "name": "Liquid Handling",
+    "img_path": "Liquid-Handling.svg",
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
@@ -27,20 +35,7 @@
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
-  {
-    "id": "thermal-control",
-    "name": "Thermal Control",
-    "img_path": "Thermal-Control.svg",
-    "type": "General Lab Instruments",
-    "type_id": "general-lab-instruments"
-  },
-  {
-    "id": "shakers",
-    "name": "Shakers",
-    "img_path": "Shakers.svg",
-    "type": "General Lab Instruments",
-    "type_id": "general-lab-instruments"
-  },
+
   {
     "id": "mixers-rotators",
     "name": "Mixers & Rotators",
@@ -48,6 +43,37 @@
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
+    {
+    "id": "electrochemistry",
+    "name": "Electrochemistry",
+    "img_path": "Electrochemistry.svg",
+    "type": "General Lab Instruments",
+    "type_id": "general-lab-instruments"
+  },
+  {
+    "id": "benchtop-analyser",
+    "name": "Benchtop Analyser",
+    "img_path": "Benchtop-Analyser.svg",
+    "type": "General Lab Instruments",
+    "type_id": "general-lab-instruments"
+  },
+
+  {
+    "id": "thermal-control",
+    "name": "Thermal Control",
+    "img_path": "Thermal-Control.svg",
+    "type": "General Lab Instruments",
+    "type_id": "general-lab-instruments"
+  },
+
+  {
+    "id": "overhead-stirrers",
+    "name": "Overhead Stirrers",
+    "img_path": "Overhead-Stirrers.svg",
+    "type": "General Lab Instruments",
+    "type_id": "general-lab-instruments"
+  },
+
   {
     "id": "thermal-cyclers-rt-pcr",
     "name": "Thermal Cyclers & RT-PCR",
@@ -62,27 +88,8 @@
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
-  {
-    "id": "liquid-handling",
-    "name": "Liquid Handling",
-    "img_path": "Liquid-Handling.svg",
-    "type": "General Lab Instruments",
-    "type_id": "general-lab-instruments"
-  },
-  {
-    "id": "electrochemistry",
-    "name": "Electrochemistry",
-    "img_path": "Electrochemistry.svg",
-    "type": "General Lab Instruments",
-    "type_id": "general-lab-instruments"
-  },
-  {
-    "id": "benchtop-analyser",
-    "name": "Benchtop Analyser",
-    "img_path": "Benchtop-Analyser.svg",
-    "type": "General Lab Instruments",
-    "type_id": "general-lab-instruments"
-  },
+
+
   {
     "id": "instruments",
     "name": "Instruments",
@@ -97,7 +104,7 @@
     "type": "columns-consumables",
     "type_id": "columns-consumables"
   },
-   {
+  {
     "id": "bulk-media",
     "name": "Bluk media",
     "img_path": "",

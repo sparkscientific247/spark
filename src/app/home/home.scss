@@ -446,8 +446,8 @@
 
     img {
       position: absolute;
-      bottom: 20%;
-      left: 10%;
+      bottom: 10%;
+      left: 7%;
       width: 85%;
       opacity: 0; // start invisible
       filter: blur(40px); // start blurred
@@ -471,17 +471,17 @@
   }
   .hero-btn {
     position: absolute;
-    bottom:25%;
-    left: 19%;
-
-    background-color: #ff0000;
+    bottom: 9%;
+    left: 11%;
+    background-color: #333;
     color: #fff;
     font-size: 16px;
     border: none;
-    border-radius: 0px;
-    font-weight: 600;
-    padding: 8px 18px;
+    font-weight: 300;
+    padding: 9px 28px;
     z-index: 3;
+    text-transform: uppercase;
+    border-radius: 20px;
   }
 }
 .hero-slider .slick-active img {
@@ -518,7 +518,7 @@
 }
 ::ng-deep .slick-prev:before,
 ::ng-deep .slick-next:before {
-  color: #ff0000; // change arrow color (try #000 if bg is light)
+  color: #333; // change arrow color (try #000 if bg is light)
   font-size: 22px; // optional: make arrows bigger
   opacity: 1; // ensure visible
 }
@@ -609,8 +609,11 @@
 
 @media screen and (max-width: 765px) {
   .hero-slider .hero-btn {
-    bottom: 6%;
-    right: 35%;
+    bottom: 4%;
+    left: 30%;
+    font-size: 14px;
+    padding: 6px 24px;
+    text-transform: uppercase;
   }
   .vertical-card {
     margin: 0px 20px;
