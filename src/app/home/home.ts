@@ -22,14 +22,14 @@ export class Home implements OnInit {
         img: 'images/h-slider/spark_info_01.png',
         animation: 'blur-top',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/general-lab-instruments',
       },
       mobile: {
         bg: 'images/h-slider/spark_bg-mobile_01.png',
         img: 'images/h-slider/spark_info_mobile_01.png',
         animation: 'blur-top',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/general-lab-instruments',
       },
     },
     {
@@ -38,14 +38,14 @@ export class Home implements OnInit {
         img: 'images/h-slider/spark_info_02.png',
         animation: 'blur-left',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/columns-and-consumables',
       },
       mobile: {
         bg: 'images/h-slider/spark_bg-mobile_02.png',
         img: 'images/h-slider/spark_info_mobile_02.png',
         animation: 'blur-top',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/columns-and-consumables',
       },
     },
     {
@@ -54,14 +54,14 @@ export class Home implements OnInit {
         img: 'images/h-slider/spark_info_03.png',
         animation: 'blur-right',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/life-sciences',
       },
       mobile: {
         bg: 'images/h-slider/spark_bg-mobile_03.png',
         img: 'images/h-slider/spark_info_mobile_03.png',
         animation: 'blur-top',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/life-sciences',
       },
     },
     {
@@ -70,14 +70,14 @@ export class Home implements OnInit {
         img: 'images/h-slider/spark_info_04.png',
         animation: 'blur-bottom',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/bulk-media',
       },
       mobile: {
         bg: 'images/h-slider/spark_bg-mobile_04.png',
         img: 'images/h-slider/spark_info_mobile_04.png',
         animation: 'blur-top',
         button: 'Know More',
-        route: '/contact-us',
+        route: '/bulk-media',
       },
     },
     {
@@ -99,17 +99,20 @@ export class Home implements OnInit {
   ];
 
   // ================= HERO SLICK CONFIG =================
-  slickConfig = {
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    autoplay: true,
-    autoplaySpeed: 4000,
-    dots: false,
-    arrows: true,
-    infinite: true,
-    fade: true,
-    pauseOnHover: false,
-  };
+slickConfig = {
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  autoplay: true,
+  autoplaySpeed: 9000, // 15000 ms = 15 seconds
+  dots: false,
+  arrows: true,
+  infinite: true,
+  fade: true,           // smooth fade effect
+  pauseOnHover: false,
+  cssEase: 'ease-in-out' // smoother transition
+};
+
+
 
   // ================= BRAND SLIDERS =================
   topBrands: string[] = [

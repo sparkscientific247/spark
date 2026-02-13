@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "MS-T-S15 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "title": "MS-T-S15 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
     "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
-    "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    "keywords": "MS-T-S15, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
   },
   "heading": "MS-T-S15",
-  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
   "overview": [
     "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
   ],
@@ -87,5 +87,5 @@
     }
   ],
   "id": "ms-t-s15",
-  "sub_category_id": "magnetic-stirrers"
+  "sub_category_id": "multi-channel-stirrers"
 }

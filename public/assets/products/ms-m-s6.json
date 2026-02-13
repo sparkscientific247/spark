@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "MS-M-S6 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
+    "title": "MS-M-S6 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
     "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
-    "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    "keywords": "MS-M-S6, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
   },
   "heading": "MS-M-S6",
-  "sub_heading": "Magnetic Stirrers (Non-Heating)",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
   "overview": [
     "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
   ],
@@ -91,5 +91,5 @@
     }
   ],
   "id": "ms-m-s6",
-  "sub_category_id": "magnetic-stirrers"
+  "sub_category_id": "multi-channel-stirrers"
 }

@@ -17,6 +17,34 @@ constructor(private router: Router, private renderer: Renderer2) {
       const url = event.urlAfterRedirects || event.url;
       console.log('Current route:', url);
 
+
+      /*  REMOVE OLD SCHEMA */
+        const existingSchema = document.getElementById('page-schema');
+        if (existingSchema) {
+          existingSchema.remove();
+        }
+
+         /* ADD NEW SCHEMA */
+        const schema = {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'Spark Scientific Pvt. Ltd',
+          url: 'https://sparksci.in' + url,
+          potentialAction: {
+            '@type': 'SearchAction',
+            target: 'https://sparksci.in/search?q={search_term_string}',
+            'query-input': 'required name=search_term_string',
+          },
+        };
+
+        const script = this.renderer.createElement('script');
+        script.type = 'application/ld+json';
+        script.id = 'page-schema';
+        script.text = JSON.stringify(schema);
+        this.renderer.appendChild(document.head, script);
+
+        /*  BACKGROUND LOGIC (UNCHANGED)*/
+
       // Routes that should show the default background image
       const showImageRoutes = [
         '/home',

@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-    "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
-    "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
-  },
-  "heading": "DMS4-550",
+    "title": "DMS7-550M - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy DMS7-550M Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
+    "keywords": "DMS7-550M, LCD Glass Ceramic Heating Magnetic Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate,  DMS7-550M Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+   },
+  "heading": "DMS7-550M",
   "sub_heading": "Magnetic Hotplate Stirrer",
   "overview": [
-    "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
-  ],
+    "The DMS7-550M LCD Glass Ceramic Heating Magnetic Stirrer with Timer is ideal for precision and power in laboratory applications. The large 7-inch glass ceramic plate provides both excellent chemical resistance and even heating up to 550°C. It is capable of stirring viscous samples up to 20L in a speed range of 50–1500 rpm, thanks to its advanced brushless DC motor. The clear LCD displays real-time speed, temperature and timer settings (1min–99h59min) and the safety features, including over-temperature protection and 'HOT' warnings, make it safe to use. Excellent for research, pharmaceutical and industrial labs where temperature-controlled stirring is needed."
+   ],
   "product_images": [
     {
       "src": "DMS7-550M(MS7-H550-Pro).png",
@@ -22,97 +22,74 @@
 
   "features": [
     {
-      "name": "Performance",
-      "value": [
-        "Wide speed range of 50–1500 rpm with smooth stirring performance",
-        "Precise temperature control up to 550°C for diverse applications",
-        "High efficiency mixing with strong magnetic force",
-        "Suitable for both aqueous and viscous laboratory samples"
-      ]
-    },
-    {
-      "name": "Design",
-      "value": [
-        "Glass ceramic work plate with superior heat transfer and corrosion resistance",
-        "LCD digital display for speed and temperature monitoring",
-        "Integrated digital control system for accuracy and ease of use",
-        "Compact, ergonomic design ideal for benchtop use"
-      ]
-    },
-    {
-      "name": "Safety",
-      "value": [
-        "Overheating protection ensures operator safety during operation",
-        "‘HOT’ surface warning indicator above 50°C",
-        "Reliable brushless DC motor for spark-free, maintenance-free use",
-        "Robust, lab-grade construction for continuous safe operation"
-      ]
-    }
+    "name": "Functionality",
+    "value": [
+      "Speed range: 50–1500 rpm.",
+      "Smooth and stable stirring operation.",
+      "Accurate temperature control - 550°C.",
+      "High viscosity sample capacity.",
+      "Excellent for 20L sample volumes."
+    ]
+  },
+  {
+    "name": "Format",
+    "value": [
+      "7 inch glass ceramic work plate.",
+      "Excellent chemical and thermal stability.",
+      "The LCD display shows speed, temperature and time.",
+      "Built in timer: 1 minute to 99 hours 59 minutes.",
+      "Compact and space efficient benchtop format."
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Over temperature protection.",
+      "“HOT” warning if the surface exceeds 50°C.",
+      "Brushless DC motor with spark free and maintenance free operation.",
+      "Dual safety circuits."
+    ]
+  }
   ],
-  "specifications": [
-    {
-      "name": "Functionality",
-      "value": [
-        { "key": "Stirring Speed", "value": "50–1500 rpm" },
-        {
-          "key": "Heating Temperature Range",
-          "value": "Room temperature – 550°C"
-        },
-        {
-          "key": "Control Type",
-          "value": "Digital LCD control for temperature and speed"
-        },
-        {
-          "key": "Timer Function",
-          "value": "Built-in timer for enhanced lab workflow"
-        }
-      ]
-    },
-    {
-      "name": "Applications",
-      "value": [
-        {
-          "value": "Ideal for chemical synthesis, academic research, and industrial laboratories"
-        },
-        {
-          "value": "Efficient for solution heating, reagent preparation, and sample mixing"
-        },
-        {
-          "value": "Supports experiments requiring precise temperature stability"
-        },
-        {
-          "value": "Designed for both routine and advanced laboratory processes"
-        }
-      ]
-    },
-    {
-      "name": "Physical Structure",
-      "value": [
-        { "key": "Work Plate Material", "value": "Glass ceramic" },
-        { "key": "Max. Stirring Quantity (H₂O)", "value": "10 L" },
-        { "key": "Weight", "value": "2.2 kg" },
-        { "value": "Compact benchtop structure with durable housing" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Motor Type",
-          "value": "Brushless DC motor for quiet, long-lasting operation"
-        },
-        {
-          "key": "Over-Temperature Protection",
-          "value": "Automatic system with error detection"
-        },
-        {
-          "key": "Residual Heat Warning",
-          "value": "‘HOT’ indicator activates above 50°C"
-        },
-        { "value": "Safe for continuous daily laboratory use" }
-      ]
-    }
-  ],
+ "specifications": [
+  {
+    "name": "Performance",
+    "value": [
+      { "key": "Speed Range", "value": "50–1500 rpm" },
+      { "key": "Heating Range", "value": "Room temperature – 550°C" },
+      { "key": "Timer", "value": "1 minute – 99 hours 59 minutes" },
+      { "key": "Display", "value": "Clear LCD for easy monitoring." }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      { "key": "Synthesis", "value": "Suitable for chemical synthesis" },
+      { "key": "Research", "value": "Ideal for academic research" },
+      { "key": "Industry", "value": "Fits industrial laboratory needs" },
+      { "key": "Viscosity", "value": "Works well with high-viscosity samples" }
+    ]
+  },
+  {
+    "name": "Physical",
+    "value": [
+      { "key": "Work Plate", "value": "184 × 184 mm" },
+      { "key": "Plate Material", "value": "Glass ceramic" },
+      { "key": "Max Stirring Volume", "value": "20 L" },
+      { "key": "Design", "value": "Compact benchtop footprint" }
+    ]
+  },
+  {
+    "name": "Power and Safety",
+    "value": [
+      { "key": "Motor Type", "value": "Brushless DC" },
+      { "key": "Power", "value": "1200 W" },
+      { "key": "Safety", "value": "CE / cTUVus / FCC" },
+      { "key": "Overheating Protection", "value": "580°C" },
+      { "key": "Residual Heat Warning", "value": "50°C" }
+    ]
+  }
+],
   "id": "dms7-550m",
   "sub_category_id": "magnetic-hotplate-stirrer"
 }

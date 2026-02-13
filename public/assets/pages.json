@@ -9828,136 +9828,95 @@
         "id": "dm0506",
         "sub_category_id": "low-speed-centrifuges"
     },
+   {
+  "meta": {
+    "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
+    "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
+  },
+  "heading": "DMS4-550",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
+   ],
+  "product_images": [
     {
-        "meta": {
-            "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-            "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
-            "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
-        },
-        "heading": "DMS4-550",
-        "sub_heading": "Magnetic Hotplate Stirrer",
-        "overview": [
-            "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
-        ],
-        "product_images": [
-            {
-                "src": "DHP4-550.png",
-                "alt": "DMS4-550"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Wide speed range of 50–1500 rpm with smooth stirring performance",
-                    "Precise temperature control up to 550°C for diverse applications",
-                    "High efficiency mixing with strong magnetic force",
-                    "Suitable for both aqueous and viscous laboratory samples"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Glass ceramic work plate with superior heat transfer and corrosion resistance",
-                    "LCD digital display for speed and temperature monitoring",
-                    "Integrated digital control system for accuracy and ease of use",
-                    "Compact, ergonomic design ideal for benchtop use"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Overheating protection ensures operator safety during operation",
-                    "‘HOT’ surface warning indicator above 50°C",
-                    "Reliable brushless DC motor for spark-free, maintenance-free use",
-                    "Built with robust, lab-grade materials for continuous safe operation"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Stirring Speed",
-                        "value": "50–1500 rpm"
-                    },
-                    {
-                        "key": "Heating Temperature Range",
-                        "value": "Room temperature – 550°C"
-                    },
-                    {
-                        "key": "Control System",
-                        "value": "Digital LCD control for temperature and speed"
-                    },
-                    {
-                        "key": "Timer Function",
-                        "value": "Built-in timer for enhanced lab workflow"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "Ideal for chemical synthesis, academic research, and industrial labs"
-                    },
-                    {
-                        "value": "Efficient for solution heating, reagent preparation, and sample mixing"
-                    },
-                    {
-                        "value": "Supports experiments requiring precise temperature stability"
-                    },
-                    {
-                        "value": "Designed for both routine and advanced laboratory processes"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Glass ceramic"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "2.2 kg"
-                    },
-                    {
-                        "key": "Max. Stirring Quantity (H₂O)",
-                        "value": "10 L"
-                    },
-                    {
-                        "key": "Structure",
-                        "value": "Compact benchtop design with durable housing"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor for quiet, long-lasting operation"
-                    },
-                    {
-                        "key": "Over-Temperature Protection",
-                        "value": "Integrated system with error detection"
-                    },
-                    {
-                        "key": "Residual Heat Warning",
-                        "value": "‘HOT’ indicator when surface exceeds 50°C"
-                    },
-                    {
-                        "value": "Safe for continuous daily laboratory use"
-                    }
-                ]
-            }
-        ],
-        "id": "dms4-550",
-        "sub_category_id": "magnetic-hotplate-stirrer"
+      "src": "DMS4-550(MS4-H550-Pro).png",
+      "alt": "DMS4-550"
+    }
+  ],
+
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range of 50–1500 rpm with smooth stirring performance",
+        "Precise temperature control up to 550°C for diverse applications",
+        "High efficiency mixing with strong magnetic force",
+        "Suitable for both aqueous and viscous laboratory samples"
+      ]
     },
+    {
+      "name": "Design",
+      "value": [
+        "Glass ceramic work plate with superior heat transfer and corrosion resistance",
+        "LCD digital display for speed and temperature monitoring",
+        "Integrated digital control system for accuracy and ease of use",
+        "Compact, ergonomic design ideal for benchtop use"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overheating protection ensures operator safety during operation",
+        "‘HOT’ surface warning indicator above 50°C",
+        "Reliable brushless DC motor for spark-free, maintenance-free use",
+        "Built with robust, lab-grade materials for continuous safe operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "50–1500 rpm" },
+        { "key": "Heating Temperature Range", "value": "Room temperature – 550°C" },
+        { "key": "Control System", "value": "Digital LCD control for temperature and speed" },
+        { "key": "Timer Function", "value": "Built-in timer for enhanced lab workflow" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for chemical synthesis, academic research, and industrial labs" },
+        { "value": "Efficient for solution heating, reagent preparation, and sample mixing" },
+        { "value": "Supports experiments requiring precise temperature stability" },
+        { "value": "Designed for both routine and advanced laboratory processes" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Material", "value": "Glass ceramic" },
+        { "key": "Weight", "value": "2.2 kg" },
+        { "key": "Max. Stirring Quantity (H₂O)", "value": "10 L" },
+        { "key": "Structure", "value": "Compact benchtop design with durable housing" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor for quiet, long-lasting operation" },
+        { "key": "Over-Temperature Protection", "value": "Integrated system with error detection" },
+        { "key": "Residual Heat Warning", "value": "‘HOT’ indicator when surface exceeds 50°C" },
+        { "value": "Safe for continuous daily laboratory use" }
+      ]
+    }
+  ],
+  "id": "dms4-550",
+ "sub_category_id": "magnetic-hotplate-stirrer"
+},
     {
         "meta": {
             "title": "DMS4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
@@ -10094,143 +10053,128 @@
         "sub_category_id": "magnetic-stirrers"
     },
     {
-        "meta": {
-            "title": "DMS5-280\/120 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-            "description": "Efficient and durable DMS5-280\/120 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd. Ideal for precise lab mixing and heating needs.",
-            "keywords": "DMS5-280\/120, Magnetic hotplate stirrer, LED Heating Magnetic Stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-280\/120 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
-        },
-        "heading": "DMS5-280\/120",
-        "sub_heading": "Magnetic Hotplate Stirrer",
-        "overview": [
-            "The DMS5-280\/120 LED Digital Magnetic Hotplate Stirrer is a dependable lab hotplate mixer that works well for heating and stirring things exactly.  It has a ceramic-coated aluminum plate that makes sure heat moves quickly, resists rust, and lasts a long time.  It works well for a wide range of laboratory applications because it can go from 200 to 1500 rpm and can handle overheat protection up to 320°C.  The LED digital display lets you see the speed and temperature in real time, and the PT1000 dual sensor design lets you accurately adjust the temperature of the lab stirrer.  The DMS5-280\/120 is the best digital magnetic stirrer for research and industrial use since it is small, strong, and easy to use."
-        ],
-        "product_images": [
-            {
-                "src": "DMS5-280_120.png",
-                "alt": "DMS5-280\/120"
-            },
-            {
-                "src": "DMS5-280_120-2.png",
-                "alt": "DMS5-280\/120"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Wide speed range of 200–1500 rpm with smooth, stable stirring",
-                    "Precise temperature control up to 280°C (DMS5-280) and 120°C (DMS5-120)",
-                    "Dual temperature sensor bracket with PT1000 for high accuracy",
-                    "Strong magnetic force suitable for routine and advanced laboratory applications"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Ceramic-coated aluminum disc for fast heat transfer and corrosion resistance",
-                    "Touch control panel with sound prompts and LED display for speed and temperature",
-                    "Compact, ergonomic design available in Ø280 mm and Ø120 mm modules",
-                    "User-friendly operation with indicator lights for heating and stirring"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Residual heat warning: 'HOT' display when plate temperature exceeds 50°C",
-                    "Brushless DC motor ensures safe, long-lasting, and maintenance-free performance",
-                    "Built-in safety functions protect users during daily lab operations",
-                    "Safe and reliable for continuous laboratory use"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Stirring Speed",
-                        "value": "200–1500 rpm"
-                    },
-                    {
-                        "key": "Overheating Protection",
-                        "value": "320°C"
-                    },
-                    {
-                        "key": "Temperature Control Sensor",
-                        "value": "PT1000 with dual sensor bracket"
-                    },
-                    {
-                        "key": "Display",
-                        "value": "LED digital display for speed and temperature"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "Suitable for chemical synthesis, academic, research, and industrial laboratories"
-                    },
-                    {
-                        "value": "Supports both small-scale (120 mm) and large-scale (280 mm) experiments"
-                    },
-                    {
-                        "value": "Ideal for precise heating and magnetic stirring tasks"
-                    },
-                    {
-                        "value": "Versatile for routine laboratory procedures"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Ceramic-coated aluminum"
-                    },
-                    {
-                        "key": "Work Plate Size",
-                        "value": "Ø130 mm"
-                    },
-                    {
-                        "key": "Max. Stirring Quantity (H₂O)",
-                        "value": "5 L"
-                    },
-                    {
-                        "key": "Dimensions (W×D×H)",
-                        "value": "260 × 150 × 100 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "1.8 kg"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor for quiet, maintenance-free operation"
-                    },
-                    {
-                        "key": "Residual Heat Warning",
-                        "value": "‘HOT’ indicator activates when >50°C"
-                    },
-                    {
-                        "key": "Over-Temperature Protection",
-                        "value": "Built-in automatic safety function"
-                    },
-                    {
-                        "value": "Safe for continuous daily laboratory use"
-                    }
-                ]
-            }
-        ],
-        "id": "dms5-280-120",
-        "sub_category_id": "magnetic-hotplate-stirrer"
+  "meta": {
+    "title": "DMS5-280/120 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Efficient and durable DMS5-280/120 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd. Ideal for precise lab mixing and heating needs.",
+    "keywords": "DMS5-280/120, Magnetic hotplate stirrer, LED Heating Magnetic Stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-280/120 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "DMS5-280/120",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The DMS5-280/120 LED Digital Magnetic Hotplate Stirrer is a dependable lab hotplate mixer that works well for heating and stirring things exactly.  It has a ceramic-coated aluminum plate that makes sure heat moves quickly, resists rust, and lasts a long time.  It works well for a wide range of laboratory applications because it can go from 200 to 1500 rpm and can handle overheat protection up to 320°C.  The LED digital display lets you see the speed and temperature in real time, and the PT1000 dual sensor design lets you accurately adjust the temperature of the lab stirrer.  The DMS5-280/120 is the best digital magnetic stirrer for research and industrial use since it is small, strong, and easy to use."
+  ],
+  "product_images": [
+    {
+      "src": "DMS5-280_120.png",
+      "alt": "DMS5-280/120"
     },
+    {
+      "src": "DMS5-280_120-2.png",
+      "alt": "DMS5-280/120"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Wide speed range of 200–1500 rpm with smooth, stable stirring",
+        "Precise temperature control up to 280°C (DMS5-280) and 120°C (DMS5-120)",
+        "Dual temperature sensor bracket with PT1000 for high accuracy",
+        "Strong magnetic force suitable for routine and advanced laboratory applications"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum disc for fast heat transfer and corrosion resistance",
+        "Touch control panel with sound prompts and LED display for speed and temperature",
+        "Compact, ergonomic design available in Ø280 mm and Ø120 mm modules",
+        "User-friendly operation with indicator lights for heating and stirring"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Residual heat warning: 'HOT' display when plate temperature exceeds 50°C",
+        "Brushless DC motor ensures safe, long-lasting, and maintenance-free performance",
+        "Built-in safety functions protect users during daily lab operations",
+        "Safe and reliable for continuous laboratory use"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "200–1500 rpm" },
+        { "key": "Overheating Protection", "value": "320°C" },
+        {
+          "key": "Temperature Control Sensor",
+          "value": "PT1000 with dual sensor bracket"
+        },
+        {
+          "key": "Display",
+          "value": "LED digital display for speed and temperature"
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        {
+      "key": "Laboratory Suitability",
+      "value": "Suitable for chemical synthesis, academic, research, and industrial laboratories"
+    },
+    {
+      "key": "Scalability",
+      "value": "Supports both small-scale (120 mm) and large-scale (280 mm) experimental setups"
+    },
+    {
+      "key": "Precision Performance",
+      "value": "Ideal for precise heating and magnetic stirring operations"
+    },
+    {
+      "key": "Versatile Applications",
+      "value": "Suitable for a wide range of routine laboratory procedures"
+    }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Work Plate Size", "value": "Ø130 mm" },
+        { "key": "Max. Stirring Quantity (H₂O)", "value": "5 L" },
+        { "key": "Dimensions (W×D×H)", "value": "260 × 150 × 100 mm" },
+        { "key": "Weight", "value": "1.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        {
+          "key": "Motor Type",
+          "value": "Brushless DC motor for quiet, maintenance-free operation"
+        },
+        {
+          "key": "Residual Heat Warning",
+          "value": "‘HOT’ indicator activates when >50°C"
+        },
+        {
+          "key": "Over-Temperature Protection",
+          "value": "Built-in automatic safety function"
+        },
+        {
+      "key": "Daily Safety",
+      "value": "Safe for continuous laboratory use"
+    }
+      ]
+    }
+  ],
+  "id": "dms5-280-120",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+},
     {
         "meta": {
             "title": "DMS5-340 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
@@ -10621,139 +10565,102 @@
         "id": "dms5",
         "sub_category_id": "magnetic-stirrers"
     },
+
+ {
+  "meta": {
+    "title": "DMS7-550M - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Buy DMS7-550M Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
+    "keywords": "DMS7-550M, LCD Glass Ceramic Heating Magnetic Stirrer with Timer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate,  DMS7-550M Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+   },
+  "heading": "DMS7-550M",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The DMS7-550M LCD Glass Ceramic Heating Magnetic Stirrer with Timer is ideal for precision and power in laboratory applications. The large 7-inch glass ceramic plate provides both excellent chemical resistance and even heating up to 550°C. It is capable of stirring viscous samples up to 20L in a speed range of 50–1500 rpm, thanks to its advanced brushless DC motor. The clear LCD displays real-time speed, temperature and timer settings (1min–99h59min) and the safety features, including over-temperature protection and 'HOT' warnings, make it safe to use. Excellent for research, pharmaceutical and industrial labs where temperature-controlled stirring is needed."
+   ],
+  "product_images": [
     {
-        "meta": {
-            "title": "DMS4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-            "description": "Buy DMS4-550 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for accurate stirring and heating. Perfect for laboratory applications.",
-            "keywords": "DMS4-550, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS4-550  LED Digital Magnetic Hotplate Stirrer, Glass Ceramic Heating Magnetic Stirrer with Timer, Lab stirrer with temperature control, digital control system"
-        },
-        "heading": "DMS4-550",
-        "sub_heading": "Magnetic Hotplate Stirrer",
-        "overview": [
-            "The DMS4-550 Digital Magnetic Hotplate Stirrer is a high-quality laboratory tool made to provide consistent heating and mixing capabilities. The device features a glass ceramic work plate that provides excellent thermal conductivity, is resistant to chemicals, and is easy to clean. The DMS4-550 is suited for a variety of laboratory work with a speed range of 50-1500 rpm and a temperature range of up to 550 °C. An integrated timer lasting from 1 min - 99h59min improves work flow, making it suitable for both routine uses and more demanding laboratory applications. Compact, durable, and safe, the DMS4-550 Digital Magnetic Hotplate Stirrer is a great addition to research, educational, and industrial laboratories."
-        ],
-        "product_images": [
-            {
-                "src": "DMS7-550M(MS7-H550-Pro).png",
-                "alt": "DMS4-550"
-            },
-            {
-                "src": "DMS7-550M(MS7-H550-Pro)-2.png",
-                "alt": "DMS4-550"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Wide speed range of 50–1500 rpm with smooth stirring performance",
-                    "Precise temperature control up to 550°C for diverse applications",
-                    "High efficiency mixing with strong magnetic force",
-                    "Suitable for both aqueous and viscous laboratory samples"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Glass ceramic work plate with superior heat transfer and corrosion resistance",
-                    "LCD digital display for speed and temperature monitoring",
-                    "Integrated digital control system for accuracy and ease of use",
-                    "Compact, ergonomic design ideal for benchtop use"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Overheating protection ensures operator safety during operation",
-                    "‘HOT’ surface warning indicator above 50°C",
-                    "Reliable brushless DC motor for spark-free, maintenance-free use",
-                    "Robust, lab-grade construction for continuous safe operation"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Stirring Speed",
-                        "value": "50–1500 rpm"
-                    },
-                    {
-                        "key": "Heating Temperature Range",
-                        "value": "Room temperature – 550°C"
-                    },
-                    {
-                        "key": "Control Type",
-                        "value": "Digital LCD control for temperature and speed"
-                    },
-                    {
-                        "key": "Timer Function",
-                        "value": "Built-in timer for enhanced lab workflow"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "Ideal for chemical synthesis, academic research, and industrial laboratories"
-                    },
-                    {
-                        "value": "Efficient for solution heating, reagent preparation, and sample mixing"
-                    },
-                    {
-                        "value": "Supports experiments requiring precise temperature stability"
-                    },
-                    {
-                        "value": "Designed for both routine and advanced laboratory processes"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Glass ceramic"
-                    },
-                    {
-                        "key": "Max. Stirring Quantity (H₂O)",
-                        "value": "10 L"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "2.2 kg"
-                    },
-                    {
-                        "value": "Compact benchtop structure with durable housing"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor for quiet, long-lasting operation"
-                    },
-                    {
-                        "key": "Over-Temperature Protection",
-                        "value": "Automatic system with error detection"
-                    },
-                    {
-                        "key": "Residual Heat Warning",
-                        "value": "‘HOT’ indicator activates above 50°C"
-                    },
-                    {
-                        "value": "Safe for continuous daily laboratory use"
-                    }
-                ]
-            }
-        ],
-        "id": "dms7-550m",
-        "sub_category_id": "magnetic-hotplate-stirrer"
+      "src": "DMS7-550M(MS7-H550-Pro).png",
+      "alt": "DMS4-550"
     },
+    {
+      "src": "DMS7-550M(MS7-H550-Pro)-2.png",
+      "alt": "DMS4-550"
+    }
+  ],
+
+  "features": [
+    {
+    "name": "Functionality",
+    "value": [
+      "Speed range: 50–1500 rpm.",
+      "Smooth and stable stirring operation.",
+      "Accurate temperature control - 550°C.",
+      "High viscosity sample capacity.",
+      "Excellent for 20L sample volumes."
+    ]
+  },
+  {
+    "name": "Format",
+    "value": [
+      "7 inch glass ceramic work plate.",
+      "Excellent chemical and thermal stability.",
+      "The LCD display shows speed, temperature and time.",
+      "Built in timer: 1 minute to 99 hours 59 minutes.",
+      "Compact and space efficient benchtop format."
+    ]
+  },
+  {
+    "name": "Safety",
+    "value": [
+      "Over temperature protection.",
+      "“HOT” warning if the surface exceeds 50°C.",
+      "Brushless DC motor with spark free and maintenance free operation.",
+      "Dual safety circuits."
+    ]
+  }
+  ],
+ "specifications": [
+  {
+    "name": "Performance",
+    "value": [
+      { "key": "Speed Range", "value": "50–1500 rpm" },
+      { "key": "Heating Range", "value": "Room temperature – 550°C" },
+      { "key": "Timer", "value": "1 minute – 99 hours 59 minutes" },
+      { "key": "Display", "value": "Clear LCD for easy monitoring." }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      { "key": "Synthesis", "value": "Suitable for chemical synthesis" },
+      { "key": "Research", "value": "Ideal for academic research" },
+      { "key": "Industry", "value": "Fits industrial laboratory needs" },
+      { "key": "Viscosity", "value": "Works well with high-viscosity samples" }
+    ]
+  },
+  {
+    "name": "Physical",
+    "value": [
+      { "key": "Work Plate", "value": "184 × 184 mm" },
+      { "key": "Plate Material", "value": "Glass ceramic" },
+      { "key": "Max Stirring Volume", "value": "20 L" },
+      { "key": "Design", "value": "Compact benchtop footprint" }
+    ]
+  },
+  {
+    "name": "Power and Safety",
+    "value": [
+      { "key": "Motor Type", "value": "Brushless DC" },
+      { "key": "Power", "value": "1200 W" },
+      { "key": "Safety", "value": "CE / cTUVus / FCC" },
+      { "key": "Overheating Protection", "value": "580°C" },
+      { "key": "Residual Heat Warning", "value": "50°C" }
+    ]
+  }
+],
+  "id": "dms7-550m",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+},
     {
         "meta": {
             "title": "DORP1+ - Bluetooth Pocket Tester | Spark Scientific Pvt Ltd",
@@ -23725,325 +23632,241 @@
         "id": "ms-h280-pro",
         "sub_category_id": "magnetic-hotplate-stirrer"
     },
+   {
+  "meta": {
+    "title": "MS-H280-S4 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-H280-S4 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures smooth lab operations with accurate mixing and heating.",
+    "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-S4",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency with four independent stirring and heating stations in one compact unit. This advanced digital magnetic stirrer enables simultaneous parallel experiments with individual temperature control up to 280°C and stirring speeds from 200-1500 rpm per channel. Featuring durable ceramic-coated aluminum plates and clear LED displays, this laboratory hotplate mixer provides precise monitoring and control for all four positions. With built-in safety features including over-temperature protection and 'HOT' warnings, the MS-H280-S4 is the ultimate lab stirrer with temperature control for chemical synthesis, pharmaceutical research, and quality control laboratories requiring high-throughput processing."
+  ],
+  "product_images": [
     {
-        "meta": {
-            "title": "MS-H280-S4 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-            "description": "MS-H280-S4 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures smooth lab operations with accurate mixing and heating.",
-            "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
-        },
-        "heading": "MS-H280-S4",
-        "sub_heading": "Magnetic Hotplate Stirrer",
-        "overview": [
-            "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency with four independent stirring and heating stations in one compact unit. This advanced digital magnetic stirrer enables simultaneous parallel experiments with individual temperature control up to 280°C and stirring speeds from 200-1500 rpm per channel. Featuring durable ceramic-coated aluminum plates and clear LED displays, this laboratory hotplate mixer provides precise monitoring and control for all four positions. With built-in safety features including over-temperature protection and 'HOT' warnings, the MS-H280-S4 is the ultimate lab stirrer with temperature control for chemical synthesis, pharmaceutical research, and quality control laboratories requiring high-throughput processing."
-        ],
-        "product_images": [
-            {
-                "src": "MS-H280-S4(1).png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4-(1).png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4-(2).png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4-(3).png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4(app)-2.png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4(app)-3.png",
-                "alt": "MS-H280-S4"
-            },
-            {
-                "src": "MS-H280-S4(app)-4.png",
-                "alt": "MS-H280-S4"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Four independent channels for parallel processing",
-                    "Precise temperature control up to 280°C per position",
-                    "Smooth stirring range from 200–1500 rpm per channel",
-                    "Handles viscous liquids efficiently with strong magnetic force"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Ceramic-coated aluminum plates for excellent heat transfer",
-                    "Individual LCD displays for each channel’s parameters",
-                    "Compact design saves valuable bench space",
-                    "Easy-to-clean and corrosion-resistant surface finish"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Over-temperature protection across all channels",
-                    "'HOT' warning indicators enhance operator safety",
-                    "Brushless DC motors ensure spark-free operation",
-                    "Independent safety circuits for each individual position"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Channels",
-                        "value": "4 independent stations"
-                    },
-                    {
-                        "key": "Stirring Speed",
-                        "value": "200–1500 rpm per channel"
-                    },
-                    {
-                        "key": "Heating Range",
-                        "value": "25–280°C per position"
-                    },
-                    {
-                        "key": "Control",
-                        "value": "Individual LCD displays and controls"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "High-throughput chemical synthesis"
-                    },
-                    {
-                        "value": "Parallel pharmaceutical development"
-                    },
-                    {
-                        "value": "Ideal for quality control testing laboratories"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "Ø134 mm per station"
-                    },
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Aluminum with ceramic coating"
-                    },
-                    {
-                        "key": "Max. Stirring Quantity",
-                        "value": "3 L per channel (H₂O)"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "701 × 265 × 127 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "8.7 kg"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motors"
-                    },
-                    {
-                        "key": "Heating Power",
-                        "value": "600W per channel"
-                    },
-                    {
-                        "key": "Safety Features",
-                        "value": "Over-temperature protection at 420°C"
-                    },
-                    {
-                        "key": "Residual Heat Warning",
-                        "value": "'HOT' indicator activates above 50°C"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-h280-s4",
-        "sub_category_id": "magnetic-hotplate-stirrer"
+      "src": "MS-H280-S4(1).png",
+      "alt": "MS-H280-S4"
     },
     {
-        "meta": {
-            "title": "MS-H280-S6 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-            "description": "Get MS-H280-S6 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for dependable lab mixing and heating solutions.",
-            "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
-        },
-        "heading": "MS-H280-S6",
-        "sub_heading": "Magnetic Hotplate Stirrer",
-        "overview": [
-            "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with 6 independent workstations in a single compact and mobile unit. The MS-H280-S6 is an advanced digital magnetic stirrer which features simultaneous parallel processing with individual temperature control of 280°C and stirring speeds of 200-1500 rpm for each channel. The MS-H280-S6 features durable ceramic-coated aluminum plates and clear LED displays for each of the six positions will provide confidence and accuracy. The MS-H280-S6 is equipped with a series of built-in safety features including over-temperature protection and residual heat warnings. The MS-H280-S6 is the optimal lab stirrer with temperature control for high-throughput applications in chemical synthesis, pharmaceutical research and quality control laboratories."
-        ],
-        "product_images": [
-            {
-                "src": "MS-H280-S6-(1).png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6-(2).png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6-(3).png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-1 .png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-2.png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-3.png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-3.png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-4.png",
-                "alt": "MS-H280-S6"
-            },
-            {
-                "src": "MS-H280-S6(app)-5.png",
-                "alt": "MS-H280-S6"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Six independent channels for maximum throughput",
-                    "Individual temperature control up to 280°C per station",
-                    "Smooth stirring from 200–1500 rpm per position",
-                    "Powerful magnetic force suitable for viscous samples"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Ceramic-coated aluminum plates for efficient heat transfer",
-                    "Individual LCD displays for precise control and monitoring",
-                    "Space-saving design consolidating six independent workstations",
-                    "Corrosion-resistant and easy-to-clean surface construction"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Comprehensive over-temperature protection for each channel",
-                    "'HOT' warning indicators enhance operator safety",
-                    "Brushless DC motors provide spark-free, maintenance-free performance",
-                    "Independent safety circuits for each individual station"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Channels",
-                        "value": "6 independent stations"
-                    },
-                    {
-                        "key": "Stirring Speed",
-                        "value": "200–1500 rpm per position"
-                    },
-                    {
-                        "key": "Heating Range",
-                        "value": "25–280°C per channel"
-                    },
-                    {
-                        "key": "Control",
-                        "value": "Individual LED displays and controls"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "Ideal for high-volume chemical synthesis"
-                    },
-                    {
-                        "value": "Perfect for parallel pharmaceutical development"
-                    },
-                    {
-                        "value": "Suitable for quality control and testing laboratories"
-                    },
-                    {
-                        "value": "Widely used in research and educational institutions"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "Ø134 mm per station"
-                    },
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Aluminum with ceramic coating"
-                    },
-                    {
-                        "key": "Max. Stirring Quantity",
-                        "value": "3 L per channel (H₂O)"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "564 × 523 × 127 mm"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motors"
-                    },
-                    {
-                        "key": "Heating Power",
-                        "value": "600W per channel"
-                    },
-                    {
-                        "key": "Safety Features",
-                        "value": "Over-temperature protection at 420°C"
-                    },
-                    {
-                        "key": "Residual Heat Warning",
-                        "value": "'HOT' indicator activates above 50°C"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-h280-s6",
-        "sub_category_id": "magnetic-hotplate-stirrer"
+      "src": "MS-H280-S4-(1).png",
+      "alt": "MS-H280-S4"
     },
+    {
+      "src": "MS-H280-S4-(2).png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4-(3).png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4(app)-2.png",
+      "alt": "MS-H280-S4"
+    },
+     {
+      "src": "MS-H280-S4(app)-3.png",
+      "alt": "MS-H280-S4"
+    },
+    {
+      "src": "MS-H280-S4(app)-4.png",
+      "alt": "MS-H280-S4"
+    }
+
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Four independent channels for parallel processing",
+        "Precise temperature control up to 280°C per position",
+        "Smooth stirring range from 200–1500 rpm per channel",
+        "Handles viscous liquids efficiently with strong magnetic force"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates for excellent heat transfer",
+        "Individual LCD displays for each channel’s parameters",
+        "Compact design saves valuable bench space",
+        "Easy-to-clean and corrosion-resistant surface finish"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Over-temperature protection across all channels",
+        "'HOT' warning indicators enhance operator safety",
+        "Brushless DC motors ensure spark-free operation",
+        "Independent safety circuits for each individual position"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "4 independent stations" },
+        { "key": "Stirring Speed", "value": "200–1500 rpm per channel" },
+        { "key": "Heating Range", "value": "25–280°C per position" },
+        { "key": "Control", "value": "Individual LCD displays and controls" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput chemical synthesis" },
+        { "value": "Parallel pharmaceutical development" },
+        { "value": "Ideal for quality control testing laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134 mm per station" },
+        { "key": "Work Plate Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Quantity", "value": "3 L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "701 × 265 × 127 mm" },
+        { "key": "Weight", "value": "8.7 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motors" },
+        { "key": "Heating Power", "value": "600W per channel" },
+        { "key": "Safety Features", "value": "Over-temperature protection at 420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-s4",
+  "sub_category_id": "multi-channel-stirrers"
+}
+,
+   {
+  "meta": {
+    "title": "MS-H280-S6 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Get MS-H280-S6 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd for dependable lab mixing and heating solutions.",
+    "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-S6",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with 6 independent workstations in a single compact and mobile unit. The MS-H280-S6 is an advanced digital magnetic stirrer which features simultaneous parallel processing with individual temperature control of 280°C and stirring speeds of 200-1500 rpm for each channel. The MS-H280-S6 features durable ceramic-coated aluminum plates and clear LED displays for each of the six positions will provide confidence and accuracy. The MS-H280-S6 is equipped with a series of built-in safety features including over-temperature protection and residual heat warnings. The MS-H280-S6 is the optimal lab stirrer with temperature control for high-throughput applications in chemical synthesis, pharmaceutical research and quality control laboratories."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H280-S6-(1).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6-(2).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6-(3).png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-1 .png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-2.png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-3.png",
+      "alt": "MS-H280-S6"
+    },
+     {
+      "src": "MS-H280-S6(app)-3.png",
+      "alt": "MS-H280-S6"
+    },
+    {
+      "src": "MS-H280-S6(app)-4.png",
+      "alt": "MS-H280-S6"
+    },
+    {
+      "src": "MS-H280-S6(app)-5.png",
+      "alt": "MS-H280-S6"
+    }
+  ],
+
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Six independent channels for maximum throughput",
+        "Individual temperature control up to 280°C per station",
+        "Smooth stirring from 200–1500 rpm per position",
+        "Powerful magnetic force suitable for viscous samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates for efficient heat transfer",
+        "Individual LCD displays for precise control and monitoring",
+        "Space-saving design consolidating six independent workstations",
+        "Corrosion-resistant and easy-to-clean surface construction"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Comprehensive over-temperature protection for each channel",
+        "'HOT' warning indicators enhance operator safety",
+        "Brushless DC motors provide spark-free, maintenance-free performance",
+        "Independent safety circuits for each individual station"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "6 independent stations" },
+        { "key": "Stirring Speed", "value": "200–1500 rpm per position" },
+        { "key": "Heating Range", "value": "25–280°C per channel" },
+        { "key": "Control", "value": "Individual LED displays and controls" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "Ideal for high-volume chemical synthesis" },
+        { "value": "Perfect for parallel pharmaceutical development" },
+        { "value": "Suitable for quality control and testing laboratories" },
+        { "value": "Widely used in research and educational institutions" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134 mm per station" },
+        { "key": "Work Plate Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Quantity", "value": "3 L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "564 × 523 × 127 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motors" },
+        { "key": "Heating Power", "value": "600W per channel" },
+        { "key": "Safety Features", "value": "Over-temperature protection at 420°C" },
+        { "key": "Residual Heat Warning", "value": "'HOT' indicator activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-s6",
+  "sub_category_id": "multi-channel-stirrers"
+}
+,
     {
         "meta": {
             "title": "MS-H340-S4 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
@@ -24326,558 +24149,429 @@
         "id": "ms-h380-pro",
         "sub_category_id": "magnetic-hotplate-stirrer"
     },
-    {
-        "meta": {
-            "title": "MS-M-S10 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
-            "description": "Explore the MS-M-S10 by Spark Scientific Pvt Ltd – a magnetic stirrer with integrated hotplate, delivering reliable heating and stirring for media up to 10 positions. Perfect for research labs requiring uniform temperature and mixing control.",
-            "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments"
-        },
-        "heading": "MS-M-S10",
-        "sub_heading": "Digital Magnetic Hotplate Stirrer",
-        "overview": [
-            "The MS-M-S10 Magnetic Stirrer is a dependable digital magnetic stirrer with ten stirring positions that makes mixing many samples easy.  The MS-M-S10 Lab Stirrer is small yet powerful. It keeps a steady speed across all settings, making it perfect for chemistry, biology, and material science applications that require a lot of throughput.  Its work plate is made of strong stainless steel that is very resistant to chemicals, thus it will operate well for a long time under tough lab settings. ",
-            " This kind is a popular choice for modern laboratory equipment and instruments since it is easy to use and works reliably.  The MS-M-S10 works consistently, so researchers and teachers can do many experiments at once with accuracy and dependability. do this content include"
-        ],
-        "product_images": [
-            {
-                "src": "MS-M-S10（1）.png",
-                "alt": "MS-M-S10"
-            },
-            {
-                "src": "MS-M-S10-2.png",
-                "alt": "MS-M-S10"
-            },
-            {
-                "src": "MS-M-S10-3.png",
-                "alt": "MS-M-S10"
-            },
-            {
-                "src": "MS-M-S10-4.png",
-                "alt": "MS-M-S10"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Ten stirring positions with uniform mixing",
-                    "Reliable digital magnetic stirrer",
-                    "Consistent results for multiple samples",
-                    "Suitable for high-throughput labs"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Stainless steel work plate",
-                    "Compact multi-position structure",
-                    "Easy-to-use digital controls",
-                    "Chemical-resistant, durable surface"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Stable long-term operation",
-                    "Overload protection system",
-                    "Reliable for continuous use",
-                    "Ideal for education, research, and industry"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Temperature Control",
-                "value": [
-                    {
-                        "value": "Heating function: Not applicable"
-                    },
-                    {
-                        "value": "Digital speed control system"
-                    },
-                    {
-                        "value": "Stable stirring performance"
-                    },
-                    {
-                        "value": "Designed for routine lab use"
-                    }
-                ]
-            },
-            {
-                "name": "Stirring Performance",
-                "value": [
-                    {
-                        "key": "Speed Range",
-                        "value": "0–1100 rpm"
-                    },
-                    {
-                        "key": "Number of Positions",
-                        "value": "10"
-                    },
-                    {
-                        "key": "Max Stirring Volume",
-                        "value": "400 ml per position"
-                    },
-                    {
-                        "value": "Independent drive for consistent stirring"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Specifications",
-                "value": [
-                    {
-                        "key": "Work Plate Material",
-                        "value": "Stainless steel"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "622 × 205 × 65 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "3.2 kg"
-                    },
-                    {
-                        "value": "Compact, bench-friendly design"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Power Supply",
-                        "value": "100–120\/200–240V, 50\/60Hz"
-                    },
-                    {
-                        "value": "Overload protection"
-                    },
-                    {
-                        "value": "IP20 Protection class"
-                    },
-                    {
-                        "value": "Reliable for safe laboratory operation"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-m-s10",
-        "sub_category_id": "multi-channel-stirrers"
+   {
+    "meta": {
+        "title": "MS-M-S10 Multi-Channel Hotplate & Stirrer | Spark Scientific Pvt Ltd",
+        "description": "Explore the MS-M-S10 by Spark Scientific Pvt Ltd – a magnetic stirrer with integrated hotplate, delivering reliable heating and stirring for media up to 10 positions. Perfect for research labs requiring uniform temperature and mixing control.",
+        "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments"
     },
-    {
-        "meta": {
-            "title": "MS-M-S4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
-            "description": "MS-M-S4 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd delivers efficient lab mixing for research and testing needs.",
-            "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+    "heading": "MS-M-S10",
+    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "overview": [
+        "The MS-M-S10 Magnetic Stirrer is a dependable digital magnetic stirrer with ten stirring positions that makes mixing many samples easy.  The MS-M-S10 Lab Stirrer is small yet powerful. It keeps a steady speed across all settings, making it perfect for chemistry, biology, and material science applications that require a lot of throughput.  Its work plate is made of strong stainless steel that is very resistant to chemicals, thus it will operate well for a long time under tough lab settings. ",
+        " This kind is a popular choice for modern laboratory equipment and instruments since it is easy to use and works reliably.  The MS-M-S10 works consistently, so researchers and teachers can do many experiments at once with accuracy and dependability. do this content include"
+    ],
+    "product_images": [
+        {
+            "src": "MS-M-S10（1）.png",
+            "alt": "MS-M-S10"
         },
-        "heading": "MS-M-S4",
-        "sub_heading": "Magnetic Stirrers (Non-Heating)",
-        "overview": [
-            "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need to mix a lot of things at once. This high-tech digital magnetic stirrer has four separate stations, each with a strong ceramic-coated aluminium plate that works well at high temperatures. This laboratory magnetic stirrer can easily handle up to 3L per channel and lets you set the speed of each location from 200 to 1500 rpm. The vivid LCD screens let you see all the parameters in real time, and the brushless DC motors make sure the machine runs quietly and doesn't need any maintenance. The MS-M-S4 Design Magnetic Stirrer is great for pharmaceutical research, quality control, and academic labs that need to process multiple samples at the same time."
-        ],
-        "product_images": [
-           {
+        {
+            "src": "MS-M-S10-2.png",
+            "alt": "MS-M-S10"
+        },
+        {
+            "src": "MS-M-S10-3.png",
+            "alt": "MS-M-S10"
+        },
+        {
+            "src": "MS-M-S10-4.png",
+            "alt": "MS-M-S10"
+        }
+    ],
+    "features": [
+        {
+            "name": "Performance",
+            "value": [
+                "Ten stirring positions with uniform mixing",
+                "Reliable digital magnetic stirrer",
+                "Consistent results for multiple samples",
+                "Suitable for high-throughput labs"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "Stainless steel work plate",
+                "Compact multi-position structure",
+                "Easy-to-use digital controls",
+                "Chemical-resistant, durable surface"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Stable long-term operation",
+                "Overload protection system",
+                "Reliable for continuous use",
+                "Ideal for education, research, and industry"
+            ]
+        }
+    ],
+    "specifications": [
+        {
+            "name": "Temperature Control",
+            "value": [
+                {
+                    "value": "Heating function: Not applicable"
+                },
+                {
+                    "value": "Digital speed control system"
+                },
+                {
+                    "value": "Stable stirring performance"
+                },
+                {
+                    "value": "Designed for routine lab use"
+                }
+            ]
+        },
+        {
+            "name": "Stirring Performance",
+            "value": [
+                {
+                    "key": "Speed Range",
+                    "value": "0–1100 rpm"
+                },
+                {
+                    "key": "Number of Positions",
+                    "value": "10"
+                },
+                {
+                    "key": "Max Stirring Volume",
+                    "value": "400 ml per position"
+                },
+                {
+                    "value": "Independent drive for consistent stirring"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [
+                {
+                    "key": "Work Plate Material",
+                    "value": "Stainless steel"
+                },
+                {
+                    "key": "Dimensions",
+                    "value": "622 × 205 × 65 mm"
+                },
+                {
+                    "key": "Weight",
+                    "value": "3.2 kg"
+                },
+                {
+                    "value": "Compact, bench-friendly design"
+                }
+            ]
+        },
+        {
+            "name": "Power & Safety",
+            "value": [
+                {
+                    "key": "Power Supply",
+                    "value": "100–120/200–240V, 50/60Hz"
+                },
+                {
+                    "value": "Overload protection"
+                },
+                {
+                    "value": "IP20 Protection class"
+                },
+                {
+                    "value": "Reliable for safe laboratory operation"
+                }
+            ]
+        }
+    ],
+    "id": "ms-m-s10",
+    "sub_category_id": "multi-channel-stirrers"
+}
+,
+    {
+  "meta": {
+    "title": "MS-M-S4 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-M-S4 Magnetic Hotplate Stirrer (Non-Heating) by Spark Scientific Pvt Ltd delivers efficient lab mixing for research and testing needs.",
+    "keywords": "MS-M-S4,, Digital Magnetic Hotplate Stirrer, MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-M-S4",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need to mix a lot of things at once. This high-tech digital magnetic stirrer has four separate stations, each with a strong ceramic-coated aluminium plate that works well at high temperatures. This laboratory magnetic stirrer can easily handle up to 3L per channel and lets you set the speed of each location from 200 to 1500 rpm. The vivid LCD screens let you see all the parameters in real time, and the brushless DC motors make sure the machine runs quietly and doesn't need any maintenance. The MS-M-S4 Design Magnetic Stirrer is great for pharmaceutical research, quality control, and academic labs that need to process multiple samples at the same time."
+  ],
+  "product_images": [
+     {
                 "src": "MS-M-S4.png",
                 "alt": "MS-M-S4"
             },
-            {
-                "src": "MS-M-S4.webp",
-                "alt": "MS-M-S4"
-            },
-            {
-                "src": "548d8ddf-d3c8-478a-bb7d-b189efa3ab16.webp",
-                "alt": "MS-M-S4"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Four independent stirring stations",
-                    "Speed range: 200-1500 rpm per channel",
-                    "Max. stirring volume: 3L per position (H₂O)",
-                    "Brushless DC motors for each channel"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Ceramic-coated aluminum plates",
-                    "Individual LCD displays per channel",
-                    "Compact, space-saving design",
-                    "Chemical and temperature-resistant surfaces"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Overload protection on all channels",
-                    "Spark-free motor operation",
-                    "Stable, non-slip base",
-                    "Low noise and vibration"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Channels",
-                        "value": "4 independent stations"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "200-1500 rpm per position"
-                    },
-                    {
-                        "key": "Display",
-                        "value": "LCD digital per channel"
-                    },
-                    {
-                        "key": "Control",
-                        "value": "Individual parameter settings"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "High-throughput screening"
-                    },
-                    {
-                        "value": "Pharmaceutical development"
-                    },
-                    {
-                        "value": "Quality control testing"
-                    },
-                    {
-                        "value": "Academic research laboratories"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "Ø134mm per station"
-                    },
-                    {
-                        "key": "Material",
-                        "value": "Aluminum with ceramic coating"
-                    },
-                    {
-                        "key": "Max. Stirring Volume",
-                        "value": "3L per channel (H₂O)"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "701×265×127mm"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC (5W per channel)"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "8.7 kg"
-                    },
-                    {
-                        "key": "Protection",
-                        "value": "IP21 rated"
-                    },
-                    {
-                        "key": "Voltage",
-                        "value": "100-240V, 50\/60Hz"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-m-s4",
-        "sub_category_id": "magnetic-stirrers"
+    {
+      "src": "MS-M-S4.webp",
+      "alt": "MS-M-S4"
+    },
+     {
+      "src": "548d8ddf-d3c8-478a-bb7d-b189efa3ab16.webp",
+      "alt": "MS-M-S4"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Four independent stirring stations",
+        "Speed range: 200-1500 rpm per channel",
+        "Max. stirring volume: 3L per position (H₂O)",
+        "Brushless DC motors for each channel"
+      ]
     },
     {
-        "meta": {
-            "title": "MS-M-S6 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
-            "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
-            "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
-        },
-        "heading": "MS-M-S6",
-        "sub_heading": "Magnetic Stirrers (Non-Heating)",
-        "overview": [
-            "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
-        ],
-        "product_images": [
-           {
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum plates",
+        "Individual LCD displays per channel",
+        "Compact, space-saving design",
+        "Chemical and temperature-resistant surfaces"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection on all channels",
+        "Spark-free motor operation",
+        "Stable, non-slip base",
+        "Low noise and vibration"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "4 independent stations" },
+        { "key": "Speed Range", "value": "200-1500 rpm per position" },
+        { "key": "Display", "value": "LCD digital per channel" },
+        { "key": "Control", "value": "Individual parameter settings" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control testing" },
+        { "value": "Academic research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134mm per station" },
+        { "key": "Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "701×265×127mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+        { "key": "Weight", "value": "8.7 kg" },
+        { "key": "Protection", "value": "IP21 rated" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-m-s4",
+  "sub_category_id": "multi-channel-stirrers"
+},
+    {
+  "meta": {
+    "title": "MS-M-S6 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
+    "keywords": "MS-M-S6, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-M-S6",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
+  ],
+  "product_images": [
+      {
                 "src": "MS-M-S6.png",
                 "alt": "MS-M-S6"
             },
-            {
-                "src": "MS-M-S6.webp",
-                "alt": "MS-M-S6"
-            },
-            {
-                "src": "ed835fb2-db1e-4ec4-b1a0-b08488c765b8.webp",
-                "alt": "MS-M-S6"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Six independent stirring stations",
-                    "Individual speed control: 200-1500 rpm per channel",
-                    "Maximum capacity: 3L per position (H₂O)",
-                    "Brushless DC motors for reliable operation"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Ceramic-coated aluminum work plates",
-                    "Individual LCD displays per station",
-                    "Compact, space-saving design",
-                    "Chemical and temperature-resistant surfaces"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Overload protection on all channels",
-                    "Spark-free motor operation",
-                    "Stable construction with non-slip base",
-                    "Low noise and vibration levels"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Channels",
-                        "value": "6 independent stations"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "200-1500 rpm per position"
-                    },
-                    {
-                        "key": "Display",
-                        "value": "LCD digital per channel"
-                    },
-                    {
-                        "key": "Control",
-                        "value": "Individual parameter settings"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "High-throughput screening"
-                    },
-                    {
-                        "value": "Pharmaceutical development"
-                    },
-                    {
-                        "value": "Quality control laboratories"
-                    },
-                    {
-                        "value": "Academic and research institutions"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "Ø134mm per station"
-                    },
-                    {
-                        "key": "Material",
-                        "value": "Aluminum with ceramic coating"
-                    },
-                    {
-                        "key": "Max. Stirring Volume",
-                        "value": "3L per channel (H₂O)"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "564×523×127mm"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC (5W per channel)"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "12.7 kg"
-                    },
-                    {
-                        "key": "Protection",
-                        "value": "IP21 rated"
-                    },
-                    {
-                        "key": "Voltage",
-                        "value": "100-240V, 50\/60Hz"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-m-s6",
-        "sub_category_id": "magnetic-stirrers"
+    {
+      "src": "MS-M-S6.webp",
+      "alt": "MS-M-S6"
+    },
+     {
+      "src": "ed835fb2-db1e-4ec4-b1a0-b08488c765b8.webp",
+      "alt": "MS-M-S6"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Six independent stirring stations",
+        "Individual speed control: 200-1500 rpm per channel",
+        "Maximum capacity: 3L per position (H₂O)",
+        "Brushless DC motors for reliable operation"
+      ]
     },
     {
-        "meta": {
-            "title": "MS-M-S10 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
-            "description": "MS-M-S10 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures precise lab mixing with long-lasting performance.",
-            "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
-        },
-        "heading": "MS-M-S10",
-        "sub_heading": "Magnetic Stirrers (Non-Heating)",
-        "overview": [
-            "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option for high throughput in laboratory work. This advanced digital magnetic stirrer has 10 independent magnetic stirring stations, with a reinforced stainless steel plate coated in silicone for the reliability of temperature-resistant features. The speed, which is smooth and homogenous throughout the variable phase of 0-1100 rpm, allows each magnetic stirrer to handle 0.4L per position with consistently good results. The compact design provides an optimal working footprint to maximize limited bench space, while still offering mixing with a powerful performance. Applications for the MS-M-S10 Design Magnetic stirrer are in pharmaceutical research, quality control, academia, and other laboratories needing reliable performance for multiplex processing of samples at ambient temperatures without heating capability."
-        ],
-        "product_images": [
-            {
-                "src": "MS-M-S10.png",
-                "alt": "MS-M-S10"
-            },
-            {
-                "src": "MS-M-S102.png",
-                "alt": "MS-M-S10"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "Ten independent stirring positions",
-                    "Speed range: 0–1100 rpm",
-                    "Max capacity: 0.4L per position",
-                    "Consistent mixing across all stations"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Stainless steel work plate with silicone coating",
-                    "Compact, space-saving footprint",
-                    "Skid-resistant surface",
-                    "Easy-to-clean construction"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Maintenance-free brushless DC motor",
-                    "Stable, vibration-free operation",
-                    "Overload protection",
-                    "Low noise output"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Positions",
-                        "value": "10 independent stations"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "0–1100 rpm"
-                    },
-                    {
-                        "key": "Display",
-                        "value": "Scale indicator"
-                    },
-                    {
-                        "key": "Control",
-                        "value": "Single control for all positions"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "High-volume sample preparation"
-                    },
-                    {
-                        "value": "Pharmaceutical quality control"
-                    },
-                    {
-                        "value": "Educational laboratory work"
-                    },
-                    {
-                        "value": "Research and development"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "180×450mm"
-                    },
-                    {
-                        "key": "Material",
-                        "value": "Stainless steel with silicone coating"
-                    },
-                    {
-                        "key": "Max. Stirring Volume",
-                        "value": "0.4L per position"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "622×205×65mm"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC"
-                    },
-                    {
-                        "key": "Motor Output",
-                        "value": "4W"
-                    },
-                    {
-                        "key": "Total Power",
-                        "value": "20W"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "3.2 kg"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-mm-s10",
-        "sub_category_id": "magnetic-stirrers"
+      "name": "Design",
+      "value": [
+        "Ceramic-coated aluminum work plates",
+        "Individual LCD displays per station",
+        "Compact, space-saving design",
+        "Chemical and temperature-resistant surfaces"
+      ]
     },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection on all channels",
+        "Spark-free motor operation",
+        "Stable construction with non-slip base",
+        "Low noise and vibration levels"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Channels", "value": "6 independent stations" },
+        { "key": "Speed Range", "value": "200-1500 rpm per position" },
+        { "key": "Display", "value": "LCD digital per channel" },
+        { "key": "Control", "value": "Individual parameter settings" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control laboratories" },
+        { "value": "Academic and research institutions" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "Ø134mm per station" },
+        { "key": "Material", "value": "Aluminum with ceramic coating" },
+        { "key": "Max. Stirring Volume", "value": "3L per channel (H₂O)" },
+        { "key": "Dimensions", "value": "564×523×127mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC (5W per channel)" },
+        { "key": "Weight", "value": "12.7 kg" },
+        { "key": "Protection", "value": "IP21 rated" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-m-s6",
+  "sub_category_id": "multi-channel-stirrers"
+}
+,
+   {
+  "meta": {
+    "title": "MS-M-S10 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-M-S10 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures precise lab mixing with long-lasting performance.",
+    "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-M-S10",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option for high throughput in laboratory work. This advanced digital magnetic stirrer has 10 independent magnetic stirring stations, with a reinforced stainless steel plate coated in silicone for the reliability of temperature-resistant features. The speed, which is smooth and homogenous throughout the variable phase of 0-1100 rpm, allows each magnetic stirrer to handle 0.4L per position with consistently good results. The compact design provides an optimal working footprint to maximize limited bench space, while still offering mixing with a powerful performance. Applications for the MS-M-S10 Design Magnetic stirrer are in pharmaceutical research, quality control, academia, and other laboratories needing reliable performance for multiplex processing of samples at ambient temperatures without heating capability."
+  ],
+  "product_images": [
+    {
+      "src": "MS-M-S10.png",
+      "alt": "MS-M-S10"
+    },
+    {
+      "src": "MS-M-S102.png",
+      "alt": "MS-M-S10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Ten independent stirring positions",
+        "Speed range: 0–1100 rpm",
+        "Max capacity: 0.4L per position",
+        "Consistent mixing across all stations"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Stainless steel work plate with silicone coating",
+        "Compact, space-saving footprint",
+        "Skid-resistant surface",
+        "Easy-to-clean construction"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Maintenance-free brushless DC motor",
+        "Stable, vibration-free operation",
+        "Overload protection",
+        "Low noise output"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Positions", "value": "10 independent stations" },
+        { "key": "Speed Range", "value": "0–1100 rpm" },
+        { "key": "Display", "value": "Scale indicator" },
+        { "key": "Control", "value": "Single control for all positions" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-volume sample preparation" },
+        { "value": "Pharmaceutical quality control" },
+        { "value": "Educational laboratory work" },
+        { "value": "Research and development" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "180×450mm" },
+        { "key": "Material", "value": "Stainless steel with silicone coating" },
+        { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+        { "key": "Dimensions", "value": "622×205×65mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Motor Output", "value": "4W" },
+        { "key": "Total Power", "value": "20W" },
+        { "key": "Weight", "value": "3.2 kg" }
+      ]
+    }
+  ],
+  "id": "ms-mm-s10",
+  "sub_category_id": "multi-channel-stirrers"
+}
+,
     {
         "meta": {
             "title": "MS-PA Magnetic Stirrer | Spark Scientific Pvt. Ltd.",
@@ -25272,140 +24966,97 @@
         "sub_category_id": "magnetic-stirrers"
     },
     {
-        "meta": {
-            "title": "MS-T-S15 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
-            "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
-            "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
-        },
-        "heading": "MS-T-S15",
-        "sub_heading": "Magnetic Stirrers (Non-Heating)",
-        "overview": [
-            "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
-        ],
-        "product_images": [
-            {
-                "src": "MS-T-S15.png",
-                "alt": "MS-T-S15"
-            },
-            {
-                "src": "15通道（新面板）.png",
-                "alt": "MS-T-S15"
-            }
-        ],
-        "features": [
-            {
-                "name": "Performance",
-                "value": [
-                    "15 independent stirring positions",
-                    "Three independently controlled groups",
-                    "Speed range: 100-1500 rpm",
-                    "Max capacity: 0.4L per position"
-                ]
-            },
-            {
-                "name": "Design",
-                "value": [
-                    "Aluminum work plates with laser engraving",
-                    "LCD display for speed and time monitoring",
-                    "Group-based control system",
-                    "Compact, space-saving design"
-                ]
-            },
-            {
-                "name": "Safety",
-                "value": [
-                    "Overload protection",
-                    "Spark-free brushless motors",
-                    "Stable, non-slip base",
-                    "Low noise operation"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Functionality",
-                "value": [
-                    {
-                        "key": "Positions",
-                        "value": "15 (3 groups of 5)"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "100-1500 rpm"
-                    },
-                    {
-                        "key": "Timer",
-                        "value": "1min-99h59min"
-                    },
-                    {
-                        "key": "Display",
-                        "value": "LCD digital"
-                    }
-                ]
-            },
-            {
-                "name": "Applications",
-                "value": [
-                    {
-                        "value": "High-throughput screening"
-                    },
-                    {
-                        "value": "Pharmaceutical development"
-                    },
-                    {
-                        "value": "Quality control testing"
-                    },
-                    {
-                        "value": "Academic research laboratories"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Structure",
-                "value": [
-                    {
-                        "key": "Work Plate Size",
-                        "value": "460x304mm total area"
-                    },
-                    {
-                        "key": "Material",
-                        "value": "Aluminum"
-                    },
-                    {
-                        "key": "Max. Stirring Volume",
-                        "value": "0.4L per position"
-                    },
-                    {
-                        "key": "Dimensions",
-                        "value": "615x307x90mm"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Safety",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC"
-                    },
-                    {
-                        "key": "Total Power",
-                        "value": "54W"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "9.2 kg"
-                    },
-                    {
-                        "key": "Voltage",
-                        "value": "100-240V, 50\/60Hz"
-                    }
-                ]
-            }
-        ],
-        "id": "ms-t-s15",
-        "sub_category_id": "magnetic-stirrers"
+  "meta": {
+    "title": "MS-T-S15 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
+    "keywords": "MS-T-S15, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
+  },
+  "heading": "MS-T-S15",
+  "sub_heading": "Digital Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
+  ],
+  "product_images": [
+    {
+      "src": "MS-T-S15.png",
+      "alt": "MS-T-S15"
     },
+     {
+      "src": "15通道（新面板）.png",
+      "alt": "MS-T-S15"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "15 independent stirring positions",
+        "Three independently controlled groups",
+        "Speed range: 100-1500 rpm",
+        "Max capacity: 0.4L per position"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Aluminum work plates with laser engraving",
+        "LCD display for speed and time monitoring",
+        "Group-based control system",
+        "Compact, space-saving design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Overload protection",
+        "Spark-free brushless motors",
+        "Stable, non-slip base",
+        "Low noise operation"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Positions", "value": "15 (3 groups of 5)" },
+        { "key": "Speed Range", "value": "100-1500 rpm" },
+        { "key": "Timer", "value": "1min-99h59min" },
+        { "key": "Display", "value": "LCD digital" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "value": "High-throughput screening" },
+        { "value": "Pharmaceutical development" },
+        { "value": "Quality control testing" },
+        { "value": "Academic research laboratories" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Work Plate Size", "value": "460x304mm total area" },
+        { "key": "Material", "value": "Aluminum" },
+        { "key": "Max. Stirring Volume", "value": "0.4L per position" },
+        { "key": "Dimensions", "value": "615x307x90mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC" },
+        { "key": "Total Power", "value": "54W" },
+        { "key": "Weight", "value": "9.2 kg" },
+        { "key": "Voltage", "value": "100-240V, 50/60Hz" }
+      ]
+    }
+  ],
+  "id": "ms-t-s15",
+  "sub_category_id": "multi-channel-stirrers"
+}
+,
     {
         "meta": {
             "title": "MS10-H500-Pro - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",

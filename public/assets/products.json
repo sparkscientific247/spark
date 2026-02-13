@@ -116,6 +116,60 @@
     "keywords": "MS-M-S10, MS-M-S10 Magnetic Stirrer, Digital Magnetic Stirrer, MS-M-S10 Lab Stirrer, Stainless steel work plate, laboratory equipment, laboratory instruments",
     "description": "The MS-M-S10 Magnetic Stirrer is a dependable digital magnetic stirrer "
   },
+   {
+    "id": "ms-h280-s4",
+    "name": "MS-H280-S4",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-H280-S4(1).png",
+    "alt": "MS-H280-S4",
+    "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency"
+  },
+  {
+    "id": "ms-h280-s6",
+    "name": "MS-H280-S6",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-H280-S6-(1).png",
+    "alt": "MS-H280-S6",
+    "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
+    "description": "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with"
+  },
+  {
+    "id": "ms-m-s4",
+    "name": "MS-M-S4",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-M-S4.png",
+    "alt": "MS-M-S4",
+    "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need"
+  },
+  {
+    "id": "ms-m-s6",
+    "name": "MS-M-S6",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-M-S6.png",
+    "alt": "MS-M-S6",
+    "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughpu"
+  },
+  {
+    "id": "ms-t-s15",
+    "name": "MS-T-S15",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-T-S15.png",
+    "alt": "MS-T-S15",
+    "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity"
+  },
+  {
+    "id": "ms-mm-s10",
+    "name": "MS-M-S10",
+    "sub_category_id": "multi-channel-stirrers",
+    "img_path": "MS-M-S10.png",
+    "alt": "MS-M-S10",
+    "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
+    "description": "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option "
+  },
   {
     "id": "ecostir",
     "name": "EcoStir",
@@ -1052,6 +1106,7 @@
     "keywords": "DMS5-340M, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, DMS5-340M LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
     "description": "The DMS5-340M LCD Digital Magnetic Hotplate Stirrer is a powerful lab hotplate mixer "
   },
+
   {
     "id": "dms5-340",
     "name": "DMS5-340",
@@ -1088,24 +1143,7 @@
     "keywords": "MS-H220-V5, Digital Heating Magnetic Stirring Bath, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H220-V5 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
     "description": "The MS-H220-V5 LCD Digital Heating Magnetic Stirring Bath combines powerful mixing"
   },
-  {
-    "id": "ms-h280-s4",
-    "name": "MS-H280-S4",
-    "sub_category_id": "magnetic-hotplate-stirrer",
-    "img_path": "MS-H280-S4(1).png",
-    "alt": "MS-H280-S4",
-    "keywords": "MS-H280-S4, LED Digital Magnetic Hotplate Stirrer, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S4 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
-    "description": "The MS-H280-S4 LCD Digital Magnetic Hotplate Stirrer revolutionizes laboratory efficiency"
-  },
-  {
-    "id": "ms-h280-s6",
-    "name": "MS-H280-S6",
-    "sub_category_id": "magnetic-hotplate-stirrer",
-    "img_path": "MS-H280-S6-(1).png",
-    "alt": "MS-H280-S6",
-    "keywords": "MS-H280-S6, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-S6 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control",
-    "description": "The MS-H280-S6 LCD Digital Magnetic Hotplate Stirrer provides inconceivable efficiency with"
-  },
+
 {
     "id": "ms-h-prom",
     "name": "MS-H-Proᴹ",
@@ -1232,42 +1270,7 @@
     "keywords": "DMS4, LCD Glass Ceramic Magnetic Stirrer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
     "description": "The DMS4 LCD Glass Ceramic Magnetic Stirrer provides consistent and reliable mixing"
   },
-  {
-    "id": "ms-m-s4",
-    "name": "MS-M-S4",
-    "sub_category_id": "magnetic-stirrers",
-    "img_path": "MS-M-S4.png",
-    "alt": "MS-M-S4",
-    "keywords": "MS-M-S4,, Magnetic Stirrers (Non-Heating), MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
-    "description": "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need"
-  },
-  {
-    "id": "ms-m-s6",
-    "name": "MS-M-S6",
-    "sub_category_id": "magnetic-stirrers",
-    "img_path": "MS-M-S6.png",
-    "alt": "MS-M-S6",
-    "keywords": "MS-M-S6, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
-    "description": "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughpu"
-  },
-  {
-    "id": "ms-t-s15",
-    "name": "MS-T-S15",
-    "sub_category_id": "magnetic-stirrers",
-    "img_path": "MS-T-S15.png",
-    "alt": "MS-T-S15",
-    "keywords": "MS-T-S15, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
-    "description": "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity"
-  },
-  {
-    "id": "ms-mm-s10",
-    "name": "MS-M-S10",
-    "sub_category_id": "magnetic-stirrers",
-    "img_path": "MS-M-S10.png",
-    "alt": "MS-M-S10",
-    "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
-    "description": "The MS-M-S10 10-Position Magnetic Stirrer provides an incredibly efficient option "
-  },
+
   {
     "id": "os-t400-plus",
     "name": "OS-T400-Plus",

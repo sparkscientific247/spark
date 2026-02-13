@@ -264,18 +264,6 @@
     "category_id": "liquid-handling",
     "category_name": "Liquid Handling"
   },
-  {
-    "id": "electrophoresis-power-supplies",
-    "name": "Electrophoresis Power Supplies",
-    "category_id": "liquid-handling",
-    "category_name": "Liquid Handling"
-  },
-  {
-    "id": "electrophoresis-tank",
-    "name": "Electrophoresis Tank",
-    "category_id": "liquid-handling",
-    "category_name": "Liquid Handling"
-  },
      {
     "id": "liquid-handling-accessories",
     "name": "Accessories",
@@ -303,6 +291,18 @@
   {
     "id": "portable-meters-multiple-parameter",
     "name": "Portable Meters (Multiple Parameter)",
+    "category_id": "electrochemistry",
+    "category_name": "Electrochemistry"
+  },
+    {
+    "id": "electrophoresis-power-supplies",
+    "name": "Electrophoresis Power Supplies",
+    "category_id": "electrochemistry",
+    "category_name": "Electrochemistry"
+  },
+  {
+    "id": "electrophoresis-tank",
+    "name": "Electrophoresis Tank",
     "category_id": "electrochemistry",
     "category_name": "Electrochemistry"
   },

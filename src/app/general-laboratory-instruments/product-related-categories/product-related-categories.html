@@ -11,7 +11,10 @@
         <div class="card-box p-3" (click)="navigateToCategory(category)">
            <div class="card-slider align-items-center">
             <div class="icon-box rounded-3 ">
-              <img [src]="'/images/vertical/icons/' + category.img_path" />
+             <img
+  [src]="'/images/vertical/icons/' + category.img_path.replace('.svg','.png')"
+  alt="{{category.name}}"
+/>
             </div>
             <h3 class="h5_20 mb-0" [innerHTML]="category.name"></h3>
           </div>

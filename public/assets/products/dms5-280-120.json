@@ -69,13 +69,21 @@
       "name": "Applications",
       "value": [
         {
-          "value": "Suitable for chemical synthesis, academic, research, and industrial laboratories"
-        },
-        {
-          "value": "Supports both small-scale (120 mm) and large-scale (280 mm) experiments"
-        },
-        { "value": "Ideal for precise heating and magnetic stirring tasks" },
-        { "value": "Versatile for routine laboratory procedures" }
+      "key": "Laboratory Suitability",
+      "value": "Suitable for chemical synthesis, academic, research, and industrial laboratories"
+    },
+    {
+      "key": "Scalability",
+      "value": "Supports both small-scale (120 mm) and large-scale (280 mm) experimental setups"
+    },
+    {
+      "key": "Precision Performance",
+      "value": "Ideal for precise heating and magnetic stirring operations"
+    },
+    {
+      "key": "Versatile Applications",
+      "value": "Suitable for a wide range of routine laboratory procedures"
+    }
       ]
     },
     {
@@ -103,7 +111,10 @@
           "key": "Over-Temperature Protection",
           "value": "Built-in automatic safety function"
         },
-        { "value": "Safe for continuous daily laboratory use" }
+        {
+      "key": "Daily Safety",
+      "value": "Safe for continuous laboratory use"
+    }
       ]
     }
   ],
