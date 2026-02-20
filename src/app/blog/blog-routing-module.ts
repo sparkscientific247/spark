@@ -9,6 +9,7 @@ import { PracticalTipsForReproducibleWesternBlotsEveryResearcherNeeds } from './
 import { EssentialLabEquipmentForFoodSafetyQualityControlTesting } from './essential-lab-equipment-for-food-safety-quality-control-testing/essential-lab-equipment-for-food-safety-quality-control-testing';
 import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } from './ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment/ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment';
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
+import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
 
 const routes: Routes = [
     {
@@ -46,6 +47,10 @@ const routes: Routes = [
     {
         path: 'the-solution-for-your-daily-hospital-routine-reliable-lab-equipment-that-saves-time-improves-accuracy',
         component: TheSolutionForYourDailyHospitalRoutine
+    },
+    {
+        path: 'magnetic-stir-bar-selection-guide-pick-the-perfect-one-to-transform-your-lab-mixing',
+        component: MagneticStirBarSelectionGuide
     },
 ];
 

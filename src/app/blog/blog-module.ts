@@ -9,6 +9,7 @@ import { PracticalTipsForReproducibleWesternBlotsEveryResearcherNeeds } from './
 import { EssentialLabEquipmentForFoodSafetyQualityControlTesting } from './essential-lab-equipment-for-food-safety-quality-control-testing/essential-lab-equipment-for-food-safety-quality-control-testing';
 import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } from './ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment/ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment';
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
+import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
 
 
 
@@ -21,7 +22,8 @@ import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-
     PracticalTipsForReproducibleWesternBlotsEveryResearcherNeeds,
     EssentialLabEquipmentForFoodSafetyQualityControlTesting,
     IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment,
-    TheSolutionForYourDailyHospitalRoutine
+    TheSolutionForYourDailyHospitalRoutine,
+    MagneticStirBarSelectionGuide
   ],
   imports: [
     CommonModule,
