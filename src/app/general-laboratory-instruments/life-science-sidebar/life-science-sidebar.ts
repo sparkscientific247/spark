@@ -55,6 +55,7 @@ loadLifeScienceBrands(highlightProductId?: string) {
           (this.selectedBrand) === (brand.id);
 
         // ✅ highlight product and emit it immediately
+        highlightProductId = highlightProductId || (isOpen && products.length > 0 ? products[0].id : null);
         if (highlightProductId) {
           products.forEach(p => p.active = p.id === highlightProductId);
 
