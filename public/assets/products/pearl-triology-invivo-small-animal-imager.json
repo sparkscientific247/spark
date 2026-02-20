@@ -1,39 +1,64 @@
 {
   "meta": {
-    "title": "PEARL TRIOLOGY - INVIVO SMALL ANIMAL IMAGER | Life Sciences | Spark Scientific Pvt Ltd",
-    "description": "Spark Scientific Pvt Ltd offers the Pearl Trilogy Small Animal Imager – a high-resolution in vivo imaging system for fluorescence and bioluminescence studies in advanced life science research.",
-    "keywords": "Pearl Trilogy, Pearl Trilogy Small Animal Imager, Small Animal Imager, LICORbio Pearl Trilogy, in vivo imaging system, small animal NIR imager, 2-color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6-log dynamic range, low-noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, workflow-based acquisition and analysis tools"
+    "title": "Pearl Trilogy - INVIVO SMALL ANIMAL IMAGER | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "Spark Scientific Pvt Ltd offers the Pearl® Trilogy  Small Animal Imager – a high-resolution in vivo imaging system for fluorescence and bioluminescence studies in advanced life science research.",
+    "keywords": "Pearl® Trilogy , Pearl® Trilogy  Small Animal Imager, Small Animal Imager, LICORbio Pearl® Trilogy , in vivo imaging system, small animal NIR imager, 2-color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6-log dynamic range, low-noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, workflow-based acquisition and analysis tools"
   },
-  "heading": "Pearl Trilogy - Invivo Small Animal Imager",
+  "heading": "Pearl® Trilogy  - Invivo Small Animal Imager",
   "sub_heading": "",
   "overview": [
-    "The Pearl Trilogy Small Animal Imager from LICORbio Pearl Trilogy, which Spark Scientific sells, is a sophisticated in vivo imaging system that is perfect for small animal research that needs to be very accurate and sensitive.  This compact animal NIR imager can detect bioluminescence and NIR fluorescence in two colors, which makes it possible to see several targets clearly.  The FieldBrite XT²'s uniform illumination, >6-log dynamic range, and low-noise CCD with thermoelectrically cooled detector make sure that the results are clear and can be repeated.  The small size makes it useful for several things, such as biodistribution, therapeutic response, and target specificity.  It works perfectly with Image Studio™ Software, LI-COR Acquisition Software, and Empiria Studio® Software to give you tools for acquisition and analysis based on your workflow. This makes research easier.  The Pearl Trilogy is the best example of sophisticated imaging for small animal investigations."
+    "The Pearl® Trilogy  Small Animal Imager from LICORbio Pearl® Trilogy , which Spark Scientific sells, is a sophisticated in vivo imaging system that is perfect for small animal research that needs to be very accurate and sensitive.  This compact animal NIR imager can detect bioluminescence and NIR fluorescence in two colors, which makes it possible to see several targets clearly.  The FieldBrite XT²'s uniform illumination, >6-log dynamic range, and low-noise CCD with thermoelectrically cooled detector make sure that the results are clear and can be repeated.  The small size makes it useful for several things, such as biodistribution, therapeutic response, and target specificity.  It works perfectly with Image Studio™ Software, LI-COR Acquisition Software, and Empiria Studio® Software to give you tools for acquisition and analysis based on your workflow. This makes research easier.  The Pearl® Trilogy  is the best example of sophisticated imaging for small animal investigations."
   ],
   "product_images": [
     {
       "src": "pearl-trilogy.webp",
-      "alt": "Pearl Trilogy Small Animal Imager"
+      "alt": "Pearl® Trilogy  Small Animal Imager"
     }
   ],
-  "aplications": [
-    {
-      "name": "Applications",
-      "image": {
-        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-        "alt": "Applications Image"
-      },
-      "value": [
-        "Biodistribution and Clearance",
-        "Bioluminescence Imaging",
-        "Bone Imaging",
-        "Fluorescent Protein Detection",
-        "Target Specificity",
-        "Therapeutic Delivery",
-        "Therapeutic Response",
-        "Vascular and Lymphatic Imaging"
-      ]
-    }
-  ],
+  "features": [
+  {
+    "name": "Biodistribution Studies",
+    "value": [
+      "Visualizes how therapeutics or tracers distribute throughout live animals over time.",
+      "Useful for assessing how drugs move and accumulate in tissues."
+    ]
+  },
+  {
+    "name": "Clearance & Pharmacokinetics",
+    "value": [
+      "Tracks how quickly compounds clear from the body in longitudinal studies.",
+      "Provides quantitative data for therapeutic evaluation."
+    ]
+  },
+  {
+    "name": "Bioluminescence Imaging",
+    "value": [
+      "Detects bioluminescent signals from live animal models.",
+      "Ideal for monitoring gene expression or tumor growth in vivo."
+    ]
+  },
+  {
+    "name": "Near-Infrared Fluorescence Imaging",
+    "value": [
+      "Captures dual-channel NIR fluorescence to assess target signals.",
+      "Allows deep tissue visualization with minimal autofluorescence."
+    ]
+  },
+  {
+    "name": "Target Specificity & Therapeutic Delivery",
+    "value": [
+      "Enables evaluation of whether targeted therapies reach intended sites.",
+      "Supports development of delivery strategies."
+    ]
+  },
+  {
+    "name": "Vascular & Lymphatic Imaging",
+    "value": [
+      "Images NIR signals from blood or lymphatic systems in small animals.",
+      "Useful for vascular biology and disease model studies."
+    ]
+  }
+],
   "specifications": [
     {
       "name": "Optical System",
@@ -175,6 +200,6 @@
       ]
     }
   ],
-  "id": "pearl-trilogy",
+  "id": "pearl-triology-invivo-small-animal-imager",
   "sub_category_id": "li-cor-bio"
 }

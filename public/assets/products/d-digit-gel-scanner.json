@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "D-DiGit Gel Scanner | Life Sciences | Spark Scientific Pvt Ltd",
+    "title": "D-DiGit® Gel Scanner | Life Sciences | Spark Scientific Pvt Ltd",
     "description": "The D-DiGit Gel Scanner from LICORbio is a UV-free, compact DNA gel imager offering blue LED illumination, high-sensitivity CCD detection, and easy gel documentation with safe-stain compatibility.",
     "keywords": "D-DiGit Gel Scanner, LICORbio D-DiGit, D-DiGit DNA Gel Scanner, Safe DNA gel imager, UV-free LED gel imaging, Blue LED illumination, High-sensitivity CCD detection, Safe-stain compatible scanner, Compact flatbed gel scanner, Benchtop gel imager, D-DiGit Acquisition Software, Image Studio™ Software, Empiria Studio® compatibility, USB 2.0 interface, Grayscale TIFF/JPEG outputs"
   },
-  "heading": "D-DiGit® Gel Scanner",
+  "heading": "D-Digit® Gel Scanner",
   "sub_heading": "Imaging System",
   "overview": [
-    "The D-DiGit® Gel Scanner from LICORbio™ D-DiGit®, which you can get from Spark Scientific, is a safe DNA gel imager that can take accurate and dependable pictures of nucleic acids.  This D-DiGit® DNA Gel Scanner gives clear, repeatable findings thanks to its UV-free LED gel imaging, blue LED lighting, and high-sensitivity CCD detection.  The compact flatbed gel scanner and tabletop gel imager design make the lab more efficient, and the safe-stain-compatible scanner works with a lot of different fluorescent dyes.  This system works perfectly with D-DiGit® Acquisition Software, Image Studio™ Software, and Empiria Studio®. It has a USB 2.0 interface and outputs grayscale TIFF/JPEG files. It makes gel documentation and analysis easier, making it the perfect choice for current research and educational labs."
+    "The D-Digit® Gel Scanner from LICORbio™ D-Digit®, which you can get from Spark Scientific, is a safe DNA gel imager that can take accurate and dependable pictures of nucleic acids.  This D-Digit® DNA Gel Scanner gives clear, repeatable findings thanks to its UV-free LED gel imaging, blue LED lighting, and high-sensitivity CCD detection.  The compact flatbed gel scanner and tabletop gel imager design make the lab more efficient, and the safe-stain-compatible scanner works with a lot of different fluorescent dyes.  This system works perfectly with D-Digit® Acquisition Software, Image Studio™ Software, and Empiria Studio®. It has a USB 2.0 interface and outputs grayscale TIFF/JPEG files. It makes gel documentation and analysis easier, making it the perfect choice for current research and educational labs."
     ],
   "product_images": [
     {
@@ -15,24 +15,50 @@
       "alt": "D-DiGit Gel Scanner"
     }
   ],
-  "aplications": [
-    {
-      "name": "Applications",
-      "image": {
-      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-      "alt": "Applications Image"
-    },
-      "value": [
-        "DNA gel imaging",
-        "Nucleic acid gel analysis documentation",
-        "Detection and gel extraction of DNA and RNA stained with fluorescent safe stains",
-        "Visualizing sample migration",
-        "Gel excision without contamination or gel transfer",
-        "Safe imaging without UV hazard exposure",
-        "Compatibility with SYBR Safe, GelGreen, GelRed stains"
-      ]
-    }
-  ],
+ "features": [
+  {
+    "name": "UV-Free Gel Imaging",
+    "value": [
+      "Captures DNA/RNA gels using high-sensitivity blue LED light without UV exposure.",
+      "Protects samples from damage and enhances safety in gel visualization."
+    ]
+  },
+  {
+    "name": "Safe Stain Detection",
+    "value": [
+      "Visualizes nucleic acids stained with safe fluorescent dyes like SYBR® Safe.",
+      "Eliminates hazardous ethidium bromide and simplifies disposal requirements."
+    ]
+  },
+  {
+    "name": "Gel Band Excision & Analysis",
+    "value": [
+      "Allows clear visualization of gel bands for accurate excision.",
+      "Facilitates downstream processing like cloning and sequencing."
+    ]
+  },
+  {
+    "name": "Whole Gel Scanning",
+    "value": [
+      "Provides a large scan area for medium and large gels in one image.",
+      "Ensures complete documentation of electrophoresis results."
+    ]
+  },
+  {
+    "name": "Digital Documentation",
+    "value": [
+      "Captures and archives gel images directly with acquisition software.",
+      "Compatible with Image Studio for further analysis and record-keeping."
+    ]
+  },
+  {
+    "name": "Sensitive Detection of Nucleic Acids",
+    "value": [
+      "Detects even low amounts of DNA/RNA with high optical sensitivity.",
+      "Supports confident identification of faint or weak bands."
+    ]
+  }
+],
 
   "specifications": [
     {
