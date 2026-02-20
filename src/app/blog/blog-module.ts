@@ -1,12 +1,17 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { BlogRoutingModule } from './blog-routing-module';
+import { OrganoidsSpheroids } from './organoids-spheroids/organoids-spheroids';
 
 
 
 @NgModule({
-  declarations: [],
+  declarations: [
+    OrganoidsSpheroids
+  ],
   imports: [
-    CommonModule
+    CommonModule,
+    BlogRoutingModule
   ]
 })
 export class BlogModule { }
