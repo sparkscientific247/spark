@@ -1,13 +1,13 @@
 {
  "meta": {
-    "title": "C-DiGit® | Life Sciences | Spark Scientific Pvt Ltd",
-    "description": "C-DiGit® Blot Scanner by Spark Scientific Pvt Ltd delivers compact, digital chemiluminescent imaging with film-free operation, providing quick, accurate Western blot results every time.",
-    "keywords": "C-DiGit® Blot Scanner, LI-COR® C-DiGit®, C-DiGit® Gel Scanner, C-DiGit® Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR® Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
+    "title": "C-Digit® | Life Sciences | Spark Scientific Pvt Ltd",
+    "description": "C-Digit® Blot Scanner by Spark Scientific Pvt Ltd delivers compact, digital chemiluminescent imaging with film-free operation, providing quick, accurate Western blot results every time.",
+    "keywords": "C-Digit® Blot Scanner, LI-COR® C-Digit®, C-Digit® Gel Scanner, C-Digit® Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR® Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
   },
-  "heading": "C-DiGit® Blot Scanner",
+  "heading": "C-Digit® Blot Scanner",
   "sub_heading": "Imaging System",
   "overview": [
-    "The C-DiGit® Blot Scanner is designed for labs that want efficiency while staying within budget. It enables advanced digital chemiluminescent blot imaging. The LI-COR® C-DiGit® system simplifies your digital blot-to-report workflow by delivering clear, high-quality Western blot data using a trusted low-noise CCD detector. Use it with the C-DiGit® Gel Scanner to capture protein blots and nucleic acid gels with flexibility. The C-DiGit® Western blot scanner integrates with Image Studio™, LI-COR® Acquisition Software, and Empiria Studio® Software to ensure accurate, publication-ready images every time. This powerful, easy-to-use imaging solution from LI-COR® modernizes your lab, empowers new users, and helps reduce lab expenditures. It is ideal for teaching labs, research groups, and any lab that requires reliable results quickly and efficiently. Bring digital blot imaging technology within reach today."
+    "The C-Digit® Blot Scanner is designed for labs that want efficiency while staying within budget. It enables advanced digital chemiluminescent blot imaging. The LI-COR® C-Digit® system simplifies your digital blot-to-report workflow by delivering clear, high-quality Western blot data using a trusted low-noise CCD detector. Use it with the C-Digit® Gel Scanner to capture protein blots and nucleic acid gels with flexibility. The C-Digit® Western blot scanner integrates with Image Studio™, LI-COR® Acquisition Software, and Empiria Studio® Software to ensure accurate, publication-ready images every time. This powerful, easy-to-use imaging solution from LI-COR® modernizes your lab, empowers new users, and helps reduce lab expenditures. It is ideal for teaching labs, research groups, and any lab that requires reliable results quickly and efficiently. Bring digital blot imaging technology within reach today."
   ],
   "product_images": [
     {
@@ -15,23 +15,50 @@
       "alt": "C-DiGit Blot Scanner"
     }
   ],
-  "aplications": [
-    {
-      "name": "Applications",
-      "image": {
-      "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-      "alt": "Applications Image"
-    },
-      "value": [
-       "Digital Western blot imaging",
-        "Chemiluminescent blot imaging",
-        "Cost-effective imaging for laboratories",
-        "Combined imaging of protein blots and nucleic acid gels (with C-DiGit® Gel Scanner or DiGit® Duo)",
-        "Streamlined blot-to-report workflow",
-        "Suitable for teaching and research laboratories"
-      ]
-    }
-  ],
+ "features": [
+  {
+    "name": "Quantitative Western Blot Imaging",
+    "value": [
+      "Digitally captures chemiluminescent Western blots for accurate protein quantification.",
+      "Replaces film with reproducible, high-clarity digital detection."
+    ]
+  },
+  {
+    "name": "Whole Slide Imaging",
+    "value": [
+      "Scans entire membranes to generate complete digital blot images.",
+      "Ensures full documentation without signal loss."
+    ]
+  },
+  {
+    "name": "In-Cell Western™ Assays",
+    "value": [
+      "Images In-Cell Western assays for direct protein quantification in cells.",
+      "Supports high-throughput comparative studies."
+    ]
+  },
+  {
+    "name": "Tissue Section Imaging",
+    "value": [
+      "Captures chemiluminescent signals from tissue sections.",
+      "Enables analysis of protein localization and distribution."
+    ]
+  },
+  {
+    "name": "Teaching & Training Labs",
+    "value": [
+      "Provides a simple digital platform for Western blot learning.",
+      "Ideal for hands-on training in academic labs."
+    ]
+  },
+  {
+    "name": "Budget-Friendly Digital Imaging",
+    "value": [
+      "Eliminates film and darkroom costs with digital imaging.",
+      "Offers an affordable upgrade for modern labs."
+    ]
+  }
+],
 
   "specifications": [
     {

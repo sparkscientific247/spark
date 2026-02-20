@@ -1957,20 +1957,20 @@
   },
   {
     "id": "c-digit-blot-scanner",
-    "name": "C-DiGit® Blot Scanner",
+    "name": "C-Digit® Blot Scanner",
     "sub_category_id": "li-cor-bio",
     "img_path": "c-digit-blot-scanner.webp",
     "alt": "C-DiGit Blot Scanner",
-    "description": "The C-DiGit® Blot Scanner is made for labs who want to be efficient and stay within their budget",
+    "description": "The C-Digit® Blot Scanner is made for labs who want to be efficient and stay within their budget",
     "keywords": "C-DiGit Blot Scanner, LICORbio C-DiGit, C-DiGit Gel Scanner, C-DiGit Western blot scanner, Digital chemiluminescent blot imaging, low-noise CCD detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, digital blot-to-report workflow"
   },
   {
     "id": "d-digit-gel-scanner",
-    "name": "D-DiGit® Gel Scanner",
+    "name": "D-Digit® Gel Scanner",
     "sub_category_id": "li-cor-bio",
     "img_path": "d-digit-gel-scanner.webp",
-    "alt": "D-DiGit® Gel Scanner ",
-    "description": "The D-DiGit® Gel Scanner from LICORbio™ D-DiGit®, which you can get from Spark Scientific",
+    "alt": "D-Digit® Gel Scanner ",
+    "description": "The D-Digit® Gel Scanner from LICORbio™ D-Digit®, which you can get from Spark Scientific",
     "keywords": "D-DiGit Gel Scanner, LICORbio D-DiGit, D-DiGit DNA Gel Scanner, Safe DNA gel imager, UV-free LED gel imaging, Blue LED illumination, High-sensitivity CCD detection, Safe-stain compatible scanner, Compact flatbed gel scanner, Benchtop gel imager, D-DiGit Acquisition Software, Image Studio™ Software, Empiria Studio® compatibility, USB 2.0 interface, Grayscale TIFF/JPEG outputs"
   },
   {
@@ -1984,12 +1984,12 @@
   },
   {
     "id": "pearl-triology-invivo-small-animal-imager",
-    "name": "Pearl Trilogy - Invivo Small Animal Imager",
+    "name": "Pearl® Trilogy  - Invivo Small Animal Imager",
     "sub_category_id": "li-cor-bio",
     "img_path": "pearl-trilogy.webp",
-    "alt": "PEARL TRILOGY - INVIVO SMALL ANIMAL IMAGER",
-    "description": "The Pearl Trilogy Small Animal Imager from LICORbio Pearl Trilogy, which Spark Scientific sells",
-    "keywords": "Pearl Trilogy, Pearl Trilogy Small Animal Imager, Small Animal Imager, LICORbio Pearl Trilogy, in vivo imaging system, small animal NIR imager, 2-color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6-log dynamic range, low-noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, workflow-based acquisition and analysis tools"
+    "alt": "PEARL® TRILOGY  - INVIVO SMALL ANIMAL IMAGER",
+    "description": "The Pearl® Trilogy  Small Animal Imager from LICORbio Pearl® Trilogy , which Spark Scientific sells",
+    "keywords": "Pearl® Trilogy , Pearl® Trilogy  Small Animal Imager, Small Animal Imager, LICORbio Pearl® Trilogy , in vivo imaging system, small animal NIR imager, 2-color NIR fluorescence, bioluminescence detection, FieldBrite XT² uniform illumination, >6-log dynamic range, low-noise CCD, thermoelectrically cooled detector, Image Studio™ Software, LI-COR Acquisition Software, Empiria Studio® Software, workflow-based acquisition and analysis tools"
   },
   {
     "id": "licorbio-reagents-antibodies-consumables",
@@ -2130,7 +2130,7 @@
     "id": "milabs-stand-alone-optical-imaging-units",
     "name": "MILabs’ Stand-Alone Optical Imaging Units",
     "sub_category_id": "mi-labs",
-    "img_path": "MILabs Stand-Alone Optical Imaging Units.png",
+    "img_path": "MILabs Stand-Alone Optical Imaging Units.webp",
     "alt": "MILabs’ Stand-Alone Optical Imaging Units",
     "keyword": "MILabs Optical Imaging system, MILabs’ stand-alone Optical Imaging units, U-OI module, Bioluminescence imaging system, Fluorescence imaging system, Cherenkov imaging system, Preclinical optical imaging, Spark Scientific Pvt Ltd",
     "description": "Explore the MILabs Optical Imaging system, which offers an unrivaled level of flexibility through "

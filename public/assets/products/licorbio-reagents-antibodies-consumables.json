@@ -15,32 +15,50 @@
       "alt": "LICOR REAGENTS, ANTIBODIES & CONSUMABLES"
     }
   ],
-  "aplications": [
-    {
-      "name": "Applications",
-      "image": {
-        "src": "/images/Life-Sciences-PRECISION/Odyssey-XF/coomassie-red-gel.webp",
-        "alt": "Applications Image"
-      },
-      "value": [
-        "Reagents",
-        "Reagents Store",
-        "LICORbio Reagents Store",
-        "LICORbio Reagents",
-        "imaging system reagents",
-        "reagents for Odyssey and Pearl imaging systems",
-        "Antibody Diluents",
-        "Blocking Buffers",
-        "In-Cell Western Kits",
-        "IRDye Infrared Dyes",
-        "Secondary Antibodies",
-        "Protein Stains",
-        "Protein Ladders",
-        "Chemiluminescent Reagents",
-        "Click Chemistry Reagents"
-      ]
-    }
-  ],
+ "features": [
+  {
+    "name": "Protein Detection & Quantification",
+    "value": [
+      "IRDye® antibodies enable sensitive and specific protein detection.",
+      "Ideal for accurate Western blot analysis."
+    ]
+  },
+  {
+    "name": "Antibody Optimization & Blocking",
+    "value": [
+      "Blocking buffers and diluents reduce background noise.",
+      "Improve assay clarity and reproducibility."
+    ]
+  },
+  {
+    "name": "Total Protein Normalization",
+    "value": [
+      "Total protein stains support reliable loading control verification.",
+      "Ensure accurate comparison between samples."
+    ]
+  },
+  {
+    "name": "Cell Health & Viability Assays",
+    "value": [
+      "Fluorescent stains assess live and dead cells.",
+      "Used in cytotoxicity and cell imaging studies."
+    ]
+  },
+  {
+    "name": "Gel & Blot Consumables",
+    "value": [
+      "Protein ladders and membrane tools aid gel documentation.",
+      "Support efficient electrophoresis workflows."
+    ]
+  },
+  {
+    "name": "Ready-to-Use Assay Kits",
+    "value": [
+      "Pre-formulated kits simplify protein and cell analysis.",
+      "Reduce preparation time and experimental variability."
+    ]
+  }
+],
   "specifications": [
     {
       "name": "IRDye Secondary Antibodies",

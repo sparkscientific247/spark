@@ -3,7 +3,9 @@
   data-aos="zoom-in"
   data-aos-delay="300"
 >
-  <h2 class="text-center h2_20 mb-5">Key Features</h2>
+<h2 class="text-center h2_20 mb-5">
+  {{ isApplicationPage ? 'Applications' : 'Key Features' }}
+</h2>
   <div class="container">
     <div class="row text-start">
       <ng-container *ngIf="features?.length">
