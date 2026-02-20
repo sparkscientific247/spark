@@ -8,6 +8,7 @@ import { AreYouLosingDataDueToDetectionSystemSaturationInYourWesternBlots } from
 import { PracticalTipsForReproducibleWesternBlotsEveryResearcherNeeds } from './practical-tips-for-reproducible-western-blots-every-researcher-needs/practical-tips-for-reproducible-western-blots-every-researcher-needs';
 import { EssentialLabEquipmentForFoodSafetyQualityControlTesting } from './essential-lab-equipment-for-food-safety-quality-control-testing/essential-lab-equipment-for-food-safety-quality-control-testing';
 import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } from './ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment/ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment';
+import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
 
 const routes: Routes = [
     {
@@ -41,6 +42,10 @@ const routes: Routes = [
     {
         path: 'ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment',
         component: IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment
+    },
+    {
+        path: 'the-solution-for-your-daily-hospital-routine-reliable-lab-equipment-that-saves-time-improves-accuracy',
+        component: TheSolutionForYourDailyHospitalRoutine
     },
 ];
 
