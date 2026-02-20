@@ -4,6 +4,7 @@ import { Blog } from './blog';
 import { OrganoidsSpheroids } from './organoids-spheroids/organoids-spheroids';
 import { WesternBlotReproducibilityIssues } from './western-blot-reproducibility-issues/western-blot-reproducibility-issues';
 import { UnlockingSharperWesternBlots } from './unlocking-sharper-western-blots/unlocking-sharper-western-blots';
+import { AreYouLosingDataDueToDetectionSystemSaturationInYourWesternBlots } from './are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots/are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots';
 
 const routes: Routes = [
     {
@@ -21,6 +22,10 @@ const routes: Routes = [
     {
         path: 'unlocking-sharper-western-blots-how-digital-imaging-delivers-superior-results',
         component: UnlockingSharperWesternBlots
+    },
+    {
+        path: 'are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots',
+        component: AreYouLosingDataDueToDetectionSystemSaturationInYourWesternBlots
     },
 ];
 

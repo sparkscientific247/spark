@@ -5,7 +5,7 @@
         color: #ff0000 !important;
         text-decoration: none;
 
-        :hover {
+        &:hover {
             text-decoration: underline;
         }
     }
@@ -34,6 +34,17 @@
                 top: -6px;
                 font-size: 23px;
                 color: #333;
+            }
+        }
+
+        &[type=circle] {
+            li {
+                list-style-type: circle;
+                padding-left: 0;
+
+                &::before {
+                    display: none;
+                }
             }
         }
     }

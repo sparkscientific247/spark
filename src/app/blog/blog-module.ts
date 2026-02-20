@@ -4,6 +4,7 @@ import { BlogRoutingModule } from './blog-routing-module';
 import { OrganoidsSpheroids } from './organoids-spheroids/organoids-spheroids';
 import { WesternBlotReproducibilityIssues } from './western-blot-reproducibility-issues/western-blot-reproducibility-issues';
 import { UnlockingSharperWesternBlots } from './unlocking-sharper-western-blots/unlocking-sharper-western-blots';
+import { AreYouLosingDataDueToDetectionSystemSaturationInYourWesternBlots } from './are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots/are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots';
 
 
 
@@ -11,7 +12,8 @@ import { UnlockingSharperWesternBlots } from './unlocking-sharper-western-blots/
   declarations: [
     OrganoidsSpheroids,
     WesternBlotReproducibilityIssues,
-    UnlockingSharperWesternBlots
+    UnlockingSharperWesternBlots,
+    AreYouLosingDataDueToDetectionSystemSaturationInYourWesternBlots
   ],
   imports: [
     CommonModule,
