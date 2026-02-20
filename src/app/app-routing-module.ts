@@ -4,13 +4,13 @@ import { Home } from './home/home';
 import { About } from './about/about';
 import { ContactUs } from './contact-us/contact-us';
 import { NewsAndEvents } from './news-and-events/news-and-events';
-import { Blog } from './blog/blog';
+// import { Blog } from './blog/blog';
 import { NotFound } from './not-found/not-found';
 import { Search } from './search/search';
 import { SlugResolver } from './slug-resolver/slug-resolver';
-import { BlogDetail } from './blog-detail/blog-detail';
-import { ColumnsConsumables } from './columns-consumables/columns-consumables';
-import { CompanyDetail } from './company-detail/company-detail';
+// import { BlogDetail } from './blog-detail/blog-detail';
+// import { ColumnsConsumables } from './columns-consumables/columns-consumables';
+// import { CompanyDetail } from './company-detail/company-detail';
 import { LifeSciences } from './general-laboratory-instruments/life-sciences/life-sciences';
 import { ColumnsAndConsumables } from './general-laboratory-instruments/columns-and-consumables/columns-and-consumables';
 import { VDSOptilab } from './general-laboratory-instruments/brand/vds-optilab/vds-optilab';
@@ -80,9 +80,14 @@ const routes: Routes = [
   },
   {
     path: 'blog',
-    component: Blog,
+    loadChildren: () =>
+      import('./blog/blog-module').then((m) => m.BlogModule),
   },
-  { path: 'blog/:slug', component: BlogDetail },
+  // {
+  //   path: 'blog',
+  //   component: Blog,
+  // },
+  // { path: 'blog/:slug', component: BlogDetail },
   {
     path: 'contact-us',
     component: ContactUs,
