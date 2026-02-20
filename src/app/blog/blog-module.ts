@@ -11,6 +11,7 @@ import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } f
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
 import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
 import { ArtemisininExtraction } from './artemisinin-extraction/artemisinin-extraction';
+import { HighQualityPcrSolutions } from './high-quality-pcr-solutions/high-quality-pcr-solutions';
 
 
 
@@ -25,7 +26,8 @@ import { ArtemisininExtraction } from './artemisinin-extraction/artemisinin-extr
     IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment,
     TheSolutionForYourDailyHospitalRoutine,
     MagneticStirBarSelectionGuide,
-    ArtemisininExtraction
+    ArtemisininExtraction,
+    HighQualityPcrSolutions
   ],
   imports: [
     CommonModule,

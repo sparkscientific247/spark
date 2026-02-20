@@ -11,6 +11,7 @@ import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } f
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
 import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
 import { ArtemisininExtraction } from './artemisinin-extraction/artemisinin-extraction';
+import { HighQualityPcrSolutions } from './high-quality-pcr-solutions/high-quality-pcr-solutions';
 
 const routes: Routes = [
     {
@@ -56,6 +57,10 @@ const routes: Routes = [
     {
         path: 'artemisinin-extraction-complete-lab-process-guide-for-indian-researchers-pharma-teams',
         component: ArtemisininExtraction
+    },
+    {
+        path: 'high-quality-pcr-solutions-a-complete-workflow-guide-for-reliable-dna-analysis',
+        component: HighQualityPcrSolutions
     },
 ];
 
