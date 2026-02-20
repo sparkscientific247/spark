@@ -10,6 +10,7 @@ import { EssentialLabEquipmentForFoodSafetyQualityControlTesting } from './essen
 import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } from './ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment/ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment';
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
 import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
+import { ArtemisininExtraction } from './artemisinin-extraction/artemisinin-extraction';
 
 const routes: Routes = [
     {
@@ -51,6 +52,10 @@ const routes: Routes = [
     {
         path: 'magnetic-stir-bar-selection-guide-pick-the-perfect-one-to-transform-your-lab-mixing',
         component: MagneticStirBarSelectionGuide
+    },
+    {
+        path: 'artemisinin-extraction-complete-lab-process-guide-for-indian-researchers-pharma-teams',
+        component: ArtemisininExtraction
     },
 ];
 

@@ -10,6 +10,7 @@ import { EssentialLabEquipmentForFoodSafetyQualityControlTesting } from './essen
 import { IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment } from './ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment/ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment';
 import { TheSolutionForYourDailyHospitalRoutine } from './the-solution-for-your-daily-hospital-routine/the-solution-for-your-daily-hospital-routine';
 import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-guide/magnetic-stir-bar-selection-guide';
+import { ArtemisininExtraction } from './artemisinin-extraction/artemisinin-extraction';
 
 
 
@@ -23,7 +24,8 @@ import { MagneticStirBarSelectionGuide } from './magnetic-stir-bar-selection-gui
     EssentialLabEquipmentForFoodSafetyQualityControlTesting,
     IgniteCuriosityInTheClassroomHandsOnScienceWithReliableLabEquipment,
     TheSolutionForYourDailyHospitalRoutine,
-    MagneticStirBarSelectionGuide
+    MagneticStirBarSelectionGuide,
+    ArtemisininExtraction
   ],
   imports: [
     CommonModule,
