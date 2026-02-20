@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
 import { DataService } from '../../services/data-service';
 
 @Component({
@@ -7,7 +7,7 @@ import { DataService } from '../../services/data-service';
   templateUrl: './artemisinin-extraction.html',
   styleUrl: './artemisinin-extraction.scss'
 })
-export class ArtemisininExtraction implements OnInit {
+export class ArtemisininExtraction implements OnInit, AfterViewInit {
   constructor(private dataService: DataService) { }
 
   ngOnInit() {
@@ -16,5 +16,11 @@ export class ArtemisininExtraction implements OnInit {
       "A complete laboratory guide to artemisinin extraction for Indian researchers and pharmaceutical teams, covering methods, safety, and best practices.",
       "artemisinin extraction, pharmaceutical research India, lab extraction process, herbal compound isolation, pharma laboratory methods, Spark Scientific Pvt. Ltd"
     )
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 100);
   }
 }

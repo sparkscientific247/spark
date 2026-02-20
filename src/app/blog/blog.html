@@ -37,7 +37,7 @@
               class="blog-list-item"
             >
               <div class="post-header">
-                <span class="post-number">0{{ post.id }}</span>
+                <span class="post-number">{{ post.id < 10 ? '0' + post.id : post.id }}</span>
                 <div class="post-line"></div>
               </div>
               <span class="post-date">{{ post.date }}</span>

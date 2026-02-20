@@ -12,46 +12,80 @@ export class Blog implements OnInit {
   blogPosts = [
     {
       id: 1,
-      title: 'Magnetic Hotplate Stirrer',
-      subtitle: ' A Complete Guide for Laboratory Use',
-      date: 'July 10, 2025',
-       slug: 'magnetic-hotplate-stirrer-a-complete-guide-for-laboratory-use'
+      title: 'Organoids and Spheroids',
+      subtitle: 'Powerful 3D Cell Culture Models Revolutionizing Modern Biology',
+      date: 'Feb 21, 2026',
+      slug: 'organoids-and-spheroids-powerful-3D-cell-culture-models-revolutionizing-modern-biology'
     },
     {
       id: 2,
-      title: 'Scientific Breakthroughs',
-      subtitle: 'Pioneering Research Advancements',
-      date: 'Aug 1, 2025',
+      title: 'Western Blot Reproducibility Issues',
+      subtitle: '2. Why Results Vary and How to Address Them',
+      date: 'Feb 21, 2026',
+      slug: 'western-blot-reproducibility-issues-why-results-vary-and-how-to-address-them'
     },
     {
       id: 3,
-      title: 'Cutting-Edge Innovations',
-      subtitle: 'Shaping the Future of Healthcare',
-      date: 'Aug 5, 2025',
+      title: 'Unlocking Sharper Western Blots',
+      subtitle: 'How Digital Imaging Delivers Superior Results',
+      date: 'Feb 21, 2026',
+      slug: 'unlocking-sharper-western-blots-how-digital-imaging-delivers-superior-results'
     },
     {
       id: 4,
-      title: 'Medical Milestones',
-      subtitle: 'Transforming Healthcare Landscape',
-      date: 'Aug 10, 2025',
+      title: 'Are You Losing Data',
+      subtitle: 'Due to Detection System Saturation in Your Western Blots',
+      date: 'Feb 21, 2026',
+      slug: 'are-you-losing-data-due-to-detection-system-saturation-in-your-western-blots'
     },
     {
       id: 5,
-      title: 'Medical Milestones',
-      subtitle: 'Transforming Healthcare Landscape',
-      date: 'Aug 10, 2025',
+      title: '10 Practical Tips',
+      subtitle: 'for Reproducible Western Blots Every Researcher Needs',
+      date: 'Feb 21, 2026',
+      slug: '10-practical-tips-for-reproducible-western-blots-every-researcher-needs'
     },
     {
       id: 6,
-      title: 'Medical Milestones',
-      subtitle: 'Transforming Healthcare Landscape',
-      date: 'Aug 10, 2025',
+      title: 'Essential Lab Equipment',
+      subtitle: 'for Food Safety & Quality Control Testing',
+      date: 'Feb 21, 2026',
+      slug: 'essential-lab-equipment-for-food-safety-quality-control-testing'
     },
     {
       id: 7,
-      title: 'Medical Milestones',
-      subtitle: 'Transforming Healthcare Landscape',
-      date: 'Aug 10, 2025',
+      title: 'Ignite Curiosity in the Classroom',
+      subtitle: 'Hands-On Science with Reliable Lab Equipment',
+      date: 'Feb 21, 2026',
+      slug: 'ignite-curiosity-in-the-classroom-hands-on-science-with-reliable-lab-equipment'
+    },
+    {
+      id: 8,
+      title: 'The Solution for Your Daily Hospital Routine',
+      subtitle: 'Reliable Lab Equipment That Saves Time & Improves Accuracy',
+      date: 'Feb 21, 2026',
+      slug: 'the-solution-for-your-daily-hospital-routine-reliable-lab-equipment-that-saves-time-improves-accuracy'
+    },
+    {
+      id: 9,
+      title: 'Magnetic Stir Bar Selection Guide',
+      subtitle: 'Pick the Perfect One to Transform Your Lab Mixing',
+      date: 'Feb 21, 2026',
+      slug: 'magnetic-stir-bar-selection-guide-pick-the-perfect-one-to-transform-your-lab-mixing'
+    },
+    {
+      id: 10,
+      title: 'Artemisinin Extraction',
+      subtitle: 'Complete Lab Process Guide for Indian Researchers & Pharma Teams',
+      date: 'Feb 21, 2026',
+      slug: 'artemisinin-extraction-complete-lab-process-guide-for-indian-researchers-pharma-teams'
+    },
+    {
+      id: 11,
+      title: 'High Quality PCR Solutions',
+      subtitle: 'A Complete Workflow Guide for Reliable DNA Analysis',
+      date: 'Feb 21, 2026',
+      slug: 'high-quality-pcr-solutions-a-complete-workflow-guide-for-reliable-dna-analysis'
     },
     {
       id: 5,
@@ -72,19 +106,19 @@ export class Blog implements OnInit {
   paginatedPosts: any[] = [];
 
 
- constructor(
+  constructor(
     private router: Router,
     private seoService: Seo
-  ) {}
+  ) { }
 
 
   ngOnInit(): void {
     this.seoService.updateSeo(
-  'Scientific Insights & Lab Technology Blog – Spark Scientific Pvt Ltd',
-  'Read the latest articles on laboratory technologies, instrument best practices, research tips, industry trends and innovations impacting scientific work.',
-  'lab blog, scientific articles, research insights, lab technology tips, Spark Scientific',
-  'https://sparksci.in/blog'
-);
+      'Scientific Insights & Lab Technology Blog – Spark Scientific Pvt Ltd',
+      'Read the latest articles on laboratory technologies, instrument best practices, research tips, industry trends and innovations impacting scientific work.',
+      'lab blog, scientific articles, research insights, lab technology tips, Spark Scientific',
+      'https://sparksci.in/blog'
+    );
 
     this.featuredPost = this.blogPosts.find((post) => post.featured);
     this.otherPosts = this.blogPosts.filter((post) => !post.featured);
@@ -107,10 +141,10 @@ export class Blog implements OnInit {
     const end = start + this.itemsPerPage;
     this.paginatedPosts = this.otherPosts.slice(start, end);
   }
-     ngAfterViewInit(): void {
-        setTimeout(() => {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-          Aos.refresh(); // Ensure AOS recalculates positions after view loads
-        }, 100);
-      }
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Ensure AOS recalculates positions after view loads
+    }, 100);
+  }
 }

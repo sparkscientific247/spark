@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
 import { DataService } from '../../services/data-service';
 
 @Component({
@@ -7,7 +7,7 @@ import { DataService } from '../../services/data-service';
   templateUrl: './high-quality-pcr-solutions.html',
   styleUrl: './high-quality-pcr-solutions.scss'
 })
-export class HighQualityPcrSolutions implements OnInit {
+export class HighQualityPcrSolutions implements OnInit, AfterViewInit {
   constructor(private dataService: DataService) { }
 
   ngOnInit() {
@@ -16,5 +16,11 @@ export class HighQualityPcrSolutions implements OnInit {
       "Learn the complete PCR workflow to achieve high-quality DNA analysis with reliable results using optimized laboratory solutions and instruments.",
       "PCR workflow, DNA analysis, polymerase chain reaction, molecular biology, lab solutions, genetic testing, Spark Scientific Pvt. Ltd"
     )
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 100);
   }
 }

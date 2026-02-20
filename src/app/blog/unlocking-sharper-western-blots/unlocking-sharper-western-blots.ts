@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
 import { DataService } from '../../services/data-service';
 
 @Component({
@@ -7,7 +7,7 @@ import { DataService } from '../../services/data-service';
   templateUrl: './unlocking-sharper-western-blots.html',
   styleUrl: './unlocking-sharper-western-blots.scss'
 })
-export class UnlockingSharperWesternBlots implements OnInit{
+export class UnlockingSharperWesternBlots implements OnInit, AfterViewInit {
   constructor(private dataService: DataService) { }
 
   ngOnInit() {
@@ -16,5 +16,11 @@ export class UnlockingSharperWesternBlots implements OnInit{
       "Discover how digital imaging systems enhance Western blot clarity, sensitivity, and data accuracy compared to traditional film-based detection methods.",
       "digital imaging western blot, sharper blots, protein detection, imaging systems, laboratory technology, blot visualization, Spark Scientific Pvt. Ltd"
     )
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 100);
   }
 }
