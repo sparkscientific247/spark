@@ -3,6 +3,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { Blog } from './blog';
 import { OrganoidsSpheroids } from './organoids-spheroids/organoids-spheroids';
 import { WesternBlotReproducibilityIssues } from './western-blot-reproducibility-issues/western-blot-reproducibility-issues';
+import { UnlockingSharperWesternBlots } from './unlocking-sharper-western-blots/unlocking-sharper-western-blots';
 
 const routes: Routes = [
     {
@@ -16,6 +17,10 @@ const routes: Routes = [
     {
         path: 'western-blot-reproducibility-issues-why-results-vary-and-how-to-address-them',
         component: WesternBlotReproducibilityIssues
+    },
+    {
+        path: 'unlocking-sharper-western-blots-how-digital-imaging-delivers-superior-results',
+        component: UnlockingSharperWesternBlots
     },
 ];
 
