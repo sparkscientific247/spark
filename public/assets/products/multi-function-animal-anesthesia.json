@@ -41,7 +41,13 @@
     {
       "name": "Chamber (V105)",
       "value": [
-        "Size – 310×150×190 mm"
+        "Size – 310×150×190 mm",
+          "Net Weight (without canister) – 2.9 kg",
+        "Display Screen – 2 inch, 128×64 Resolution",
+        "Weight Range – 1-2000 g",
+        "Flow Rate – 8-60 LPM",
+        "Noise Level – ≤50 dB",
+        "Working Power – 100V-240V, 50/60Hz, 1.5A"
       ]
     },
     {
@@ -60,13 +66,7 @@
     {
       "name": "Gas Evacuation",
       "value": [
-        "Size – 232×200×184 mm",
-        "Net Weight (without canister) – 2.9 kg",
-        "Display Screen – 2 inch, 128×64 Resolution",
-        "Weight Range – 1-2000 g",
-        "Flow Rate – 8-60 LPM",
-        "Noise Level – ≤50 dB",
-        "Working Power – 100V-240V, 50/60Hz, 1.5A"
+        "Size – 232×200×184 mm"
       ]
     }
   ],

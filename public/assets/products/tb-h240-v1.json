@@ -93,18 +93,10 @@
     {
       "name": "Applications",
       "value": [
-        {
-          "value": "Pharmaceutical research and development"
-        },
-        {
-          "value": "Chemical synthesis processes"
-        },
-        {
-          "value": "Quality control testing"
-        },
-        {
-          "value": "Environmental testing laboratories"
-        }
+       { "key": "Pharmaceutical R&D", "value": "Suitable for pharmaceutical research and development" },
+    { "key": "Chemical Synthesis", "value": "Ideal for chemical synthesis processes" },
+    { "key": "Quality Control", "value": "Effective for quality control testing" },
+    { "key": "Environmental Testing", "value": "Used in environmental testing laboratories" }
       ]
     },
     {

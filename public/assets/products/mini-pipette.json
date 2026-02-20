@@ -84,41 +84,89 @@
   ],
   "specifications": [
     {
-      "name": "Volume Options",
-      "value": [
-        "Standard: 10μL to 200μL (10 color options)",
-        "New Style: 25μL to 300μL (7 color options)",
-        "Custom OEM volumes available",
-        "Color-coded identification system"
-      ]
-    },
-    {
-      "name": "Compatibility & Design",
-      "value": [
-        "Compatible with standard 200μL/300μL tips",
-        "Ergonomic compact body design",
-        "Lightweight construction",
-        "Easy operation mechanism"
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        "Precise fixed-volume pipetting",
-        "Smooth liquid handling",
-        "Consistent performance",
-        "Reliable quality assurance"
-      ]
-    },
-    {
-      "name": "Applications",
-      "value": [
-        "IVD assay kit applications",
-        "General laboratory pipetting",
-        "High-throughput workflows",
-        "Research and diagnostic use"
-      ]
-    }
+    "name": "Volume Options",
+    "value": [
+      {
+        "key": "Standard Range",
+        "value": "10 μL to 200 μL (10 color options)"
+      },
+      {
+        "key": "New Style Range",
+        "value": "25 μL to 300 μL (7 color options)"
+      },
+      {
+        "key": "Customization",
+        "value": "Custom OEM volume options available"
+      },
+      {
+        "key": "Colors",
+        "value": "Dark green, orange, red, light blue, blue, gray, purple, and other options"
+      }
+    ]
+  },
+  {
+    "name": "Compatibility & Design",
+    "value": [
+      {
+        "key": "Tip Compatibility",
+        "value": "Fits standard 200 μL / 300 μL pipette tips"
+      },
+      {
+        "key": "Design",
+        "value": "Ergonomic and compact body structure"
+      },
+      {
+        "key": "Build",
+        "value": "Lightweight construction for comfortable handling"
+      },
+      {
+        "key": "Operation",
+        "value": "Easy and smooth operation mechanism"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Accuracy",
+        "value": "Precise fixed-volume pipetting"
+      },
+      {
+        "key": "Handling",
+        "value": "Smooth and controlled liquid transfer"
+      },
+      {
+        "key": "Consistency",
+        "value": "Reliable and repeatable results"
+      },
+      {
+        "key": "Quality",
+        "value": "Ensured quality and performance stability"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "key": "IVD Kits",
+        "value": "Suitable for IVD assay kit applications"
+      },
+      {
+        "key": "Laboratory Use",
+        "value": "General laboratory pipetting tasks"
+      },
+      {
+        "key": "Throughput",
+        "value": "Supports high-throughput workflows"
+      },
+      {
+        "key": "Research & Diagnostics",
+        "value": "Designed for research and diagnostic use"
+      }
+    ]
+  }
   ],
   "id": "mini-pipette",
   "sub_category_id": "pipette-controller"

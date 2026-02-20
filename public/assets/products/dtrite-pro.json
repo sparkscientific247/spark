@@ -5,7 +5,7 @@
     "keywords": "dTrite-Pro, dTrite-Pro Electronic Titration, dFlow titrator, Electronic Dispenser and Titrator, digital Electronic Dispenser and Titrator, Liquid Handling, laboratory equipment, laboratory instruments"
   },
   "heading": "dTrite-Pro",
-  "sub_heading": "Electronic Dispenser & Titrator",
+  "sub_heading": "Titrator",
   "overview": [
     "The dTrite-Pro Electronic Titration system provides laboratories with accuracy and connectivity. The advanced dFlow titrator delivers precision in dispensing liquid volumes ranging from 0.01mL to 100.0mL, while also offering Bluetooth, WiFi, and remote control for complex titration workflows. With its powerful 3500mAh battery and 1000-record memory, the dTrite-Pro digital Electronic Dispenser and Titrator makes liquid handling and data management reliable. The dTrite-Pro Electronic Titration system is essential; that is, dTrite-Pro is laboratory equipment that thoroughly encapsulates intelligent design and durable performance. The dTrite-Pro Electronic Titration system is an indispensable laboratory tool for analytical chemistry and various research applications."
   ],
@@ -74,33 +74,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Volume & Speed",
-      "value": [
-        { "key": "Range", "value": "0.01mL-100.0mL" },
-        { "key": "Max aspiration", "value": "10mL" },
-        { "key": "Min aspiration", "value": "10μL" },
-        { "key": "Speed", "value": "0.5-5mL/s" }
-      ]
-    },
-    {
-      "name": "Connectivity",
-      "value": [
-        { "key": "Bluetooth", "value": "Yes" },
-        { "key": "WiFi", "value": "Yes" },
-        { "key": "Remote control", "value": "Supported" },
-        { "key": "Memory", "value": "1000 records" }
-      ]
-    },
-    {
-      "name": "Power & Operation",
-      "value": [
-        { "key": "Battery", "value": "3500mAh" },
-        { "key": "Temperature", "value": "10-30°C" },
-        { "key": "Stirring", "value": "5 levels" },
-        { "key": "Compliance", "value": "ISO8655" }
-      ]
-    }
+   {
+    "name": "Volume & Speed",
+    "value": [
+      {
+        "key": "Volume Range",
+        "value": "0.01 mL – 100.0 mL"
+      },
+      {
+        "key": "Aspiration Capacity",
+        "value": "Max 10 mL, Min 10 μL"
+      },
+      {
+        "key": "Dispensing Speed",
+        "value": "Adjustable from 0.5–5 mL/s"
+      },
+      {
+        "key": "Performance",
+        "value": "Designed for precise and smooth liquid handling"
+      }
+    ]
+  },
+  {
+    "name": "Connectivity",
+    "value": [
+      {
+        "key": "Bluetooth",
+        "value": "Supported"
+      },
+      {
+        "key": "Wi-Fi",
+        "value": "Enabled"
+      },
+      {
+        "key": "Remote Control",
+        "value": "Fully supported"
+      },
+      {
+        "key": "Data Storage",
+        "value": "Memory capacity up to 1000 records"
+      }
+    ]
+  },
+  {
+    "name": "Power & Operation",
+    "value": [
+      {
+        "key": "Battery",
+        "value": "3500 mAh rechargeable battery"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "10–30°C"
+      },
+      {
+        "key": "Stirring Levels",
+        "value": "5 adjustable levels"
+      },
+      {
+        "key": "Compliance",
+        "value": "Meets ISO 8655 standards"
+      }
+    ]
+  },
+  {
+    "name": "Volume Options",
+    "value": [
+      {
+        "key": "Standard Volume",
+        "value": "10 mL"
+      },
+      {
+        "key": "Medium Volume",
+        "value": "25 mL"
+      },
+      {
+        "key": "High Volume",
+        "value": "50 mL"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Multiple volume configurations available"
+      }
+    ]
+  }
   ],
   "id": "dtrite-pro",
   "sub_category_id": "electronic-dispenser-and-titrator"

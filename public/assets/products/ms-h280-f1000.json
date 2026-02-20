@@ -73,10 +73,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Large-scale chemical synthesis" },
-        { "value": "Pharmaceutical manufacturing processes" },
-        { "value": "Industrial sample preparation" },
-        { "value": "Advanced educational laboratories" }
+          { "key": "Synthesis", "value": "Suitable for large-scale chemical synthesis" },
+    { "key": "Pharma", "value": "Ideal for pharmaceutical manufacturing processes" },
+    { "key": "Preparation", "value": "Supports industrial sample preparation" },
+    { "key": "Education", "value": "Fits advanced educational laboratories" }
       ]
     },
     {

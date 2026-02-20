@@ -70,57 +70,28 @@
     {
       "name": "Performance",
       "value": [
-        {
-          "value": "Heating time: (0°C–100°C)"
-        },
-        {
-          "value": "Block capacity: Multiple interchangeable types"
-        },
-        {
-          "value": "Uniform temperature distribution"
-        },
-        {
-          "value": "Reliable for DNA/RNA work"
-        }
+      { "key": "Heating Range", "value": "0°C to 100°C" },
+        { "key": "Block Capacity", "value": "Supports multiple interchangeable blocks" },
+        { "key": "Uniformity", "value": "Consistent temperature distribution" },
+        { "key": "Application", "value": "Reliable for DNA/RNA workflows" }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Dimensions",
-          "value": "110 × 162 × 140 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "<=1 kg"
-        },
-        {
-          "key": "Material",
-          "value": "Durable construction"
-        },
-        {
-          "key": "Compatibility",
-          "value": "Multiple tube sizes"
-        }
+      { "key": "Dimensions", "value": "110 × 162 × 140 mm" },
+        { "key": "Weight", "value": "≤1 kg lightweight design" },
+        { "key": "Material", "value": "Durable construction" },
+        { "key": "Compatibility", "value": "Fits multiple tube sizes" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz or DC12V"
-        },
-        {
-          "value": "Over-temperature protection"
-        },
-        {
-          "value": "Energy-efficient system"
-        },
-        {
-          "value": "International safety certified"
-        }
+          { "key": "Power Supply", "value": "100–240V, 50/60Hz or DC12V" },
+        { "key": "Protection", "value": "Over-temperature safeguard" },
+        { "key": "Efficiency", "value": "Energy-efficient operation" },
+        { "key": "Certification", "value": "International safety compliant" }
       ]
     }
   ],

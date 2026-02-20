@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "DHP4-550 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
-    "description": "DHP4-550 Magnetic Hotplate Stirrer by Spark Scientific Pvt Ltd ensures precise lab mixing and heating with reliable performance.",
+    "title": "DHP4-550 - Hotplates | Spark Scientific Pvt Ltd",
+    "description": "DHP4-550 Hotplates by Spark Scientific Pvt Ltd ensures precise lab mixing and heating with reliable performance.",
     "keywords": "DHP4-550, Hotplates, LCD Glass Ceramic Hotplate with Timer, Hotplate with Magnetic Stirrer, DHP4-550 LED Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
   },
   "heading": "DHP4-550",
-  "sub_heading": "Magnetic Hotplate Stirrer",
+  "sub_heading": "Hotplates",
   "overview": [
-    "The MS10-H500-Pro LCD Digital Magnetic Hotplate Stirrer delivers superior performance for demanding applications requiring precision heating and stirring. It features a 10-inch glass ceramic work plate that's easy to clean, chemically resistant, and ensures even heat distribution up to 500°C with PID control. With digital speed control from 100–1500 rpm and a powerful brushless DC motor, it handles volumes up to 30L effortlessly. The LCD displays real-time parameters while safety systems include over-temperature protection (540°C cutoff) and residual heat 'HOT' warnings (>50°C). This high-temperature magnetic hotplate stirrer is perfect for research, pharmaceutical, and industrial laboratories with high-volume throughput, making it ideal for demanding laboratory applications."
+    "The DHP4-550 digital hotplate from Digital Heat Products is designed for safety and dependability. The device has a ceramic glass heating surface with excellent chemical resistance to acids and bases. Its metal housing allows for better heat dissipation than plastic or wood. In order to provide long life to the unit, manufacturers designed it with waterproof and anti-corrosive components to protect all internal parts of the heater. Safety features include an operator safety lock, an audible siren during over temperature events, a residual heat warning alarm for users, and a dual independent safety circuit that automatically disables the heater if it detects faults or if it overheats. The LCD visual display shows both the actual heating temperature and the programmed temperature setting. Additionally, the unit has a programmable timer that allows for 1 minute to 99 hours 59-minute intervals to be set up, to help prevent damage to samples. Units are designed to allow remote operations and preset limits to be set based on convenience and safety."
   ],
   "product_images": [
     {
@@ -57,10 +57,13 @@
     {
       "name": "Applications",
       "value": [
-        {  "value": "Sample preparation and heating" },
-        {  "value": "Chemical synthesis" },
-        {  "value": "Quality control testing" },
-        {  "value": "Educational laboratories" }
+        {
+          "key": "Preparation",
+          "value": "Ideal for sample preparation and heating"
+        },
+        { "key": "Synthesis", "value": "Suitable for chemical synthesis" },
+        { "key": "QC Testing", "value": "Useful for quality-control testing" },
+        { "key": "Education", "value": "Perfect for educational laboratories" }
       ]
     },
     {

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "Dec1 - Pocket Tester | Spark Scientific Pvt Ltd",
-    "description": "Dec1 Pocket Tester from Spark Scientific Pvt Ltd provides fast EC and conductivity readings for water and solution testing.",
-    "keywords": "Dec1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
+    "title": "Dec₁ - Pocket Tester | Spark Scientific Pvt Ltd",
+    "description": "Dec₁ Pocket Tester from Spark Scientific Pvt Ltd provides fast EC and conductivity readings for water and solution testing.",
+    "keywords": "Dec₁, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
   },
-  "heading": "DEC 1",
+  "heading": "DEC₁",
   "sub_heading": "Pocket Tester",
   "overview": [
     "The DEC 1 Pocket Tester is an adaptable portable water tester designed for accurate measurements of primary water parameters. This pocket-sized interchangeable probe tester provides laboratory-level precision for conductivity, TDS, salinity, and resistance in any environment. Reliable and versatile, the DEC 1 is ideal for water quality testing, hydroponics, aquaculture, and environmental monitoring. Featuring a conductivity range of 0-19.99 mS/cm and automatic temperature compensation, it ensures precise results. Supplied with a standard solution, sample vials, and a protective hard case, the DEC 1 combines palm-size convenience with professional-level performance for field and laboratory applications."
@@ -54,43 +54,71 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Measurement Parameters",
-      "value": [
-        { "key": "Conductivity Range", "value": "0-19.99 mS/cm" },
-        { "key": "TDS Range", "value": "0-10.0 g/L" },
-        { "key": "Salinity Range", "value": "0-10 ppt" },
-        { "key": "Resistivity", "value": "50Ω·cm - 20MΩ·cm" }
-      ]
-    },
-    {
-      "name": "Performance Specifications",
-      "value": [
-        {  "value": "High resolution display" },
-        {  "value": "±1.0% F.S. accuracy" },
-        { "value": "Temperature Compensation"},
-        { "value": "Auto-ranging Function" }
-      ]
-    },
-    {
-      "name": "Temperature Specifications",
-      "value": [
-        { "key": "Wide range", "value": "0-60°C" },
-        { "key": "High accuracy", "value": "±0.2°C" },
-        { "value": "Automatic Compensation"},
-        { "value": "Stable Performance" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DEC1-S probes" },
-        { "value": "Standard Solution" },
-        { "value": "Sample Vials"},
-        { "value": "Hard Carrying Case" }
-      ]
-    }
-  ],
+  {
+    "name": "Performance Specifications",
+    "value": [
+      {
+        "key": "Display",
+        "value": "High-resolution digital display"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±1.0% F.S. measurement accuracy"
+      },
+      {
+        "key": "Compensation",
+        "value": "Automatic temperature compensation"
+      },
+      {
+        "key": "Functionality",
+        "value": "Auto-ranging for reliable measurements"
+      }
+    ]
+  },
+  {
+    "name": "Temperature Specifications",
+    "value": [
+      {
+        "key": "Range",
+        "value": "0–60°C operating range"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C temperature accuracy"
+      },
+      {
+        "key": "Compensation",
+        "value": "Automatic temperature compensation (ATC)"
+      },
+      {
+        "key": "Stability",
+        "value": "Consistent performance across temperatures"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probes",
+        "value": "DEC1-S probes included"
+      },
+      {
+        "key": "Solutions",
+        "value": "Standard calibration solution"
+      },
+      {
+        "key": "Vials",
+        "value": "Sample vials provided"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case included"
+      }
+    ]
+  }
+]
+,
   "id": "dec1",
   "sub_category_id": "pocket-testers"
 }

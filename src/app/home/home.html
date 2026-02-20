@@ -24,6 +24,7 @@
             <button
               *ngIf="(isMobile ? slide.mobile.button : slide.desktop.button)"
               class="hero-btn"
+              [ngClass]="isMobile ? slide.mobile.animation : slide.desktop.animation"
               [routerLink]="isMobile ? slide.mobile.route : slide.desktop.route"
               data-aos="pulse"
               data-aos-delay="500"

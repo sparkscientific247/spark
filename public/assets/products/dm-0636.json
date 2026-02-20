@@ -75,64 +75,34 @@
         }
       ]
     },
-    {
+     {
       "name": "Capacity",
       "value": [
-        {
-          "key": "Max Capacity",
-          "value": "4 × 100 mL"
-        },
-        {
-          "key": "Rotor Type",
-          "value": "Fixed angle rotor included"
-        },
-        {
-          "value": "Suitable for clinical, diagnostic, and research labs"
-        },
-        {
-          "value": "Efficient handling of small-volume samples"
-        }
+        { "key": "Max Capacity", "value": "4 × 100 mL" },
+        { "key": "Rotor Type", "value": "Fixed-angle rotor included" },
+        { "key": "Lab Use", "value": "Ideal for clinical, diagnostic & research labs" },
+        { "key": "Sample Handling", "value": "Efficient for small-volume processing" }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Dimensions",
-          "value": "570 × 445 × 295 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "36 kg"
-        },
-        {
-          "value": "Compact and lightweight build"
-        },
-        {
-          "value": "Low-noise operation <=65 dB"
-        }
+        { "key": "Dimensions", "value": "570 × 445 × 295 mm" },
+        { "key": "Weight", "value": "36 kg" },
+        { "key": "Build", "value": "Compact and lightweight structure" },
+        { "key": "Noise Level", "value": "Low-noise performance ≤65 dB" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "400W; Single-phase AC220V-240V, 50Hz/60Hz, 6.3A; AC110V-120V,50Hz/60Hz,10A"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Door imbalance protection, Over-speed & Over-temperature detection"
-        },
-        {
-          "key": "Program Memory",
-          "value": "9"
-        },
-        {
-          "value": "Built for daily laboratory use"
-        }
+        { "key": "Power Supply", "value": "400W; AC220–240V / AC110–120V, 50/60Hz" },
+        { "key": "Protection", "value": "Door imbalance, over-speed & over-temperature safety" },
+        { "key": "Program Memory", "value": "Stores up to 9 programs" },
+        { "key": "Usage", "value": "Reliable for daily laboratory operations" }
       ]
     }
+
   ],
   "id": "dm-0636",
   "sub_category_id": "clinical-centrifuges"

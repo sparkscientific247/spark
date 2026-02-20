@@ -54,44 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Transfer Parameters",
-      "value": [
-        { "key": "Effective transfer area", "value": "110×90mm" },
-        { "key": "Dual gel transfer", "value": "83×73mm gels" },
-        { "value": "Electrode spacing: 4cm" },
-        { "value": "High-purity platinum electrodes" }
-      ]
-    },
-    {
-      "name": "Cooling System",
-      "value": [
-        { "value": "Blue cooling unit included" },
-        { "value": "Efficient heat management" },
-        { "value": "Maintains transfer efficiency" },
-        { "value": "Prevents overheating" }
-      ]
-    },
-    {
-      "name": "Electrical Specifications",
-      "value": [
-        { "value": "99.99% platinum electrodes" },
-        { "value": "Optimal conductivity" },
-        { "value": "Strong electric field generation" },
-        { "value": "Stable current delivery" }
-      ]
-    },
-    {
-      "name": "Standard Configuration",
-      "value": [
-        { "value": "Lid with cables (1 set)" },
-        { "value": "Bottom tank (1 piece)" },
-        { "value": "Transfer core (1 set)" },
-        { "value": "Gel holder cassettes (2 pieces)" },
-        { "value": "Blue cooling unit (1 piece)" },
-        { "value": "Transfer sponge pads (4 pieces)" }
-      ]
-    }
+  {
+    "name": "Transfer Parameters",
+    "value": [
+      {
+        "key": "Effective Area",
+        "value": "110 × 90 mm transfer area"
+      },
+      {
+        "key": "Dual Gel Support",
+        "value": "Compatible with 83 × 73 mm gels"
+      },
+      {
+        "key": "Electrode Spacing",
+        "value": "4 cm optimized spacing"
+      },
+      {
+        "key": "Electrodes",
+        "value": "High-purity platinum electrodes"
+      }
+    ]
+  },
+  {
+    "name": "Cooling System",
+    "value": [
+      {
+        "key": "Cooling Unit",
+        "value": "Blue cooling unit included"
+      },
+      {
+        "key": "Thermal Control",
+        "value": "Efficient heat dissipation"
+      },
+      {
+        "key": "Performance",
+        "value": "Maintains optimal transfer efficiency"
+      },
+      {
+        "key": "Protection",
+        "value": "Prevents overheating during operation"
+      }
+    ]
+  },
+  {
+    "name": "Electrical Specifications",
+    "value": [
+      {
+        "key": "Electrode Purity",
+        "value": "99.99% platinum electrodes"
+      },
+      {
+        "key": "Conductivity",
+        "value": "Optimized for efficient transfer"
+      },
+      {
+        "key": "Field Strength",
+        "value": "Strong and uniform electric field"
+      },
+      {
+        "key": "Stability",
+        "value": "Ensures consistent current delivery"
+      }
+    ]
+  },
+  {
+    "name": "Standard Configuration",
+    "value": [
+      {
+        "key": "Core Components",
+        "value": "Lid with cables, bottom tank, and transfer core"
+      },
+      {
+        "key": "Gel Handling",
+        "value": "Gel holder cassettes (2 pieces)"
+      },
+      {
+        "key": "Cooling",
+        "value": "Blue cooling unit (1 piece)"
+      },
+      {
+        "key": "Accessories",
+        "value": "Transfer sponge pads (4 pieces)"
+      }
+    ]
+  }
   ],
   "id": "dl-zy03",
   "sub_category_id": "electrophoresis-tank"

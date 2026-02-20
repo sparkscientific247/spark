@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-
+import { Router } from '@angular/router';
 @Component({
   selector: 'app-product-specs',
   standalone: false,
@@ -44,6 +44,15 @@ export class ProductSpecs {
 get isZybio(): boolean {
   return this.subCategoryId === 'zybio';
 }
+constructor(private router: Router) {}
+
+get isRwdR821Page(): boolean {
+  return this.router.url.includes('rwd/rwd-r821-fr21-tricolor-fiber-photometry-system')||
+         this.router.url.includes('rwd/68099ii-precise-impactor') ||
+         this.router.url.includes('huayon-biotech/rota-rod') ||
+         this.router.url.includes('huayon-biotech/rodent-gait-analysis-system');
+}
+
   // Safely get the "Note" text from specifications
   get noteText(): string | null {
     const note = this.specifications?.find(

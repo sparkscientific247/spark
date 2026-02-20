@@ -112,20 +112,22 @@
         {
             "name": "Power & Safety",
             "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "220 V, 50 Hz"
-                },
-                {
-                    "key": "Options",
-                    "value": "Low-level alarm"
-                },
-                {
-                    "value": "Built for safe and continuous operation"
-                },
-                {
-                    "value": "Low Temperature Circulator"
-                }
+                 {
+        "key": "Power Supply",
+        "value": "220 V, 50 Hz"
+      },
+      {
+        "key": "Alarm System",
+        "value": "Low-level alarm option"
+      },
+      {
+        "key": "Operation",
+        "value": "Built for safe and continuous use"
+      },
+      {
+        "key": "Design",
+        "value": "Low Temperature Circulator for reliable performance"
+      }
             ]
         }
     ],

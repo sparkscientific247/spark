@@ -57,77 +57,37 @@
     {
       "name": "Display & Interface",
       "value": [
-        {
-          "key": "Display",
-          "value": "7-inch high-resolution touch screen"
-        },
-        {
-          "key": "Navigation",
-          "value": "Graphic and text-based navigation"
-        },
-        {
-          "key": "Interface",
-          "value": "User-friendly interface design"
-        },
-        {
-          "key": "Display Capability",
-          "value": "Multi-parameter display capability"
-        }
+        { "key": "Display", "value": "7-inch high-resolution touchscreen" },
+        { "key": "Navigation", "value": "Graphic and text-based navigation system" },
+        { "key": "Interface", "value": "User-friendly interface design" },
+        { "key": "Capability", "value": "Multi-parameter display support" }
       ]
     },
     {
       "name": "Measurement Performance",
       "value": [
-        {
-          "key": "Calibration",
-          "value": "Automatic calibration system"
-        },
-        {
-          "key": "Temperature Compensation",
-          "value": "Automatic"
-        },
-        {
-          "key": "Calibration Points",
-          "value": "Up to 5-point calibration capability"
-        },
-        {
-          "key": "Logger",
-          "value": "Timing data logger function"
-        }
+          { "key": "Calibration", "value": "Automatic calibration system" },
+        { "key": "Compensation", "value": "Automatic temperature compensation" },
+        { "key": "Calibration Points", "value": "Supports up to 5-point calibration" },
+        { "key": "Logging", "value": "Integrated timing data logger function" }
       ]
     },
     {
       "name": "Data Management",
       "value": [
-        {
-          "key": "Storage",
-          "value": "500 readings per parameter"
-        },
-        {
-          "key": "Export Options",
-          "value": "Flash disk / PC / Wireless printer"
-        }
+        { "key": "Storage", "value": "Stores up to 500 readings per parameter" },
+        { "key": "Export Options", "value": "Flash disk, PC, and wireless printer support" },
+        { "key": "Accessibility", "value": "Easy data retrieval and transfer" },
+        { "key": "Reliability", "value": "Secure and consistent data handling" }
       ]
     },
     {
       "name": "Physical & Accessories",
       "value": [
-        {
-          "key": "Protection",
-          "value": "IP54 splash protection"
-        },
-        {
-          "key": "Stirrer",
-          "value": "Integrated magnetic stirrer"
-        },
-        {
-          "key": "Probe Holder",
-          "value": "Flexible system with multiple holders"
-        },
-        {
-          "key": "Accessories",
-          "value": "Standard calibration solutions"
-        }
+       { "key": "Protection", "value": "IP54 splash protection" },
+        { "key": "Stirrer", "value": "Integrated magnetic stirrer" },
+        { "key": "Probe Holding", "value": "Flexible probe holder system with multiple holders" },
+        { "key": "Accessories", "value": "Standard calibration solutions included" }
       ]
     }
   ],

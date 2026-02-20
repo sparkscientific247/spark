@@ -58,10 +58,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Ideal for chemical synthesis and reactions" },
-        { "value": "Perfect for pharmaceutical development" },
-        { "value": "Suitable for academic research and teaching laboratories" },
-        { "value": "Efficient for sample preparation and heating processes" }
+        { "key": "Synthesis", "value": "Ideal for chemical synthesis and reactions" },
+    { "key": "Pharma", "value": "Perfect for pharmaceutical development" },
+    { "key": "Research", "value": "Suitable for academic research and teaching labs" },
+    { "key": "Processing", "value": "Efficient for sample preparation and heating processes" }
       ]
     },
     {

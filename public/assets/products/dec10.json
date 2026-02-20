@@ -53,44 +53,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "Conductivity Performance",
-      "value": [
-        { "key": "Range", "value": "0~2000.0 mS/cm" },
-        { "key": "TDS", "value": "0~100.0 g/L" },
-        { "key": "Salinity", "value": "0~100 ppt" },
-        { "key": "Accuracy", "value": "±0.5% FS" }
-      ]
-    },
-    {
-      "name": "Measurement Performance",
-      "value": [
-        { "value": "High resolution display" },
-        { "value": "Auto-ranging function" },
-        { "value": "One-point calibration" },
-        { "value": "Wide temperature range" }
-      ]
-    },
-    {
-      "name": "Temperature & Power",
-      "value": [
-        { "key": "Range", "value": "0.0~100.0°C" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Type-C charging" },
-        { "value": "Rechargeable battery" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "Plastic ATC Cond probe" },
-        { "value": "Standard solutions" },
-        { "value": "Hard carrying case" },
-        { "value": "Charging cable" }
-      ]
-    }
-  ],
+ "specifications": [
+     {
+                "name": "Conductivity Performance",
+                "value": [
+                    {
+                        "key": "Range",
+                        "value": "0~2000.0 mS\/cm"
+                    },
+                    {
+                        "key": "TDS",
+                        "value": "0~100.0 g\/L"
+                    },
+                    {
+                        "key": "Salinity",
+                        "value": "0~100 ppt"
+                    },
+                    {
+                        "key": "Accuracy",
+                        "value": "±0.5% FS"
+                    }
+                ]
+            },
+  {
+    "name": "Measurement Performance",
+    "value": [
+      {
+        "key": "Display",
+        "value": "High-resolution digital display"
+      },
+      {
+        "key": "Functionality",
+        "value": "Auto-ranging measurement capability"
+      },
+      {
+        "key": "Calibration",
+        "value": "One-point calibration support"
+      },
+      {
+        "key": "Operation",
+        "value": "Suitable for wide temperature applications"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Power",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0.0 to 100.0°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Charging Interface",
+        "value": "Type-C charging port"
+      },
+      {
+        "key": "Power Source",
+        "value": "Rechargeable battery"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "Plastic ATC conductivity probe"
+      },
+      {
+        "key": "Calibration",
+        "value": "Standard solutions included"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case provided"
+      },
+      {
+        "key": "Accessories",
+        "value": "Charging cable included"
+      }
+    ]
+  }
+]
+,
   "id": "dec10",
   "sub_category_id": "portable-meters-single-parameter"
 }

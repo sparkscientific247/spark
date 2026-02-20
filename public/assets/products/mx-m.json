@@ -61,79 +61,86 @@
         {
             "name": "Control System",
             "value": [
-                {
-                    "key": "Weight",
-                    "value": "3 kg"
-                },
-                {
-                    "key": "Speed Range",
-                    "value": "Adjustable"
-                },
-                {
-                    "key": "Timer",
-                    "value": "Continuous or timed use"
-                },
-                {
-                    "value": "User-friendly interface"
-                }
+               {
+        "key": "Weight",
+        "value": "3 kg compact design"
+      },
+      {
+        "key": "Speed Range",
+        "value": "Fully adjustable settings"
+      },
+      {
+        "key": "Timer",
+        "value": "Continuous or timed operation"
+      },
+      {
+        "key": "Interface",
+        "value": "Simple, user-friendly controls"
+      }
             ]
         },
         {
             "name": "Performance",
             "value": [
-                {
-                    "key": "Max. load capacity",
-                    "value": "0.5 kg"
-                },
-                {
-                    "key": "Applications",
-                    "value": "Assays, enzyme reactions, molecular biology"
-                },
-                {
-                    "key": "Mixing uniformity",
-                    "value": "Consistent and reproducible results"
-                },
-                {
-                    "value": "Optimized for 96-well plates and similar formats"
-                }
+                 {
+        "key": "Load Capacity",
+        "value": "Supports up to 0.5 kg"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for assays, enzyme reactions & molecular biology"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Consistent, reproducible mixing results"
+      },
+      {
+        "key": "Plate Compatibility",
+        "value": "Optimized for 96-well plates and similar formats"
+      }
             ]
-        },
+                  },
         {
             "name": "Physical Specifications",
             "value": [
-                {
-                    "key": "Speed display",
-                    "value": "Scale"
-                },
-                {
-                    "value": "Lightweight and portable"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "260×150×80mm"
-                },
-                {
-                    "value": "Space-efficient for small labs"
-                }
+              {
+        "key": "Speed Display",
+        "value": "Easy-to-read scale indicator"
+      },
+      {
+        "key": "Portability",
+        "value": "Lightweight and easy to move"
+      },
+      {
+        "key": "Dimensions",
+        "value": "260 × 150 × 80 mm"
+      },
+      {
+        "key": "Space Efficiency",
+        "value": "Suitable for small benchtops and compact labs"
+      }
+
             ]
         },
         {
             "name": "Power & Safety",
             "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "value": "Overload/overheat protection"
-                },
-                {
-                    "value": "Energy-efficient performance"
-                },
-                {
-                    "key": "Power",
-                    "value": "20W"
-                }
+                 {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Protection",
+        "value": "Built-in overload & overheat safeguards"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient operation"
+      },
+      {
+        "key": "Power Rating",
+        "value": "20 W"
+      }
             ]
         }
     ],

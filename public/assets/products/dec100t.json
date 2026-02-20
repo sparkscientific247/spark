@@ -78,41 +78,19 @@
     {
       "name": "Derived Parameters",
       "value": [
-        {
-          "key": "TDS Range",
-          "value": "0-100.0 g/L"
-        },
-        {
-          "key": "Salinity Range",
-          "value": "0-100 ppt"
-        },
-        {
-          "key": "Resistivity",
-          "value": "5.000Ω·cm-100.0MΩ·cm"
-        },
-        {
-          "value": "Auto-ranging capability"
-        }
+     { "key": "TDS Range", "value": "0–100.0 g/L" },
+        { "key": "Salinity Range", "value": "0–100 ppt" },
+        { "key": "Resistivity", "value": "5.000 Ω·cm to 100.0 MΩ·cm" },
+        { "key": "Function", "value": "Auto-ranging capability for accurate measurement" }
       ]
     },
     {
       "name": "Temperature Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.0-100.0°C"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "ATC Range",
-          "value": "0.0-50.0°C"
-        },
-        {
-          "value": "Wide operating range"
-        }
+           { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "ATC Range", "value": "0.0–50.0°C" },
+        { "key": "Operation", "value": "Wide operating temperature range" }
       ]
     },
     {

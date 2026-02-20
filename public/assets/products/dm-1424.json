@@ -75,64 +75,34 @@
         }
       ]
     },
-    {
+        {
       "name": "Capacity",
       "value": [
-        {
-          "key": "Motor",
-          "value": "Brushless DC motor"
-        },
-        {
-          "key": "Rotor Options",
-          "value": "Fixed angle rotor"
-        },
-        {
-          "value": "Suitable for molecular biology applications"
-        },
-        {
-          "value": "Ideal for small-volume separations"
-        }
+        { "key": "Motor", "value": "Brushless DC motor" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "key": "Applications", "value": "Suitable for molecular biology workflows" },
+        { "key": "Use Case", "value": "Ideal for small-volume separations" }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Dimensions",
-          "value": "280 × 364 × 274 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "10.5 kg"
-        },
-        {
-          "value": "Compact benchtop footprint"
-        },
-        {
-          "value": "Low-noise design"
-        }
+        { "key": "Dimensions", "value": "280 × 364 × 274 mm" },
+        { "key": "Weight", "value": "10.5 kg" },
+        { "key": "Design", "value": "Compact benchtop footprint" },
+        { "key": "Noise Level", "value": "Low-noise operation" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "200–240V, 50/60Hz, 5A"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Lid lock, imbalance detection"
-        },
-        {
-          "key": "Max RCF",
-          "value": "13,680× g"
-        },
-        {
-          "value": "Built for safe continuous use"
-        }
+        { "key": "Power Supply", "value": "200–240V, 50/60Hz, 5A" },
+        { "key": "Safety Features", "value": "Lid lock and imbalance detection" },
+        { "key": "Max RCF", "value": "13,680 × g" },
+        { "key": "Operation", "value": "Built for safe continuous use" }
       ]
     }
+
   ],
   "id": "dm-1424",
   "sub_category_id": "high-speed-centrifuges"

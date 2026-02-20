@@ -5,7 +5,7 @@
     "keywords": "DG1616 , DG1616 centrifuges, DG1616 high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
   },
   "heading": "DG1616",
-  "sub_heading": "high-speed centrifugation",
+  "sub_heading": "High-Speed Centrifuge",
   "overview": [
     "The DG1616 is a high-speed centrifuge that exemplifies a premium line of high-speed centrifuges in response to the demands of modern laboratories. These DG1616 centrifuges offer exceptional performance and can reach speeds of 16,000 rpm with a maximum RCF (Relative Centrifugal Force) of 28,621×g, allowing for quick and easy sample separation for a multitude of applications. As a high-tech lab equipment offering, the DG1616 provides an advanced digital display centrifuge with a 7' touchscreen interface that offers an interactive way to input and control parameters. Both a brushless DC motor and compact design make these laboratory instruments suitable for research, clinical or industrial applications. DG1616 high-speed centrifuges offer the best combination of power, precision and ease of use while being a reliable choice for professionals needing to separate their samples."
   ],
@@ -80,38 +80,19 @@
     {
       "name": "Control System",
       "value": [
-        {
-          "value": "Acceleration/Braking: 9 steps each"
-        },
-        {
-          "key": "Display",
-          "value": "7-inch Touchscreen Display"
-        },
-        {
-          "key": "Motor Type",
-          "value": " Brushless DC Motor"
-        }
+        { "key": "Acceleration", "value": "9-step smooth acceleration" },
+        { "key": "Braking", "value": "9-step controlled deceleration" },
+        { "key": "Display", "value": "7-inch touchscreen interface" },
+        { "key": "Motor", "value": "High-efficiency brushless DC motor" }
       ]
     },
     {
       "name": "Physical Structure",
       "value": [
-        {
-          "key": "Power",
-          "value": "650W"
-        },
-        {
-          "key": "Voltage/Frequency",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "key": "Dimensions [W×D×H]",
-          "value": " 658×440×375 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "70 kg"
-        }
+         { "key": "Power", "value": "650 W operating power" },
+        { "key": "Voltage/Frequency", "value": "100–240 V, 50/60 Hz" },
+        { "key": "Dimensions", "value": "658 × 440 × 375 mm (W×D×H)" },
+        { "key": "Weight", "value": "70 kg durable build" }
       ]
     }
   ],

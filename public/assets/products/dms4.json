@@ -5,7 +5,7 @@
     "keywords": "DMS4, LCD Glass Ceramic Magnetic Stirrer, Magnetic Stirrers (Non-Heating), DMS4 Magnetic Stirrer, DMS4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
   },
   "heading": " DMS4",
-  "sub_heading": "  Magnetic Stirrers (Non-Heating) ",
+  "sub_heading": "Magnetic Stirrer (Non-Heating) ",
   "overview": [
     "The DMS4 LCD Glass Ceramic Magnetic Stirrer provides consistent and reliable mixing for a variety of laboratory applications. It is designed with a durable 4-inch glass ceramic plate that gives excellent chemical resistance (e.g. acid) and capable of handling temperature resistance. You can mix up to 10L smoothly at speeds between 50-1500 rpm, while a powerful brushless DC motor provides reliability. The clear LCD allows for monitoring in real time while the overload protection is a valuable feature in a laboratory environment. For life sciences, chemistry, or educational labs, the DMS4 Magnetic Stirrer is your best laboratory magnetic stirrer, providing reliable, consistent, and maintenance-free performance."
   ],
@@ -57,10 +57,10 @@
     {
       "name": "Applications",
       "value": [
-        { "key": "", "value": "Life science and biochemistry labs" },
-        { "key": "", "value": "Academic and teaching laboratories" },
-        { "key": "", "value": "Quality control and industrial mixing" },
-        { "key": "", "value": "Sample preparation and reagent mixing" }
+        { "key": "Life Sciences", "value": "Life science and biochemistry labs" },
+        { "key": "Academia", "value": "Academic and teaching laboratories" },
+        { "key": "Industry", "value": "Quality control and industrial mixing" },
+        { "key": "Preparation", "value": "Sample preparation and reagent mixing" }
       ]
     },
     {

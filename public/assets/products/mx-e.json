@@ -50,85 +50,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Control System",
-            "value": [
-                {
-                    "key": "Operation",
-                    "value": "Fixed speed control"
-                },
-                {
-                    "key": "Speed Range",
-                    "value": "Fixed speed: 3000 RPM"
-                },
-                {
-                    "key": "Mode",
-                    "value": "Touch operation"
-                },
-                {
-                    "value": "Simple, user-friendly interface"
-                }
-            ]
-        },
-        {
-            "name": "Performance",
-            "value": [
-                {
-                    "key": "Motion Type",
-                    "value": "Orbital mixing"
-                },
-                {
-                    "key": "Applications",
-                    "value": "General sample mixing and reagent preparation"
-                },
-                {
-                    "key": "Mixing uniformity",
-                    "value": "Reliable and consistent"
-                },
-                {
-                    "value": "Optimized for routine laboratory applications"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "value": "Compact, lightweight bench-top design"
-                },
-                {
-                    "key": "Orbital Diameter",
-                    "value": "4.8 mm"
-                },
-                {
-                    "value": "Space-saving and portable"
-                },
-                {
-                    "key": "Weight",
-                    "value": "0.6 kg"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Overload protection, stable operation"
-                },
-                {
-                    "value": "Energy-efficient performance"
-                },
-                {
-                    "key": "Power",
-                    "value": "12 W"
-                }
-            ]
-        }
+      {
+    "name": "Control System",
+    "value": [
+      {
+        "key": "Operation",
+        "value": "Fixed-speed control"
+      },
+      {
+        "key": "Speed",
+        "value": "3000 rpm constant speed"
+      },
+      {
+        "key": "Mode",
+        "value": "Touch-activated operation"
+      },
+      {
+        "key": "Interface",
+        "value": "Simple, user-friendly controls"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Orbital mixing"
+      },
+      {
+        "key": "Applications",
+        "value": "General sample mixing & reagent preparation"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Reliable, consistent uniformity"
+      },
+      {
+        "key": "Usage",
+        "value": "Optimized for routine laboratory workflows"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact, lightweight benchtop unit"
+      },
+      {
+        "key": "Orbital Diameter",
+        "value": "4.8 mm"
+      },
+      {
+        "key": "Portability",
+        "value": "Space-saving and easy to move"
+      },
+      {
+        "key": "Weight",
+        "value": "0.6 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety",
+        "value": "Overload protection with stable operation"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient performance"
+      },
+      {
+        "key": "Power Rating",
+        "value": "12 W"
+      }
+    ]
+  }
     ],
     "id": "mx-e",
     "sub_category_id": "vortex-mixers"

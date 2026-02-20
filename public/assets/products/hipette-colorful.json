@@ -91,41 +91,89 @@
   ],
   "specifications": [
     {
-      "name": "Technical Parameters",
-      "value": [
-        "Volume Ranges: 0.1μL to 10mL (10 models)",
-        "Increments: 0.002μL to 10μL per model",
-        "Systematic Error: ±0.04μL to ±60.00μL",
-        "Random Error: ±0.02μL to ±20.00μL"
-      ]
-    },
-    {
-      "name": "Design & Compliance",
-      "value": [
-        "Meets ISO8655-2 industrial standards",
-        "User calibration capability",
-        "Fully autoclavable materials",
-        "Chemical and UV-resistant construction"
-      ]
-    },
-    {
-      "name": "Operational Features",
-      "value": [
-        "4-digit volume display window",
-        "One-key volume lock setting",
-        "Easy disassembly for maintenance",
-        "Filter element for piston protection"
-      ]
-    },
-    {
-      "name": "General Specifications",
-      "value": [
-        "Ergonomic mechanical operation",
-        "Color-coded identification system",
-        "Lightweight and user-friendly",
-        "Reliable laboratory equipment for daily use"
-      ]
-    }
+    "name": "Design & Compliance",
+    "value": [
+      {
+        "key": "Standards",
+        "value": "Meets ISO 8655-2 industrial requirements"
+      },
+      {
+        "key": "Calibration",
+        "value": "User calibration capability"
+      },
+      {
+        "key": "Sterilization",
+        "value": "Fully autoclavable materials"
+      },
+      {
+        "key": "Resistance",
+        "value": "Chemical and UV-resistant construction"
+      }
+    ]
+  },
+  {
+    "name": "Operational Features",
+    "value": [
+      {
+        "key": "Display",
+        "value": "4-digit volume display window"
+      },
+      {
+        "key": "Locking",
+        "value": "One-key volume lock setting"
+      },
+      {
+        "key": "Maintenance",
+        "value": "Easy disassembly for cleaning and service"
+      },
+      {
+        "key": "Protection",
+        "value": "Integrated filter element for piston protection"
+      }
+    ]
+  },
+  {
+    "name": "General Specifications",
+    "value": [
+      {
+        "key": "Operation",
+        "value": "Ergonomic mechanical design"
+      },
+      {
+        "key": "Identification",
+        "value": "Color-coded volume identification system"
+      },
+      {
+        "key": "Handling",
+        "value": "Lightweight and user-friendly build"
+      },
+      {
+        "key": "Reliability",
+        "value": "Designed for daily laboratory use"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Ultra-Low Volumes",
+        "value": "0.1–2.5 μL, 0.5–10 μL"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "2–20 μL, 5–50 μL, 10–100 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "20–200 μL, 30–300 μL"
+      },
+      {
+        "key": "High Volumes",
+        "value": "100–1000 μL"
+      }
+    ]
+  }
   ],
   "id": "hipette-colorful",
    "sub_category_id": "mechanical-pipettes"

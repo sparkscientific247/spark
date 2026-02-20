@@ -90,10 +90,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Ideal for high-volume chemical synthesis" },
-        { "value": "Perfect for parallel pharmaceutical development" },
-        { "value": "Suitable for quality control and testing laboratories" },
-        { "value": "Widely used in research and educational institutions" }
+       { "key": "Synthesis", "value": "Ideal for high-volume chemical synthesis" },
+    { "key": "Pharma", "value": "Perfect for parallel pharmaceutical development" },
+    { "key": "QC Labs", "value": "Suitable for quality control and testing laboratories" },
+    { "key": "Institutions", "value": "Widely used in research and educational environments" }
       ]
     },
     {

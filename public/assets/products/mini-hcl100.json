@@ -70,15 +70,10 @@
     {
       "name": "Performance",
       "value": [
-        {
-          "value": "Heating Time: (23°C–100°C)"
-        },
-        {
-          "value": "Block Capacity: Supports multiple interchangeable types"
-        },
-        {
-          "value": "Uniform heating for sensitive biological samples"
-        }
+        { "key": "Heating Range", "value": "23°C to 100°C" },
+        { "key": "Block Capacity", "value": "Supports multiple interchangeable blocks" },
+        { "key": "Heating Uniformity", "value": "Even heating for sensitive biological samples" },
+        { "key": "Application", "value": "Ideal for molecular biology workflows" }
       ]
     },
     {
@@ -105,19 +100,10 @@
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz or DC12V"
-        },
-        {
-          "value": "Over-temperature protection"
-        },
-        {
-          "value": "Energy-efficient system"
-        },
-        {
-          "value": "International safety certified"
-        }
+         { "key": "Power Supply", "value": "100–240V, 50/60Hz or DC12V" },
+        { "key": "Protection", "value": "Built-in over-temperature safeguard" },
+        { "key": "Efficiency", "value": "Energy-efficient heating system" },
+        { "key": "Certification", "value": "International safety compliant" }
       ]
     }
   ],

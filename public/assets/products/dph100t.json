@@ -79,41 +79,20 @@
     {
       "name": "ORP Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "±1999.9 mV"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.03% F.S."
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/1"
-        },
-        {
-          "value": "Wide measurement capability"
-        }
+              { "key": "Measurement Range", "value": "±1999.9 mV" },
+        { "key": "Accuracy", "value": "±0.03% F.S." },
+        { "key": "Resolution", "value": "0.1 mV / 1 mV selectable" },
+        { "key": "Capability", "value": "Wide-range ORP measurement" }
+
       ]
     },
     {
       "name": "Temperature Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.0-100.0°C"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "ATC Range",
-          "value": "0.0-100.0°C"
-        },
-        {
-          "value": "Dual unit display"
-        }
+         { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "ATC Range", "value": "0.0–100.0°C" },
+        { "key": "Display", "value": "Dual temperature unit display (°C/°F)" }
       ]
     },
     {

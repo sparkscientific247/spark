@@ -53,44 +53,93 @@
       ]
     }
   ],
-  "specifications": [
+
+ "specifications": [
     {
-      "name": "Conductivity Performance",
-      "value": [
-        { "key": "Range", "value": "0-19.99 mS/cm (Auto-ranging)" },
-        { "key": "TDS", "value": "0.0 mg/L - 10.0 g/L" },
-        { "key": "Salinity", "value": "0-10 ppt" },
-        { "key": "Accuracy", "value": "±1.0% F.S." }
-      ]
-    },
-    {
-      "name": "Temperature & Smart Features",
-      "value": [
-        { "key": "Range", "value": "0-60°C (32-140°F)" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Automatic data logging" },
-        { "value": "Sample ID classification" }
-      ]
-    },
-    {
-      "name": "General Operation",
-      "value": [
-        { "value": "Calibration reminder" },
-        { "value": "Various display modes" },
-        { "value": "Operation guider" },
-        { "value": "Bluetooth connectivity" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DEC1-S conductivity probe" },
-        { "value": "Standard conductivity solution" },
-        { "value": "Sample vials and lanyard" },
-        { "value": "Hard carrying case" }
-      ]
-    }
-  ],
+                "name": "pH Parameters",
+                "value": [
+                    {
+                        "key": "Measurement Range",
+                        "value": "-2.00 to 16.00 pH"
+                    },
+                    {
+                        "key": "Resolution",
+                        "value": "0.1\/0.01 pH"
+                    },
+                    {
+                        "key": "Accuracy",
+                        "value": "±0.01 pH ±1 digit"
+                    },
+                    {
+                        "key": "Calibration Points",
+                        "value": "1, 2, 3 automatic"
+                    }
+                ]
+            },
+  {
+    "name": "Temperature & Smart Features",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Data Handling",
+        "value": "Automatic data logging"
+      },
+      {
+        "key": "Identification",
+        "value": "Sample ID classification"
+      }
+    ]
+  },
+  {
+    "name": "General Operation",
+    "value": [
+      {
+        "key": "Calibration",
+        "value": "Built-in calibration reminder"
+      },
+      {
+        "key": "Display",
+        "value": "Multiple display modes"
+      },
+      {
+        "key": "Guidance",
+        "value": "Operation guider for easy use"
+      },
+      {
+        "key": "Connectivity",
+        "value": "Bluetooth-enabled data transfer"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DEC1-S conductivity probe"
+      },
+      {
+        "key": "Calibration",
+        "value": "Standard conductivity solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Sample vials and lanyard"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case included"
+      }
+    ]
+  }
+] ,
   "id": "dec1-plus",
   "sub_category_id": "pocket-testers-bluetooth"
 }

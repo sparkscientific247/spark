@@ -57,87 +57,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        {
-          "key": "Rotation Speed",
-          "value": "20 – 200 rpm"
-        },
-        {
-          "key": "Motor Type",
-          "value": "Brushless DC motor"
-        },
-        {
-          "key": "Heating Bath",
-          "value": "Digital temperature control"
-        },
-        {
-          "key": "Display",
-          "value": "LED"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Evaporating Flask",
-          "value": "50 – 3000 mL"
-        },
-        {
-          "key": "Heating Power",
-          "value": "1200 W"
-        },
-        {
-          "key": "Condenser",
-          "value": "Vertical type"
-        },
-        {
-          "value": "Suitable for small-scale evaporation tasks"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "Main Unit: 440 × 320 × 450 mm; Heating Bath: 300 × 300 × 240 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "Main Unit: 7 kg; Heating Bath: 3 kg"
-        },
-        {
-          "value": "Compact benchtop design"
-        },
-        {
-          "value": "Stable frame for routine use"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "200–240V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Over-temperature protection"
-        },
-        {
-          "key": "Certification",
-          "value": "IP20 Protection class"
-        },
-        {
-          "value": "Designed for safe and reliable operation"
-        }
-      ]
-    }
-  ],
+ "specifications": [
+   {
+                "name": "Control System",
+                "value": [
+                    {
+                        "key": "Rotation Speed",
+                        "value": "20 – 200 rpm"
+                    },
+                    {
+                        "key": "Motor Type",
+                        "value": "Brushless DC motor"
+                    },
+                    {
+                        "key": "Heating Bath",
+                        "value": "Digital temperature control"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LED"
+                    }
+                ]
+            },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Evaporating Flask",
+        "value": "50–3000 mL"
+      },
+      {
+        "key": "Heating Power",
+        "value": "1200 W"
+      },
+      {
+        "key": "Condenser Type",
+        "value": "Vertical condenser"
+      },
+      {
+        "key": "Application",
+        "value": "Suitable for small-scale evaporation tasks"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "Main Unit: 440 × 320 × 450 mm; Heating Bath: 300 × 300 × 240 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "Main Unit: 7 kg; Heating Bath: 3 kg"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop configuration"
+      },
+      {
+        "key": "Structure",
+        "value": "Stable frame for routine laboratory use"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "200–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Feature",
+        "value": "Over-temperature protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP20 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Designed for safe and reliable performance"
+      }
+    ]
+  }
+]
+,
   "id": "re100-s",
   "sub_category_id": "standard-lab-models"
 }

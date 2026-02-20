@@ -50,78 +50,84 @@
       "name": "Control System",
       "value": [
         {
-          "key": "Max. Load Capacity",
-          "value": "1 kg"
-        },
-        {
-          "key": "Speed Range",
-          "value": "Adjustable"
-        },
-        {
-          "key": "Timer",
-          "value": "Timed or continuous use"
-        },
-        {
-          "value": "Easy-to-use controls"
-        }
+        "key": "Load Capacity",
+        "value": "Supports up to 1 kg"
+      },
+      {
+        "key": "Speed Range",
+        "value": "Fully adjustable settings"
+      },
+      {
+        "key": "Timer",
+        "value": "Timed or continuous operation"
+      },
+      {
+        "key": "Operation",
+        "value": "Easy-to-use control interface"
+      }
       ]
     },
     {
       "name": "Performance",
       "value": [
         {
-          "key": "Motion Type",
-          "value": "Rocking/see-saw motion"
-        },
-        {
-          "key": "Applications",
-          "value": "Staining, hybridization, diagnostics"
-        },
-        {
-          "key": "Mixing Uniformity",
-          "value": "Gentle and consistent mixing"
-        },
-        {
-          "value": "Optimized for high-capacity workflows"
-        }
+        "key": "Motion Type",
+        "value": "Rocking / see-saw mixing"
+      },
+      {
+        "key": "Applications",
+        "value": "Staining, hybridization & diagnostic workflows"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Gentle, consistent mixing performance"
+      },
+      {
+        "key": "Workflow",
+        "value": "Optimized for high-capacity laboratory tasks"
+      }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Weight",
-          "value": "2.2 kg"
-        },
-        {
-          "value": "Compact bench-top build"
-        },
-        {
-          "value": "Durable construction"
-        },
-        {
-          "value": "Space-efficient platform"
-        }
+         {
+        "key": "Weight",
+        "value": "2.2 kg lightweight build"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop construction"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable laboratory-grade structure"
+      },
+      {
+        "key": "Platform",
+        "value": "Space-efficient working area"
+      }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Overload/overheat protection"
-        },
-        {
-          "value": "Energy-efficient system"
-        },
-        {
-          "key": "Power",
-          "value": "15 W"
-        }
+       {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety",
+        "value": "Overload & overheat protection"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Low-power, energy-efficient operation"
+      },
+      {
+        "key": "Power Rating",
+        "value": "15 W"
+      }
       ]
     }
   ],

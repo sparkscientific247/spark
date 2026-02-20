@@ -13,9 +13,21 @@
         >
           <!-- Check if feature has a name -->
           <h3 *ngIf="feature.name" class="h4_20">{{ feature.name }}</h3>
-          <ul class="feature-list">
+          <!-- <ul class="feature-list">
             <li *ngFor="let v of feature.value">{{ v }}</li>
-          </ul>
+          </ul> -->
+<ul class="feature-list">
+  <li *ngFor="let v of feature.value">
+    <!-- Type guard to check if v is an object -->
+    <ng-container *ngIf="v && typeof v !== 'string'; else simpleValue">
+      <strong>{{ v.key }}:</strong> {{ v.value }}
+    </ng-container>
+    <ng-template #simpleValue>
+      {{ v }}
+    </ng-template>
+  </li>
+</ul>
+
         </div>
       </ng-container>
     </div>
@@ -61,14 +73,14 @@
           </tr>
 
           <tr>
-            <td rowspan="1">Technical Parameters</td>
+            <td rowspan="6">Technical Parameters</td>
             <td>Flowmeter Range</td>
             <td>0-4L/min</td>
             <td>0-4L/min</td>
             <td>0-4L/min</td>
           </tr>
           <tr>
-             <td rowspan="5"></td>
+
             <td>Anesthetic Concentration Range</td>
             <td>0-5% (Isoflurane)</td>
             <td>0-5% (Isoflurane)</td>

@@ -5,7 +5,7 @@
         "keywords": "FlatSpin, Magnetic Stirrers (Non-Heating), FlatSpin Magnetic Stirrer, FlatSpin Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer FlatSpin"
     },
     "heading": "FlatSpin",
-    "sub_heading": "Digital Hotplate Stirrer",
+    "sub_heading": "Magnetic Stirrer (Non-Heating)",
     "overview": [
         "The FlatSpin Magnetic Stirrer is a small, new addition to our Magnetic Stirrers (Non-Heating) line. It is made to mix things smoothly and quickly in labs. The FlatSpin design of this magnetic stirrer keeps the bench area free while making sure it works the same way every time. This magnetic stirrer is great for everyday mixing jobs in chemistry, biology, and education since it has constant speed control and works reliably.",
         "It is made to last, using materials that resist chemicals and a strong structure that will last for a long time. This Digital Magnetic Stirrer FlatSpin is a modern model that is simple to use, works well, and is efficient, making it a reliable choice for regular lab work."
@@ -46,80 +46,42 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "value": "Heating function: Not applicable"
-                },
-                {
-                    "value": "Designed for non-heating mixing"
-                },
-                {
-                    "value": "Stable operation without heat"
-                },
-                {
-                    "value": "Energy-efficient performance"
-                }
-            ]
-        },
-        {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "15–1500 rpm"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "800 ml"
-                },
-                {
-                    "key": "Drive",
-                    "value": "Permanent magnet motor"
-                },
-                {
-                    "value": "Reliable speed control"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "175 × 120 × 15 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "0.3 kg"
-                },
-                {
-                    "key": "Plate Material",
-                    "value": "PET"
-                },
-                {
-                    "value": "Ultra-flat structure"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "value": "Low power consumption"
-                },
-                {
-                    "value": "IP21 Protection class certified"
-                },
-                {
-                    "value": "Reliable for daily use"
-                }
-            ]
+      {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Heating Function", "value": "Not applicable" },
+        { "key": "Mixing Design", "value": "Designed for non-heating mixing" },
+        { "key": "Performance", "value": "Stable operation without heat" },
+        { "key": "Efficiency", "value": "Energy-efficient performance" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "15–1500 rpm" },
+        { "key": "Stirring Volume", "value": "Up to 800 ml" },
+        { "key": "Drive System", "value": "Permanent magnet motor" },
+        { "key": "Speed Control", "value": "Reliable and consistent" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "175 × 120 × 15 mm" },
+        { "key": "Weight", "value": "0.3 kg" },
+        { "key": "Plate Material", "value": "PET" },
+        { "key": "Design", "value": "Ultra-flat structure" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Energy Use", "value": "Low power consumption" },
+        { "key": "Protection Class", "value": "IP21 certified" },
+        { "key": "Usage", "value": "Reliable for daily laboratory use" }
+      ]
+
         }
     ],
     "id": "flatspin",

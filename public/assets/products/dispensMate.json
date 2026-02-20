@@ -45,90 +45,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Dispensing Range",
-            "value": [
-                {
-                    "key": "Settings",
-                    "value": "Adjustable volume settings"
-                },
-                {
-                    "key": "Compatibility",
-                    "value": "Works with multiple reagent types"
-                },
-                {
-                    "key": "Application",
-                    "value": "Suitable for routine and advanced dispensing"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "Supports accurate aliquot delivery"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Bottle Sizes",
-                    "value": "Works with standard bottle sizes"
-                },
-                {
-                    "key": "Applications",
-                    "value": "Ideal for research and industrial labs"
-                },
-                {
-                    "key": "Graduation",
-                    "value": "1.0 mL"
-                },
-                {
-                    "key": "Versatility",
-                    "value": "Designed for versatile lab needs"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Design",
-                    "value": "Lightweight and ergonomic"
-                },
-                {
-                    "key": "Volume Range",
-                    "value": "5.0 – 50 mL"
-                },
-                {
-                    "key": "Operation",
-                    "value": "Smooth, precise operation"
-                },
-                {
-                    "key": "Random Error",
-                    "value": "±100 μL | ±0.2%"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Manual operation, no power required"
-                },
-                {
-                    "key": "Durability",
-                    "value": "Long-lasting performance"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Built-in safety features"
-                },
-                {
-                    "key": "Certification",
-                    "value": "Certified as reliable laboratory equipment"
-                }
-            ]
-        }
+      {
+    "name": "Dispensing Range",
+    "value": [
+      {
+        "key": "Settings",
+        "value": "Adjustable volume settings"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Works with multiple reagent types"
+      },
+      {
+        "key": "Applications",
+        "value": "Suitable for routine and advanced dispensing"
+      },
+      {
+        "key": "Accuracy",
+        "value": "Supports accurate and repeatable aliquot delivery"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Bottle Sizes",
+        "value": "Compatible with standard laboratory bottles"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for research and industrial laboratories"
+      },
+      {
+        "key": "Graduation",
+        "value": "1.0 mL graduation for precise measurement"
+      },
+      {
+        "key": "Versatility",
+        "value": "Designed for diverse laboratory needs"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Lightweight and ergonomic construction"
+      },
+      {
+        "key": "Volume Capability",
+        "value": "Supports dispensing from 5.0 to 50 mL"
+      },
+      {
+        "key": "Operation",
+        "value": "Smooth and precise dispensing performance"
+      },
+      {
+        "key": "Accuracy",
+        "value": "Random error ±100 μL | ±0.2%"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Standard Volumes",
+        "value": "0.5–5 mL, 1.0–10 mL, 2.5–25 mL, 5.0–50 mL"
+      },
+      {
+        "key": "Extended Volumes",
+        "value": "2.5–30 mL, 5.0–60 mL"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Multiple configurations for different applications"
+      },
+      {
+        "key": "Coverage",
+        "value": "Suitable for low to high-volume dispensing tasks"
+      }
+    ]
+  }
     ],
     "id": "dispensMate",
     "sub_category_id": "bottle-top-dispensers"

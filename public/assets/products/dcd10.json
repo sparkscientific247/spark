@@ -5,7 +5,7 @@
     "keywords": "DCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
   },
   "heading": "DCD10",
-  "sub_heading": "Portable Multi-Parameter Meter",
+  "sub_heading": "Portable Multiple Parameter",
   "overview": [
     "The DCD10 is the ultimate in field testing as a superior Portable Multi-Parameter Meter that consolidates the measurement of conductivity, TDS, salinity and dissolved oxygen in an easy to use instrument in one. This unique Handheld multi-parameter tester offers high accuracy with conductivity accuracy rated as ±0.5%, and DO reaches to as much as 20.00 mg/L with precise measure. The DCD10 basically serves as a Water quality portable analyzer, with an Intelligent operating system and Auto timing data logger. The unit has IP57 protection and USB-C charging meaning you can pack the power of a Multi-parameter lab instrument to analyze any water quality from any environment."
   ],
@@ -57,77 +57,37 @@
     {
       "name": "Conductivity Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0~2000.0 mS/cm"
-        },
-        {
-          "key": "TDS",
-          "value": "0~100.0 g/L"
-        },
-        {
-          "key": "Salinity",
-          "value": "0~100 ppt"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.5% FS"
-        }
+        { "key": "Conductivity Range", "value": "0 to 2000.0 mS/cm" },
+        { "key": "TDS Range", "value": "0 to 100.0 g/L" },
+        { "key": "Salinity Range", "value": "0 to 100 ppt" },
+        { "key": "Accuracy", "value": "±0.5% F.S." }
       ]
     },
     {
       "name": "DO Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.00~20.00 mg/L"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.30 mg/L"
-        },
-        {
-          "key": "Saturation",
-          "value": "0.0~200.0%"
-        },
-        {
-          "value": "Automatic compensation"
-        }
+        { "key": "Measurement Range", "value": "0.00–20.00 mg/L" },
+        { "key": "Accuracy", "value": "±0.30 mg/L" },
+        { "key": "Saturation Range", "value": "0.0–200.0%" },
+        { "key": "Compensation", "value": "Automatic measurement compensation" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature range",
-          "value": "0.0~100.0°C"
-        },
-        {
-          "value": "IP57 protection"
-        },
-        {
-          "value": "Type-C charging"
-        },
-        {
-          "value": "Rechargeable battery"
-        }
+        { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Protection", "value": "IP57-rated dust and water resistance" },
+        { "key": "Charging", "value": "Type-C charging interface" },
+        { "key": "Power", "value": "Rechargeable battery operation" }
       ]
     },
     {
       "name": "Included Accessories",
       "value": [
-        {
-          "value": "Conductivity and DO probes"
-        },
-        {
-          "value": "Standard solutions"
-        },
-        {
-          "value": "Charging cable"
-        },
-        {
-          "value": "Complete test kit"
-        }
+        { "key": "Probes", "value": "Conductivity and DO probes included" },
+        { "key": "Calibration", "value": "Standard solutions supplied" },
+        { "key": "Charging", "value": "Charging cable provided" },
+        { "key": "Kit", "value": "Complete test kit included" }
       ]
     }
   ],

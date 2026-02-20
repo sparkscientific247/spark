@@ -82,61 +82,28 @@
     {
       "name": "ORP Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "±1999.9 mV"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.1% F.S."
-        },
-        {
-          "value": "Wide measurement capability"
-        },
-        {
-          "value": "High-resolution display"
-        }
+        { "key": "Measurement Range", "value": "±1999.9 mV" },
+        { "key": "Accuracy", "value": "±0.1% F.S." },
+        { "key": "Capability", "value": "Wide-range ORP measurement" },
+        { "key": "Display", "value": "High-resolution digital display" }
       ]
     },
     {
       "name": "Conductivity Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0-200.0 mS/cm"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±1.0% F.S."
-        },
-        {
-          "key": "Calibration",
-          "value": "1-point automatic"
-        },
-        {
-          "key": "ATC",
-          "value": "0.0-50.0°C"
-        }
+           { "key": "Measurement Range", "value": "0–200.0 mS/cm" },
+        { "key": "Accuracy", "value": "±1.0% F.S." },
+        { "key": "Calibration", "value": "1-point automatic calibration" },
+        { "key": "ATC Range", "value": "0.0–50.0°C" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "Data Export",
-          "value": "Flash disk/Printer"
-        },
-        {
-          "key": "Power Supply",
-          "value": "DC 12V"
-        },
-        {
-          "value": "Complete test kit included"
-        }
+        { "key": "Temperature Accuracy", "value": "±0.2°C" },
+        { "key": "Data Export", "value": "Flash disk and printer support" },
+        { "key": "Power Supply", "value": "DC 12 V input" },
+        { "key": "Package", "value": "Complete test kit included" }
       ]
     }
   ],

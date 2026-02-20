@@ -78,78 +78,44 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Speed Control",
-            "value": [
-                {
-                    "key": "Max Speed",
-                    "value": "7,000 rpm"
-                },
-                {
-                    "key": "Max RCF",
-                    "value": "2,680 × g"
-                },
-                {
-                    "value": "Fixed speed operation for quick spin-downs"
-                },
-                {
-                    "value": "Simple start/stop function"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "value": "8×0.2/0.5/1.5/2mL tubes, 32×0.2mL PCR tubes, 4×0.2mL PCR 8-tube strip"
-                },
-                {
-                    "value": "Adapters for 0.2 ml and 0.5 ml tubes"
-                },
-                {
-                    "value": "Suitable for PCR tubes and strips"
-                },
-                {
-                    "value": "Efficient handling of small-volume samples"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "160 × 170 × 122 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "0.5 kg (lightweight and portable)"
-                },
-                {
-                    "value": "Compact design for benchtop use"
-                },
-                {
-                    "value": "Quiet operation <=45 dB"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "AC100-240V, 50Hz/60Hz, 20W"
-                },
-                {
-                    "value": "Safety: Lid lock, imbalance protection, vibration-free"
-                },
-                {
-                    "key": "Driving Motor",
-                    "value": "DC Motor, maintenance-free, long-lasting"
-                }
-            ]
-        }
-    ],
+      {
+      "name": "Speed Control",
+      "value": [
+        { "key": "Max Speed", "value": "7,000 rpm" },
+        { "key": "Max RCF", "value": "2,680 × g" },
+        { "key": "Operation", "value": "Fixed-speed for quick spin-downs" },
+        { "key": "Function", "value": "Simple start/stop control" }
+      ]
+    },
+    {
+      "name": "Capacity",
+      "value": [
+        { "key": "Tube Capacity", "value": "8×0.2/0.5/1.5/2 mL & 32×0.2 mL PCR tubes" },
+        { "key": "Adapters", "value": "Supports 0.2 mL & 0.5 mL adapters" },
+        { "key": "Compatibility", "value": "Suitable for PCR tubes & 8-tube strips" },
+        { "key": "Sample Use", "value": "Efficient for small-volume processing" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "160 × 170 × 122 mm" },
+        { "key": "Weight", "value": "0.5 kg (lightweight & portable)" },
+        { "key": "Design", "value": "Compact benchtop footprint" },
+        { "key": "Noise Level", "value": "Quiet operation ≤45 dB" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "AC100–240V, 50/60Hz, 20W" },
+        { "key": "Safety", "value": "Lid lock & imbalance protection" },
+        { "key": "Motor", "value": "Maintenance-free DC motor" },
+        { "key": "Stability", "value": "Smooth, vibration-free performance" }
+      ]
+    }
+  ]
+,
     "id": "d1008",
     "sub_category_id": "palm-micro-centrifuge"
 }

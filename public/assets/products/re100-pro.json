@@ -57,87 +57,93 @@
       ]
     }
   ],
-  "specifications": [
+ "specifications": [
     {
-      "name": "Control System",
-      "value": [
-        {
-          "key": "Rotation Speed",
-          "value": "20 – 280 rpm"
-        },
-        {
-          "key": "Motor Type",
-          "value": "Brushless DC motor"
-        },
-        {
-          "key": "Heating Bath",
-          "value": "Digital temperature control"
-        },
-        {
-          "key": "Display",
-          "value": "LCD digital"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Permissible Ambient Temperature",
-          "value": "5 – 40°C"
-        },
-        {
-          "key": "Lift Stroke",
-          "value": "Motorized 150 mm"
-        },
-        {
-          "key": "Condenser",
-          "value": "Vertical type"
-        },
-        {
-          "value": "Reliable for small to medium volumes"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "465 × 457 × 583 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "15 kg"
-        },
-        {
-          "value": "Compact footprint for labs"
-        },
-        {
-          "value": "Robust, stable structure"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "200–240V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Over-temperature and overload protection"
-        },
-        {
-          "key": "Certification",
-          "value": "IP20 Protection class"
-        },
-        {
-          "value": "Built for safe continuous operation"
-        }
-      ]
-    }
-  ],
+                "name": "Control System",
+                "value": [
+                    {
+                        "key": "Rotation Speed",
+                        "value": "20 – 280 rpm"
+                    },
+                    {
+                        "key": "Motor Type",
+                        "value": "Brushless DC motor"
+                    },
+                    {
+                        "key": "Heating Bath",
+                        "value": "Digital temperature control"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LCD digital"
+                    }
+                ]
+            },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Ambient Temperature Range",
+        "value": "5–40°C"
+      },
+      {
+        "key": "Lift Stroke",
+        "value": "Motorized 150 mm"
+      },
+      {
+        "key": "Condenser Type",
+        "value": "Vertical condenser"
+      },
+      {
+        "key": "Performance",
+        "value": "Reliable for small to medium volumes"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "465 × 457 × 583 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "15 kg"
+      },
+      {
+        "key": "Design",
+        "value": "Compact footprint for laboratory spaces"
+      },
+      {
+        "key": "Structure",
+        "value": "Robust and stable build"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "200–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Over-temperature and overload protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP20 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Built for safe continuous use"
+      }
+    ]
+  }
+]
+,
   "id": "re100-pro",
   "sub_category_id": "standard-lab-models"
 }

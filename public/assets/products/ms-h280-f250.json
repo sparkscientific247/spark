@@ -62,10 +62,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Chemical synthesis" },
-        { "value": "Sample preparation" },
-        { "value": "Educational laboratories" },
-        { "value": "Quality control" }
+      { "key": "Synthesis", "value": "Suitable for chemical synthesis" },
+    { "key": "Preparation", "value": "Ideal for sample preparation" },
+    { "key": "Education", "value": "Useful for educational laboratories" },
+    { "key": "Quality Control", "value": "Supports QC workflows" }
       ]
     },
     {

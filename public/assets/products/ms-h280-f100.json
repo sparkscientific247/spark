@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "MS-H280-F100 - Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+    "description": "MS-H280-F100 Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd delivers precise stirring and heating for 100mL laboratory flasks with advanced safety features.",
+    "keywords": "MS-H280-F100, LCD Digital Magnetic Stirrer, Electric Heating, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, MS-H280-F100 LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control"
+  },
+  "heading": "MS-H280-F100",
+  "sub_heading": "Magnetic Hotplate Stirrer",
+  "overview": [
+    "The MS-H280-F100 LCD Digital Magnetic Stirrer caters to laboratory demands with precision stirring and a 100mL flask heating mantle. It combines reliable electric heating up to 280°C with smooth stirring from 200–1500 rpm. The easy-to-read LCD display allows real-time monitoring of speed and temperature, ensuring effective process control. Safety features such as over-temperature protection and residual heat warnings make it ideal for chemical processing, sample preparation, and educational applications requiring consistent heating and mixing for 100mL round-bottom flasks."
+  ],
+  "product_images": [
+    {
+      "src": "MS-H280-F100.png",
+      "alt": "MS-H280-F100"
+    },
+    {
+      "src": "MS-H280-F100+Model.png",
+      "alt": "MS-H280-F100"
+    }
+  ],
+  "features": [
+    {
+      "name": "Performance",
+      "value": [
+        "Electric heating capability up to 280°C",
+        "Smooth magnetic stirring from 200–1500 rpm",
+        "Optimized for 100mL round-bottom flasks",
+        "Powerful performance for viscous samples"
+      ]
+    },
+    {
+      "name": "Design",
+      "value": [
+        "Integrated heating mantle for 100mL flasks",
+        "LCD digital display for parameter monitoring",
+        "Ceramic-coated aluminum heating surface",
+        "Compact benchtop design"
+      ]
+    },
+    {
+      "name": "Safety",
+      "value": [
+        "Advanced over-temperature protection",
+        "'HOT' warning indicator above 50°C",
+        "Brushless DC motor technology",
+        "Dual safety circuit design"
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "Stirring Speed", "value": "200–1500 rpm (±20 rpm)" },
+        { "key": "Heating Range", "value": "Room temperature to 280°C" },
+        { "key": "Display Type", "value": "LCD digital" },
+        { "key": "Weight", "value": "3.7 kg" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "key": "Synthesis", "value": "For chemical synthesis processes" },
+    { "key": "Heating", "value": "For sample preparation and heating" },
+    { "key": "Education", "value": "For educational laboratory work" },
+    { "key": "QC", "value": "For quality-control procedures" }
+      ]
+    },
+    {
+      "name": "Physical Structure",
+      "value": [
+        { "key": "Compatible Flask", "value": "100 mL round-bottom flasks" },
+        { "key": "Heating Mantle Inner Diameter", "value": "72.75 mm" },
+        { "key": "Work Plate Material", "value": "Ceramic-coated aluminum" },
+        { "key": "Dimensions", "value": "295 × 160 × 160 mm" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Heating Power", "value": "210W" },
+        { "key": "Over-temperature Protection", "value": "420°C" },
+        { "key": "'HOT' Warning", "value": "Activates above 50°C" }
+      ]
+    }
+  ],
+  "id": "ms-h280-f100",
+  "sub_category_id": "magnetic-hotplate-stirrer"
+}

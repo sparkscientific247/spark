@@ -5,7 +5,7 @@
     "keywords": "DPCD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
   },
   "heading": "DPCD10",
-  "sub_heading": "Portable Multi-Parameter Meter",
+  "sub_heading": "Portable Multiple Meter",
   "overview": [
     "The DPCD10 is the most advanced water testing technology available in an all-in-one Portable Multi Parameter Meter. A Hand-held multi-parameter tester, the DPCD10 is designed to integrate 4 important measurement types, such as pH, ORP, conductivity/TDS/salinity, and dissolved oxygen. The pH resolution is accurate to the ±0.002 range, the conductivity range is accurate to ±0.5%, and DO is trustworthy, making it truly the ultimate Water quality portable Analyzer. The DPCD10 even boasts an Intelligent operating system, Auto timing data logger, IP57 protection, and utilizes USB-C charging for any situation. All laboratory instruments are incorporated into the DPCD10 as a field-ready, versatile suite of instruments for Environmental and Industry Monitoring."
   ],
@@ -61,96 +61,46 @@
     {
       "name": "pH Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "-2.000~20.000 pH"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/0.01/0.001"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.002 pH"
-        },
-        {
-          "value": "3-point automatic calibration"
-        }
+        { "key": "Measurement Range", "value": "−2.000 to 20.000 pH" },
+        { "key": "Resolution", "value": "0.1 / 0.01 / 0.001 pH selectable" },
+        { "key": "Accuracy", "value": "±0.002 pH" },
+        { "key": "Calibration", "value": "3-point automatic calibration" }
       ]
     },
     {
       "name": "ORP & Conductivity Performance",
       "value": [
-        {
-          "key": "ORP Range",
-          "value": "-1999.9~+1999.9 mV"
-        },
-        {
-          "key": "Conductivity",
-          "value": "0~2000.0 mS/cm"
-        },
-        {
-          "key": "TDS",
-          "value": "0~100.0 g/L"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.5% F.S."
-        }
+        { "key": "ORP Range", "value": "−1999.9 to +1999.9 mV" },
+        { "key": "Conductivity Range", "value": "0 to 2000.0 mS/cm" },
+        { "key": "TDS Range", "value": "0 to 100.0 g/L" },
+        { "key": "Accuracy", "value": "±0.5% F.S." }
       ]
     },
     {
       "name": "DO Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.00~20.00 mg/L"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.30 mg/L"
-        },
-        {
-          "value": "Automatic pressure and temperature compensation"
-        },
-        {
-          "value": "Manual salinity compensation"
-        }
+        { "key": "Measurement Range", "value": "0.00–20.00 mg/L" },
+        { "key": "Accuracy", "value": "±0.30 mg/L" },
+        { "key": "Compensation", "value": "Automatic pressure and temperature compensation" },
+        { "key": "Salinity", "value": "Manual salinity compensation" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature range",
-          "value": "0.0~100.0°C"
-        },
-        {
-          "value": "IP57 protection rating"
-        },
-        {
-          "value": "Type-C charging"
-        },
-        {
-          "value": "Complete accessory package"
-        }
+        { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Protection", "value": "IP57-rated dust and water resistance" },
+        { "key": "Charging", "value": "Type-C charging interface" },
+        { "key": "Package", "value": "Complete accessory-ready system" }
       ]
     },
     {
       "name": "Included Accessories",
       "value": [
-        {
-          "value": "pH, conductivity and DO probes"
-        },
-        {
-          "value": "Comprehensive buffer and standard solutions"
-        },
-        {
-          "value": "Membrane maintenance kit"
-        },
-        {
-          "value": "Hard carrying case and charging cable"
-        }
+        { "key": "Probes", "value": "pH, conductivity, and DO probes included" },
+        { "key": "Calibration", "value": "Comprehensive buffer and standard solutions" },
+        { "key": "Maintenance", "value": "Membrane maintenance kit provided" },
+        { "key": "Storage & Power", "value": "Hard carrying case and charging cable" }
       ]
     }
   ],

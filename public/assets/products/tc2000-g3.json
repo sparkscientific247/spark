@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Temperature Performance",
-      "value": [
-        { "value": "0-105°C heating range" },
-        { "value": "±0.1°C control accuracy" },
-        { "value": "±0.2°C uniformity at 55°C" },
-        { "value": "30-115°C lid temperature" }
-      ]
-    },
-    {
-      "name": "Block & Capacity",
-      "value": [
-        { "value": "96×0.2mL PCR tubes" },
-        { "value": "12×PCR-8 strips compatible" },
-        { "value": "Aluminum block material" },
-        { "value": "Versatile sample formats" }
-      ]
-    },
-    {
-      "name": "Display & Control",
-      "value": [
-        { "value": "10.1-inch LCD touchscreen" },
-        { "value": "1280×800 resolution" },
-        { "value": "Touch panel operation" },
-        { "value": "Advanced programming" }
-      ]
-    },
-    {
-      "name": "Power & Physical",
-      "value": [
-        { "value": "100-240V, 50/60Hz input" },
-        { "value": "1500W power consumption" },
-        { "value": "310×422×264mm dimensions" },
-        { "value": "11kg weight" }
-      ]
-    }
+  {
+    "name": "Temperature Performance",
+    "value": [
+      {
+        "key": "Heating Range",
+        "value": "0–105°C"
+      },
+      {
+        "key": "Control Accuracy",
+        "value": "±0.1°C"
+      },
+      {
+        "key": "Uniformity",
+        "value": "±0.2°C at 55°C"
+      },
+      {
+        "key": "Lid Temperature",
+        "value": "30–115°C"
+      }
+    ]
+  },
+  {
+    "name": "Block & Capacity",
+    "value": [
+      {
+        "key": "Tube Capacity",
+        "value": "96 × 0.2 mL PCR tubes"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports 12 × PCR-8 strips"
+      },
+      {
+        "key": "Material",
+        "value": "Aluminum block"
+      },
+      {
+        "key": "Formats",
+        "value": "Versatile sample configurations"
+      }
+    ]
+  },
+  {
+    "name": "Display & Control",
+    "value": [
+      {
+        "key": "Display",
+        "value": "10.1-inch LCD touchscreen"
+      },
+      {
+        "key": "Resolution",
+        "value": "1280 × 800"
+      },
+      {
+        "key": "Operation",
+        "value": "Touch panel interface"
+      },
+      {
+        "key": "Programming",
+        "value": "Advanced user programming"
+      }
+    ]
+  },
+  {
+    "name": "Power & Physical",
+    "value": [
+      {
+        "key": "Input Voltage",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "1500 W"
+      },
+      {
+        "key": "Dimensions",
+        "value": "310 × 422 × 264 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "11 kg"
+      }
+    ]
+  }
   ],
   "id": "tc2000-g3",
   "sub_category_id": "thermal-cyclers"

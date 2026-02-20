@@ -5,7 +5,7 @@
     "keywords": "DEP-300, DEP-300 Electrophoresis power supplies, DLAB, lab equipment, scientific instruments, laboratory instruments, analytical instruments, DLAB products"
   },
   "heading": "DEP-300",
-  "sub_heading": "lectrophoresis Power Supply",
+  "sub_heading": "Electrophoresis Power Supply",
   "overview": [
     "The DEP-300 Electrophoresis Power Supply is a flexible laboratory piece of equipment manufactured by DLAB for precision and reliability in laboratory workflow routine. As a vital consumable item of DLAB, this scientific instrument is suitable for protein and nucleic acid separations, while the four output sockets, and three operational modes, provide versatility across multiple applications. The robust analytical instrument offers a steady level of performance, ease of use, and reliability as a common laboratory item in the modern research and diagnostic laboratory environment."
   ],
@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Power Output",
-      "value": [
-        { "key": "Voltage", "value": "0-300V" },
-        { "key": "Current", "value": "0-3000mA" },
-        { "key": "Power", "value": "0-400W" },
-        { "key": "Resolution", "value": "1V/1mA/1W" }
-      ]
-    },
-    {
-      "name": "Display & Control",
-      "value": [
-        { "value": " LCD touchscreen" },
-        { "value": " LCD touchscreen" },
-        { "value": " USB interface" },
-        { "value": "Digital control" }
-      ]
-    },
-    {
-      "name": "Physical Specs",
-      "value": [
-        { "key": "Size", "value": "310×260×115mm" },
-        { "key": "Weight", "value": "2.05kg" },
-        { "key": "Temp", "value": "0-40°C" },
-        { "key": "Humidity", "value": "≤95%" }
-      ]
-    },
-    {
-      "name": "System Features",
-      "value": [
-        { "value": "Output Sockets 4" },
-        { "key": "Timing", "value": "1min-99h59min" },
-        { "key": "Input", "value": "100-240V, 50/60Hz" },
-        { "value": "Safety certified" }
-      ]
-    }
+   {
+    "name": "Power Output",
+    "value": [
+      {
+        "key": "Voltage Range",
+        "value": "0–300 V"
+      },
+      {
+        "key": "Current Range",
+        "value": "0–3000 mA"
+      },
+      {
+        "key": "Power Output",
+        "value": "0–400 W"
+      },
+      {
+        "key": "Resolution",
+        "value": "1 V / 1 mA / 1 W"
+      }
+    ]
+  },
+  {
+    "name": "Display & Control",
+    "value": [
+      {
+        "key": "Display",
+        "value": "LCD touchscreen interface"
+      },
+      {
+        "key": "Control",
+        "value": "Digital control system"
+      },
+      {
+        "key": "Connectivity",
+        "value": "USB interface"
+      },
+      {
+        "key": "Operation",
+        "value": "User-friendly touch-based control"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "310 × 260 × 115 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "2.05 kg"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "0–40°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤95% RH"
+      }
+    ]
+  },
+  {
+    "name": "System Features",
+    "value": [
+      {
+        "key": "Output Sockets",
+        "value": "4 independent outputs"
+      },
+      {
+        "key": "Timer",
+        "value": "1 min – 99 h 59 min"
+      },
+      {
+        "key": "Input Power",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Certification",
+        "value": "Safety certified for laboratory use"
+      }
+    ]
+  }
   ],
   "id": "dep-300",
   "sub_category_id": "electrophoresis-power-supplies"

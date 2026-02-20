@@ -53,21 +53,10 @@
     {
       "name": "Control System",
       "value": [
-        {
-          "key": "Display",
-          "value": "Digital LCD"
-        },
-        {
-          "key": "Speed",
-          "value": "100–800 rpm"
-        },
-        {
-          "key": "Timer",
-          "value": "1 min–19 h 59 min"
-        },
-        {
-          "value": "Simple, user-friendly controls"
-        }
+         { "key": "Display", "value": "Digital LCD interface" },
+        { "key": "Speed Range", "value": "100–800 rpm" },
+        { "key": "Timer", "value": "1 min–19 h 59 min" },
+        { "key": "Operation", "value": "Simple, user-friendly controls" }
       ]
     },
     {
@@ -94,39 +83,19 @@
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "value": "Compact bench-top shaker"
-        },
-        {
-          "value": "Durable, lab-grade construction"
-        },
-        {
-          "value": "Space-efficient design"
-        },
-        {
-          "key": "Weight",
-          "value": "8.1 kg"
-        },
-        {
-          "key": "Dimensions",
-          "value": "300 × 340 × 100 mm"
-        }
+      { "key": "Design", "value": "Compact benchtop shaker" },
+        { "key": "Build", "value": "Durable, lab-grade construction" },
+        { "key": "Dimensions/Weight", "value": "300 × 340 × 100 mm; 8.1 kg" },
+        { "key": "Footprint", "value": "Space-efficient layout" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Overload/overheat protection"
-        },
-        {
-          "value": "Energy-efficient system"
-        }
+ { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Overload & overheat protection" },
+        { "key": "Efficiency", "value": "Energy-efficient system" },
+        { "key": "Reliability", "value": "Stable performance for routine use" }
       ]
     }
   ],

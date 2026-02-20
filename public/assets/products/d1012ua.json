@@ -79,34 +79,35 @@
         { "key": "Motor", "value": "Reliable DC motor" }
       ]
     },
-    {
+   {
       "name": "Rotor & Capacity",
       "value": [
-        { "value": "0.2 mL × 44 PCR tubes" },
-        { "value": "0.5/1.5/2 mL × 12 tubes" },
-        { "value": "0.2 mL PCR 8 strips × 4" },
-        { "value": "Interchangeable rotors supported" }
+        { "key": "PCR Tubes", "value": "0.2 mL × 44" },
+        { "key": "Tube Capacity", "value": "0.5 / 1.5 / 2 mL × 12" },
+        { "key": "PCR Strips", "value": "0.2 mL 8-tube strips × 4" },
+        { "key": "Rotor Design", "value": "Supports interchangeable rotors" }
       ]
     },
     {
       "name": "Display & Power",
       "value": [
-        { "value": "Digital user interface" },
-        { "key": "Power", "value": "AC100–240V, 50/60Hz" },
-        { "key": "Power Usage", "value": "40W" },
-        { "value": "Efficient and stable control" }
+        { "key": "Interface", "value": "Digital user display" },
+        { "key": "Power Input", "value": "AC100–240V, 50/60Hz" },
+        { "key": "Power Usage", "value": "40W efficient consumption" },
+        { "key": "Control", "value": "Stable and reliable operation" }
       ]
     },
     {
       "name": "Dimensions & Weight",
       "value": [
-        { "key": "Size", "value": "210×180×130 mm" },
-        { "key": "Weight", "value": "1.5 kg" },
-        { "key": "Low noise", "value": "≤58 dB" },
-        { "value": "Small bench footprint" }
+        { "key": "Size", "value": "210 × 180 × 130 mm" },
+        { "key": "Weight", "value": "1.5 kg lightweight design" },
+        { "key": "Noise Level", "value": "≤58 dB quiet performance" },
+        { "key": "Footprint", "value": "Small, space-saving bench size" }
       ]
     }
-  ],
+  ]
+,
   "id": "d1012ua",
   "sub_category_id": "palm-micro-centrifuge"
 }

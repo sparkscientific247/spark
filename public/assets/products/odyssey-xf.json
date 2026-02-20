@@ -17,7 +17,7 @@
   ],
   "aplications": [
     {
-      "name": "Applications",
+       "name": "Applications",
       "image": {
         "src": "/images/life-sciences-page-bg/LicorBio_Odyssey® XF.jpg",
         "alt": "Odyssey® XF"
@@ -47,16 +47,16 @@
         {
           "key": "Detectors",
           "value": "Low-noise CCD, thermoelectrically cooled (CCD pixel size: 6.45 µm)"
-        },
-        {
-          "key": "Light Sources",
-          "value": "525 nm LED; solid-state diode lasers at 685 nm & 785 nm"
         }
       ]
     },
     {
       "name": "Laser & Light Sources",
       "value": [
+         {
+          "key": "Light Sources",
+          "value": "525 nm LED; solid-state diode lasers at 685 nm & 785 nm"
+        },
         {
           "key": "Laser Lifetime",
           "value": "20,000 hours"

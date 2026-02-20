@@ -54,80 +54,91 @@
     }
   ],
   "specifications": [
-    {
-      "name": "ORP Performance",
-      "value": [
-        {
-          "key": "Range",
-          "value": "-1000.0 to +1000.0 mV"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/1 mV"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.1% F.S."
-        },
-        {
-          "value": "Wide measurement capability"
-        }
-      ]
-    },
-    {
-      "name": "Temperature & Smart Features",
-      "value": [
-        {
-          "key": "Range",
-          "value": "0-60°C (32-140°F)"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "Automatic data logging"
-        },
-        {
-          "key": "Sample ID classification"
-        }
-      ]
-    },
-    {
-      "name": "General Operation",
-      "value": [
-        {
-          "value": "Calibration reminder"
-        },
-        {
-          "value": "Various display modes"
-        },
-        {
-          "value": "Operation guider"
-        },
-        {
-          "value": "Bluetooth connectivity"
-        }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        {
-          "value": "DORP1-S ORP probe"
-        },
-        {
-          "value": "Standard ORP solution (222 mV)"
-        },
-        {
-          "value": "KCl soaking solution"
-        },
-        {
-          "value": "Hard carrying case & vial"
-        }
-      ]
-    }
-  ],
+  {
+    "name": "ORP Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 mV / 1 mV selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.1% F.S."
+      },
+      {
+        "key": "Capability",
+        "value": "Wide-range ORP measurement support"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Smart Features",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Data Management",
+        "value": "Automatic data logging"
+      },
+      {
+        "key": "Identification",
+        "value": "Sample ID classification"
+      }
+    ]
+  },
+  {
+    "name": "General Operation",
+    "value": [
+      {
+        "key": "Calibration",
+        "value": "Built-in calibration reminder"
+      },
+      {
+        "key": "Display",
+        "value": "Multiple display modes for user convenience"
+      },
+      {
+        "key": "Guidance",
+        "value": "Operation guider for easy handling"
+      },
+      {
+        "key": "Connectivity",
+        "value": "Bluetooth-enabled data transfer"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DORP1-S ORP probe"
+      },
+      {
+        "key": "Standard Solution",
+        "value": "ORP standard solution (222 mV)"
+      },
+      {
+        "key": "Storage Solution",
+        "value": "KCl soaking solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Hard carrying case and sample vial"
+      }
+    ]
+  }
+],
   "id": "dorp1-plus",
   "sub_category_id": "pocket-testers-bluetooth"
 }

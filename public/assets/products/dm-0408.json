@@ -76,64 +76,34 @@
             ]
         },
         {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Acceleration/Deceleration",
-                    "value": "25s ↑ / 35s ↓"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "Fixed angle rotor"
-                },
-                {
-                    "value": "Suitable for clinical and educational labs"
-                },
-                {
-                    "value": "Designed for rapid sample separation"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "286 × 367 × 227 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "9.2 kg"
-                },
-                {
-                    "value": "Compact, space-saving design"
-                },
-                {
-                    "value": "Low noise <60 dB(A)"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100-240V, 50Hz/60Hz, 85W"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Automatic internal diagnosis"
-                },
-                {
-                    "key": "Run Time",
-                    "value": "1-99 min"
-                },
-                {
-                    "value": "Built for safe routine operation"
-                }
-            ]
-        }
-    ],
+      "name": "Capacity",
+      "value": [
+        { "key": "Accel/Decel", "value": "25s ↑ / 35s ↓ for smooth operation" },
+        { "key": "Rotor Type", "value": "Fixed-angle rotor design" },
+        { "key": "Lab Use", "value": "Ideal for clinical & educational labs" },
+        { "key": "Separation", "value": "Designed for rapid sample processing" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "286 × 367 × 227 mm" },
+        { "key": "Weight", "value": "Lightweight 9.2 kg build" },
+        { "key": "Design", "value": "Compact, space-saving footprint" },
+        { "key": "Noise Level", "value": "Low noise <60 dB(A)" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz, 85W" },
+        { "key": "Diagnostics", "value": "Automatic internal safety checks" },
+        { "key": "Run Time", "value": "Programmable 1–99 minutes" },
+        { "key": "Safety", "value": "Engineered for secure routine operation" }
+      ]
+    }
+  ]
+,
     "id": "dm-0408",
     "sub_category_id": "clinical-centrifuges"
 }

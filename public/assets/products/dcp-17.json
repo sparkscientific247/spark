@@ -100,18 +100,22 @@
   {
     "name": "Applications",
     "value": [
-      {
-        "value": "Laboratory cooling for condensers and rotary evaporators"
-      },
-      {
-        "value": "Temperature control in pharmaceutical and biotech processes"
-      },
-      {
-        "value": "Industrial manufacturing applications"
-      },
-      {
-        "value": "Research and development facilities"
-      }
+     {
+    "key": "Lab Cooling",
+    "value": "Laboratory cooling for condensers and rotary evaporators"
+  },
+  {
+    "key": "Biopharma",
+    "value": "Temperature control in pharmaceutical and biotech processes"
+  },
+  {
+    "key": "Industrial Use",
+    "value": "Industrial manufacturing applications"
+  },
+  {
+    "key": "R&D",
+    "value": "Research and development facilities"
+  }
     ]
   },
   {

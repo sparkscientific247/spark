@@ -53,83 +53,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "pH Performance",
-      "value": [
-        {
-          "key": "Range",
-          "value": "-2.000~20.000 pH"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/0.01/0.001"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.002 pH"
-        },
-        {
-          "value": "3-point auto calibration"
-        }
-      ]
-    },
-    {
-      "name": "ORP & Conductivity Performance",
-      "value": [
-        {
-          "key": "ORP Range",
-          "value": "-1999.9~+1999.9 mV"
-        },
-        {
-          "key": "Conductivity",
-          "value": "0~2000.0 mS/cm"
-        },
-        {
-          "key": "TDS",
-          "value": "0~100.0 g/L"
-        },
-        {
-          "value": "High accuracy measurement"
-        }
-      ]
-    },
-    {
-      "name": "General Specifications",
-      "value": [
-        {
-          "key": "Temperature Range",
-          "value": "0.0~100.0°C"
-        },
-        {
-          "value": "IP57 protection"
-        },
-        {
-          "value": "Type-C charging"
-        },
-        {
-          "value": "Rechargeable battery"
-        }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        {
-          "value": "pH and conductivity probes "
-        },
-        {
-          "value": "Buffer solutions "
-        },
-        {
-          "value": "Standard solutions"
-        },
-        {
-          "value": "Hard carrying case"
-        }
-      ]
-    }
-  ],
+"specifications": [
+  {
+    "name": "pH Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−2.000 to 20.000 pH"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 / 0.01 / 0.001 pH selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.002 pH"
+      },
+      {
+        "key": "Calibration",
+        "value": "3-point automatic calibration"
+      }
+    ]
+  },
+  {
+    "name": "ORP & Conductivity Performance",
+    "value": [
+      {
+        "key": "ORP Range",
+        "value": "−1999.9 to +1999.9 mV"
+      },
+      {
+        "key": "Conductivity Range",
+        "value": "0 to 2000.0 mS/cm"
+      },
+      {
+        "key": "TDS Range",
+        "value": "0 to 100.0 g/L"
+      },
+      {
+        "key": "Performance",
+        "value": "High-accuracy multi-parameter measurement"
+      }
+    ]
+  },
+  {
+    "name": "General Specifications",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0.0 to 100.0°C"
+      },
+      {
+        "key": "Protection",
+        "value": "IP57-rated for dust and water resistance"
+      },
+      {
+        "key": "Charging",
+        "value": "Type-C charging interface"
+      },
+      {
+        "key": "Power",
+        "value": "Rechargeable battery operation"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probes",
+        "value": "pH and conductivity probes included"
+      },
+      {
+        "key": "Buffers",
+        "value": "pH buffer solutions supplied"
+      },
+      {
+        "key": "Standards",
+        "value": "Standard calibration solutions provided"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case included"
+      }
+    ]
+  }
+]
+,
 
   "id": "dpc10",
   "sub_category_id": "portable-meters-multiple-parameter"

@@ -49,85 +49,93 @@
             ]
         }
     ],
-    "specifications": [
-        {
-            "name": "Control & Speed",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "8,000 – 30,000 rpm"
-                },
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±5%"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "AC Carbon Brush motor"
-                },
-                {
-                    "value": "Simple speed adjustment"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Processing Volume",
-                    "value": "0.1 – 50 ml"
-                },
-                {
-                    "value": "Homogenizing for liquid samples"
-                },
-                {
-                    "value": "Reliable for small-volume tasks"
-                },
-                {
-                    "value": "Quick sample preparation"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "45 × 55 × 190 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "0.54 kg"
-                },
-                {
-                    "value": "Lightweight handheld design"
-                },
-                {
-                    "value": "Easy portability in the lab"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Overload protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "IP20 Protection class"
-                },
-                {
-                    "value": "Built for routine lab safety and reliability"
-                }
-            ]
-        }
-    ],
+   "specifications": [
+  {
+    "name": "Control & Speed",
+    "value": [
+      {
+        "key": "Speed Range",
+        "value": "8,000–30,000 rpm"
+      },
+      {
+        "key": "Speed Accuracy",
+        "value": "±5%"
+      },
+      {
+        "key": "Motor Type",
+        "value": "AC carbon brush motor"
+      },
+      {
+        "key": "Adjustment",
+        "value": "Simple speed adjustment"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Processing Volume",
+        "value": "0.1–50 ml"
+      },
+      {
+        "key": "Application",
+        "value": "Homogenizing liquid samples"
+      },
+      {
+        "key": "Performance",
+        "value": "Reliable for small-volume tasks"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Quick sample preparation"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "45 × 55 × 190 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "0.54 kg"
+      },
+      {
+        "key": "Design",
+        "value": "Lightweight handheld structure"
+      },
+      {
+        "key": "Portability",
+        "value": "Easy to carry and operate in the lab"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Feature",
+        "value": "Overload protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP20 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Built for routine lab safety and reliability"
+      }
+    ]
+  }
+],
+
     "id": "d-160",
     "sub_category_id": "homogenizers"
 }

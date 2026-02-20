@@ -15,8 +15,15 @@
       "alt": "Rodent Gait Analysis System"
     }
   ],
-  "features": [
-    {
+
+  "specifications": [
+    { "value": ["Neurological disorder research (Parkinson's, ALS)"] },
+    { "value": ["Spinal cord injury studies"] },
+    { "value": ["Arthritis and pain assessment"] },
+    { "value": ["Drug efficacy testing"] },
+    { "value": ["Genetic modification studies"] },
+    { "value": ["Motor function development research"] },
+        {
       "value": ["Automatically detects footprints for precise gait evaluation."]
     },
     {
@@ -31,14 +38,6 @@
     {
       "value": ["Ensures minimal stress to animals during experiments."]
     }
-  ],
-  "specifications": [
-    { "value": ["Neurological disorder research (Parkinson's, ALS)"] },
-    { "value": ["Spinal cord injury studies"] },
-    { "value": ["Arthritis and pain assessment"] },
-    { "value": ["Drug efficacy testing"] },
-    { "value": ["Genetic modification studies"] },
-    { "value": ["Motor function development research"] }
   ],
   "id": "rodent-gait-analysis-system",
   "sub_category_id": "huayon-biotech"

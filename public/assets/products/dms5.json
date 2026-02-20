@@ -45,38 +45,39 @@
     }
   ],
   "specifications": [
-    {
+  {
       "name": "Functionality",
       "value": [
         { "key": "Speed Range", "value": "50–1500 rpm" },
-        { "key": "Timer", "value": "1min–99h59min" },
-        { "key": "Display", "value": "LCD" }
+        { "key": "Timer", "value": "1 min–99 h 59 min" },
+        { "key": "Display", "value": "LCD for clear visibility" },
+        { "key": "Control", "value": "Precise digital stirring control" }
       ]
     },
     {
       "name": "Applications",
       "value": [
-        {  "value": "Research and development" },
-        {  "value": "Quality assurance labs" },
-        {  "value": "Academic institutions" },
-        {  "value": "Biotech and pharmaceutical labs" }
+        { "key": "Research Use", "value": "Research and development" },
+        { "key": "Quality Labs", "value": "Quality assurance laboratories" },
+        { "key": "Academia", "value": "Academic institutions" },
+        { "key": "Industry", "value": "Biotech and pharmaceutical labs" }
       ]
     },
     {
       "name": "Physical Structure",
       "value": [
-        { "key": "Work Plate", "value": "Ø135mm (5-inch)" },
+        { "key": "Work Plate Size", "value": "Ø135 mm (5-inch)" },
         { "key": "Material", "value": "Ceramic-coated aluminum" },
-        { "key": "Max. Stirring Volume", "value": "20L (H₂O)" },
-        { "key": "Dimensions", "value": "270x175x108mm" }
+        { "key": "Stirring Capacity", "value": "Up to 20 L (H₂O)" },
+        { "key": "Dimensions", "value": "270 × 175 × 108 mm" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
         { "key": "Motor Type", "value": "Brushless DC" },
-        { "key": "Power", "value": "30W" },
-        { "key": "Protection", "value": "IP21" },
+        { "key": "Power Consumption", "value": "30 W" },
+        { "key": "Protection Class", "value": "IP21" },
         { "key": "Voltage", "value": "100–240V, 50/60Hz" }
       ]
     }

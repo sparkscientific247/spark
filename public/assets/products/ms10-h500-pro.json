@@ -78,9 +78,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Chemical synthesis and research" },
-        { "value": "Pharmaceutical development" },
-        { "value": "Academic and research laboratories" }
+       { "key": "Synthesis", "value": "Suitable for chemical synthesis and research" },
+    { "key": "Pharma", "value": "Ideal for pharmaceutical development" },
+    { "key": "Research Labs", "value": "Perfect for academic and research laboratories" },
+    { "key": "Workflow", "value": "Supports routine and advanced laboratory processes" }
       ]
     },
     {

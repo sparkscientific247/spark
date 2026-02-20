@@ -58,42 +58,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Motion & Capacity",
-      "value": [
-        { "value": "Rocking Rotator Mixer motion type" },
-        { "value": "30±3° tilt angle" },
-        { "value": "0-30 rpm speed range" },
-        { "value": "1kg maximum load capacity" }
-      ]
-    },
-    {
-      "name": "Power & Motor",
-      "value": [
-        { "value": "Brushless DC motor technology" },
-        { "value": "15W power consumption" },
-        { "value": "100-240V voltage range" },
-        { "value": "50/60Hz frequency compatibility" }
-      ]
-    },
-    {
-      "name": "Physical Dimensions",
-      "value": [
-        { "value": "405×160×120mm (D×W×H)" },
-        { "value": "2kg  unit weight" },
-        { "value": "Extended deck length" },
-        { "value": "Compact profile" }
-      ]
-    },
-    {
-      "name": "Operating Environment",
-      "value": [
-        { "value": "5-40℃ ambient temperature" },
-        { "value": "80% RH maximum humidity" },
-        { "value": "Continuous run capability" },
-        { "value": "Laboratory-grade construction" }
-      ]
-    }
+   {
+    "name": "Motion & Capacity",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Rocking rotator mixer"
+      },
+      {
+        "key": "Tilt Angle",
+        "value": "30 ± 3°"
+      },
+      {
+        "key": "Speed Range",
+        "value": "0–30 rpm"
+      },
+      {
+        "key": "Load Capacity",
+        "value": "Maximum 1 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Motor",
+    "value": [
+      {
+        "key": "Motor Type",
+        "value": "Brushless DC motor"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "15 W"
+      },
+      {
+        "key": "Voltage Range",
+        "value": "100–240 V"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz compatible"
+      }
+    ]
+  },
+  {
+    "name": "Physical Dimensions",
+    "value": [
+      {
+        "key": "Dimensions (D×W×H)",
+        "value": "405 × 160 × 120 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "2 kg"
+      },
+      {
+        "key": "Deck Design",
+        "value": "Extended deck length"
+      },
+      {
+        "key": "Profile",
+        "value": "Compact and space-efficient"
+      }
+    ]
+  },
+  {
+    "name": "Operating Environment",
+    "value": [
+      {
+        "key": "Ambient Temperature",
+        "value": "5–40°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "Up to 80% RH"
+      },
+      {
+        "key": "Operation Mode",
+        "value": "Continuous run capability"
+      },
+      {
+        "key": "Construction",
+        "value": "Laboratory-grade build"
+      }
+    ]
+  }
   ],
   "id": "sk-R30l-e-tube-rotators",
   "sub_category_id": "tube-rotators"

@@ -80,63 +80,33 @@
             ]
         },
         {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Run time",
-                    "value": "30sec-99min"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "A12-10P, A6-50P"
-                },
-                {
-                    "value": "Designed for clinical and diagnostic labs"
-                },
-                {
-                    "value": "Supports common blood and plasma tests"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "354 × 304 × 215 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "6 kg"
-                },
-                {
-                    "value": "Compact and lightweight design"
-                },
-                {
-                    "value": "Low noise during operation"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Single-phase, 100V-240V, 50Hz/60Hz, 3A 70W"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Door interlock, Overspeed detector: Automatic internal diagnosis"
-                },
-                {
-                    "key": "Display",
-                    "value": "LCD"
-                },
-                {
-                    "value": "Built for dependable routine operation"
-                }
-            ]
-        }
+      "name": "Capacity",
+      "value": [
+        { "key": "Run Time", "value": "30 sec – 99 min" },
+        { "key": "Rotor Options", "value": "A12-10P, A6-50P" },
+        { "key": "Applications", "value": "Designed for clinical & diagnostic labs" },
+        { "key": "Sample Use", "value": "Supports common blood and plasma tests" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "354 × 304 × 215 mm" },
+        { "key": "Weight", "value": "Lightweight 6 kg" },
+        { "key": "Design", "value": "Compact and easy to handle" },
+        { "key": "Noise", "value": "Low-noise operation" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz, 3A, 70W" },
+        { "key": "Safety", "value": "Door interlock & overspeed detection" },
+        { "key": "Diagnostics", "value": "Automatic internal diagnosis" },
+        { "key": "Display", "value": "LCD for clear monitoring" }
+      ]
+    }
+
     ],
     "id": "dm-0412",
     "sub_category_id": "clinical-centrifuges"

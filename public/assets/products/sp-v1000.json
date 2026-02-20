@@ -70,62 +70,69 @@
                 }
             ]
         },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "value": "Supports standard cuvettes for flexible testing"
-                },
-                {
-                    "value": "Ideal for molecular biology, chemistry, and biochemistry"
-                },
-                {
-                    "value": "Designed for quantitative and qualitative analysis"
-                },
-                {
-                    "value": "Suitable for teaching, research, and routine lab work"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Design",
-                    "value": "Compact and lightweight structure"
-                },
-                {
-                    "key": "Display",
-                    "value": "Dot Matrix LCD"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "475 × 360 × 225 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "14 kg"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "110/220VAC, 50/60Hz, 80W"
-                },
-                {
-                    "value": "Energy-efficient system for labs"
-                },
-                {
-                    "value": "Integrated safety and protection features"
-                },
-                {
-                    "value": "Certified for reliable laboratory performance"
-                }
-            ]
-        }
+       {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Cuvette Compatibility",
+        "value": "Supports standard cuvettes for flexible testing"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for molecular biology, chemistry, and biochemistry"
+      },
+      {
+        "key": "Analysis",
+        "value": "Designed for quantitative and qualitative measurements"
+      },
+      {
+        "key": "Usage",
+        "value": "Suitable for teaching, research, and routine lab work"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact and lightweight structure"
+      },
+      {
+        "key": "Display",
+        "value": "Dot Matrix LCD"
+      },
+      {
+        "key": "Dimensions",
+        "value": "475 × 360 × 225 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "14 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "110/220 VAC, 50/60 Hz, 80 W"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient laboratory system"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Integrated safety and protection mechanisms"
+      },
+      {
+        "key": "Certification",
+        "value": "Ensures reliable laboratory performance"
+      }
+    ]
+  }
     ],
     "id": "sp-v1000",
     "sub_category_id": "spectrophotometer"

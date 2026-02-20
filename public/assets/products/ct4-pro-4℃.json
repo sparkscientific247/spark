@@ -92,18 +92,19 @@
     {
       "name": "Environmental Limits",
       "value": [
-        { "key": "Ambient Temperature", "value": "5°C to 40°C" },
-        { "key": "Ambient Humidity", "value": "<80% RH" },
-        { "value": "For indoor laboratory use with stable thermal control performance" }
+       { "key": "Ambient Temperature", "value": "5°C to 40°C" },
+        { "key": "Humidity Range", "value": "<80% RH" },
+        { "key": "Usage Environment", "value": "Indoor laboratory conditions" },
+        { "key": "Performance", "value": "Stable and consistent thermal control" }
       ]
     },
     {
       "name": "Applications & Use",
       "value": [
-        { "value": "Ideal for sample preservation" },
-        { "value": "Perfect for DNA amplification steps" },
-        { "value": "Used in serum coagulation protocols" },
-        { "value": "Versatile laboratory equipment" }
+         { "key": "Preservation", "value": "Ideal for sample storage and preservation" },
+        { "key": "Molecular Work", "value": "Supports DNA amplification steps" },
+        { "key": "Clinical Use", "value": "Suitable for serum coagulation protocols" },
+        { "key": "Versatility", "value": "Reliable for multiple lab applications" }
       ]
     }
   ],

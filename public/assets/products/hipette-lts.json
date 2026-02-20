@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Technical Parameters",
-      "value": [
-        "Volume Ranges: 0.1μL to 10mL (10 models)",
-        "Increments: From 0.002μL to 10μL depending on model",
-        "Systematic Error: ±0.04μL to ±60.00μL depending on volume",
-        "Random Error: ±0.02μL to ±20.00μL depending on volume"
-      ]
-    },
-    {
-      "name": "Compliance & Standards",
-      "value": [
-        "Meets industrial standard ISO8655-2",
-        "User calibration capability",
-        "Quality construction for reliable performance",
-        "Precision-engineered components"
-      ]
-    },
-    {
-      "name": "Physical Design",
-      "value": [
-        "Ergonomic lightweight construction",
-        "Color-coded volume identification",
-        "Smooth mechanical operation",
-        "Comfort-grip handle design"
-      ]
-    },
-    {
-      "name": "Performance Range",
-      "value": [
-        "Covers full spectrum from microliter to milliliter",
-        "High precision at lowest volumes",
-        "Consistent accuracy across all ranges",
-        "Reliable for various laboratory applications"
-      ]
-    }
+   {
+    "name": "Technical Parameters",
+    "value": [
+      {
+        "key": "Accuracy",
+        "value": "Consistent accuracy across all volume ranges"
+      },
+      {
+        "key": "Repeatability",
+        "value": "Reliable performance for repetitive pipetting"
+      },
+      {
+        "key": "Stability",
+        "value": "Maintains precision over extended use"
+      },
+      {
+        "key": "Performance",
+        "value": "Designed for dependable laboratory results"
+      }
+    ]
+  },
+  {
+    "name": "Physical Design",
+    "value": [
+      {
+        "key": "Ergonomics",
+        "value": "Lightweight, user-friendly construction"
+      },
+      {
+        "key": "Identification",
+        "value": "Color-coded volume identification"
+      },
+      {
+        "key": "Operation",
+        "value": "Smooth mechanical movement"
+      },
+      {
+        "key": "Grip",
+        "value": "Comfort-grip handle design"
+      }
+    ]
+  },
+  {
+    "name": "Performance Range",
+    "value": [
+      {
+        "key": "Coverage",
+        "value": "Supports microliter to milliliter volumes"
+      },
+      {
+        "key": "Low-Volume Precision",
+        "value": "High accuracy at minimal volumes"
+      },
+      {
+        "key": "Consistency",
+        "value": "Uniform accuracy across all ranges"
+      },
+      {
+        "key": "Applications",
+        "value": "Suitable for diverse laboratory workflows"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Ultra-Low Volumes",
+        "value": "0.1–2.5 μL, 0.5–10 μL"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "2–20 μL, 5–50 μL, 10–100 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "20–200 μL, 30–300 μL"
+      },
+      {
+        "key": "High Volumes",
+        "value": "100–1000 μL"
+      }
+    ]
+  }
   ],
   "id": "hipette-lts",
   "sub_category_id": "mechanical-pipettes"

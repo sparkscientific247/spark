@@ -71,65 +71,35 @@
                 }
             ]
         },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Acceleration/Braking Time",
-                    "value": "40s ↑ 40s↓"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "Fixed angle rotor"
-                },
-                {
-                    "value": "Suitable for molecular and clinical applications"
-                },
-                {
-                    "value": "Designed for small-volume separations"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "280 × 364 × 213 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "8.5 kg"
-                },
-                {
-                    "value": "Compact, space-saving footprint"
-                },
-                {
-                    "value": "Low-noise operation"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Single-phase, 200V-240V, 50Hz/60Hz, 380W"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Door interlock"
-                },
-                {
-                    "key": "Motor",
-                    "value": "Brushless DC motor"
-                },
-                {
-                    "value": "Built for continuous, safe lab use"
-                }
-            ]
-        }
-    ],
+       {
+      "name": "Capacity",
+      "value": [
+        { "key": "Acceleration/Braking Time", "value": "40 s ↑ / 40 s ↓" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "key": "Applications", "value": "Suitable for molecular and clinical applications" },
+        { "key": "Use Case", "value": "Designed for small-volume separations" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "280 × 364 × 213 mm" },
+        { "key": "Weight", "value": "8.5 kg" },
+        { "key": "Design", "value": "Compact, space-saving footprint" },
+        { "key": "Operation", "value": "Low-noise performance" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "Single-phase, 200–240V, 50/60Hz, 380W" },
+        { "key": "Safety Feature", "value": "Door interlock system" },
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Operation", "value": "Built for continuous, safe laboratory use" }
+      ]
+    }
+  ]
+,
     "id": "dm-1224",
     "sub_category_id": "high-speed-centrifuges"
 }

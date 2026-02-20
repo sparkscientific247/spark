@@ -4,19 +4,19 @@
     "description": "DPH10 Portable pH Meter from Spark Scientific Pvt Ltd provides accurate field measurements with robust design and easy calibration.",
     "keywords": "DPH10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
   },
-  "heading": "DPC10",
-  "sub_heading": "Portable Multi-Parameter Meter",
+  "heading": "DPH10",
+  "sub_heading": "Portable Single Parameter",
   "overview": [
-    "The DPC10 is a new level of field testing for the best in class Portable Multi-Parameter Meter, and is also a Single Device for high-precision pH, ORP, and conductivity measurement. This advanced Handheld multi-parameter tester combines high performance with ease of use, providing multiple levels of accuracy and precision with a resolution up to ±0.002 pH and conductivity measurement of up to 2000 mS/cm. Designed as a fully featured Water quality portable analyzer utilizing an Intelligent operating system, Auto timing data logger, and a robust, colorful 3.5\" display. Equipped with IP57 protection and USB-C charging. The DPC10 has all the benefits of a Multi-parameter testing capability wherever you need it."
-  ],
+"The DPH10 establishes the industry benchmark for Portable Meters (Single Parameter). This state-of-the-art handheld laboratory meter is developed for those requiring critical performance in pH and ORP measurements. Built exclusively as a single parameter meter, the DPH10 offers excellent resolution and reliable laboratory-grade performance in the field. The DPH10 offers an easy-to-use interface, IP57 rated protection and uses USB-C for convenience. It is the epitome of an intelligent meter for mobile critical applications. It embodies exceptionally sophisticated laboratory instrumentation, coupled with field ruggedness and freedom of use at the highest level of precision when and where you need it."
+],
   "product_images": [
     {
       "src": "DPH10.png",
-      "alt": "DPC10"
+      "alt": "DPh10"
     },
     {
       "src": "DPH1+ (1).png",
-      "alt": "DPC10"
+      "alt": "DPh10"
     }
   ],
   "features": [
@@ -95,6 +95,6 @@
       ]
     }
   ],
-  "id": "dpc10",
+  "id": "dph10",
   "sub_category_id": "portable-meters-single-parameter"
 }

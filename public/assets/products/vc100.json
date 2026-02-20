@@ -99,22 +99,22 @@
     {
       "name": "Applications",
       "value": [
-        {
-
-          "value": "Laboratory vacuum control systems"
-        },
-        {
-
-          "value": "Chemical processing under vacuum"
-        },
-        {
-
-          "value": "Research and development applications"
-        },
-        {
-
-          "value": "Industrial vacuum processes"
-        }
+       {
+    "key": "Lab Vacuum Control",
+    "value": "For precise laboratory vacuum regulation"
+  },
+  {
+    "key": "Chemical Processing",
+    "value": "Supports vacuum-based chemical operations"
+  },
+  {
+    "key": "R&D",
+    "value": "Suitable for research and development workflows"
+  },
+  {
+    "key": "Industrial Use",
+    "value": "Fits industrial vacuum processes"
+  }
       ]
     },
     {

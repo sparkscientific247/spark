@@ -100,45 +100,22 @@
         }
       ]
     },
-    {
+ {
       "name": "Temperature Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.0-100.0°C / 32.0-212.0°F"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "ATC Range",
-          "value": "0.0-50.0°C / 32.0-122.0°F"
-        },
-        {
-          "value": "Automatic compensation for accuracy"
-        }
+        { "key": "Measurement Range", "value": "0.0–100.0°C / 32.0–212.0°F" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "ATC Range", "value": "0.0–50.0°C / 32.0–122.0°F" },
+        { "key": "Compensation", "value": "Automatic temperature compensation for accurate results" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Data Export",
-          "value": "Flash disk / Printer"
-        },
-        {
-          "key": "Power Supply",
-          "value": "DC 12V"
-        },
-        {
-          "key": "Probe",
-          "value": "Plastic ATC Cond Probe DCON201T (K=1.0)"
-        },
-        {
-          "key": "Standards",
-          "value": "84μs, 1413μs, 12.88mS/cm solutions"
-        }
+        { "key": "Data Export", "value": "Supports flash disk and printer output" },
+        { "key": "Power Supply", "value": "DC 12 V input" },
+        { "key": "Probe", "value": "Plastic ATC conductivity probe DCON201T (K = 1.0)" },
+        { "key": "Calibration Standards", "value": "84 μS/cm, 1413 μS/cm, and 12.88 mS/cm solutions" }
       ]
     }
   ],

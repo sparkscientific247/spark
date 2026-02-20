@@ -45,87 +45,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        {
-          "key": "Rotation Speed",
-          "value": "10 – 150 rpm"
-        },
-        {
-          "key": "Power",
-          "value": "4600W"
-        },
-        {
-          "key": "Heating Bath",
-          "value": "Digital temperature control"
-        },
-        {
-          "key": "Display",
-          "value": "Digital LCD interface"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Evaporating Flask",
-          "value": "20 L"
-        },
-        {
-          "key": "Receiving Flask",
-          "value": "10 L"
-        },
-        {
-          "key": "Condenser",
-          "value": "Vertical type"
-        },
-        {
-          "value": "Reliable for small to medium-scale tasks"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "1160 × 600 × 1860 mm"
-        },
-        {
-          "key": "Time Setting Range",
-          "value": "0-999 min"
-        },
-        {
-          "value": "Compact benchtop design"
-        },
-        {
-          "value": "Robust and stable frame"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "220V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Overheat and overload protection"
-        },
-        {
-          "key": "Heating Power",
-          "value": "4400W"
-        },
-        {
-          "value": "Designed for safe continuous operation"
-        }
-      ]
-    }
-  ],
+ "specifications": [
+   {
+                "name": "Control System",
+                "value": [
+                    {
+                        "key": "Rotation Speed",
+                        "value": "10 – 150 rpm"
+                    },
+                    {
+                        "key": "Power",
+                        "value": "4600W"
+                    },
+                    {
+                        "key": "Heating Bath",
+                        "value": "Digital temperature control"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "Digital LCD interface"
+                    }
+                ]
+            },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Evaporating Flask",
+        "value": "20 L"
+      },
+      {
+        "key": "Receiving Flask",
+        "value": "10 L"
+      },
+      {
+        "key": "Condenser Type",
+        "value": "Vertical condenser"
+      },
+      {
+        "key": "Performance",
+        "value": "Reliable for small to medium-scale tasks"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "1160 × 600 × 1860 mm"
+      },
+      {
+        "key": "Time Setting Range",
+        "value": "0–999 min"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop layout"
+      },
+      {
+        "key": "Structure",
+        "value": "Robust and stable frame"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "220V, 50/60Hz"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Overheat and overload protection"
+      },
+      {
+        "key": "Heating Power",
+        "value": "4400 W"
+      },
+      {
+        "key": "Operation",
+        "value": "Designed for safe continuous operation"
+      }
+    ]
+  }
+]
+,
   "id": "re200-pro",
   "sub_category_id": "industrial-rotary-evaporator"
 }

@@ -5,7 +5,7 @@
     "keywords": " HP380-Pro, HP380-Pro hotplate, hotplate 380°C, digital temperature hotplate, ceramic coated work plate, lab equipment"
   },
   "heading": "HP380-Pro",
-  "sub_heading": "Digital Hotplate Stirrer",
+  "sub_heading": "Hotplate",
   "overview": [
     "Our Hotplates portfolio includes the HP380-Pro Hotplate, which is a high-performance option for heating labs accurately and quickly.  It has powerful Digital HP380-Pro Hotplate controls that let you set the temperature exactly, which makes sure that your experiments work.  The small size includes an easy-to-use LCD hotplate stirrer interface, making it simple for researchers and lab workers to utilize. ",
     "The Hotplate Magnetic Stirrer HP380-Pro has a tough, chemical-resistant surface that makes it endure longer, even under tough lab settings.  The HP380-Pro is perfect for research, education, and industrial uses that need reliable and up-to-date hotplate technology. It has safety features and consistently heats up quickly."
@@ -50,83 +50,67 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        {
-          "key": "Range",
-          "value": "Ambient to 380°C"
-        },
-        {
-          "key": "Display",
-          "value": "LCD Digital"
-        },
-        {
-          "key": "Heating Power",
-          "value": "510W"
-        },
-        {
-          "key": "Accuracy",
-          "value": "Accurate temperature regulation"
-        }
-      ]
-    },
+      {
+                "name": "Temperature Control",
+                "value": [
+                    {
+                        "key": "Range",
+                        "value": "Ambient to 380°C"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LCD Digital"
+                    },
+                    {
+                        "key": "Heating Power",
+                        "value": "510W"
+                    },
+                    {
+                        "key": "Accuracy",
+                        "value": "Accurate temperature regulation"
+                    }
+                ]
+            },
     {
       "name": "Stirring Performance (Heating-only model)",
       "value": [
-        {
-          "value": "Not applicable – hotplate only"
-        },
-        {
-          "value": "Optimized for precise heating"
-        },
-        {
-          "value": "Stable thermal output"
-        },
-        {
-          "value": "Uniform heat conduction"
-        }
+        { "key": "Function", "value": "Not applicable – hotplate only" },
+        { "key": "Precision", "value": "Optimized for precise heating" },
+        { "key": "Stability", "value": "Provides stable thermal output" },
+        { "key": "Heat Distribution", "value": "Ensures uniform heat conduction" }
       ]
     },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "320 × 180 × 108 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "2.2 kg"
-        },
-        {
-          "key": "Plate Material",
-          "value": "Ceramic-coated aluminum"
-        },
-        {
-          "key": "Plate Size",
-          "value": "140 × 140 mm"
-        }
-      ]
-    },
+     {
+                "name": "Physical Specifications",
+                "value": [
+                    {
+                        "key": "Dimensions",
+                        "value": "320 × 180 × 108 mm"
+                    },
+                    {
+                        "key": "Weight",
+                        "value": "2.2 kg"
+                    },
+                    {
+                        "key": "Plate Material",
+                        "value": "Ceramic-coated aluminum"
+                    },
+                    {
+                        "key": "Plate Size",
+                        "value": "140 × 140 mm"
+                    }
+                ]
+            },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "220–240V, 50/60Hz"
-        },
-        {
-          "value": "Over-temperature protection"
-        },
-        {
-          "value": "Safety-certified (CE, RoHS)"
-        },
-        {
-          "value": "Long-lasting laboratory performance"
-        }
+        { "key": "Power Supply", "value": "220–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Built-in over-temperature protection" },
+        { "key": "Certifications", "value": "Safety-certified (CE, RoHS)" },
+        { "key": "Performance", "value": "Ensures long-lasting laboratory operation" }
       ]
     }
+
   ],
   "id": "hp380-pro",
   "sub_category_id": "hotplates"

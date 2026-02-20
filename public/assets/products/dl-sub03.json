@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Gel Configuration",
-      "value": [
-        { "key": "Sizes", "value": "130×200mm and 130×150mm" },
-        { "key": "Combs", "value": "14, 18, 26 wells (1.0mm)" },
-        { "key": "Additional", "value": "18-well comb (1.5mm)" },
-        { "key": "Buffer", "value": "800mL capacity" }
-      ]
-    },
-    {
-      "name": "Construction",
-      "value": [
-        { "key": "Material", "value": "High-strength transparent polycarbonate" },
-        { "key": "Electrodes", "value": "99.99% pure platinum" },
-        { "key": "Design", "value": "Blue light shielding clamshell" },
-        { "key": "Feature", "value": "Bottom level adjustment" }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        { "key": "Application", "value": "Nucleic acid electrophoresis" },
-        { "key": "Capacity", "value": "High-throughput capable" },
-        { "key": "Design", "value": "Space-saving configuration" },
-        { "key": "Visibility", "value": "Background strip for observation" }
-      ]
-    },
-    {
-      "name": "Included Components",
-      "value": [
-        { "value": "Main tank with electrodes and lid" },
-        { "value": "Two gel tray sizes" },
-        { "value": "Eight sample combs" },
-        { "value": "Complete gel box system" }
-      ]
-    }
+  {
+    "name": "Gel Configuration",
+    "value": [
+      {
+        "key": "Gel Sizes",
+        "value": "130 × 200 mm and 130 × 150 mm options"
+      },
+      {
+        "key": "Combs (1.0 mm)",
+        "value": "14-well, 18-well, and 26-well formats"
+      },
+      {
+        "key": "Additional Comb",
+        "value": "18-well comb with 1.5 mm thickness"
+      },
+      {
+        "key": "Buffer Capacity",
+        "value": "Holds up to 800 mL"
+      }
+    ]
+  },
+  {
+    "name": "Construction",
+    "value": [
+      {
+        "key": "Material",
+        "value": "High-strength transparent polycarbonate"
+      },
+      {
+        "key": "Electrodes",
+        "value": "99.99% pure platinum electrodes"
+      },
+      {
+        "key": "Design",
+        "value": "Blue light–shielding clamshell structure"
+      },
+      {
+        "key": "Adjustment",
+        "value": "Bottom-level adjustment for precise setup"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Application",
+        "value": "Designed for nucleic acid electrophoresis"
+      },
+      {
+        "key": "Throughput",
+        "value": "Supports high-throughput sample processing"
+      },
+      {
+        "key": "Configuration",
+        "value": "Space-saving laboratory design"
+      },
+      {
+        "key": "Visibility",
+        "value": "Background strip for clear gel observation"
+      }
+    ]
+  },
+  {
+    "name": "Included Components",
+    "value": [
+      {
+        "key": "Main Unit",
+        "value": "Tank with electrodes and safety lid"
+      },
+      {
+        "key": "Gel Trays",
+        "value": "Two different gel tray sizes included"
+      },
+      {
+        "key": "Combs",
+        "value": "Eight sample combs provided"
+      },
+      {
+        "key": "System",
+        "value": "Complete gel box system ready for use"
+      }
+    ]
+  }
   ],
   "id": "dl-sub03",
   "sub_category_id": "electrophoresis-tank"

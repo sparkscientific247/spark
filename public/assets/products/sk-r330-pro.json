@@ -50,71 +50,37 @@
     {
       "name": "Motion & Performance",
       "value": [
-        {
-          "key": "Motion Type",
-          "value": "3D rocking motion for thorough mixing"
-        },
-        {
-          "key": "Speed Range",
-          "value": "10–70 rpm"
-        },
-        {
-          "key": "Time Settings",
-          "value": "1 min–19 h 59 min"
-        }
+       { "key": "Motion Type", "value": "3D rocking motion for thorough mixing" },
+        { "key": "Speed Range", "value": "10–70 rpm" },
+        { "key": "Timer", "value": "1 min–19 h 59 min" },
+        { "key": "Use", "value": "Ideal for controlled, uniform mixing" }
       ]
     },
     {
       "name": "Applications",
       "value": [
-        {
-          "value": "Cell culture, staining, hybridization, and general sample mixing"
-        },
-        {
-          "value": "Supports microplates, flasks, and tubes"
-        },
-        {
-          "value": "Compatible with academic, biotech, and pharmaceutical labs"
-        },
-        {
-          "value": "Supports routine and advanced laboratory workflows"
-        },
-        {
-          "value": "Enhances efficiency in lab operations"
-        }
+       { "key": "Mixing Tasks", "value": "Cell culture, staining & hybridization" },
+        { "key": "Compatibility", "value": "Works with microplates, flasks & tubes" },
+        { "key": "Lab Use", "value": "Suitable for academic, biotech & pharma labs" },
+        { "key": "Workflow", "value": "Supports routine and advanced operations" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "value": "Built-in safety mechanisms for reliable operation"
-        },
-        {
-          "value": "Stable and consistent performance"
-        },
-        {
-          "value": "Safe for continuous laboratory use"
-        }
+      { "key": "Safety", "value": "Built-in safety mechanisms" },
+        { "key": "Performance", "value": "Stable and consistent operation" },
+        { "key": "Usage", "value": "Safe for continuous laboratory use" },
+        { "key": "Reliability", "value": "Designed for dependable daily performance" }
       ]
     },
     {
       "name": "Physical & Build",
       "value": [
-        {
-          "key": "Display",
-          "value": "LCD"
-        },
-        {
-          "value": "Durable construction for long-term use"
-        },
-        {
-          "key": "Weight",
-          "value": "9 kg"
-        },
-        {
-          "value": "Easy to clean and maintain"
-        }
+        { "key": "Display", "value": "Clear LCD interface" },
+        { "key": "Construction", "value": "Durable for long-term use" },
+        { "key": "Weight", "value": "9 kg" },
+        { "key": "Maintenance", "value": "Easy to clean and maintain" }
       ]
     }
   ],

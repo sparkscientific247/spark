@@ -116,21 +116,10 @@
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "110/220V, 50/60Hz"
-        },
-        {
-          "key": "Protection",
-          "value": "Over-temperature safeguard"
-        },
-        {
-          "key": "Temperature Setting Range",
-          "value": "25–150°C"
-        },
-        {
-          "value": "Built for continuous lab operation"
-        }
+        { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Protection", "value": "Over-temperature safeguard" },
+        { "key": "Temp Range", "value": "Adjustable 25–150°C" },
+        { "key": "Operation", "value": "Built for continuous lab use" }
       ]
     }
   ],

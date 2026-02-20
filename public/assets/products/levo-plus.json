@@ -47,86 +47,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Control System",
-      "value": [
-        {
-          "key": "Operation",
-          "value": "Electronic control with adjustable speed"
-        },
-        {
-          "key": "Modes",
-          "value": "Aspiration and dispensing via fingertip control"
-        },
-        {
-          "key": "Pipette Compatibility",
-          "value": "Works with glass and plastic pipettes up to 100 ml"
-        },
-        {
-          "value": "User-friendly"
-        }
-      ]
-    },
-    {
-      "name": "Temperature & Environment",
-      "value": [
-        {
-          "value": "6-speed settings for intuitive and convenient adjustment of speed"
-        },
-        {
-          "value": "Large LCD screen displays speed settings and battery information"
-        },
-        {
-          "key": "Humidity",
-          "value": "20–80% RH, non-condensing"
-        },
-        {
-          "value": "Optimized for stable performance in standard laboratory conditions"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-
-          "value": "Lightweight and ergonomic"
-        },
-        {
-
-          "value": "Laboratory-grade construction"
-        },
-        {
-
-          "value": "Compact, bench-top friendly"
-        },
-        {
-
-          "value": "Easy filter replacement"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "Rechargeable battery / direct charging (model-specific)"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Hydrophobic filter, overload protection"
-        },
-        {
-
-          "value": "Energy-efficient operation"
-        },
-        {
-
-          "value": "Long-lasting lithium battery"
-        }
-      ]
-    }
+   {
+    "name": "Control System",
+    "value": [
+      {
+        "key": "Operation",
+        "value": "Electronic control with adjustable speed"
+      },
+      {
+        "key": "Modes",
+        "value": "Fingertip-controlled aspiration and dispensing"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Works with glass and plastic pipettes up to 100 mL"
+      },
+      {
+        "key": "Usability",
+        "value": "User-friendly operation for daily lab work"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Environment",
+    "value": [
+      {
+        "key": "Speed Settings",
+        "value": "6 selectable speed levels"
+      },
+      {
+        "key": "Display",
+        "value": "Large LCD showing speed and battery status"
+      },
+      {
+        "key": "Humidity Range",
+        "value": "20–80% RH, non-condensing"
+      },
+      {
+        "key": "Stability",
+        "value": "Optimized for standard laboratory conditions"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Lightweight and ergonomic build"
+      },
+      {
+        "key": "Construction",
+        "value": "Laboratory-grade materials"
+      },
+      {
+        "key": "Footprint",
+        "value": "Compact, bench-top friendly size"
+      },
+      {
+        "key": "Maintenance",
+        "value": "Easy filter replacement"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "Rechargeable battery or direct charging (model-specific)"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Hydrophobic filter and overload protection"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient operation"
+      },
+      {
+        "key": "Battery",
+        "value": "Long-lasting lithium battery"
+      }
+    ]
+  }
   ],
   "id": "levo-plus",
   "sub_category_id": "pipette-fillers"

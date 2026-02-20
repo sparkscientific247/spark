@@ -164,7 +164,7 @@
   {
     "id": "ms-mm-s10",
     "name": "MS-M-S10",
-    "sub_category_id": "multi-channel-stirrers",
+    "sub_category_id": "magnetic-stirrers",
     "img_path": "MS-M-S10.png",
     "alt": "MS-M-S10",
     "keywords": "MS-M-S10, 10-Position Magnetic Stirrer, Magnetic Stirrer, Magnetic Stirrers (Non-Heating), MS-M-S10 Magnetic Stirrer, MS-M-S10 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant",
@@ -1190,7 +1190,7 @@
     "description": "The MS-H280-B1000 LCD Digital Magnetic Stirrer is a complete laboratory solution that presents "
   },
   {
-    "id": "ms-h280-100",
+    "id": "ms-h280-f100",
     "name": "MS-H280-F100",
     "sub_category_id": "magnetic-hotplate-stirrer",
     "img_path": "MS-H280-F100.png",
@@ -1669,11 +1669,11 @@
   },
   {
     "id": "dec1",
-    "name": "Dec1",
+    "name": "DEC₁",
     "sub_category_id": "pocket-testers",
     "img_path": "DEC1.png",
-    "alt": "Dec1",
-    "keywords": "Dec1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
+    "alt": "dec₁",
+    "keywords": "dec₁, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments",
     "description": "The DEC 1 Pocket Tester is an adaptable portable water tester designed for accurate measurements"
   },
   {
@@ -2157,7 +2157,7 @@
     "id": "exclusive-dual-use-of-milabs-optical-imaging-module",
     "name": "Exclusive dual-use of MILabs’ Optical Imaging module",
     "sub_category_id": "mi-labs",
-    "img_path": "Exclusive-Dual-Use-of-MILabs-Optical-Imaging-Module.jpeg",
+    "img_path": "Exclusive Dual-Use of MILabs’ Optical Imaging Module - Image.jpeg",
     "alt": "Exclusive dual-use of MILabs’ Optical Imaging module",
     "keyword": "Exclusive dual-use of MILabs’ Optical Imaging module, Dual-use optical imaging module, Docking station optical imaging, Bench-top optical imaging system, Portable optical imaging unit, Optical box for multimodal integration, Spark Scientific Pvt Ltd",
     "description": "Spark Scientific Pvt Ltd is offering the exclusive use of MILabs’ Optical Imaging module that provides unmatched flexibility."
@@ -2175,7 +2175,7 @@
     "id": "molecular-ct-upgrades",
     "name": "Molecular CT Upgrades",
     "sub_category_id": "mi-labs",
-    "img_path": "Molecular-CT-Upgrades.jpeg",
+    "img_path": "Molecular CT Upgrades Image (1).jpeg",
     "alt": "Molecular CT Upgrades",
     "keyword": "Molecular CT upgrades, Standard E-Class CTSD, High-Resolution U-CTHR, Ultra-High Resolution U-CTUHR, Extra-Ultra-High Resolution U-CTXUHR, Micro-CT resolution down to 2.4 μm, Spark Scientific Pvt Ltd",
     "description": "Spark Scientific Pvt Ltd provides a robust option for a Molecular CT upgrade with its adaptable U-CT platform."

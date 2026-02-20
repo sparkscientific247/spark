@@ -54,82 +54,89 @@
   ],
   "specifications": [
     {
-      "name": "Temperature",
-      "value": [
-        {
-          "key": "Operating Temperature",
-          "value": "5°C – 40°C"
-        },
-        {
-          "key": "Operation Mode",
-          "value": "Continuous / Timer"
-        },
-        {
-          "key": "Ambient Humidity",
-          "value": "≤80% RH, non-condensing"
-        },
-        {
-          "value": "Safe for continuous laboratory operation"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Max. Load Capacity",
-          "value": "4 kg"
-        },
-        {
-          "value": "Compatible with blood collection tubes and centrifuge tubes"
-        },
-        {
-          "key": "Weight",
-          "value": "5.1 kg"
-        },
-        {
-          "key": "Number of Rollers",
-          "value": "6"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Time Setting Range",
-          "value": "1–1199 min"
-        },
-        {
-          "key": "Dimensions",
-          "value": "485 × 250 × 100 mm"
-        },
-        {
-          "value": "Compact benchtop design"
-        },
-        {
-          "value": "Built for reliable daily use"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240 V, 50/60 Hz"
-        },
-        {
-          "value": "Stable digital motor system"
-        },
-        {
-          "value": "Certified safe for laboratory use"
-        },
-        {
-          "key": "Power",
-          "value": "30 W"
-        }
-      ]
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Operating Temperature",
+        "value": "5°C – 40°C"
+      },
+      {
+        "key": "Operation Mode",
+        "value": "Continuous or timer-based"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Safe for continuous laboratory operation"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Load Capacity",
+        "value": "Maximum 4 kg"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports blood collection and centrifuge tubes"
+      },
+      {
+        "key": "Unit Weight",
+        "value": "5.1 kg"
+      },
+      {
+        "key": "Rollers",
+        "value": "Equipped with 6 rollers"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Time Setting Range",
+        "value": "1–1199 min"
+      },
+      {
+        "key": "Dimensions",
+        "value": "485 × 250 × 100 mm"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop layout"
+      },
+      {
+        "key": "Performance",
+        "value": "Built for reliable daily use"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Motor System",
+        "value": "Stable digital motor system"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory use"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "30 W"
+      }
+    ]
+
     }
   ],
   "id": "mx-t6-pro",

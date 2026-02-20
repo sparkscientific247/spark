@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Gel Configuration",
-      "value": [
-        { "key": "Gel sizes", "value": "Four gel sizes: 120x120mm to 60x60mm" },
-        { "key": "Comb types", "value": "Eight comb types: 2 to 25 wells" },
-        { "key": "Buffer capacity", "value": "700mL" },
-        { "key": "Comb rows", "value": "Four comb rows simultaneously" }
-      ]
-    },
-    {
-      "name": "Electrode System",
-      "value": [
-        { "value": "99.99% pure platinum electrodes" },
-        { "value": "Detachable electrode design" },
-        { "value": "Anti-reverse polarity protection" },
-        { "value": "Optimal conductivity and longevity" }
-      ]
-    },
-    {
-      "name": "Construction Design",
-      "value": [
-        { "value": "Leak-proof polycarbonate construction" },
-        { "value": "Integrated fluorescent ruler" },
-        { "value": "Combined large/small gel functionality" },
-        { "value": "Complete DNA analysis capability" }
-      ]
-    },
-    {
-      "name": "Standard Configuration",
-      "value": [
-        { "value": "Main tank with electrodes" },
-        { "value": "Four gel tray sizes" },
-        { "value": "Eight sample combs included" },
-        { "value": "Full accessory set" }
-      ]
-    }
+   {
+    "name": "Gel Configuration",
+    "value": [
+      {
+        "key": "Gel Sizes",
+        "value": "Supports four gel sizes ranging from 120 × 120 mm to 60 × 60 mm"
+      },
+      {
+        "key": "Comb Types",
+        "value": "Eight comb options with 2 to 25 wells"
+      },
+      {
+        "key": "Buffer Capacity",
+        "value": "Holds up to 700 mL buffer volume"
+      },
+      {
+        "key": "Comb Rows",
+        "value": "Allows four comb rows to run simultaneously"
+      }
+    ]
+  },
+  {
+    "name": "Electrode System",
+    "value": [
+      {
+        "key": "Electrodes",
+        "value": "99.99% pure platinum electrodes"
+      },
+      {
+        "key": "Design",
+        "value": "Detachable electrode construction"
+      },
+      {
+        "key": "Protection",
+        "value": "Anti-reverse polarity safety feature"
+      },
+      {
+        "key": "Performance",
+        "value": "Optimized conductivity for long service life"
+      }
+    ]
+  },
+  {
+    "name": "Construction Design",
+    "value": [
+      {
+        "key": "Material",
+        "value": "Leak-proof polycarbonate construction"
+      },
+      {
+        "key": "Measurement",
+        "value": "Integrated fluorescent ruler for easy tracking"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Supports both large and small gel formats"
+      },
+      {
+        "key": "Capability",
+        "value": "Suitable for complete DNA analysis workflows"
+      }
+    ]
+  },
+  {
+    "name": "Standard Configuration",
+    "value": [
+      {
+        "key": "Main Unit",
+        "value": "Main tank with integrated electrodes"
+      },
+      {
+        "key": "Gel Trays",
+        "value": "Four different gel tray sizes included"
+      },
+      {
+        "key": "Combs",
+        "value": "Eight sample combs provided"
+      },
+      {
+        "key": "Accessories",
+        "value": "Complete accessory set supplied"
+      }
+    ]
+  }
   ],
   "id": "dl-sub02",
   "sub_category_id": "electrophoresis-tank"

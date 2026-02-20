@@ -62,81 +62,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        {
-          "key": "Range",
-          "value": "4°C – 105°C"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.1°C"
-        },
-        {
-          "key": "Gradient Range",
-          "value": "1°C – 42°C"
-        },
-        {
-          "key": "Lid Temperature Range",
-          "value": "30–110°C"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Sample Capacity",
-          "value": "96 × 0.2 mL wells, 8×12 strips, or 96-well plate"
-        },
-        {
-          "value": "Supports standard PCR tubes and strips"
-        },
-        {
-          "value": "Flexible setup for various applications"
-        },
-        {
-          "value": "Ideal for PCR and RT-PCR workflows"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "value": "Compact and lightweight benchtop design"
-        },
-        {
-          "key": "Display",
-          "value": "7” LCD, 800x480"
-        },
-        {
-          "value": "Quiet operation for continuous use"
-        },
-        {
-          "value": "Ergonomic layout for easy handling"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240 V, 50/60 Hz"
-        },
-        {
-          "value": "Stable heating and motor system"
-        },
-        {
-          "value": "Built-in over-temperature protection"
-        },
-        {
-          "value": "Certified safe for laboratory environments"
-        }
-      ]
-    }
+   {
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Range",
+        "value": "4°C – 105°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.1°C"
+      },
+      {
+        "key": "Gradient Range",
+        "value": "1°C – 42°C"
+      },
+      {
+        "key": "Lid Temperature",
+        "value": "30–110°C"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Sample Capacity",
+        "value": "96 × 0.2 mL wells, 8×12 strips, or 96-well plate"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports standard PCR tubes and strips"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Adaptable for a variety of applications"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for PCR and RT-PCR workflows"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact and lightweight benchtop layout"
+      },
+      {
+        "key": "Display",
+        "value": "7” LCD, 800 × 480 resolution"
+      },
+      {
+        "key": "Operation",
+        "value": "Quiet for continuous use"
+      },
+      {
+        "key": "Ergonomics",
+        "value": "User-friendly, easy-to-handle layout"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "System Stability",
+        "value": "Reliable heating and motor performance"
+      },
+      {
+        "key": "Protection",
+        "value": "Built-in over-temperature safety"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory environments"
+      }
+    ]
+  }
   ],
   "id": "tc1000-g",
   "sub_category_id": "thermal-cyclers"

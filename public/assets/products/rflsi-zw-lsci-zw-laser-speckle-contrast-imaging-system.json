@@ -16,48 +16,48 @@
     }
   ],
   "features": [
-    {
-        "name": "Core Imaging Performance",
-        "value": [
-            "High Optical Resolution: Best resolution of 3.9 µm/pixel for detailed tissue structures.",
-            "High-Speed Frame Rate: Max full-field frame rate of 100 fps for real-time blood flow monitoring.",
-            "Large, Variable Field of View: Image size from 0.57×0.75 cm² to 22.5×30 cm² in an all-in-one imager.",
-            "Motorized Optical Zoom: 10x optical zoom for flexible framing and detailed examination."
-        ]
-    },
-    {
-        "name": "Hardware & Optics",
-        "value": [
-            "Advanced Camera: Built-in CMOS global shutter camera for fast acquisition and processing.",
-            "Precise Focusing: Fast auto-focus and fine manual focus for accuracy on various tissues.",
-            "Optimal Lens Assembly: Filters ambient and reflecting light to enhance image clarity."
-        ]
-    },
-    {
-        "name": "Measurement & Safety",
-        "value": [
-            "Non-Invasive Method: Non-contact measurement that requires no contrast agents.",
-            "Laser Safety: Class 1 measurement (785 nm) and indicating lasers; safe without eye protection.",
-            "System Calibration: Calibration with included Calibration Box for consistent, reliable measurements."
-        ]
-    },
-    {
-        "name": "Software & Analysis",
-        "value": [
-            "Acquisition Modes: Continuous, Interval, and Fixed frame number collection modes.",
-            "ROI/TOI Analysis: Multiple tools to Draw, Copy, Delete, and Edit Regions/Time of Interest with statistical analysis (Max, Min, Mean, SD).",
-            "Data Display: View data as Flux, Gray, Intensity, Color, or Overlay images.",
-            "Data Export: Export images, videos (with adjustable play rate), and perfusion graphs (.txt, .csv, .jpg).",
-            "Image Processing: Features like background removal, image magnification, montage display, and image smoothing."
-        ]
-    },
-    {
-        "name": "Connectivity & Integration",
-        "value": [
-            "External Device Sync: Trigger In/Out BNC connections for communication with external devices.",
-            "Software License: Unlimited installation of the analysis software on PCs."
-        ]
-    }
+  {
+    "name": "Core Imaging Performance",
+    "value": [
+      "High Optical Resolution: Up to 3.9 µm/pixel for capturing fine tissue structures.",
+      "High-Speed Frame Rate: Maximum full-field frame rate of 100 fps for real-time blood flow monitoring.",
+      "Large Variable Field of View: Imaging range from 0.57 × 0.75 cm² to 22.5 × 30 cm² in a single system.",
+      "Motorized Optical Zoom: 10× optical zoom for seamless transition between wide-field and close-up views."
+    ]
+  },
+  {
+    "name": "Hardware & Optics",
+    "value": [
+      "Advanced Camera: Integrated CMOS global shutter camera for fast, distortion-free image acquisition.",
+      "Precise Focusing: Rapid auto-focus with fine manual adjustment for accurate tissue imaging.",
+      "Optimized Lens Assembly: Specialized optical design minimizes ambient and reflected light for enhanced clarity."
+    ]
+  },
+  {
+    "name": "Measurement & Safety",
+    "value": [
+      "Non-Invasive Operation: Contact-free measurement without the need for contrast agents.",
+      "Laser Safety: Class 1 (785 nm) measurement and indication lasers; safe operation without eye protection.",
+      "System Calibration: Includes Calibration Box to ensure consistent accuracy and repeatability."
+    ]
+  },
+  {
+    "name": "Software & Analysis",
+    "value": [
+      "Acquisition Modes: Continuous, Interval, and Fixed frame count recording modes.",
+      "ROI/TOI Analysis: Advanced tools to draw, edit, copy, and analyze Regions/Time of Interest with statistical outputs (Max, Min, Mean, SD).",
+      "Data Visualization: Display results in Flux, Gray, Intensity, Color, and Overlay formats.",
+      "Data Export: Export images, videos (adjustable playback rate), and perfusion graphs in .jpg, .txt, and .csv formats.",
+      "Image Processing Tools: Background removal, magnification, montage display, and smoothing functions."
+    ]
+  },
+  {
+    "name": "Connectivity & Integration",
+    "value": [
+      "External Device Synchronization: Trigger In/Out BNC ports for integration with external systems.",
+      "Flexible Software Licensing: Analysis software supports unlimited PC installations."
+    ]
+  }
 ],
   "specifications": [
     { "value": ["Cerebral blood perfusion monitoring"] },

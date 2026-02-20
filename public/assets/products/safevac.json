@@ -119,18 +119,22 @@
         {
             "name": "Power & Safety",
             "value": [
-                {
-                    "key": "Vacuum Range",
-                    "value": "0-600mbar"
-                },
-                {
-                    "key": "Operation",
-                    "value": "Stable and reliable daily performance"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Safe for continuous laboratory operation"
-                }
+               {
+        "key": "Vacuum Range",
+        "value": "0–600 mbar"
+      },
+      {
+        "key": "Operation",
+        "value": "Stable and reliable daily performance"
+      },
+      {
+        "key": "Safety",
+        "value": "Designed for continuous laboratory operation"
+      },
+      {
+        "key": "Protection",
+        "value": "Ensures safe and controlled vacuum handling"
+      }
             ]
         }
     ],

@@ -61,84 +61,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature",
-            "value": [
-                {
-                    "key": "Operating Temperature",
-                    "value": "5°C – 40°C"
-                },
-                {
-                    "key": "Display",
-                    "value": "Scale"
-                },
-                {
-                    "key": "Ambient Humidity",
-                    "value": "≤80% RH, non-condensing"
-                },
-                {
-                    "value": "Designed for safe, continuous operation"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Number of Rollers",
-                    "value": "6"
-                },
-                {
-                    "key": "Max. Load Capacity",
-                    "value": "4 kg"
-                },
-                {
-                    "key": "Roller Size [Length]",
-                    "value": "280 mm"
-                },
-                {
-                    "value": "Flexible mixing for clinical and biochemical needs"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "value": "Compact benchtop footprint"
-                },
-                {
-                    "key": "Weight",
-                    "value": "4.5 kg"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "485 × 250 × 100 mm"
-                },
-                {
-                    "value": "Reliable daily use in laboratories"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240 V, 50/60 Hz"
-                },
-                {
-                    "value": "Stable motor system for consistent performance"
-                },
-                {
-                    "value": "Certified safe for laboratory use"
-                },
-                {
-                    "key": "Power",
-                    "value": "30 W"
-                }
-            ]
-        }
+    {
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Operating Temperature",
+        "value": "5°C – 40°C"
+      },
+      {
+        "key": "Display",
+        "value": "Scale indicator"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Designed for safe, continuous operation"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Rollers",
+        "value": "Equipped with 6 rollers"
+      },
+      {
+        "key": "Load Capacity",
+        "value": "Maximum 4 kg"
+      },
+      {
+        "key": "Roller Length",
+        "value": "280 mm"
+      },
+      {
+        "key": "Applications",
+        "value": "Flexible mixing for clinical and biochemical needs"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact benchtop footprint"
+      },
+      {
+        "key": "Weight",
+        "value": "4.5 kg"
+      },
+      {
+        "key": "Dimensions",
+        "value": "485 × 250 × 100 mm"
+      },
+      {
+        "key": "Performance",
+        "value": "Reliable for daily laboratory use"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Motor System",
+        "value": "Stable motor for consistent performance"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory environments"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "30 W"
+      }
+    ]
+  }
     ],
     "id": "mx-t6-s",
     "sub_category_id": "tube-rollers"

@@ -15,7 +15,16 @@
       "alt": "R821 / FR-21 Tricolor Multichannel Fiber Photometry System"
     }
   ],
-  "features": [
+
+  "specifications": [
+    { "value": ["Calcium and neurotransmitter imaging at the same time"] },
+    { "value": ["Multiregional analysis of neural circuits"] },
+    { "value": ["Studies of learning and memory"] },
+    { "value": ["Research on reward and addiction"] },
+    { "value": ["Studies of emotional behavior"] },
+    { "value": ["Research into psychiatric and neurodegenerative diseases"] },
+    { "value": ["Study of circadian rhythms and sleep"] },
+    { "value": ["Neural correlates of social behavior"] },
     { "value": ["Three excitation wavelengths (410 nm, 470 nm, 560 nm)"] },
     { "value": ["Up to 9 simultaneous recording channels"] },
     { "value": ["Dual highly sensitive detectors for interference-free acquisition"] },
@@ -25,16 +34,6 @@
     { "value": ["Full optogenetics compatibility"] },
     { "value": ["Stable long-term recording (500+ hours)"] }
   ],
-  "specifications": [
-    { "value": ["Calcium and neurotransmitter imaging at the same time"] },
-    { "value": ["Multiregional analysis of neural circuits"] },
-    { "value": ["Studies of learning and memory"] },
-    { "value": ["Research on reward and addiction"] },
-    { "value": ["Studies of emotional behavior"] },
-    { "value": ["Research into psychiatric and neurodegenerative diseases"] },
-    { "value": ["Study of circadian rhythms and sleep"] },
-    { "value": ["Neural correlates of social behavior"] }
-  ],
-  "id": "r821-fr21-tricolor-fiber-photometry-system",
+  "id": "rwd-r821-fr21-tricolor-fiber-photometry-system",
   "sub_category_id": "rwd"
 }

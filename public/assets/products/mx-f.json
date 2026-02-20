@@ -50,84 +50,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Control System",
-            "value": [
-                {
-                    "key": "Orbital Diameter",
-                    "value": "4 mm"
-                },
-                {
-                    "key": "Speed Range",
-                    "value": "2500 rpm"
-                },
-                {
-                    "key": "Operation Modes",
-                    "value": "Touch and continuous mixing"
-                },
-                {
-                    "value": "User-friendly control panel"
-                }
-            ]
-        },
-        {
-            "name": "Performance",
-            "value": [
-                {
-                    "key": "Motion Type",
-                    "value": "Orbital mixing"
-                },
-                {
-                    "key": "Applications",
-                    "value": "Sample mixing, homogenization, reagent preparation"
-                },
-                {
-                    "key": "Mixing uniformity",
-                    "value": "Fast, reliable, and reproducible"
-                },
-                {
-                    "value": "Optimized for molecular biology and biochemistry workflows"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "value": "Compact bench-top design"
-                },
-                {
-                    "value": "Durable, laboratory-grade construction"
-                },
-                {
-                    "key": "Weight",
-                    "value": "3.5 kg"
-                },
-                {
-                    "value": "Suitable for small to medium sample volumes"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Overload and stability protection"
-                },
-                {
-                    "value": "Energy-efficient operation"
-                },
-                {
-                    "key": "Power",
-                    "value": "60 W"
-                }
-            ]
-        }
+    {
+    "name": "Control System",
+    "value": [
+      {
+        "key": "Display",
+        "value": "Easy-read scale indicator"
+      },
+      {
+        "key": "Mixing Motion",
+        "value": "Orbital mixing action"
+      },
+      {
+        "key": "Operation Modes",
+        "value": "Touch mode & continuous mode"
+      },
+      {
+        "key": "Interface",
+        "value": "User-friendly control panel"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Speed Range",
+        "value": "0–2800 rpm for versatile mixing"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for mixing, homogenization & reagent prep"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Rapid, reproducible uniformity"
+      },
+      {
+        "key": "Workflow Use",
+        "value": "Optimized for molecular biology & biochemistry labs"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact benchtop form"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable laboratory-grade construction"
+      },
+      {
+        "key": "Portability",
+        "value": "Space-saving and easy to move"
+      },
+      {
+        "key": "Weight",
+        "value": "3.5 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety",
+        "value": "Overload protection & stable operation"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient performance"
+      },
+      {
+        "key": "Power Rating",
+        "value": "60 W"
+      }
+    ]
+  }
     ],
     "id": "mx-f",
     "sub_category_id": "vortex-mixers"

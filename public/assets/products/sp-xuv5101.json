@@ -54,42 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Optical System",
-      "value": [
-        { "value": "Double beam optical design" },
-        { "value": "1.0 nm spectral bandwidth" },
-        { "value": "190–1100 nm wavelength range" },
-        { "value": "≤0.02% stray light at 220 nm, 360 nm" }
-      ]
-    },
-    {
-      "name": "Performance Metrics",
-      "value": [
-        { "value": "±0.3 nm wavelength accuracy" },
-        { "value": "±0.0015A photometric accuracy (0–0.5A)" },
-        { "value": "≤0.001 A/h stability" },
-        { "value": "Multiple scanning speed options" }
-      ]
-    },
-    {
-      "name": "Display & Output",
-      "value": [
-        { "value": "10.1-inch color touchscreen (1024×600)" },
-        { "value": "USB and printer output ports" },
-        { "value": "-0.3–3A photometric range" },
-        { "value": "Fixed 1cm cuvette holder" }
-      ]
-    },
-    {
-      "name": "General Specifications",
-      "value": [
-        { "value": "110/220V, 50/60Hz power input" },
-        { "value": "570×440×210 mm dimensions" },
-        { "value": "20 kg weight" },
-        { "value": "120W power consumption" }
-      ]
-    }
+  {
+    "name": "Optical System",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Double beam optical design"
+      },
+      {
+        "key": "Spectral Bandwidth",
+        "value": "1.0 nm"
+      },
+      {
+        "key": "Wavelength Range",
+        "value": "190–1100 nm"
+      },
+      {
+        "key": "Stray Light",
+        "value": "≤0.02% at 220 nm and 360 nm"
+      }
+    ]
+  },
+  {
+    "name": "Performance Metrics",
+    "value": [
+      {
+        "key": "Wavelength Accuracy",
+        "value": "±0.3 nm"
+      },
+      {
+        "key": "Photometric Accuracy",
+        "value": "±0.0015 A (0–0.5 A)"
+      },
+      {
+        "key": "Stability",
+        "value": "≤0.001 A/h"
+      },
+      {
+        "key": "Scan Modes",
+        "value": "Multiple scanning speed options"
+      }
+    ]
+  },
+  {
+    "name": "Display & Output",
+    "value": [
+      {
+        "key": "Display",
+        "value": "10.1-inch color touchscreen (1024 × 600)"
+      },
+      {
+        "key": "Connectivity",
+        "value": "USB and printer output ports"
+      },
+      {
+        "key": "Photometric Range",
+        "value": "–0.3 to 3 A"
+      },
+      {
+        "key": "Cuvette Holder",
+        "value": "Fixed 1 cm path length"
+      }
+    ]
+  },
+  {
+    "name": "General Specifications",
+    "value": [
+      {
+        "key": "Power Input",
+        "value": "110/220 V, 50/60 Hz"
+      },
+      {
+        "key": "Dimensions",
+        "value": "570 × 440 × 210 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "20 kg"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "120 W"
+      }
+    ]
+  }
   ],
   "id": "sp-xuv5101",
   "sub_category_id": "spectrophotometer"

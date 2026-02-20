@@ -69,18 +69,10 @@
         {
             "name": "Performance",
             "value": [
-                {
-                    "value": "Heating time: (25°C–100°C)"
-                },
-                {
-                    "value": "Block capacity: Multiple interchangeable types"
-                },
-                {
-                    "value": "Uniform temperature distribution"
-                },
-                {
-                    "value": "Reliable for DNA/RNA work"
-                }
+                 { "key": "Heating Range", "value": "25°C to 100°C" },
+        { "key": "Block Capacity", "value": "Supports multiple interchangeable blocks" },
+        { "key": "Uniformity", "value": "Even temperature distribution" },
+        { "key": "Application", "value": "Reliable for DNA/RNA workflows" }
             ]
         },
         {
@@ -107,20 +99,11 @@
         {
             "name": "Power & Safety",
             "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz or DC12V"
-                },
-                {
-                    "value": "Over-temperature protection"
-                },
-                {
-                    "value": "Energy-efficient system"
-                },
-                {
-                    "value": "International safety certified"
-                }
-            ]
+              { "key": "Power Supply", "value": "100–240V, 50/60Hz or DC12V" },
+        { "key": "Protection", "value": "Over-temperature safety control" },
+        { "key": "Efficiency", "value": "Energy-efficient operation" },
+        { "key": "Certification", "value": "International safety compliant" }
+      ]
         }
     ],
     "id": "mini-h100",

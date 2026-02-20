@@ -64,23 +64,23 @@
     ]
   },
   {
-    "name": "Heating & Power",
-    "value": [
-      { "key": "Temperature Range", "value": "Room temp +5°C to 60°C" },
-      { "key": "Power", "value": "160W for efficient heating" },
-      { "key": "Voltage/Frequency", "value": "110/220V, 50/60Hz" },
-      {  "value": "Reliable performance for laboratory instruments." }
-    ]
-  },
-  {
-    "name": "Timer & Display",
-    "value": [
-      { "key": "Time Setting", "value": "0 min ~ 99h 59min" },
-      { "key": "Display Type", "value": "Bright LED digital screen" },
-      { "value": "The digital dry bath HB60-S offers flexible timing" },
-      {  "value": "Easy-to-read LED dry bath incubator display" }
-    ]
-  },
+      "name": "Heating & Power",
+      "value": [
+        { "key": "Temp Range", "value": "Room temp +5°C to 60°C" },
+        { "key": "Power", "value": "160W efficient heating" },
+        { "key": "Voltage/Frequency", "value": "110/220V, 50/60Hz" },
+        { "key": "Performance", "value": "Reliable for lab instruments" }
+      ]
+    },
+    {
+      "name": "Timer & Display",
+      "value": [
+        { "key": "Time Range", "value": "0 min ~ 99 h 59 min" },
+        { "key": "Display", "value": "Bright LED digital screen" },
+        { "key": "Function", "value": "Flexible timing for HB60-S dry bath" },
+        { "key": "Visibility", "value": "Clear, easy-to-read LED interface" }
+      ]
+    },
   {
     "name": "Physical & Environmental",
     "value": [

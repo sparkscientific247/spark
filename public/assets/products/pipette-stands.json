@@ -5,7 +5,7 @@
     "keywords": "Pipette Stands, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
   },
   "heading": "Pipette Stands",
-  "sub_heading": "Lab Pipette Storage",
+  "sub_heading": "Mechanical Pipette",
   "overview": [
     " The Pipette Stands provide organized and safe storage capacity for multiple lab pipettes so they can be easily reached to extend the life of your instruments. These Pipette Stands have that added durability and stability to them that makes them less likely to be damaging and contaminated, protecting your lab pipettes from spill accidents while not being used. The Pipette Stand provides storage for different types of Mechanical Pipettes like Micropette, TopPette, and basically any brands or models of Multi-Channel Pipettes. ",
     " This lab instrument is lightweight but dependable adding efficiency to Liquid Handling cycles in the laboratory. The Pipette Stand is a recommended piece of DLAB lab equipment and instruments contributing to the convenience, safety and reliability that are essentials in laboratories today."
@@ -47,73 +47,89 @@
   ],
   "specifications": [
     {
-      "name": "Material & Build",
-      "value": [
-        {
-          "value": "Durable chemical-resistant construction"
-        },
-        {
-          "value": "Lightweight for portability"
-        },
-        {
-          "value": "Sturdy bench-top stability"
-        },
-        {
-          "value": "Designed for long-term use"
-        }
-      ]
-    },
-    {
-      "name": "Compatibility",
-      "value": [
-        {
-          "value": "Suitable for single-channel pipettes"
-        },
-        {
-          "value": "Supports multi-channel pipettes"
-        },
-        {
-          "value": "Universal fit for DLAB models"
-        },
-        {
-          "value": "Adaptable to various lab setups"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "value": "Compact footprint for lab benches"
-        },
-        {
-          "value": "Lightweight ergonomic build"
-        },
-        {
-          "value": "CE certified quality"
-        },
-        {
-          "value": "Modern lab-friendly design"
-        }
-      ]
-    },
-    {
-      "name": "Usage & Safety",
-      "value": [
-        {
-          "value": "Manual placement, no power required"
-        },
-        {
-          "value": "Prevents contamination risks"
-        },
-        {
-          "value": "Safe storage during sterilization cycles"
-        },
-        {
-          "value": "Protects calibration accuracy of pipettes"
-        }
-      ]
-    }
+    "name": "Material & Build",
+    "value": [
+      {
+        "key": "Durability",
+        "value": "Chemical-resistant construction"
+      },
+      {
+        "key": "Portability",
+        "value": "Lightweight for easy handling"
+      },
+      {
+        "key": "Stability",
+        "value": "Sturdy bench-top support"
+      },
+      {
+        "key": "Longevity",
+        "value": "Designed for long-term laboratory use"
+      }
+    ]
+  },
+  {
+    "name": "Compatibility",
+    "value": [
+      {
+        "key": "Single-Channel",
+        "value": "Suitable for standard single-channel pipettes"
+      },
+      {
+        "key": "Multi-Channel",
+        "value": "Supports multi-channel pipette models"
+      },
+      {
+        "key": "DLAB Fit",
+        "value": "Universal compatibility with DLAB pipettes"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Adaptable to various laboratory setups"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Footprint",
+        "value": "Compact design for efficient bench use"
+      },
+      {
+        "key": "Build",
+        "value": "Lightweight and ergonomic"
+      },
+      {
+        "key": "Certification",
+        "value": "CE-certified quality"
+      },
+      {
+        "key": "Aesthetics",
+        "value": "Modern, lab-friendly appearance"
+      }
+    ]
+  },
+  {
+    "name": "Usage & Safety",
+    "value": [
+      {
+        "key": "Operation",
+        "value": "Manual placement, no power required"
+      },
+      {
+        "key": "Contamination Control",
+        "value": "Prevents accidental contact and contamination"
+      },
+      {
+        "key": "Sterilization Support",
+        "value": "Safe storage during autoclave cycles"
+      },
+      {
+        "key": "Protection",
+        "value": "Maintains pipette calibration accuracy"
+      }
+    ]
+  }
   ],
   "id": "pipette-stands",
   "sub_category_id": "mechanical-pipettes"

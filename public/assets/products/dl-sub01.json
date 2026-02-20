@@ -54,45 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "System Parameters",
-      "value": [
-        { "key": "Gel size", "value": "60×75mm (W×L)" },
-        { "key": "Buffer volume", "value": "300mL" },
-        { "key": "Sample combs", "value": "1.0/1.5mm" },
-        { "key": "Well options", "value": "6/11 wells" }
-      ]
-    },
-    {
-      "name": "Electrical Specifications",
-      "value": [
-        { "value": "99.99% platinum electrodes" },
-        { "value": "Optimal conductivity" },
-        { "value": "Detachable design" },
-        { "value": "Anti-aging properties" }
-      ]
-    },
-    {
-      "name": "Component Details",
-      "value": [
-        { "value": "Polycarbonate construction" },
-        { "value": "Heat dissipation design" },
-        { "value": "Leak-proof manufacturing" },
-        { "value": "Durable materials" }
-      ]
-    },
-    {
-      "name": "Standard Configuration",
-      "value": [
-        { "value": "Lid with cables (1 set)" },
-        { "value": "Body tank with electrodes (1 set)" },
-        { "value": "Gel box (1 piece)" },
-        { "value": "Gel tray (1 piece)" },
-        { "value": "1.0mm 6-well combs (2 pieces)" },
-        { "value": "1.0mm 11-well combs (2 pieces)" },
-        { "value": "1.5mm 6-well combs (2 pieces)" }
-      ]
-    }
+   {
+    "name": "System Parameters",
+    "value": [
+      {
+        "key": "Gel Size",
+        "value": "60 × 75 mm (W × L)"
+      },
+      {
+        "key": "Buffer Volume",
+        "value": "300 mL"
+      },
+      {
+        "key": "Comb Thickness",
+        "value": "1.0 mm and 1.5 mm options"
+      },
+      {
+        "key": "Well Options",
+        "value": "6-well and 11-well configurations"
+      }
+    ]
+  },
+  {
+    "name": "Electrical Specifications",
+    "value": [
+      {
+        "key": "Electrodes",
+        "value": "99.99% platinum electrodes"
+      },
+      {
+        "key": "Conductivity",
+        "value": "Optimized for efficient electrophoresis"
+      },
+      {
+        "key": "Design",
+        "value": "Detachable electrode construction"
+      },
+      {
+        "key": "Durability",
+        "value": "Anti-aging electrode properties"
+      }
+    ]
+  },
+  {
+    "name": "Component Details",
+    "value": [
+      {
+        "key": "Material",
+        "value": "High-quality polycarbonate construction"
+      },
+      {
+        "key": "Thermal Design",
+        "value": "Efficient heat dissipation structure"
+      },
+      {
+        "key": "Sealing",
+        "value": "Leak-proof manufacturing"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable materials for long-term use"
+      }
+    ]
+  },
+  {
+    "name": "Standard Configuration",
+    "value": [
+      {
+        "key": "Main Assembly",
+        "value": "Lid with cables and body tank with electrodes (1 set)"
+      },
+      {
+        "key": "Gel Accessories",
+        "value": "Gel box (1 piece) and gel tray (1 piece)"
+      },
+      {
+        "key": "Combs (1.0 mm)",
+        "value": "6-well (2 pieces) and 11-well (2 pieces)"
+      },
+      {
+        "key": "Combs (1.5 mm)",
+        "value": "6-well combs (2 pieces)"
+      }
+    ]
+  }
   ],
   "id": "dl-sub01",
   "sub_category_id": "electrophoresis-tank"

@@ -50,85 +50,42 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "key": "Heating function",
-                    "value": "Not applicable"
-                },
-                {
-                    "value": "Digital speed control system"
-                },
-                {
-                    "value": "Stable stirring performance"
-                },
-                {
-                    "value": "Reliable for long-term use"
-                }
-            ]
-        },
-        {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "200–1500 rpm"
-                },
-                {
-                    "key": "Number of Positions",
-                    "value": "4"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "400 ml per position"
-                },
-                {
-                    "key": "Drive",
-                    "value": "Independent stirring drive for each position"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Work Plate Material",
-                    "value": "Stainless steel"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "698 × 270 × 120 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "9.5 kg"
-                },
-                {
-                    "value": "Compact bench-friendly design"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–120/200–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Overload protection"
-                },
-                {
-                    "key": "Certification ",
-                    "value": "IP20 Protection class"
-                },
-                {
-                    "value": "Designed for safe laboratory operation"
-                }
-            ]
-        }
+       {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Control System", "value": "Digital speed control system" },
+        { "key": "Performance", "value": "Stable stirring performance" },
+        { "key": "Reliability", "value": "Reliable for long-term use" },
+        { "key": "Heating Function", "value": "Not applicable" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "200–1500 rpm" },
+        { "key": "Positions", "value": "4 stirring positions" },
+        { "key": "Stirring Volume", "value": "400 ml per position" },
+        { "key": "Drive System", "value": "Independent stirring drive for each position" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Work Plate Material", "value": "Stainless steel" },
+        { "key": "Dimensions", "value": "698 × 270 × 120 mm" },
+        { "key": "Weight", "value": "9.5 kg" },
+        { "key": "Design", "value": "Compact, bench-friendly footprint" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–120 / 200–240V, 50/60Hz" },
+        { "key": "Safety Feature", "value": "Overload protection" },
+        { "key": "Certification", "value": "IP20 protection class" },
+        { "key": "Operation", "value": "Designed for safe laboratory use" }
+      ]
+    }
     ],
     "id": "ms-h340-s4",
     "sub_category_id": "multi-channel-stirrers"

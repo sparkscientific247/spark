@@ -103,21 +103,10 @@
     {
       "name": "DO Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.00-20.00 mg/L"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.30 mg/L"
-        },
-        {
-          "key": "Saturation",
-          "value": "0.0-200.0%"
-        },
-        {
-          "value": "Automatic pressure compensation"
-        }
+      { "key": "Measurement Range", "value": "0.00–20.00 mg/L" },
+        { "key": "Accuracy", "value": "±0.30 mg/L" },
+        { "key": "Saturation Range", "value": "0.0–200.0%" },
+        { "key": "Compensation", "value": "Automatic pressure compensation" }
       ]
     },
     {

@@ -62,10 +62,11 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Ideal for chemical synthesis, academic, and industrial laboratories" },
-        { "value": "Suitable for aqueous and viscous liquid stirring" },
-        { "value": "Effective for experiments requiring stable heating and stirring" },
-        { "value": "Widely used in research and quality control environments" }
+        { "key": "Lab Use", "value": "Ideal for chemical synthesis, academic, and industrial labs" },
+        { "key": "Stirring", "value": "Suitable for aqueous and viscous liquid stirring" },
+        { "key": "Precision", "value": "Effective for stable heating and stirring experiments" },
+        { "key": "Usage", "value": "Widely used in research and quality-control environments" }
+
       ]
     },
     {
@@ -83,7 +84,7 @@
         { "key": "Motor Type", "value": "Brushless DC motor for long service life" },
         { "key": "Over-Temperature Protection", "value": "Built-in system for continuous monitoring" },
         { "key": "Residual Heat Indicator", "value": "‘HOT’ warning above 50°C" },
-        { "value": "Safe and reliable for continuous daily use" }
+        { "key": "Operational Safety","value": "Safe and reliable for continuous daily use" }
       ]
     }
   ],

@@ -54,44 +54,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "pH Performance",
-      "value": [
-        { "key": "Range", "value": "-2.00 to 16.00 pH" },
-        { "key": "Resolution", "value": "0.1/0.01 pH" },
-        { "key": "Accuracy", "value": "±0.01 pH" },
-        { "value": "3-point automatic calibration" }
-      ]
-    },
-    {
-      "name": "ORP Performance",
-      "value": [
-        { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
-        { "key": "Resolution", "value": "0.1/1 mV" },
-        { "key": "Accuracy", "value": "±0.1% F.S." },
-        { "value": "Wide measurement capability" }
-      ]
-    },
-    {
-      "name": "Temperature & Smart Features",
-      "value": [
-        { "key": "Range", "value": "0-60°C (32-140°F)" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Automatic Data Logging" },
-        { "value": "Sample ID Classification" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DPH1-S pH/ORP probe" },
-        { "value": "pH buffer solutions (4.00/7.00/10.01)" },
-        { "value": " KCl soaking solution" },
-        { "value": "Hard carrying case & vials" }
-      ]
-    }
-  ],
+ "specifications": [
+  {
+    "name": "pH Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−2.00 to 16.00 pH"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 pH / 0.01 pH selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.01 pH"
+      },
+      {
+        "key": "Calibration",
+        "value": "3-point automatic calibration"
+      }
+    ]
+  },
+  {
+    "name": "ORP Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 mV / 1 mV selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.1% F.S."
+      },
+      {
+        "key": "Capability",
+        "value": "Wide-range ORP measurement support"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Smart Features",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Data Handling",
+        "value": "Automatic data logging function"
+      },
+      {
+        "key": "Identification",
+        "value": "Sample ID classification support"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DPH1-S pH/ORP combined probe"
+      },
+      {
+        "key": "Calibration Buffers",
+        "value": "pH 4.00, 7.00, and 10.01 solutions"
+      },
+      {
+        "key": "Storage Solution",
+        "value": "KCl soaking solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Hard carrying case and sample vials"
+      }
+    ]
+  }
+]
+,
   "id": "dph1-plus",
   "sub_category_id": "pocket-testers-bluetooth"
 }

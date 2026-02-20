@@ -5,7 +5,7 @@
     "keywords": "DG1616R , DG1616R centrifuges, DG1616R high‑speed centrifuges, High-Speed Centrifuges ,Centrifuges, laboratory high-speed centrifuge, digital display centrifuge, laboratory equipment, laboratory instruments"
   },
   "heading": "DG1616R",
-  "sub_heading": "high-speed centrifugation",
+  "sub_heading": "High-Speed Centrifuge",
   "overview": [
     "The DG1616R is a top-tier high-speed centrifugation machine that meets the needs of today's advanced laboratories. This advanced high-speed laboratory centrifuge offers high-performance with a maximum speed of 16,000 rpm and an RCF of 28,621×g. The centrifuge comprises an advanced 7-inch touchscreen and fine digital control to produce accurate and reproducible outcomes for a range of applications. As a trusted piece of laboratory equipment, the DG1616R integrates brushless DC motor capabilities and sophisticated programming, making it an essential scientific instrument for research, clinical laboratory, or industrial use with exceptional separation capability."
   ],
@@ -69,9 +69,10 @@
     {
       "name": "Control System",
       "value": [
-        { "key": "Acceleration/Braking Time", "value": "9↑/9↓ steps" },
-        { "key": "Display", "value": "7-inch Touchscreen Display" },
-        { "key": "Motor Type", "value": "Brushless DC Motor" }
+         { "key": "Acceleration", "value": "9-step smooth start" },
+        { "key": "Braking", "value": "9-step controlled stop" },
+        { "key": "Display", "value": "7-inch touchscreen" },
+        { "key": "Motor", "value": "Brushless DC motor" }
       ]
     },
     {
@@ -86,10 +87,11 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Research and clinical laboratories" },
-        {  "value": "Biomedical sample processing" },
-        { "value": "Pharmaceutical development" },
-        {  "value": "Industrial separation processes" }
+      { "value": "Research and Clinical Laboratories"},
+        { "value": "Biomedical Sample Processing" },
+        { "value": "Pharmaceutical Development" },
+        { "value": "Industrial Separation Processes" }
+
       ]
     }
   ],

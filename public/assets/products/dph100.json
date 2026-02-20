@@ -79,65 +79,32 @@
         }
       ]
     },
-    {
+      {
       "name": "ORP Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "±1999.9 mV"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.1% F.S."
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/1"
-        },
-        {
-          "value": "Wide measurement capability"
-        }
+        { "key": "Measurement Range", "value": "±1999.9 mV" },
+        { "key": "Accuracy", "value": "±0.1% F.S." },
+        { "key": "Resolution", "value": "0.1 mV / 1 mV selectable" },
+        { "key": "Capability", "value": "Wide-range ORP measurement support" }
       ]
     },
     {
       "name": "Temperature Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.0-100.0°C (32.0-212.0°F)"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "key": "ATC Range",
-          "value": "0.0-100.0°C"
-        },
-        {
-          "value": "Dual unit display"
-        }
+        { "key": "Measurement Range", "value": "0.0–100.0°C (32.0–212.0°F)" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "ATC Range", "value": "0.0–100.0°C" },
+        { "key": "Display", "value": "Dual temperature unit display (°C/°F)" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Data Export",
-          "value": "Flash disk/Printer"
-        },
-        {
-          "key": "Power Supply",
-          "value": "DC 12V"
-        },
-        {
-          "key": "Probe",
-          "value": "Plastic ATC pH probe D201T"
-        },
-        {
-          "key": "Solutions",
-          "value": "pH 4.00, 7.00, 10.01 buffers"
-        }
+        { "key": "Data Export", "value": "Supports flash disk and printer output" },
+        { "key": "Power Supply", "value": "DC 12 V input" },
+        { "key": "Probe", "value": "Plastic ATC pH probe (D201T)" },
+        { "key": "Calibration Solutions", "value": "pH buffer solutions 4.00, 7.00, and 10.01" }
+
       ]
     }
   ],

@@ -57,10 +57,22 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Pharmaceutical manufacturing" },
-        { "value": "Chemical processing" },
-        { "value": "Research laboratories" },
-        { "value": "Industrial applications" }
+      {
+    "key": "Pharmaceutical",
+    "value": "Pharmaceutical manufacturing"
+  },
+  {
+    "key": "Chemical Processing",
+    "value": "Chemical processing workflows"
+  },
+  {
+    "key": "Research",
+    "value": "Research laboratory use"
+  },
+  {
+    "key": "Industrial",
+    "value": "Various industrial applications"
+  }
       ]
     },
     {

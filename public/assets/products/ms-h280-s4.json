@@ -83,9 +83,11 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "High-throughput chemical synthesis" },
-        { "value": "Parallel pharmaceutical development" },
-        { "value": "Ideal for quality control testing laboratories" }
+       { "key": "Synthesis", "value": "Supports high-throughput chemical synthesis" },
+    { "key": "Pharma", "value": "Enables parallel pharmaceutical development" },
+    { "key": "QC Labs", "value": "Ideal for quality-control testing laboratories" },
+    { "key": "Productivity", "value": "Enhances workflow efficiency in multi-sample processes" }
+
       ]
     },
     {

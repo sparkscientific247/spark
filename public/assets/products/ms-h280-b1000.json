@@ -78,10 +78,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Chemical synthesis processes" },
-        { "value": "Sample preparation and heating" },
-        { "value": "Educational laboratory work" },
-        { "value": "Quality control procedures" }
+          { "key": "Synthesis", "value": "Suitable for chemical synthesis processes" },
+    { "key": "Processing", "value": "Ideal for sample preparation and heating" },
+    { "key": "Education", "value": "Useful for educational laboratory work" },
+    { "key": "Quality Control", "value": "Supports quality-control procedures" }
       ]
     },
     {

@@ -5,7 +5,7 @@
     "keywords": "Micropette Plus, Micropette Plus pipettor, lab pipette , dlab, Manual pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
   },
   "heading": "Micropette Plus",
-  "sub_heading": "Manual Pipette",
+  "sub_heading": "Mechanical Pipette",
   "overview": [
     "The Micropette Plus is a high-end lab pipette that is developed to accurately and reliably move liquids in modern labs.   The DLAB Micropette Plus pipettor is a high-quality instrument that is light and easy to grasp, so it doesn't get tiring to use for long periods of time.   It is one of the Mechanical Pipettes and boasts a smooth piston motion, the ability to control the volume exactly, and the ability to be autoclaved for long-lasting durability.",
     "The Micropette Plus is a popular tool for research and diagnostics since it satisfies ISO8655-2 standards and has a low error rate and good precision.   It is a dependable pipette that is just as manual pipettes for the lab.  It is one of the most important tools and pieces of equipment in the lab."
@@ -67,80 +67,89 @@
   ],
   "specifications": [
     {
-      "name": "Temperature Control",
-      "value": [
-        {
-          "key": "Autoclavable",
-          "value": "Fully autoclavable at 121°C"
-        },
-        {
-          "value": "Chemical and heat resistant"
-        },
-        {
-          "value": "Contamination-free operation"
-        },
-        {
-          "value": "Reusable after sterilization"
-        }
-      ]
-    },
-    {
-      "name": "Pipetting Performance",
-      "value": [
-        {
-          "key": "Volume",
-          "value": "0.1 µL to 10 mL"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.6% – ±1.0%"
-        },
-        {
-          "key": "Precision",
-          "value": "CV ≤ 0.2% – 0.6%"
-        },
-        {
-          "value": "ISO8655-2 compliant"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Design",
-          "value": "Lightweight ergonomic design"
-        },
-        {
-          "key": "Test Volume",
-          "value": "5000 μL"
-        },
-        {
-          "value": "Durable body construction"
-        },
-        {
-          "key": "Volume Range",
-          "value": "5000 μL"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "value": "Manual, no power required"
-        },
-        {
-          "value": "Volume lock mechanism"
-        },
-        {
-          "value": "Reliable for labs and diagnostics"
-        },
-        {
-          "value": "Built for long-term use"
-        }
-      ]
-    }
+    "name": "Temperature Control",
+    "value": [
+      {
+        "key": "Autoclavable",
+        "value": "Fully sterilizable at 121°C"
+      },
+      {
+        "key": "Durability",
+        "value": "Chemical and heat resistant"
+      },
+      {
+        "key": "Hygiene",
+        "value": "Ensures contamination-free operation"
+      },
+      {
+        "key": "Reusability",
+        "value": "Safe for repeated sterilization cycles"
+      }
+    ]
+  },
+  {
+    "name": "Pipetting Performance",
+    "value": [
+      {
+        "key": "Reliability",
+        "value": "Suitable for labs and diagnostics"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.6% to ±1.0%"
+      },
+      {
+        "key": "Precision",
+        "value": "CV ≤ 0.2% – 0.6%"
+      },
+      {
+        "key": "Compliance",
+        "value": "ISO8655-2 certified"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Lightweight ergonomic construction"
+      },
+      {
+        "key": "Test Volume",
+        "value": "5000 µL"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable body for daily use"
+      },
+      {
+        "key": "Volume Range",
+        "value": "5000 µL capacity"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Micro Volumes",
+        "value": "0.1–2.5 μL, 0.5–10 μL, 2–20 μL, 2–20 μL (Metal Tip)"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "5–50 μL, 10–100 μL, 20–200 μL, 50–200 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "100–1000 μL, 200–1000 μL, 1000–5000 μL"
+      },
+      {
+        "key": "High Volumes",
+        "value": "500–5000 μL, 1000–10000 μL, 2000–20000 μL"
+      }
+    ]
+  }
   ],
   "id": "micropette-plus",
   "sub_category_id": "mechanical-pipettes"

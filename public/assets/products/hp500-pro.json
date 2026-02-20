@@ -5,7 +5,7 @@
     "keywords": "HP500-Pro, Hotplates, LCD Digital Hotplate, Hotplate with Magnetic Stirrer, HP500-Pro LCD Hotplate, Hotplate Stirrer for Scientific Research, Digital Hotplate"
   },
   "heading": "HP500-Pro",
-  "sub_heading": "Magnetic Hotplate Stirrer",
+  "sub_heading": "Hotplate",
   "overview": [
     "The HP500-Pro LCD Digital Hotplate works great in your lab.  This high-tech hotplate with a magnetic stirrer lets you regulate the temperature digitally and heat up to 500°C with even distribution and great stability.  The ceramic surface is 10 inches wide, resistant to chemicals, and easy to clean.  A clear LCD screen, a flexible timer, and strong safety features like over-temperature protection are some of the most important ones.  The HP500-Pro is perfect for educational labs, chemical synthesis, and scientific research because it gives you results that you can trust.  With its small size and robust 1500W performance, this hotplate stirrer is suitable for tough jobs."
   ],
@@ -66,10 +66,10 @@
     {
       "name": "Applications",
       "value": [
-        { "key": "", "value": "Sample preparation and heating" },
-        { "key": "", "value": "Chemical synthesis" },
-        { "key": "", "value": "Quality control testing" },
-        { "key": "", "value": "Educational laboratories" }
+         { "key": "Preparation", "value": "Ideal for sample preparation and heating" },
+    { "key": "Synthesis", "value": "Suitable for chemical synthesis" },
+    { "key": "QC Testing", "value": "Useful for quality-control testing" },
+    { "key": "Education", "value": "Perfect for educational laboratories" }
       ]
     },
     {

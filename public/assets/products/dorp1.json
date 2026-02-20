@@ -55,41 +55,89 @@
   ],
   "specifications": [
     {
-      "name": "ORP Parameters",
-      "value": [
-        { "key": "Range", "value": "-1000.0 to +1000.0 mV" },
-        { "key": "Resolution", "value": "0.1/1 mV" },
-        { "key": "Accuracy", "value": "±0.1% F.S." },
-        { "key": "Temperature Compensation"}
-      ]
-    },
-    {
-      "name": "Temperature Specs",
-      "value": [
-        { "key": "Range", "value": "0-60°C (32-140°F)" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Automatic Compensation" },
-          { "value": "Wide operating range" }
-      ]
-    },
-    {
-      "name": "Power & Display",
-      "value": [
-        { "value": "4 × AAA, Batteries" },
-        { "value": "Low Power Indicator"},
-        { "value": "Backlit LCD Screen" },
-        { "value": "Auto Shut-off"}
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DORP1-S probe" },
-        { "value": "ORP Standard Solution" },
-        { "value": "KCl Soaking Solution" },
-        { "value": "Hard Carrying Case" }
-      ]
-    }
+    "name": "ORP Parameters",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 mV / 1 mV selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.1% F.S."
+      },
+      {
+        "key": "Compensation",
+        "value": "Automatic temperature compensation"
+      }
+    ]
+  },
+  {
+    "name": "Temperature Specifications",
+    "value": [
+      {
+        "key": "Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Compensation",
+        "value": "Automatic temperature compensation (ATC)"
+      },
+      {
+        "key": "Operation",
+        "value": "Wide operating temperature range"
+      }
+    ]
+  },
+  {
+    "name": "Power & Display",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "4 × AAA batteries"
+      },
+      {
+        "key": "Indicator",
+        "value": "Low power indicator"
+      },
+      {
+        "key": "Display",
+        "value": "Backlit LCD screen"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Auto shut-off function"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DORP1-S ORP probe"
+      },
+      {
+        "key": "Standard Solution",
+        "value": "ORP standard solution"
+      },
+      {
+        "key": "Storage Solution",
+        "value": "KCl soaking solution"
+      },
+      {
+        "key": "Carrying",
+        "value": "Hard carrying case included"
+      }
+    ]
+  }
   ],
   "id": "dorp1",
   "sub_category_id": "pocket-testers"

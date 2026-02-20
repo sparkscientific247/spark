@@ -47,84 +47,89 @@
   ],
   "specifications": [
     {
-      "name": "Control System",
-      "value": [
-        {
-          "key": "Weight",
-          "value": "2 kg"
-        },
-        {
-          "key": "Speed Range",
-          "value": "Adjustable settings"
-        },
-        {
-          "key": "Timer",
-          "value": "Continuous or timed modes"
-        },
-        {
-          "value": "Easy-to-use control interface"
-        }
-      ]
-    },
-    {
-      "name": "Performance",
-      "value": [
-        {
-          "key": "Motion Type",
-          "value": "Rocking/see-saw motion"
-        },
-        {
-          "key": "Applications",
-          "value": "Staining, gel treatments, hybridization, diagnostic workflows"
-        },
-        {
-          "key": "Mixing Uniformity",
-          "value": "Gentle yet consistent results"
-        },
-        {
-          "value": "Optimized for large-volume laboratory tasks"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "value": "Large deck platform for higher sample capacity"
-        },
-        {
-          "key": "Dimensions",
-          "value": "405×160×120 mm"
-        },
-        {
-          "value": "Bench-top design with space efficiency"
-        },
-        {
-          "key": "Max. Load Capacity",
-          "value": "1 kg"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Overload/overheat protection"
-        },
-        {
-          "value": "Energy-efficient performance"
-        },
-        {
-          "key": "Power",
-          "value": "15W"
-        }
-      ]
-    }
+    "name": "Control System",
+    "value": [
+      {
+        "key": "Weight",
+        "value": "Lightweight 2 kg for easy handling"
+      },
+      {
+        "key": "Speed Control",
+        "value": "Adjustable settings for flexible workflows"
+      },
+      {
+        "key": "Timer Modes",
+        "value": "Supports continuous or timed operation"
+      },
+      {
+        "key": "Interface",
+        "value": "Simple, user-friendly control panel"
+      }
+    ]
+  },
+  {
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Smooth rocking/see-saw motion for uniform mixing"
+      },
+      {
+        "key": "Applications",
+        "value": "Staining, gel treatments, hybridization & diagnostics"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Gentle yet highly consistent performance"
+      },
+      {
+        "key": "Capacity",
+        "value": "Optimized for larger-volume laboratory tasks"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Platform",
+        "value": "Large deck platform for high sample capacity"
+      },
+      {
+        "key": "Dimensions",
+        "value": "405 × 160 × 120 mm compact footprint"
+      },
+      {
+        "key": "Design",
+        "value": "Space-efficient benchtop construction"
+      },
+      {
+        "key": "Load Capacity",
+        "value": "Supports up to 1 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "Universal 100–240V, 50/60Hz compatibility"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Built-in overload & overheat protection"
+      },
+      {
+        "key": "Energy Efficiency",
+        "value": "Low-power, efficient operation"
+      },
+      {
+        "key": "Power Rating",
+        "value": "15W optimized consumption"
+      }
+    ]
+  }
   ],
   "id": "sk-r30l-e",
   "sub_category_id": "deck-rocking-shakers"

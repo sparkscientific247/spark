@@ -74,62 +74,69 @@
                 }
             ]
         },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "value": "Supports standard cuvettes"
-                },
-                {
-                    "value": "Ideal for molecular biology, chemistry, and biochemistry"
-                },
-                {
-                    "value": "Flexible use in routine and advanced testing"
-                },
-                {
-                    "value": "Reliable for quantitative and qualitative analysis"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Design",
-                    "value": "Compact benchtop"
-                },
-                {
-                    "key": "Weight",
-                    "value": "12 kg"
-                },
-                {
-                    "key": "Display",
-                    "value": "Dot Matrix LCD"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "490 × 360 × 210 mm"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "110/220VAC, 50/60Hz, 80W"
-                },
-                {
-                    "value": "Energy-efficient design for laboratories"
-                },
-                {
-                    "value": "Built-in safety protection features"
-                },
-                {
-                    "value": "Certified safe for laboratory environments"
-                }
-            ]
-        }
+      {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Cuvette Compatibility",
+        "value": "Supports standard cuvettes"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for molecular biology, chemistry, and biochemistry"
+      },
+      {
+        "key": "Versatility",
+        "value": "Suitable for routine and advanced testing"
+      },
+      {
+        "key": "Analysis",
+        "value": "Reliable for quantitative and qualitative measurements"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Compact benchtop configuration"
+      },
+      {
+        "key": "Weight",
+        "value": "12 kg"
+      },
+      {
+        "key": "Display",
+        "value": "Dot Matrix LCD"
+      },
+      {
+        "key": "Dimensions",
+        "value": "490 × 360 × 210 mm"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "110/220 VAC, 50/60 Hz, 80 W"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient for laboratory use"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Built-in protection mechanisms"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory environments"
+      }
+    ]
+  }
     ],
     "id": "sp-v1100",
     "sub_category_id": "spectrophotometer"

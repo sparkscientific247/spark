@@ -49,82 +49,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature",
-            "value": [
-                {
-                    "key": "Operating Temperature",
-                    "value": "5°C – 40°C"
-                },
-                {
-                    "key": "Storage Temperature",
-                    "value": "-20°C – 70°C"
-                },
-                {
-                    "key": "Ambient Humidity",
-                    "value": "≤80% RH, non-condensing"
-                },
-                {
-                    "value": "Designed for safe, continuous operation"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "value": "Holds multiple tubes with standard holders"
-                },
-                {
-                    "value": "Compatible with various tube sizes"
-                },
-                {
-                    "value": "Flexible for routine laboratory applications"
-                },
-                {
-                    "value": "Ideal for biological and chemical samples"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Display",
-                    "value": "Scale"
-                },
-                {
-                    "key": "Speed Range",
-                    "value": "0–80 rpm"
-                },
-                {
-                    "value": "Quiet motor operation"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "300 × 220 × 310 mm"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240 V, 50/60 Hz"
-                },
-                {
-                    "value": "Stable and efficient motor system"
-                },
-                {
-                    "value": "Certified safe for laboratory use"
-                },
-                {
-                    "key": "Power",
-                    "value": "20 W"
-                }
-            ]
-        }
+       {
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Operating Temperature",
+        "value": "5°C – 40°C"
+      },
+      {
+        "key": "Storage Temperature",
+        "value": "–20°C to 70°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Designed for safe, continuous operation"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tube Handling",
+        "value": "Holds multiple tubes with standard holders"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Works with various tube sizes"
+      },
+      {
+        "key": "Versatility",
+        "value": "Flexible for routine laboratory applications"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for biological and chemical samples"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Display",
+        "value": "Scale indicator"
+      },
+      {
+        "key": "Speed Range",
+        "value": "0–80 rpm"
+      },
+      {
+        "key": "Operation",
+        "value": "Quiet motor performance"
+      },
+      {
+        "key": "Dimensions",
+        "value": "300 × 220 × 310 mm"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Motor System",
+        "value": "Stable and efficient operation"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory use"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "20 W"
+      }
+    ]
+  }
     ],
     "id": "mx-rd-e",
     "sub_category_id": "tube-rotators"

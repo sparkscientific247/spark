@@ -53,76 +53,45 @@
             ]
         }
     ],
-    "specifications": [
-        {
-            "name": "Functionality",
-            "value": [
-                {
-                    "value": "High-speed operation with adjustable RPM"
-                },
-                {
-                    "value": "Temperature control: adjustable for sample preservation"
-                },
-                {
-                    "value": "Supports microtubes, PCR tubes, and small-volume samples"
-                },
-                {
-                    "value": "Adjustable speed and timer settings"
-                }
-            ]
-        },
-        {
-            "name": "Applications",
-            "value": [
-                {
-                    "value": "Molecular biology, DNA/RNA extraction, and sample preparation"
-                },
-                {
-                    "value": "Clinical, research, and academic laboratory use"
-                },
-                {
-                    "value": "Ideal for quick sample separation tasks"
-                },
-                {
-                    "value": "Supports routine and advanced lab operations"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "value": "Operates on standard laboratory voltage"
-                },
-                {
-                    "value": "Built-in safety and over-speed protection"
-                },
-                {
-                    "value": "Stable and reliable daily performance"
-                },
-                {
-                    "value": "Safe for continuous laboratory use"
-                }
-            ]
-        },
-        {
-            "name": "Capacity & Build",
-            "value": [
-                {
-                    "value": "Compact mini centrifuge for benchtop labs"
-                },
-                {
-                    "value": "Lightweight yet robust construction"
-                },
-                {
-                    "value": "Easy to clean and maintain"
-                },
-                {
-                    "value": "Portable design for flexible lab placement"
-                }
-            ]
-        }
-    ],
+   "specifications": [
+    {
+      "name": "Functionality",
+      "value": [
+        { "key": "High-Speed Operation", "value": "Adjustable RPM for versatile workflows" },
+        { "key": "Temperature Control", "value": "Adjustable settings for sample preservation" },
+        { "key": "Sample Compatibility", "value": "Supports microtubes, PCR tubes, and small-volume samples" },
+        { "key": "User Control", "value": "Adjustable speed and timer settings" }
+      ]
+    },
+    {
+      "name": "Applications",
+      "value": [
+        { "key": "Molecular Biology", "value": "DNA/RNA extraction and sample preparation" },
+        { "key": "Laboratory Use", "value": "Clinical, research, and academic labs" },
+        { "key": "Separation Tasks", "value": "Ideal for quick sample separation" },
+        { "key": "Workflow Support", "value": "Suitable for routine and advanced operations" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Voltage", "value": "Operates on standard laboratory supply" },
+        { "key": "Protection", "value": "Built-in safety and over-speed protection" },
+        { "key": "Performance", "value": "Stable, reliable daily operation" },
+        { "key": "Safety", "value": "Suitable for continuous laboratory use" }
+      ]
+    },
+    {
+      "name": "Capacity & Build",
+      "value": [
+        { "key": "Design", "value": "Compact mini centrifuge for benchtop setups" },
+        { "key": "Construction", "value": "Lightweight yet robust build" },
+        { "key": "Maintenance", "value": "Easy to clean and maintain" },
+        { "key": "Portability", "value": "Portable design for flexible placement" }
+      ]
+    }
+  ]
+,
     "id": "d2012plus",
     "sub_category_id": "high-speed-centrifuges"
 }

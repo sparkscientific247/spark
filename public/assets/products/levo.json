@@ -5,7 +5,7 @@
     "keywords": "Levo, Levo pipette filler, Pipette Controller,Pipette,Laboratory pipette filler,Electronic pipette filler, Liquid Handling, laboratory equipment, laboratory instruments "
   },
   "heading": "Levo",
-  "sub_heading": "Electronic Pipette Filler / Pipette Controller",
+  "sub_heading": "Pipette Controller",
   "overview": [
     "The Levo Pipette Filler is a multi-purpose pipette controller intended for precise and efficient Liquid Handling in today's laboratories. The Levo is suitable for use with glass or plastic pipettes, and provides smooth aspiration and dispensing for smoother laboratory workflows while minimizing user fatigue during prolonged laboratory activities. Its ergonomic shape, robustness, and easy controls make the Levo suitable for research, clinical, or educational settings.",
     "The Levo is reliable as an Electronic Pipette Filler and stable for providing accurate and reproducible results in sensitive experiments, as well as routine laboratory procedures. The Levo Pipette Controller remains trusted laboratory equipment and will provide productivity and accuracy in any professional laboratory setting."
@@ -91,18 +91,22 @@
     {
       "name": "Temperature & Environment",
       "value": [
-        {
-          "key": "Operating Range",
-          "value": "10°C–40°C"
-        },
-        {
-          "key": "Storage Range",
-          "value": "0°C–50°C"
-        },
-        {
-          "key": "Humidity",
-          "value": "20–80% RH, non-condensing"
-        }
+         {
+        "key": "Operating Range",
+        "value": "10°C – 40°C"
+      },
+      {
+        "key": "Storage Range",
+        "value": "0°C – 50°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "20–80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Designed for stable laboratory operation"
+      }
       ]
     },
     {

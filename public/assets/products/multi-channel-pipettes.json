@@ -5,7 +5,7 @@
         "keywords": "Multi Channel Pipettes, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments "
     },
     "heading": "Multi Channel Pipettes",
-    "sub_heading": "Manual Pipettes",
+    "sub_heading": "Mechanical Pipette",
     "overview": [
         "DLAB's Multi Channel Pipettes are made to make it easier to handle a lot of liquids at once in modern labs.  These high-tech lab pipettes are made with care and will last a long time. They work the same way in all wells, making them perfect for ELISA, PCR, and other microplate-based applications.",
         "These lab pipettes have an ergonomic shape and a smooth piston motion that makes them easy to use and gives precise results.  These are part of the renowned Mechanical Pipettes line and come in 8-channel and 12-channel varieties to meet the needs of different labs.  The Multi Channel Pipettes are important tools and equipment for research and diagnostics because they are reliable, efficient, and flexible."
@@ -47,77 +47,89 @@
     ],
     "specifications": [
         {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "key": "Autoclavable",
-                    "value": "Fully autoclavable at 121°C for 20 min"
-                },
-                {
-                    "value": "Resistant to chemical corrosion"
-                },
-                {
-                    "value": "Safe sterilization for contamination-free use"
-                },
-                {
-                    "value": "Maintains durability after multiple cycles"
-                }
-            ]
-        },
-        {
-            "name": "Pipetting Performance",
-            "value": [
-                {
-                    "key": "Volume Range",
-                    "value": "0.1 μL – 10,000 μL"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "±0.6% – ±1.0% (volume dependent)"
-                },
-                {
-                    "key": "Precision",
-                    "value": "CV ≤ 0.2% – 0.6%"
-                },
-                {
-                    "value": "ISO8655-2 compliant performance"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "value": "Lightweight ergonomic design"
-                },
-                {
-                    "value": "Clear digital volume display"
-                },
-                {
-                    "value": "CE certified construction"
-                },
-                {
-                    "value": "Built for long-term use in labs"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "value": "Manual operation, no external power required"
-                },
-                {
-                    "value": "Secure volume locking mechanism"
-                },
-                {
-                    "value": "Safe for both clinical and research labs"
-                },
-                {
-                    "value": "Manufactured under international standards"
-                }
-            ]
-        }
+    "name": "Temperature Control",
+    "value": [
+      {
+        "key": "Autoclavable",
+        "value": "Fully sterilizable at 121°C for 20 minutes"
+      },
+      {
+        "key": "Chemical Resistance",
+        "value": "Withstands corrosive laboratory reagents"
+      },
+      {
+        "key": "Safety",
+        "value": "Sterilization ensures contamination-free use"
+      },
+      {
+        "key": "Durability",
+        "value": "Maintains performance after repeated autoclave cycles"
+      }
+    ]
+  },
+  {
+    "name": "Pipetting Performance",
+    "value": [
+      {
+        "key": "Volume Capability",
+        "value": "Suitable for a wide range of micro-volume tasks"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.6% – ±1.0% (depending on volume)"
+      },
+      {
+        "key": "Precision",
+        "value": "CV ≤ 0.2% – 0.6%"
+      },
+      {
+        "key": "Standards",
+        "value": "ISO8655-2 compliant"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Lightweight, ergonomic construction"
+      },
+      {
+        "key": "Display",
+        "value": "Clear digital volume indicator"
+      },
+      {
+        "key": "Certification",
+        "value": "CE-certified build quality"
+      },
+      {
+        "key": "Usage",
+        "value": "Engineered for long-term laboratory reliability"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Micro Volumes",
+        "value": "0.5–10 μL"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "5–50 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "10–100 μL"
+      },
+      {
+        "key": "Higher Volume",
+        "value": "50–300 μL"
+      }
+    ]
+  }
     ],
     "id": "multi-channel-pipettes",
     "sub_category_id": "mechanical-pipettes"

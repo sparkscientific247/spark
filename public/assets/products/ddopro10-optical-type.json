@@ -57,44 +57,92 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "DO Performance",
-      "value": [
-        { "key": "Range", "value": "0.00~20.00 mg/L" },
-        { "key": "Accuracy", "value": "±0.20 mg/L" },
-        { "key": "Saturation", "value": "0.0~200.0%" },
-        { "value": "Optical sensing technology" }
-      ]
-    },
-    {
-      "name": "Compensation Systems",
-      "value": [
-        { "value": "Automatic pressure" },
-        { "value": "Automatic temperature" },
-        { "value": "Manual salinity" },
-        { "value": "Wide compensation range" }
-      ]
-    },
-    {
-      "name": "General Specifications",
-      "value": [
-        { "key": "Temperature range", "value": "0.0~100.0°C" },
-        { "value": "IP57 protection" },
-        { "value": "Type-C charging" },
-        { "value": "Rechargeable battery" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "Optical DO probe" },
-        { "value": "Charging cable" },
-        { "value": "Hard carrying case" },
-        { "value": "Complete documentation" }
-      ]
-    }
-  ],
+ "specifications": [
+  {
+    "name": "DO Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "0.00–20.00 mg/L"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.20 mg/L"
+      },
+      {
+        "key": "Saturation Range",
+        "value": "0.0–200.0%"
+      },
+      {
+        "key": "Technology",
+        "value": "Optical sensing technology"
+      }
+    ]
+  },
+  {
+    "name": "Compensation Systems",
+    "value": [
+      {
+        "key": "Pressure",
+        "value": "Automatic pressure compensation"
+      },
+      {
+        "key": "Temperature",
+        "value": "Automatic temperature compensation"
+      },
+      {
+        "key": "Salinity",
+        "value": "Manual salinity compensation"
+      },
+      {
+        "key": "Coverage",
+        "value": "Wide compensation range for reliable results"
+      }
+    ]
+  },
+  {
+    "name": "General Specifications",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0.0–100.0°C"
+      },
+      {
+        "key": "Protection",
+        "value": "IP57-rated dust and water resistance"
+      },
+      {
+        "key": "Charging",
+        "value": "Type-C charging interface"
+      },
+      {
+        "key": "Power",
+        "value": "Rechargeable battery operation"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "Optical DO probe"
+      },
+      {
+        "key": "Charging",
+        "value": "Charging cable included"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case"
+      },
+      {
+        "key": "Documentation",
+        "value": "Complete user documentation provided"
+      }
+    ]
+  }
+],
   "id": "ddopro10-optical",
   "sub_category_id": "portable-meters-single-parameter"
 }

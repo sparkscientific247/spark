@@ -62,10 +62,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Ideal for chemical synthesis and research" },
-        { "value": "Perfect for pharmaceutical development processes" },
-        { "value": "Suitable for industrial quality control laboratories" },
-        { "value": "Designed for academic and educational laboratory use" }
+        { "key": "Synthesis", "value": "Ideal for chemical synthesis and research" },
+    { "key": "Pharma", "value": "Perfect for pharmaceutical development processes" },
+    { "key": "Quality Control", "value": "Suitable for industrial QC laboratories" },
+    { "key": "Education", "value": "Designed for academic and educational lab use" }
       ]
     },
     {

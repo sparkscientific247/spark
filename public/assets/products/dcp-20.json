@@ -103,18 +103,22 @@
   {
     "name": "Applications",
     "value": [
-      {
-        "value": "Laboratory cooling for condensers and rotary evaporators"
-      },
-      {
-        "value": "Temperature control in pharmaceutical and biotech processes"
-      },
-      {
-        "value": "Semiconductor manufacturing "
-      },
-      {
-        "value": "Food and beverage processing"
-      }
+   {
+    "key": "Lab Cooling",
+    "value": "Laboratory cooling for condensers and rotary evaporators"
+  },
+  {
+    "key": "Biopharma",
+    "value": "Temperature control in pharmaceutical and biotech processes"
+  },
+  {
+    "key": "Semiconductor",
+    "value": "Cooling support for semiconductor manufacturing"
+  },
+  {
+    "key": "Food Processing",
+    "value": "Food and beverage processing applications"
+  }
     ]
   },
   {

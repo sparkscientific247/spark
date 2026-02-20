@@ -92,64 +92,34 @@
             ]
         },
         {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±100 rpm"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "Fixed angle rotor"
-                },
-                {
-                    "value": "Ideal for clinical and diagnostic labs"
-                },
-                {
-                    "value": "Suitable for blood and plasma processing"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "364 × 440 × 268 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "14.5 kg"
-                },
-                {
-                    "value": "Compact and robust structure"
-                },
-                {
-                    "value": "Quiet operation ≤62 dB(A)"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Single phase, 100-240V, 50Hz/60Hz, 110W"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Automatic internal diagnosis"
-                },
-                {
-                    "key": "Display",
-                    "value": "LCD"
-                },
-                {
-                    "value": "Reliable for daily clinical operations"
-                }
-            ]
-        }
-    ],
+      "name": "Capacity",
+      "value": [
+        { "key": "Speed Accuracy", "value": "±100 rpm" },
+        { "key": "Rotor Type", "value": "Fixed-angle rotor" },
+        { "key": "Lab Use", "value": "Ideal for clinical & diagnostic labs" },
+        { "key": "Applications", "value": "Suitable for blood and plasma processing" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "364 × 440 × 268 mm" },
+        { "key": "Weight", "value": "14.5 kg" },
+        { "key": "Structure", "value": "Compact and robust build" },
+        { "key": "Noise Level", "value": "Quiet operation ≤62 dB(A)" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz, 110W" },
+        { "key": "Safety", "value": "Automatic internal diagnostic system" },
+        { "key": "Display", "value": "LCD interface" },
+        { "key": "Reliability", "value": "Built for daily clinical operations" }
+      ]
+    }
+  ]
+,
     "id": "dm-0424",
     "sub_category_id": "clinical-centrifuges"
 }

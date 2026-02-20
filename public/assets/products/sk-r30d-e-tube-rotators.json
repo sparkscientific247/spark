@@ -58,42 +58,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Motion & Capacity",
-      "value": [
-        { "value": "Rocking Rotator Mixer motion" },
-        { "value": "40±3° tilt angle" },
-        { "value": "0-30 rpm speed range" },
-        { "value": "1kg maximum load capacity" }
-      ]
-    },
-    {
-      "name": "Power & Motor",
-      "value": [
-        { "value": "Brushless DC motor" },
-        { "value": "15W power consumption" },
-        { "value": "100-240V voltage" },
-        { "value": "50/60Hz frequency" }
-      ]
-    },
-    {
-      "name": "Physical Dimensions",
-      "value": [
-        { "value": "405×160×160mm size" },
-        { "value": "2.2kg weight" },
-        { "value": "Compact design" },
-        { "value": "Double-layer platform" }
-      ]
-    },
-    {
-      "name": "Operating Environment",
-      "value": [
-        { "value": "5-40℃ temperature range" },
-        { "value": "80% RH humidity" },
-        { "value": "Continuous operation" },
-        { "value": "Laboratory-grade build" }
-      ]
-    }
+   {
+    "name": "Motion & Capacity",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Rocking Rotator Mixer"
+      },
+      {
+        "key": "Tilt Angle",
+        "value": "40 ± 3°"
+      },
+      {
+        "key": "Speed Range",
+        "value": "0–30 rpm"
+      },
+      {
+        "key": "Load Capacity",
+        "value": "Maximum 1 kg"
+      }
+    ]
+  },
+  {
+    "name": "Power & Motor",
+    "value": [
+      {
+        "key": "Motor Type",
+        "value": "Brushless DC motor"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "15 W"
+      },
+      {
+        "key": "Voltage Range",
+        "value": "100–240 V"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz"
+      }
+    ]
+  },
+  {
+    "name": "Physical Dimensions",
+    "value": [
+      {
+        "key": "Size",
+        "value": "405 × 160 × 160 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "2.2 kg"
+      },
+      {
+        "key": "Design",
+        "value": "Compact construction"
+      },
+      {
+        "key": "Platform",
+        "value": "Double-layer platform"
+      }
+    ]
+  },
+  {
+    "name": "Operating Environment",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "5–40°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "Up to 80% RH"
+      },
+      {
+        "key": "Operation",
+        "value": "Suitable for continuous use"
+      },
+      {
+        "key": "Construction",
+        "value": "Laboratory-grade build"
+      }
+    ]
+  }
   ],
   "id": "sk-r30d-e-tube-rotators",
   "sub_category_id": "tube-rotators"

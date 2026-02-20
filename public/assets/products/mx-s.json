@@ -81,79 +81,85 @@
         {
             "name": "Control System",
             "value": [
-                {
-                    "key": "Display",
-                    "value": "Scale"
-                },
-                {
-                    "key": "Mixing motion",
-                    "value": "Orbital"
-                },
-                {
-                    "key": "Operation Modes",
-                    "value": "Touch and continuous modes"
-                },
-                {
-                    "value": "User-friendly control panel"
-                }
+              {
+        "key": "Display",
+        "value": "Easy-read scale indicator"
+      },
+      {
+        "key": "Mixing Motion",
+        "value": "Orbital mixing action"
+      },
+      {
+        "key": "Operation Modes",
+        "value": "Touch mode & continuous mode"
+      },
+      {
+        "key": "Interface",
+        "value": "User-friendly control panel"
+      }
             ]
         },
         {
             "name": "Performance",
             "value": [
                 {
-                    "key": "Speed Range",
-                    "value": "0-2800 rpm"
-                },
-                {
-                    "key": "Applications",
-                    "value": "Sample mixing, homogenization, reagent preparation"
-                },
-                {
-                    "key": "Mixing uniformity",
-                    "value": "Rapid and reproducible"
-                },
-                {
-                    "value": "Optimized for laboratory workflows in molecular biology and biochemistry"
-                }
+        "key": "Speed Range",
+        "value": "0–2800 rpm for versatile mixing"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for mixing, homogenization & reagent prep"
+      },
+      {
+        "key": "Mixing Quality",
+        "value": "Rapid, reproducible uniformity"
+      },
+      {
+        "key": "Workflow Use",
+        "value": "Optimized for molecular biology & biochemistry labs"
+      }
             ]
         },
         {
             "name": "Physical Specifications",
             "value": [
-                {
-                    "value": "Compact bench-top design"
-                },
-                {
-                    "value": "Durable, laboratory-grade construction"
-                },
-                {
-                    "value": "Space-saving and portable"
-                },
-                {
-                    "key": "Weight",
-                    "value": "3.5 kg"
-                }
+              {
+        "key": "Design",
+        "value": "Compact benchtop form"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable laboratory-grade construction"
+      },
+      {
+        "key": "Portability",
+        "value": "Space-saving and easy to move"
+      },
+      {
+        "key": "Weight",
+        "value": "3.5 kg"
+      }
             ]
         },
         {
             "name": "Power & Safety",
             "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Overload protection, stable operation"
-                },
-                {
-                    "value": "Energy-efficient operation"
-                },
-                {
-                    "key": "Power",
-                    "value": "60 W"
-                }
+               {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety",
+        "value": "Overload protection & stable operation"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient performance"
+      },
+      {
+        "key": "Power Rating",
+        "value": "60 W"
+      }
             ]
         }
     ],

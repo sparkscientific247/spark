@@ -75,10 +75,22 @@
     {
       "name": "Industrial Applications",
       "value": [
-        { "value": "Pharmaceutical manufacturing scale-up" },
-        { "value": "Chemical processing plants" },
-        { "value": "Industrial solvent recovery" },
-        { "value": "Large-volume concentration" }
+       {
+    "key": "Pharmaceutical Scale-Up",
+    "value": "Pharmaceutical manufacturing scale-up"
+  },
+  {
+    "key": "Chemical Processing",
+    "value": "Chemical processing plant operations"
+  },
+  {
+    "key": "Solvent Recovery",
+    "value": "Industrial solvent recovery"
+  },
+  {
+    "key": "Concentration",
+    "value": "Large-volume concentration"
+  }
       ]
     },
     {

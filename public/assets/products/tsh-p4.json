@@ -80,10 +80,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Optimized for high-throughput plate-based workflows" },
-        { "value": "Suitable for cell culture and assay mixing" },
-        { "value": "Reliable heating and mixing for sensitive samples" },
-        { "value": "Essential laboratory instrument for daily use" }
+        { "key": "High-Throughput Use", "value": "Optimized for plate-based workflows" },
+        { "key": "Cell Culture", "value": "Suitable for cell culture and assay mixing" },
+        { "key": "Sensitive Samples", "value": "Reliable heating and mixing performance" },
+        { "key": "Daily Use", "value": "Essential instrument for routine lab tasks" }
       ]
     }
   ],

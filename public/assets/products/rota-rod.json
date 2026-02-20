@@ -15,7 +15,14 @@
       "alt": "Rota Rod Apparatus"
     }
   ],
-  "features": [
+
+  "specifications": [
+    { "value": ["Assessing the effects of pharmaceuticals on motor skills"] },
+    {
+      "value": ["Evaluating motor deficits in brain injury or disease models"]
+    },
+    { "value": ["Studying genetic influences on coordination and fatigue"] },
+    { "value": ["Testing neuromuscular function in preclinical research"] },
     {
       "value": [
         "Tests motor coordination and fatigue by measuring the time an animal remains on a rotating rod."
@@ -29,14 +36,6 @@
     {
       "value": ["Ideal for high-throughput screening in preclinical research."]
     }
-  ],
-  "specifications": [
-    { "value": ["Assessing the effects of pharmaceuticals on motor skills"] },
-    {
-      "value": ["Evaluating motor deficits in brain injury or disease models"]
-    },
-    { "value": ["Studying genetic influences on coordination and fatigue"] },
-    { "value": ["Testing neuromuscular function in preclinical research"] }
   ],
   "id": "rota-rod",
   "sub_category_id": "huayon-biotech"

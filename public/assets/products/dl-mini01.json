@@ -63,33 +63,71 @@
         { "key": "Long Plate", "value": "10.1 × 8.2 cm" }
       ]
     },
-    {
-      "name": "Sample Configuration",
-      "value": [
-        { "value": "10-well comb included" },
-        { "value": "15-well comb included" },
-        { "value": "Multiple Thickness Options" },
-        { "value": "Dual gel capacity" }
-      ]
-    },
-    {
-      "name": "Electrical Specifications",
-      "value": [
-        { "value": "99.99% platinum electrodes" },
-        { "value": "Optimal Conductivity"},
-        { "value": "Corrosion Resistant" },
-        { "value": "Automatic Safety Cutoff" }
-      ]
-    },
-    {
-      "name": "Components & Accessories",
-      "value": [
-        { "value": "Includes casting stand" },
-        { "value": "Multiple combs included" },
-        { "value": "Glass plates provided" },
-        { "value": "DL-ZY02 compatible" }
-      ]
-    }
+   
+   {
+    "name": "Sample Configuration",
+    "value": [
+      {
+        "key": "Comb Options",
+        "value": "10-well comb included"
+      },
+      {
+        "key": "Additional Comb",
+        "value": "15-well comb included"
+      },
+      {
+        "key": "Gel Thickness",
+        "value": "Multiple thickness options supported"
+      },
+      {
+        "key": "Capacity",
+        "value": "Dual gel casting capability"
+      }
+    ]
+  },
+  {
+    "name": "Electrical Specifications",
+    "value": [
+      {
+        "key": "Electrodes",
+        "value": "99.99% platinum electrodes"
+      },
+      {
+        "key": "Conductivity",
+        "value": "Optimized for efficient current flow"
+      },
+      {
+        "key": "Resistance",
+        "value": "Corrosion-resistant electrode design"
+      },
+      {
+        "key": "Safety",
+        "value": "Automatic safety cutoff protection"
+      }
+    ]
+  },
+  {
+    "name": "Components & Accessories",
+    "value": [
+      {
+        "key": "Casting Stand",
+        "value": "Included for stable gel preparation"
+      },
+      {
+        "key": "Combs",
+        "value": "Multiple combs supplied"
+      },
+      {
+        "key": "Plates",
+        "value": "Glass plates included"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Fully compatible with DL-ZY02 systems"
+      }
+    ]
+  }
+
   ],
   "id": "dl-mini01",
   "sub_category_id": "electrophoresis-tank"

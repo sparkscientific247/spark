@@ -76,17 +76,26 @@
       "name": "Temperature & Environment",
       "value": [
         {
-          "key": "Operating Range",
-          "value": "10°C–40°C"
-        },
-        {
-          "key": "Resistance",
-          "value": "Resistant to acids and alkalis"
-        },
-        {
-          "key": "Humidity",
-          "value": "20–80% RH, non-condensing"
-        }
+    "name": "Temperature & Environment",
+    "value": [
+      {
+        "key": "Operating Range",
+        "value": "10°C – 40°C"
+      },
+      {
+        "key": "Chemical Resistance",
+        "value": "Resistant to acids and alkalis"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "20–80% RH, non-condensing"
+      },
+      {
+        "key": "Stability",
+        "value": "Designed for reliable laboratory operation"
+      }
+    ]
+  }
       ]
     },
     {

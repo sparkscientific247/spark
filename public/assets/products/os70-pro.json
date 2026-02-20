@@ -55,84 +55,89 @@
   ],
   "specifications": [
     {
-      "name": "Stirring Control",
-      "value": [
-        {
-          "key": "Speed Range",
-          "value": "50 – 1100 rpm"
-        },
-        {
-          "key": "Max Torque",
-          "value": "300 Ncm"
-        },
-        {
-          "key": "Max Viscosity",
-          "value": "100,000 mPa·s"
-        },
-        {
-          "key": "Display",
-          "value": "LCD"
-        }
-      ]
-    },
-    {
-      "name": "Stirring Capacity",
-      "value": [
-        {
-          "key": "Max Stirring Volume",
-          "value": "70 L (H₂O)"
-        },
-        {
-          "key": "Speed Accuracy",
-          "value": "±10 rpm"
-        },
-        {
-          "value": "Overload detection system"
-        },
-        {
-          "value": "Stable and quiet operation"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "83 × 220 × 186 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "3.2 kg"
-        },
-        {
-          "key": "Chuck Range",
-          "value": "0.5 – 10 mm"
-        },
-        {
-          "value": "Heavy-duty yet space-efficient design"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Overload and overheating protection"
-        },
-        {
-          "key": "Certification",
-          "value": "IP21 Protection Class"
-        },
-        {
-          "value": "Designed for continuous safe use"
-        }
-      ]
-    }
+                "name": "Stirring Control",
+                "value": [
+                    {
+                        "key": "Speed Range",
+                        "value": "50 – 1100 rpm"
+                    },
+                    {
+                        "key": "Max Torque",
+                        "value": "300 Ncm"
+                    },
+                    {
+                        "key": "Max Viscosity",
+                        "value": "100,000 mPa·s"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LCD"
+                    }
+                ]
+            },
+  {
+    "name": "Stirring Capacity",
+    "value": [
+      {
+        "key": "Max Volume",
+        "value": "70 L (H₂O)"
+      },
+      {
+        "key": "Speed Accuracy",
+        "value": "±10 rpm"
+      },
+      {
+        "key": "Protection",
+        "value": "Overload detection system"
+      },
+      {
+        "key": "Performance",
+        "value": "Stable and quiet operation"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "83 × 220 × 186 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "3.2 kg"
+      },
+      {
+        "key": "Chuck Range",
+        "value": "0.5–10 mm"
+      },
+      {
+        "key": "Design",
+        "value": "Heavy-duty yet space-efficient"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Overload and overheating protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP21 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Designed for continuous safe use"
+      }
+    ]
+  }
   ],
   "id": "os70-pro",
   "sub_category_id": "overhead-stirrers-20-40-70l"

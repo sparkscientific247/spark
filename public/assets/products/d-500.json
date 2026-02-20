@@ -54,84 +54,92 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Control & Speed",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "10,000 – 30,000 rpm"
-                },
-                {
-                    "key": "Speed Accuracy",
-                    "value": "±5%"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "AC Carbon Brush motor"
-                },
-                {
-                    "value": "Adjustable speed control"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Processing Volume",
-                    "value": "10 – 40,000 ml"
-                },
-                {
-                    "value": "Suitable for medium to large samples"
-                },
-                {
-                    "value": "High efficiency in homogenizing liquids"
-                },
-                {
-                    "value": "Reliable for research and industrial workflows"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "75 × 75 × 280 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "1.7 kg"
-                },
-                {
-                    "value": "Sturdy design for stability"
-                },
-                {
-                    "value": "Easy integration into lab setups"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "220–240V, 50/60Hz"
-                },
-                {
-                    "key": "Safety",
-                    "value": "Overload protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "IP20 Protection Class"
-                },
-                {
-                    "value": "Designed for continuous, safe operation"
-                }
-            ]
-        }
-    ],
+  {
+    "name": "Control & Speed",
+    "value": [
+      {
+        "key": "Speed Range",
+        "value": "10,000–30,000 rpm"
+      },
+      {
+        "key": "Speed Accuracy",
+        "value": "±5%"
+      },
+      {
+        "key": "Motor Type",
+        "value": "AC carbon brush motor"
+      },
+      {
+        "key": "Control",
+        "value": "Adjustable speed control"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Processing Volume",
+        "value": "10–40,000 ml"
+      },
+      {
+        "key": "Sample Range",
+        "value": "Suitable for medium to large samples"
+      },
+      {
+        "key": "Efficiency",
+        "value": "High efficiency in homogenizing liquids"
+      },
+      {
+        "key": "Reliability",
+        "value": "Supports research and industrial workflows"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "75 × 75 × 280 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "1.7 kg"
+      },
+      {
+        "key": "Construction",
+        "value": "Sturdy design for operational stability"
+      },
+      {
+        "key": "Integration",
+        "value": "Easy integration into laboratory setups"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "220–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Feature",
+        "value": "Overload protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP20 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Designed for continuous, safe operation"
+      }
+    ]
+  }
+]
+,
     "id": "d-500",
     "sub_category_id": "homogenizers"
 }

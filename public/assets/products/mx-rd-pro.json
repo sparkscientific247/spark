@@ -54,81 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Temperature",
-      "value": [
-        {
-          "key": "Operating Temperature",
-          "value": "5°C – 40°C"
-        },
-        {
-          "key": "Operation Mode",
-          "value": "Timer / Continuous"
-        },
-        {
-          "key": "Ambient Humidity",
-          "value": "≤80% RH, non-condensing"
-        },
-        {
-          "value": "Suitable for continuous lab operation"
-        }
-      ]
-    },
-    {
-      "name": "Capacity",
-      "value": [
-        {
-          "value": "Holds up to 12 tubes (Ø15 mm)"
-        },
-        {
-          "value": "Compatible with multiple tube sizes"
-        },
-        {
-          "value": "Flexible adapters for varied applications"
-        },
-        {
-          "value": "Designed for research and clinical labs"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "280 × 210 × 300 mm"
-        },
-        {
-          "key": "Timer",
-          "value": "1–1199 min"
-        },
-        {
-          "value": "Compact benchtop footprint"
-        },
-        {
-          "value": "Quiet motorized operation"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240 V, 50/60 Hz"
-        },
-        {
-          "value": "Stable and reliable motor performance"
-        },
-        {
-          "value": "Certified safe for laboratory use"
-        },
-        {
-          "key": "Power",
-          "value": "40 W"
-        }
-      ]
-    }
+  {
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Operating Temperature",
+        "value": "5°C – 40°C"
+      },
+      {
+        "key": "Operation Mode",
+        "value": "Timer or continuous running"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Suitable for continuous laboratory operation"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tube Capacity",
+        "value": "Holds up to 12 tubes (Ø15 mm)"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports multiple tube sizes"
+      },
+      {
+        "key": "Adapters",
+        "value": "Flexible adapters for varied applications"
+      },
+      {
+        "key": "Applications",
+        "value": "Designed for research and clinical laboratories"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "280 × 210 × 300 mm"
+      },
+      {
+        "key": "Timer Range",
+        "value": "1–1199 min"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop footprint"
+      },
+      {
+        "key": "Operation",
+        "value": "Quiet motorized performance"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Motor Performance",
+        "value": "Stable and reliable operation"
+      },
+      {
+        "key": "Certification",
+        "value": "Certified safe for laboratory use"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "40 W"
+      }
+    ]
+  }
   ],
   "id": "mx-rd-pro",
   "sub_category_id": "tube-rotators"

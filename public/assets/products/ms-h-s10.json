@@ -58,85 +58,43 @@
     }
   ],
   "specifications": [
-    {
+      {
       "name": "Temperature Control",
       "value": [
-        {
-          "key": "Heating function",
-          "value": " Not applicable"
-        },
-        {
-          "value": "Digital speed control system"
-        },
-        {
-          "value": "Stable stirring performance"
-        },
-        {
-          "value": "Long-term reliability"
-        }
+        { "key": "Heating Function", "value": "Not applicable" },
+        { "key": "Control System", "value": "Digital speed control system" },
+        { "key": "Performance", "value": "Stable stirring performance" },
+        { "key": "Reliability", "value": "Long-term operational stability" }
       ]
     },
     {
       "name": "Stirring Performance",
       "value": [
-        {
-          "key": "Speed Range",
-          "value": "0–1100 rpm"
-        },
-        {
-          "key": "Number of Positions",
-          "value": "10"
-        },
-        {
-          "key": "Max Stirring Volume",
-          "value": "0.4 L x 10"
-        },
-        {
-          "key": "Drive",
-          "value": "Independent stirring for each position"
-        }
+        { "key": "Speed Range", "value": "0–1100 rpm" },
+        { "key": "Positions", "value": "10 stirring positions" },
+        { "key": "Stirring Volume", "value": "0.4 L × 10" },
+        { "key": "Drive System", "value": "Independent stirring for each position" }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Work Plate Material",
-          "value": "Stainless steel"
-        },
-        {
-          "key": "Dimensions",
-          "value": "182 × 622 × 65 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "3.2 kg"
-        },
-        {
-          "value": "Compact benchtop design"
-        }
+        { "key": "Work Plate Material", "value": "Stainless steel" },
+        { "key": "Dimensions", "value": "182 × 622 × 65 mm" },
+        { "key": "Weight", "value": "3.2 kg" },
+        { "key": "Design", "value": "Compact benchtop footprint" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–120/200–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety",
-          "value": "Overload protection"
-        },
-        {
-          "key": "Certificat",
-          "value": "IP20 Protection class"
-        },
-        {
-          "value": "Reliable for continuous laboratory use"
-        }
+        { "key": "Power Supply", "value": "100–120 / 200–240V, 50/60Hz" },
+        { "key": "Safety Feature", "value": "Overload protection" },
+        { "key": "Certification", "value": "IP20 protection class" },
+        { "key": "Usage", "value": "Reliable for continuous laboratory use" }
       ]
     }
+
   ],
   "id": "ms-h-s10",
   "sub_category_id": "multi-channel-stirrers"

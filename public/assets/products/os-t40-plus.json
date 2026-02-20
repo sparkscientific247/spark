@@ -5,7 +5,7 @@
     "keywords": "OS-T40-Plus, OS-T40-Plus-Plus overhead stirrer, digital LCD overhead stirrer, laboratory equipment, laboratory instruments"
   },
   "heading": "OS-T40-Plus",
-  "sub_heading": "S-T40-Plus",
+  "sub_heading": "Digital Overhead Stirrer",
   "overview": [
     "The OS-T40-Plus overhead stirrer is a sleekly designed laboratory device that mixes medium to high-viscosity samples with ease and efficiency. It is a professional, advanced digital LCD overhead stirrer that provides powerful performance for users while maintaining user-friendliness. With a powerful motor, the OS-T40-Plus has a speed range of 50–2200 rpm and a maximum torque of 40N·cm. The LCD display is constructed with a crystal-clear display, allowing for real time measurement of speed, torque and process parameters. A built-in timer allows users to build precision into their processes. The OS-T40-Plus is essential laboratory equipment, reliable performance in chemical synthesis, pharmaceuticals, and processing food make it a standard in any modern laboratory that requires high performance and reproducible mixing."
 ],
@@ -57,10 +57,22 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Chemical synthesis" },
-        { "value": "Pharmaceutical manufacturing" },
-        { "value": "Food processing" },
-        { "value": "Research laboratories" }
+       {
+    "key": "Chemical Synthesis",
+    "value": "Suitable for chemical synthesis"
+  },
+  {
+    "key": "Pharma",
+    "value": "Ideal for pharmaceutical manufacturing"
+  },
+  {
+    "key": "Food Processing",
+    "value": "Used in food processing workflows"
+  },
+  {
+    "key": "Research",
+    "value": "Suitable for research laboratories"
+  }
       ]
     },
     {

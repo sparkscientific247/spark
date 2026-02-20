@@ -69,67 +69,68 @@
       ]
     },
     {
-      "name": "Temperature & Environment",
-      "value": [
-        {
-          "key": "Operating Range",
-          "value": "10°C–40°C"
-        },
-        {
-          "key": "Storage Range",
-          "value": "0°C–50°C"
-        },
-        {
-          "key": "Humidity",
-          "value": "20–80% RH, non-condensing"
-        },
-        {
-          "value": "Optimized for stable performance in standard laboratory conditions"
-        }
-
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Weight",
-          "value": "200 g"
-        },
-        {
-
-          "value": "Durability Laboratory-grade construction"
-        },
-        {
-
-          "value": "Compact, bench-top friendly"
-        },
-        {
-          "key": "Pipette Types",
-          "value": "Glass or Plastic Pipette (0.1-100 mL) Pasteur Pipettes"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "Rechargeable battery / direct charging (model-specific)"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Hydrophobic filter, overload protection"
-        },
-        {
-
-          "value": "Energy-efficient operation"
-        },
-        {
-
-          "value": "Certified laboratory equipment meeting international safety standards"
-        }
-      ]
+    "name": "Temperature & Environment",
+    "value": [
+      {
+        "key": "Operating Range",
+        "value": "10°C – 40°C"
+      },
+      {
+        "key": "Storage Range",
+        "value": "0°C – 50°C"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "20–80% RH, non-condensing"
+      },
+      {
+        "key": "Performance",
+        "value": "Optimized for stable laboratory operation"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Weight",
+        "value": "200 g"
+      },
+      {
+        "key": "Construction",
+        "value": "Durable, laboratory-grade build"
+      },
+      {
+        "key": "Design",
+        "value": "Compact and bench-top friendly"
+      },
+      {
+        "key": "Pipette Compatibility",
+        "value": "Glass or plastic pipettes (0.1–100 mL), including Pasteur pipettes"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "Rechargeable battery or direct charging (model-specific)"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Hydrophobic filter and overload protection"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient operation"
+      },
+      {
+        "key": "Certification",
+        "value": "Complies with international laboratory safety standards"
+      }
+    ]
+  
     }
   ],
   "id": "levo-me",

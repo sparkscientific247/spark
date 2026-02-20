@@ -53,44 +53,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "System Capacity",
-      "value": [
-        { "value": "1-4 gel capacity" },
-        { "value": "0.75/1.0/1.5mm thickness" },
-        { "value": "10 & 15 tooth combs" },
-        { "value": "Short & long glass plates" }
-      ]
-    },
-    {
-      "name": "Gel Dimensions",
-      "value": [
-        { "key": "Hand-cast", "value": "8.3×7.3cm" },
-        { "key": "Precast", "value": "8.6×6.8cm" },
-        { "value": "Default 1.0mm thickness" },
-        { "value": "Multiple format support" }
-      ]
-    },
-    {
-      "name": "Electrical Specifications",
-      "value": [
-        { "value": "Platinum electrodes" },
-        { "value": "Standard voltage compatible" },
-        { "value": "Optimal conductivity" },
-        { "value": "Stable current flow" }
-      ]
-    },
-    {
-      "name": "Included Components",
-      "value": [
-        { "value": "Lid, tank, electrodes" },
-        { "value": "Glass plates (thick/thin)" },
-        { "value": "10-well combs (5 units)" },
-        { "value": "Stands, frames, tools" }
-      ]
-    }
-  ],
+  "specifications":[
+  {
+    "name": "System Capacity",
+    "value": [
+      {
+        "key": "Gel Capacity",
+        "value": "Supports 1–4 gels simultaneously"
+      },
+      {
+        "key": "Gel Thickness",
+        "value": "0.75 mm, 1.0 mm, and 1.5 mm options"
+      },
+      {
+        "key": "Comb Options",
+        "value": "10-tooth and 15-tooth combs included"
+      },
+      {
+        "key": "Plates",
+        "value": "Compatible with short and long glass plates"
+      }
+    ]
+  },
+  {
+    "name": "Gel Dimensions",
+    "value": [
+      {
+        "key": "Hand-Cast Gels",
+        "value": "8.3 × 7.3 cm"
+      },
+      {
+        "key": "Precast Gels",
+        "value": "8.6 × 6.8 cm"
+      },
+      {
+        "key": "Default Thickness",
+        "value": "1.0 mm"
+      },
+      {
+        "key": "Formats",
+        "value": "Supports multiple gel formats"
+      }
+    ]
+  },
+  {
+    "name": "Electrical Specifications",
+    "value": [
+      {
+        "key": "Electrodes",
+        "value": "High-quality platinum electrodes"
+      },
+      {
+        "key": "Voltage",
+        "value": "Compatible with standard laboratory power supplies"
+      },
+      {
+        "key": "Conductivity",
+        "value": "Optimized for efficient electrophoresis"
+      },
+      {
+        "key": "Stability",
+        "value": "Ensures stable and uniform current flow"
+      }
+    ]
+  },
+  {
+    "name": "Included Components",
+    "value": [
+      {
+        "key": "Core Parts",
+        "value": "Lid, tank, and integrated electrodes"
+      },
+      {
+        "key": "Glass Plates",
+        "value": "Thick and thin glass plates provided"
+      },
+      {
+        "key": "Combs",
+        "value": "Five 10-well combs included"
+      },
+      {
+        "key": "Accessories",
+        "value": "Stands, frames, and essential tools"
+      }
+    ]
+  }
+]
+,
   "id": "dl-mini04",
   "sub_category_id": "electrophoresis-tank"
 }

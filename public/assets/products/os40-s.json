@@ -62,85 +62,90 @@
     }
   ],
   "specifications": [
+        {
+                "name": "Stirring Control",
+                "value": [
+                    {
+                        "key": "Speed Range",
+                        "value": "50 – 2200 rpm"
+                    },
+                    {
+                        "key": "Max Torque",
+                        "value": "60 Ncm"
+                    },
+                    {
+                        "key": "Max Viscosity",
+                        "value": "50,000 mPa·s"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LED"
+                    }
+                ]
+            },
     {
-      "name": "Stirring Control",
-      "value": [
-        {
-          "key": "Speed Range",
-          "value": "50 – 2200 rpm"
-        },
-        {
-          "key": "Max Torque",
-          "value": "60 Ncm"
-        },
-        {
-          "key": "Max Viscosity",
-          "value": "50,000 mPa·s"
-        },
-        {
-          "key": "Display",
-          "value": "LED"
-        }
-      ]
-    },
-    {
-      "name": "Stirring Capacity",
-      "value": [
-        {
-          "key": "Max Stirring Volume",
-          "value": "40 L (H₂O)"
-        },
-        {
-          "key": "Speed Accuracy",
-          "value": "±3 rpm"
-        },
-        {
-          "value": "Overload detection system"
-        },
-        {
-          "value": "Quiet, stable operation"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "83 × 220 × 186 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "2.8 kg"
-        },
-        {
-          "key": "Chuck Range",
-          "value": "0.5 – 10 mm"
-        },
-        {
-          "value": "Compact design for lab efficiency"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Overload protection"
-        },
-        {
-          "key": "Certification",
-          "value": "IP21 Protection class"
-        },
-        {
-          "value": "Reliable for continuous laboratory use"
-        }
-      ]
-    }
+    "name": "Stirring Capacity",
+    "value": [
+      {
+        "key": "Max Volume",
+        "value": "40 L (H₂O)"
+      },
+      {
+        "key": "Speed Accuracy",
+        "value": "±3 rpm"
+      },
+      {
+        "key": "Protection",
+        "value": "Overload detection system"
+      },
+      {
+        "key": "Performance",
+        "value": "Quiet, stable operation"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "83 × 220 × 186 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "2.8 kg"
+      },
+      {
+        "key": "Chuck Range",
+        "value": "0.5–10 mm"
+      },
+      {
+        "key": "Design",
+        "value": "Compact for efficient lab use"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "key": "Safety Feature",
+        "value": "Overload protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP21 certified"
+      },
+      {
+        "key": "Operation",
+        "value": "Reliable for continuous laboratory use"
+      }
+    ]
+  }
   ],
   "id": "os40-s",
   "sub_category_id": "overhead-stirrers-20-40-70l"

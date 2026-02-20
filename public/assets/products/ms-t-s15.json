@@ -61,10 +61,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "High-throughput screening" },
-        { "value": "Pharmaceutical development" },
-        { "value": "Quality control testing" },
-        { "value": "Academic research laboratories" }
+      { "key": "Screening", "value": "High-throughput screening" },
+    { "key": "Pharma", "value": "Pharmaceutical development" },
+    { "key": "Quality Control", "value": "Quality control testing" },
+    { "key": "Research", "value": "Academic research laboratories" }
       ]
     },
     {

@@ -1,10 +1,10 @@
-@if (productData?.product_images?.length > 0) {
+<!-- @if (productData?.product_images?.length > 0) {
 <swiper-container style="--swiper-navigation-color: #000; --swiper-pagination-color: #000; --swiper-navigation-size: 32"
     class="mySwiper" thumbs-swiper=".mySwiper2" space-between="10" navigation="true">
     <swiper-slide *ngFor="let image of productData?.product_images;">
         <img [src]="'images/products/'+ product_slug + '/' + image.src"  [alt]="image.alt" class="img-fluid" />
     </swiper-slide>
-</swiper-container>
+</swiper-container> -->
 
 <!-- <swiper-container class="mySwiper2" style="--swiper-navigation-color: #000; padding: 10px 20px; cursor: pointer; --swiper-pagination-color: #000; background-color: #fbfbfb; "
     space-between="10" slides-per-view="4" free-mode="true" watch-slides-progress="true">
@@ -12,4 +12,40 @@
         <img [src]="'images/products/'+ product_slug + '/' + image.src" class="img-fluid" />
     </swiper-slide>
 </swiper-container> -->
+@if (product_slug === 'molecular-ct-upgrades') {
+
+  <!-- Video 1 -->
+  <video width="100%" controls muted autoplay>
+    <source src="images/products/molecular-ct-upgrades/Molecular-CT-Upgrades.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+} @else if (product_slug === 'exclusive-dual-use-of-milabs-optical-imaging-module') {
+
+  <!-- Video 2 -->
+  <video width="100%" controls muted autoplay>
+    <source src="images/products/exclusive-dual-use-of-milabs-optical-imaging-module/Exclusive-Dual-Use-of-MILabs-Optical-Imaging-Module.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+} @else {
+
+  <!-- IMAGE SLIDER for all other products -->
+  @if (productData?.product_images?.length > 0) {
+    <swiper-container
+      style="--swiper-navigation-color: #000; --swiper-pagination-color: #000; --swiper-navigation-size: 32"
+      class="mySwiper"
+      thumbs-swiper=".mySwiper2"
+      space-between="10"
+      navigation="true">
+
+      <swiper-slide *ngFor="let image of productData?.product_images;">
+        <img [src]="'images/products/' + product_slug + '/' + image.src"
+             [alt]="image.alt"
+             class="img-fluid" />
+      </swiper-slide>
+
+    </swiper-container>
+  }
+
 }

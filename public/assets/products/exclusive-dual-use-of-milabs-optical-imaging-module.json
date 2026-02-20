@@ -15,17 +15,15 @@
       "alt": "Exclusive Dual-Use of MILabs’ Optical Imaging Module"
     }
   ],
-  "features": [
-    { "value":["High-throughput 2D planar imaging"]},
-    { "value":["Seamless transfer between bench and integrated systems"]},
-    { "value":["Enables CT-guided 3D Optical Tomography (FLT/BLT)"]},
-    { "value":["Eliminates animal shuttling for multimodal studies"]}
 
-  ],
   "specifications": [
     { "value": ["High-throughput optical screening"] },
     { "value": ["Deep-tissue quantitative 3D biodistribution studies"] },
-    { "value": ["Multimodal imaging workflows (Optical/CT/Nuclear)"] }
+    { "value": ["Multimodal imaging workflows (Optical/CT/Nuclear)"] },
+        { "value":["High-throughput 2D planar imaging"]},
+    { "value":["Seamless transfer between bench and integrated systems"]},
+    { "value":["Enables CT-guided 3D Optical Tomography (FLT/BLT)"]},
+    { "value":["Eliminates animal shuttling for multimodal studies"]}
   ],
   "id": "exclusive-dual-use-of-milabs-optical-imaging-module",
   "sub_category_id": "mi-labs"

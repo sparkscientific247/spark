@@ -9,7 +9,7 @@ declare var $: any; // jQuery
   selector: 'app-home',
   standalone: false,
   templateUrl: './home.html',
-  styleUrl: './home.scss',
+  styleUrls: ['./home.scss'],
 })
 export class Home implements OnInit {
   isMobile: boolean = window.innerWidth <= 768;
@@ -84,35 +84,33 @@ export class Home implements OnInit {
       desktop: {
         bg: 'images/home-page/banners/ly-bg.png',
         img: 'images/home-page/banners/ly-content.png',
-        button: 'Know More',
         animation: 'blur-left',
+        button: 'Know More',
         route: '/lyo-series',
       },
       mobile: {
         bg: 'images/home-page/banners/ly-bg-m.png',
         img: 'images/home-page/banners/ly-content-m.png',
-        button: 'Know More',
         animation: 'blur-top',
+        button: 'Know More',
         route: '/lyo-series',
       },
     },
   ];
 
   // ================= HERO SLICK CONFIG =================
-slickConfig = {
-  slidesToShow: 1,
-  slidesToScroll: 1,
-  autoplay: true,
-  autoplaySpeed: 9000, // 15000 ms = 15 seconds
-  dots: false,
-  arrows: true,
-  infinite: true,
-  fade: true,           // smooth fade effect
-  pauseOnHover: false,
-  cssEase: 'ease-in-out' // smoother transition
-};
-
-
+  slickConfig = {
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 9000,
+    dots: false,
+    arrows: true,
+    infinite: true,
+    fade: true,
+    pauseOnHover: false,
+    cssEase: 'ease-in-out',
+  };
 
   // ================= BRAND SLIDERS =================
   topBrands: string[] = [
@@ -170,10 +168,7 @@ slickConfig = {
 
   bottomSliderConfig = { ...this.topSliderConfig, rtl: true };
 
-  constructor(
-    private router: Router,
-    private seoService: Seo,
-  ) {}
+  constructor(private router: Router, private seoService: Seo) {}
 
   // ================= INIT =================
   ngOnInit(): void {
@@ -181,7 +176,7 @@ slickConfig = {
       'Laboratory Instruments & Scientific Solutions in India | Spark Scientific Pvt Ltd',
       'Discover high-quality general lab instruments, HPLC consumables, life sciences solutions, and diagnostic products by Spark Scientific Pvt Ltd, serving research & clinical labs across India.',
       'lab instruments India, scientific instruments supplier, HPLC columns, life sciences solutions, general lab equipment, Spark Scientific',
-      'https://sparksci.in/home',
+      'https://sparksci.in/home'
     );
 
     Aos.init({
@@ -209,24 +204,21 @@ slickConfig = {
 
   // ================= HERO ANIMATION =================
   private animateCurrentSlide(index: number): void {
-    const images =
-      document.querySelectorAll<HTMLImageElement>('.hero-slider img');
-
+    // Animate images
+    const images = document.querySelectorAll<HTMLImageElement>('.hero-slider img');
     images.forEach((img, i) => {
-      img.classList.remove(
-        'animate',
-        'blur-top',
-        'blur-left',
-        'blur-right',
-        'blur-bottom',
-      );
-
+      img.classList.remove('animate', 'blur-top', 'blur-left', 'blur-right', 'blur-bottom');
       if (i === index) {
         const animation = img.getAttribute('data-animation');
-        if (animation) {
-          img.classList.add('animate', animation);
-        }
+        if (animation) img.classList.add('animate', animation);
       }
+    });
+
+    // Animate buttons
+    const buttons = document.querySelectorAll<HTMLButtonElement>('.hero-btn');
+    buttons.forEach((btn, i) => {
+      btn.classList.remove('animate'); // reset all buttons
+      if (i === index) btn.classList.add('animate'); // animate current slide's button
     });
   }
 

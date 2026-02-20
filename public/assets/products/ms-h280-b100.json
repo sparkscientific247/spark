@@ -61,10 +61,10 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Small-scale chemical reactions" },
-        { "value": "Sample preparation and heating" },
-        { "value": "Educational laboratories" },
-        { "value": "Quality control testing" }
+      { "key": "Reactions", "value": "Suitable for small-scale chemical reactions" },
+    { "key": "Processing", "value": "Ideal for sample preparation and heating" },
+    { "key": "Education", "value": "Perfect for educational laboratories" },
+    { "key": "QC Testing", "value": "Used for quality-control testing" }
       ]
     },
     {

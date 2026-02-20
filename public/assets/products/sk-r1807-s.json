@@ -65,78 +65,37 @@
     {
       "name": "Control System",
       "value": [
-        {
-          "key": "Display",
-          "value": "Digital LED"
-        },
-        {
-          "key": "Speed Range",
-          "value": "10–80 rpm"
-        },
-        {
-          "key": "Timer",
-          "value": "1 min–99 h 59 min"
-        },
-        {
-          "value": "User-friendly control panel"
-        }
+          { "key": "Display", "value": "Digital LED interface" },
+        { "key": "Speed Range", "value": "10–80 rpm" },
+        { "key": "Timer", "value": "1 min–99 h 59 min" },
+        { "key": "Operation", "value": "User-friendly control panel" }
       ]
     },
     {
       "name": "Performance",
       "value": [
-        {
-          "key": "Weight",
-          "value": "3.1 kg"
-        },
-        {
-          "key": "Applications",
-          "value": "Staining, de-staining, gel work, hybridization"
-        },
-        {
-          "key": "Mixing Uniformity",
-          "value": "Gentle yet reproducible"
-        },
-        {
-          "value": "Optimized for molecular biology applications"
-        }
+          { "key": "Weight", "value": "3.1 kg lightweight build" },
+        { "key": "Applications", "value": "Staining, de-staining, gel work & hybridization" },
+        { "key": "Uniformity", "value": "Gentle, reproducible mixing" },
+        { "key": "Optimization", "value": "Designed for molecular biology workflows" }
       ]
     },
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "value": "Compact bench-top design"
-        },
-        {
-          "value": "Durable, laboratory-grade construction"
-        },
-        {
-          "value": "Space-saving and portable"
-        },
-        {
-          "key": "Dimensions",
-          "value": "294 × 348 × 123 mm"
-        }
+         { "key": "Design", "value": "Compact benchtop layout" },
+        { "key": "Build", "value": "Durable, laboratory-grade construction" },
+        { "key": "Portability", "value": "Space-saving and easy to move" },
+        { "key": "Dimensions", "value": "294 × 348 × 123 mm" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "value": "Overload and overheat protection"
-        },
-        {
-          "value": "Energy-efficient operation"
-        },
-        {
-          "key": "Max Load Capacity",
-          "value": "2 kg"
-        }
+       { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Protection", "value": "Overload & overheat safety systems" },
+        { "key": "Efficiency", "value": "Energy-efficient operation" },
+        { "key": "Load Capacity", "value": "Supports up to 2 kg" }
       ]
     }
   ],

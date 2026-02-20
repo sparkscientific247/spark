@@ -53,81 +53,91 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature",
-            "value": [
-                {
-                    "key": "Operating Temperature",
-                    "value": "5°C – 40°C"
-                },
-                {
-                    "key": "Speed Range",
-                    "value": "10–70 rpm"
-                },
-                {
-                    "key": "Ambient Humidity",
-                    "value": "≤80% RH, non-condensing"
-                },
-                {
-                    "value": "Safe for continuous laboratory operation"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "value": "Holds multiple tubes with interchangeable holders"
-                },
-                {
-                    "value": "Compatible with different tube sizes"
-                },
-                {
-                    "value": "Flexible for a wide range of applications"
-                },
-                {
-                    "value": "Ideal for biological and chemical labs"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "220 × 510 × 260 mm"
-                },
-                {
-                    "key": "Timer",
-                    "value": "1–1199 min"
-                },
-                {
-                    "value": "Quiet, smooth motor operation"
-                },
-                {
-                    "value": "Compact benchtop design"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240 V, 50/60 Hz"
-                },
-                {
-                    "value": "Stable digital control system"
-                },
-                {
-                    "value": "Certified safe for laboratory environments"
-                },
-                {
-                    "key": "Power",
-                    "value": "40 W"
-                }
-            ]
-        }
+       {
+    "name": "Temperature",
+    "value": [
+      {
+        "key": "Operating Temperature",
+        "value": "5°C – 40°C"
+      },
+      {
+        "key": "Speed Range",
+        "value": "10–70 rpm"
+      },
+      {
+        "key": "Humidity Tolerance",
+        "value": "≤80% RH, non-condensing"
+      },
+      {
+        "key": "Usage",
+        "value": "Safe for continuous laboratory operation"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Tube Handling",
+        "value": "Holds multiple tubes with interchangeable holders"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports various tube sizes"
+      },
+      {
+        "key": "Versatility",
+        "value": "Flexible for a wide range of applications"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for biological and chemical laboratories"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "220 × 510 × 260 mm"
+      },
+      {
+        "key": "Timer Range",
+        "value": "1–1199 min"
+      },
+      {
+        "key": "Operation",
+        "value": "Quiet, smooth motor performance"
+      },
+      {
+        "key": "Design",
+        "value": "Compact benchtop layout"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "Control System",
+        "value": "Stable digital control"
+      },
+      {
+        "key": "Certification",
+        "value": "Safe for laboratory environments"
+      },
+      {
+        "key": "Power Consumption",
+        "value": "40 W"
+      }
+    ]
+  }
+
     ],
     "id": "mx-rl-pro",
     "sub_category_id": "tube-rotators"

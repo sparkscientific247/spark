@@ -5,7 +5,7 @@
     "keywords": " HP550-S, HP550-S hotplate, high temp hotplate 550°C, glass ceramic hotplate, safety circuit hotplate, PT1000 external sensor hotplate"
   },
   "heading": "HP550-S",
-  "sub_heading": "Digital Hotplate Stirrer",
+  "sub_heading": "Hotplate",
   "overview": [
     "The HP550-S LED Hotplate is a dependable way to heat things up quickly in labs.  This is part of the sophisticated Hotplates series and makes sure that the temperature is evenly distributed so that the findings of the experiment are always the same.  This Hotplate with Magnetic Stirrer option can be used for a lot of different things in research, education, and industry.",
     "The HP550-S LED Hotplate Stirrer for Scientific Research has digital precision controls that make it easy to operate and accurate. It may be used for both simple heating chores and more difficult studies.  The HP550-S Digital Hotplate is an important piece of lab equipment for modern science since it is built to last and easy to use. "
@@ -47,80 +47,54 @@
   ],
   "specifications": [
     {
-      "name": "Temperature Control",
-      "value": [
-        {
-          "key": "Range",
-          "value": "Ambient to 550°C"
-        },
-        {
-          "key": "Display",
-          "value": "LED Digital"
-        },
-        {
-          "key": "Heating Power",
-          "value": "1030W"
-        },
-        {
-          "value": "Accurate temperature regulation"
-        }
-      ]
-    },
-    {
+
       "name": "Stirring Performance",
       "value": [
-        {
-          "value": "Not applicable (Heating-only model)"
-        },
-        {
-          "value": "Optimized for consistent heating"
-        },
-        {
-          "value": "Uniform heat across surface"
-        },
-        {
-          "value": "Stable temperature maintenance"
-        }
+        { "key": "Function", "value": "Heating-only model (stirring not applicable)" },
+        { "key": "Consistency", "value": "Optimized for uniform and consistent heating" },
+        { "key": "Heat Spread", "value": "Delivers even heat distribution across the surface" },
+        { "key": "Stability", "value": "Maintains stable and reliable temperature control" }
       ]
     },
     {
-      "name": "Physical Specifications",
+      "name": "Temperature Control",
       "value": [
-        {
-          "key": "Dimensions",
-          "value": "360 × 220 × 112 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "4.5 kg"
-        },
-        {
-          "key": "Plate Material",
-          "value": "Ceramic-coated stainless steel"
-        },
-        {
-          "key": "Plate Size",
-          "value": "184 × 184 mm (7-inch)"
-        }
+        { "key": "Temperature Range", "value": "Ambient to 550°C" },
+        { "key": "Display", "value": "LED digital temperature display" },
+        { "key": "Heating Power", "value": "1030 W" },
+        { "key": "Control", "value": "Provides accurate and stable temperature regulation" }
       ]
     },
+    {
+                "name": "Physical Specifications",
+                "value": [
+                    {
+                        "key": "Dimensions",
+                        "value": "360 × 220 × 112 mm"
+                    },
+                    {
+                        "key": "Weight",
+                        "value": "4.5 kg"
+                    },
+                    {
+                        "key": "Plate Material",
+                        "value": "Ceramic-coated stainless steel"
+                    },
+                    {
+                        "key": "Plate Size",
+                        "value": "184 × 184 mm (7-inch)"
+                    }
+                ]
+            },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "220–240V, 50/60Hz"
-        },
-        {
-          "value": "Over-temperature protection"
-        },
-        {
-          "value": "CE, RoHS"
-        },
-        {
-          "value": "Reliable for continuous lab use"
-        }
+        { "key": "Power Supply", "value": "220–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Over-temperature protection" },
+        { "key": "Compliance", "value": "CE and RoHS certified" },
+        { "key": "Reliability", "value": "Suitable for continuous laboratory use" }
       ]
+
     }
   ],
   "id": "hp550-s",

@@ -77,11 +77,11 @@
     },
     {
       "name": "Applications",
-      "value": [
-        { "value": "Ideal for chemical synthesis and reactions" },
-        { "value": "Perfect for pharmaceutical and biotech laboratories" },
-        { "value": "Used in academic and industrial research" },
-        { "value": "Efficient for sample preparation and heating processes" }
+    "value": [
+    { "key": "Synthesis", "value": "Ideal for chemical synthesis and reactions" },
+    { "key": "Laboratories", "value": "Perfect for pharmaceutical and biotech labs" },
+    { "key": "Research", "value": "Used in academic and industrial research" },
+    { "key": "Processing", "value": "Efficient for sample preparation and heating processes" }
       ]
     },
     {

@@ -71,41 +71,89 @@
   ],
   "specifications": [
     {
-      "name": "Motion & Control",
-      "value": [
-        { "value": "Vortex" },
-        { "value": "4mm" },
-        { "value": "100-3000rpm" },
-        { "value": "Touch, Continuous" }
-      ]
-    },
-    {
-      "name": "Motor & Power",
-      "value": [
-        { "value": "Brushless DC" },
-        { "value": "24W" },
-        { "value": "100-240V" },
-        { "value": "50/60Hz" }
-      ]
-    },
-    {
-      "name": "Physical & Display",
-      "value": [
-        { "value": "160x146x115mm" },
-        { "value": "3.4kg" },
-        { "value": "LCD" },
-        { "value": "Compact and portable design" }
-      ]
-    },
-    {
-      "name": "Environmental",
-      "value": [
-        { "value": "5-40°C ambient temperature" },
-        { "value": "80% RH" },
-        { "value": "IP21 protection class" },
-        { "value": "Low noise operation" }
-      ]
-    }
+    "name": "Motion & Control",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Vortex mixing"
+      },
+      {
+        "key": "Orbit Diameter",
+        "value": "4 mm"
+      },
+      {
+        "key": "Speed Range",
+        "value": "100–3000 rpm"
+      },
+      {
+        "key": "Modes",
+        "value": "Touch or continuous operation"
+      }
+    ]
+  },
+  {
+    "name": "Motor & Power",
+    "value": [
+      {
+        "key": "Motor Type",
+        "value": "Brushless DC motor"
+      },
+      {
+        "key": "Power Rating",
+        "value": "24 W"
+      },
+      {
+        "key": "Voltage Input",
+        "value": "100–240V"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz"
+      }
+    ]
+  },
+  {
+    "name": "Physical & Display",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "160 × 146 × 115 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "3.4 kg"
+      },
+      {
+        "key": "Display",
+        "value": "Clear LCD interface"
+      },
+      {
+        "key": "Design",
+        "value": "Compact and portable build"
+      }
+    ]
+  },
+  {
+    "name": "Environmental",
+    "value": [
+      {
+        "key": "Operating Temp",
+        "value": "5–40°C"
+      },
+      {
+        "key": "Humidity Range",
+        "value": "≤80% RH"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP21"
+      },
+      {
+        "key": "Noise Level",
+        "value": "Low-noise performance"
+      }
+    ]
+  }
   ],
   "id": "mx-s-plus",
   "sub_category_id": "vortex-mixers"

@@ -108,17 +108,21 @@
     "name": "Applications",
     "value": [
       {
-        "value": "Laboratory cooling systems"
-      },
-      {
-        "value": "Analytical instrument temperature control"
-      },
-      {
-        "value": "Industrial process cooling"
-      },
-      {
-        "value": "Research and development applications"
-      }
+    "key": "Laboratory Cooling",
+    "value": "Laboratory cooling systems"
+  },
+  {
+    "key": "Instrument Control",
+    "value": "Analytical instrument temperature control"
+  },
+  {
+    "key": "Industrial Cooling",
+    "value": "Industrial process cooling"
+  },
+  {
+    "key": "R&D",
+    "value": "Research and development applications"
+  }
     ]
   },
   {

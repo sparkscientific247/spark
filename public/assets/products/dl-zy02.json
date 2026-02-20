@@ -54,43 +54,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Transfer Parameters",
-      "value": [
-        { "key": "Transfer area", "value": "110×90mm" },
-        { "key": "Effective gel area", "value": "110×90mm" },
-        { "value": "Compatible with DL-Mini01/04" },
-        { "value": "Dual gel transfer capability" }
-      ]
-    },
-    {
-      "name": "Electrical Specifications",
-      "value": [
-        { "value": "High-purity platinum electrodes" },
-        { "value": "Optimized electrode spacing" },
-        { "value": "Efficient field generation" },
-        { "value": "Stable current delivery" }
-      ]
-    },
-    {
-      "name": "Cooling System",
-      "value": [
-        { "value": "Ice cooling unit (1 piece)" },
-        { "value": "Blue cooling unit (2 pieces)" },
-        { "value": "Effective heat management" },
-        { "value": "Maintains optimal temperature" }
-      ]
-    },
-    {
-      "name": "Standard Configuration",
-      "value": [
-        { "value": "Lid with cables (1 set)" },
-        { "value": "Bottom tank (1 piece)" },
-        { "value": "Transfer core (1 set)" },
-        { "value": "Gel holder cassettes (2 pieces)" },
-        { "value": "Transfer sponge pads (4 pieces)" }
-      ]
-    }
+   {
+    "name": "Transfer Parameters",
+    "value": [
+      {
+        "key": "Transfer Area",
+        "value": "110 × 90 mm"
+      },
+      {
+        "key": "Effective Gel Area",
+        "value": "110 × 90 mm"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Works with DL-Mini01 and DL-Mini04 systems"
+      },
+      {
+        "key": "Capacity",
+        "value": "Supports dual gel transfer"
+      }
+    ]
+  },
+  {
+    "name": "Electrical Specifications",
+    "value": [
+      {
+        "key": "Electrodes",
+        "value": "High-purity platinum electrodes"
+      },
+      {
+        "key": "Spacing",
+        "value": "Optimized electrode spacing"
+      },
+      {
+        "key": "Field Generation",
+        "value": "Efficient and uniform electric field"
+      },
+      {
+        "key": "Performance",
+        "value": "Stable and consistent current delivery"
+      }
+    ]
+  },
+  {
+    "name": "Cooling System",
+    "value": [
+      {
+        "key": "Cooling Unit",
+        "value": "Ice cooling unit included (1 piece)"
+      },
+      {
+        "key": "Additional Cooling",
+        "value": "Blue cooling units included (2 pieces)"
+      },
+      {
+        "key": "Heat Control",
+        "value": "Effective thermal management"
+      },
+      {
+        "key": "Stability",
+        "value": "Maintains optimal transfer temperature"
+      }
+    ]
+  },
+  {
+    "name": "Standard Configuration",
+    "value": [
+      {
+        "key": "Lid Assembly",
+        "value": "Lid with cables (1 set)"
+      },
+      {
+        "key": "Tank",
+        "value": "Bottom tank (1 piece)"
+      },
+      {
+        "key": "Transfer Core",
+        "value": "Transfer core included (1 set)"
+      },
+      {
+        "key": "Accessories",
+        "value": "Gel holder cassettes (2 pieces) and sponge pads (4 pieces)"
+      }
+    ]
+  }
   ],
   "id": "dl-zy02",
   "sub_category_id": "electrophoresis-tank"

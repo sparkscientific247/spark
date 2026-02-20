@@ -72,64 +72,33 @@
             ]
         },
         {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Noise Level",
-                    "value": "<=64 dB"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "Fixed angle rotor"
-                },
-                {
-                    "value": "Suitable for molecular and clinical samples"
-                },
-                {
-                    "value": "High throughput capability"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Dimensions",
-                    "value": "280 × 364 × 266 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "12 kg"
-                },
-                {
-                    "value": "Compact benchtop design"
-                },
-                {
-                    "value": "Low-noise operation"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Single-phase, AC200V-400V, 50Hz/60Hz, 5A; AC100V-120V, 50Hz/60Hz, 8A, 200W"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Lid lock, imbalance, over-speed protection"
-                },
-                {
-                    "key": "Run Time",
-                    "value": "30 sec - 99 min"
-                },
-                {
-                    "value": "Designed for safe, continuous laboratory use"
-                }
-            ]
-        }
-    ],
+      "name": "Capacity",
+      "value": [
+        { "key": "Noise Level", "value": "≤64 dB" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "key": "Sample Compatibility", "value": "Suitable for molecular and clinical samples" },
+        { "key": "Throughput", "value": "High-throughput capability" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Dimensions", "value": "280 × 364 × 266 mm" },
+        { "key": "Weight", "value": "12 kg" },
+        { "key": "Design", "value": "Compact benchtop configuration" },
+        { "key": "Operation", "value": "Low-noise performance" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "Single-phase AC200–400V (50/60Hz, 5A) / AC100–120V (50/60Hz, 8A), 200W" },
+        { "key": "Safety Features", "value": "Lid lock, imbalance detection, over-speed protection" },
+        { "key": "Run Time", "value": "30 sec – 99 min" },
+        { "key": "Operation", "value": "Designed for safe, continuous laboratory use" }
+      ]
+    }
+  ],
     "id": "d3024",
     "sub_category_id": "high-speed-centrifuges"
 }

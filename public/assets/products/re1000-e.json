@@ -75,10 +75,22 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Pharmaceutical manufacturing" },
-        { "value": "Chemical processing" },
-        { "value": "Industrial-scale research" },
-        { "value": "Large-volume solvent recovery" }
+        {
+    "key": "Pharmaceutical",
+    "value": "Pharmaceutical manufacturing"
+  },
+  {
+    "key": "Chemical Processing",
+    "value": "Chemical processing operations"
+  },
+  {
+    "key": "Research",
+    "value": "Industrial-scale research activities"
+  },
+  {
+    "key": "Solvent Recovery",
+    "value": "Large-volume solvent recovery"
+  }
       ]
     },
     {

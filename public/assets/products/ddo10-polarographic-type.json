@@ -5,7 +5,7 @@
     "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
   },
   "heading": "DDO10 (Polarographic Type)",
-  "sub_heading": "Portable Dissolved Oxygen Meter",
+  "sub_heading": "Portable Single Parameter",
   "overview": [
     "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
   ],
@@ -53,44 +53,93 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "DO Performance",
-      "value": [
-        { "key": "Range", "value": "0.00~20.00 mg/L" },
-        { "key": "Saturation", "value": "0.0~200.0%" },
-        { "key": "Accuracy", "value": "±0.30 mg/L" },
-        { "value": "Comprehensive compensation" }
-      ]
-    },
-    {
-      "name": "Measurement Performance",
-      "value": [
-        { "value": "Automatic pressure compensation" },
-        { "value": "Automatic temperature compensation" },
-        { "value": "Manual salinity compensation" },
-        { "value": "Wide operating range" }
-      ]
-    },
-    {
-      "name": "Temperature & Power",
-      "value": [
-        { "key": "Range", "value": "0.0~100.0°C" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Type-C charging" },
-        { "value": "Rechargeable battery" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "Polarographic DO probe" },
-        { "value": "Membrane refill solution" },
-        { "value": "Sensor caps" },
-        { "value": "Hard carrying case" }
-      ]
-    }
-  ],
+"specifications": [
+  {
+    "name": "DO Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "0.00–20.00 mg/L"
+      },
+      {
+        "key": "Saturation Range",
+        "value": "0.0–200.0%"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.30 mg/L"
+      },
+      {
+        "key": "Compensation",
+        "value": "Comprehensive measurement compensation"
+      }
+    ]
+  },
+  {
+    "name": "Measurement Performance",
+    "value": [
+      {
+        "key": "Pressure",
+        "value": "Automatic pressure compensation"
+      },
+      {
+        "key": "Temperature",
+        "value": "Automatic temperature compensation"
+      },
+      {
+        "key": "Salinity",
+        "value": "Manual salinity compensation"
+      },
+      {
+        "key": "Operation",
+        "value": "Wide operating measurement range"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Power",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0.0–100.0°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Charging",
+        "value": "Type-C charging interface"
+      },
+      {
+        "key": "Power Source",
+        "value": "Rechargeable battery"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "Polarographic DO probe"
+      },
+      {
+        "key": "Consumables",
+        "value": "Membrane refill solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Sensor caps included"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case provided"
+      }
+    ]
+  }
+]
+,
   "id": "ddo10-polarographic",
   "sub_category_id": "portable-meters-single-parameter"
 }

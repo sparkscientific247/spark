@@ -115,18 +115,22 @@
   {
     "name": "Applications",
     "value": [
-      {
-        "value": "Laboratory cooling systems"
-      },
-      {
-        "value": "Research and development"
-      },
-      {
-        "value": "Pharmaceutical processes"
-      },
-      {
-        "value": "Biotechnology applications"
-      }
+       {
+    "key": "Lab Cooling",
+    "value": "Laboratory cooling systems"
+  },
+  {
+    "key": "Research",
+    "value": "Research and development"
+  },
+  {
+    "key": "Pharmaceutical",
+    "value": "Pharmaceutical processes"
+  },
+  {
+    "key": "Biotechnology",
+    "value": "Biotechnology applications"
+  }
     ]
   },
   {

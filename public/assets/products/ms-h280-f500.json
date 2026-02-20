@@ -63,10 +63,11 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Chemical synthesis processes" },
-        { "value": "Pharmaceutical development" },
-        { "value": "Sample preparation in laboratories" },
-        { "value": "Educational laboratory experiments" }
+         { "key": "Synthesis", "value": "Suitable for chemical synthesis processes" },
+    { "key": "Pharma", "value": "Ideal for pharmaceutical development" },
+    { "key": "Preparation", "value": "Useful for sample preparation in laboratories" },
+    { "key": "Education", "value": "Supports educational laboratory experiments" }
+
       ]
     },
     {

@@ -167,12 +167,17 @@
             </div>
             <div class="col-12 col-md-6">
               <!-- product-gallery.component.html -->
-              @if(productData?.product_images?.length > 0) {
+              <!-- @if(productData?.product_images?.length > 0) {
               <app-product-slider
                 [productData]="productData"
                 [product_slug]="product_slug"
               ></app-product-slider>
-              }
+              } -->
+                       <app-product-slider
+  [productData]="productData"
+  [product_slug]="product_slug"
+></app-product-slider>
+
               <!-- Previous hardcoded slider code -->
               <!-- <div class="main-slider">
                                 @for(image of productImages; track image;) {

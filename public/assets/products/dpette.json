@@ -78,89 +78,89 @@
     ],
     "specifications": [
         {
-            "name": "Control System",
-            "value": [
-                {
-                    "key": "Display",
-                    "value": "Digital LCD for volume and mode settings"
-                },
-                {
-                    "key": "Volume Range",
-                    "value": "100-1000μL"
-                },
-                {
-                    "key": "Operation Modes",
-                    "value": "Pipetting, multi-dispensing, mixing, reverse pipetting"
-                },
-                {
-                    "key": "Interface",
-                    "value": "User-friendly with programmable options"
-                }
-            ]
-        },
-        {
-            "name": "Performance",
-            "value": [
-                {
-                    "key": "Applications",
-                    "value": "Precise liquid transfer and dispensing"
-                },
-                {
-                    "key": "Test Volume",
-                    "value": "1000μL | 500μL | 100μL"
-                },
-                {
-                    "key": "Optimized for",
-                    "value": "Molecular biology, microbiology, and biochemical applications"
-                },
-                {
-                    "key": "User Fatigue",
-                    "value": "Reduces fatigue compared to Mechanical Pipettes"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Body Design",
-                    "value": "Lightweight and ergonomic"
-                },
-                {
-                    "key": "Durability",
-                    "value": "Laboratory-grade"
-                },
-                {
-                    "key": "Models",
-                    "value": "Single-channel and multi-channel"
-                },
-                {
-                    "key": "Portability",
-                    "value": "Compact and portable for flexible lab use"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Source",
-                    "value": "Rechargeable battery or direct power (model-dependent)"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Calibration, error alerts, overload protection"
-                },
-                {
-                    "key": "Efficiency",
-                    "value": "Energy-efficient operation"
-                },
-                {
-                    "key": "Certification",
-                    "value": "Certified laboratory equipment meeting international safety standards"
-                }
-            ]
-        }
+    "name": "Performance",
+    "value": [
+      {
+        "key": "Applications",
+        "value": "Precise liquid transfer and dispensing"
+      },
+      {
+        "key": "Optimization",
+        "value": "Designed for molecular biology, microbiology, and biochemical workflows"
+      },
+      {
+        "key": "Ergonomics",
+        "value": "Reduces user fatigue compared to mechanical pipettes"
+      },
+      {
+        "key": "Power Source",
+        "value": "Rechargeable battery or direct power (model-dependent)"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Micro Volumes",
+        "value": "0.5–10 μL"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "10–100 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "15–300 μL"
+      },
+      {
+        "key": "Wide Range",
+        "value": "30–300 μL"
+      }
+    ]
+  },
+  {
+    "name": "Operation & Control",
+    "value": [
+      {
+        "key": "Mode Selection",
+        "value": "Function wheel for easy mode switching"
+      },
+      {
+        "key": "Adjustment",
+        "value": "Parameter knob for precise settings"
+      },
+      {
+        "key": "Rotation",
+        "value": "360° rotation for flexible handling"
+      },
+      {
+        "key": "System",
+        "value": "Digital motor-driven precision control"
+      }
+    ]
+  },
+  {
+    "name": "Compliance & Standards",
+    "value": [
+      {
+        "key": "Standard",
+        "value": "Complies with ISO 8655 requirements"
+      },
+      {
+        "key": "Calibration",
+        "value": "User calibration capability"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable construction for reliable use"
+      },
+      {
+        "key": "Grade",
+        "value": "Professional laboratory equipment standard"
+      }
+    ]
+  }
     ],
     "id": "dpette",
     "sub_category_id": "electronic-pipettes"

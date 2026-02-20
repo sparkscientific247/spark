@@ -58,43 +58,92 @@
     }
   ],
   "specifications": [
-    {
-      "name": "pH & ORP Performance",
-      "value": [
-        { "key": "pH Range", "value": "-2.00 to 16.00 pH" },
-        { "key": "ORP Range", "value": "-1000.0 to +1000.0 mV" },
-        { "key": "High pH Accuracy", "value": "±0.01 pH" },
-        { "value": "Multi-point automatic calibration" }
-      ]
-    },
-    {
-      "name": "Conductivity & TDS Performance",
-      "value": [
-        { "key": "Conductivity Range", "value": "0-19.99 mS/cm" },
-        { "key": "TDS Range", "value": "0.0 mg/L-10.0 g/L" },
-        { "key": "Salinity Measurement", "value": "0-10 ppt" },
-        { "value": "Auto-ranging capability" }
-      ]
-    },
-    {
-      "name": "Temperature & General Specs",
-      "value": [
-        { "value": "Wide temperature 0-60°C" },
-        { "value": "High temperature Accuracy ±0.2°C" },
-        { "value": "Automatic compensation" },
-        { "value": "Battery Life long" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DPC1-S multi-parameter probe" },
-        { "value": "pH buffer solutions (4.00/7.00)" },
-        { "value": "KCl soaking solution" },
-        { "value": "Hard carrying case & vials" }
-      ]
-    }
-  ],
+  {
+    "name": "pH & ORP Performance",
+    "value": [
+      {
+        "key": "pH Range",
+        "value": "−2.00 to 16.00 pH"
+      },
+      {
+        "key": "ORP Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Accuracy",
+        "value": "High pH accuracy of ±0.01 pH"
+      },
+      {
+        "key": "Calibration",
+        "value": "Multi-point automatic calibration"
+      }
+    ]
+  },
+  {
+    "name": "Conductivity & TDS Performance",
+    "value": [
+      {
+        "key": "Conductivity Range",
+        "value": "0–19.99 mS/cm"
+      },
+      {
+        "key": "TDS Range",
+        "value": "0.0 mg/L to 10.0 g/L"
+      },
+      {
+        "key": "Salinity",
+        "value": "Measurement range 0–10 ppt"
+      },
+      {
+        "key": "Function",
+        "value": "Auto-ranging capability"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & General Specifications",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0–60°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C temperature accuracy"
+      },
+      {
+        "key": "Compensation",
+        "value": "Automatic temperature compensation"
+      },
+      {
+        "key": "Power",
+        "value": "Long battery life for extended use"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DPC1-S multi-parameter probe"
+      },
+      {
+        "key": "Buffers",
+        "value": "pH buffer solutions (4.00 and 7.00)"
+      },
+      {
+        "key": "Solution",
+        "value": "KCl soaking solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Hard carrying case and sample vials"
+      }
+    ]
+  }
+]
+,
   "id": "dpc1",
   "sub_category_id": "pocket-testers"
 }

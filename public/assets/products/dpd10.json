@@ -5,7 +5,7 @@
     "keywords": "DPD10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
   },
   "heading": "DPD10",
-  "sub_heading": "Portable Multi-Parameter Meter",
+  "sub_heading": "Portable Multiple Parameter",
   "overview": [
     "The DPD10 raises field testing to a new level as the Ultimate Portable Multi-Parameter Meter featuring high-accuracy pH, ORP, and dissolved oxygen measurement in one device. The professional grade Handheld multi-parameter tester has a remarkable ±0.002 pH accuracy and reliable DO measurement up to 20.00 mg/L. Evolving the measurement of pH / Conductivity / DO measurement portable and Dissolved oxygen portable meter. The DPD10 is equipped with an Intelligent operating system and Auto timing data logger. Rated at IP57 protection and rechargeable with USB-C, the DPD10 offers all the features of a Multi-parameter lab instrument for complete water quality analysis at any location."
   ],
@@ -53,80 +53,41 @@
       ]
     }
   ],
-  "specifications": [
+ "specifications": [
     {
       "name": "pH Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "-2.000~20.000 pH"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/0.01/0.001"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.002 pH"
-        },
-        {
-          "value": "3-point auto calibration"
-        }
+        { "key": "Measurement Range", "value": "−2.000 to 20.000 pH" },
+        { "key": "Resolution", "value": "0.1 / 0.01 / 0.001 pH selectable" },
+        { "key": "Accuracy", "value": "±0.002 pH" },
+        { "key": "Calibration", "value": "3-point automatic calibration" }
       ]
     },
     {
       "name": "ORP & DO Performance",
       "value": [
-        {
-          "key": "ORP Range",
-          "value": "-1999.9~+1999.9 mV"
-        },
-        {
-          "key": "DO Range",
-          "value": "0.00~20.00 mg/L"
-        },
-        {
-          "key": "DO Accuracy",
-          "value": "±0.30 mg/L"
-        },
-        {
-          "value": "Automatic compensation"
-        }
+        { "key": "ORP Range", "value": "−1999.9 to +1999.9 mV" },
+        { "key": "DO Range", "value": "0.00–20.00 mg/L" },
+        { "key": "DO Accuracy", "value": "±0.30 mg/L" },
+        { "key": "Compensation", "value": "Automatic measurement compensation" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature Range",
-          "value": "0.0~100.0°C"
-        },
-        {
-          "value": "IP57 protection"
-        },
-        {
-          "value": "Type-C charging"
-        },
-        {
-          "value": "Rechargeable battery"
-        }
+        { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Protection", "value": "IP57-rated dust and water resistance" },
+        { "key": "Charging", "value": "Type-C charging interface" },
+        { "key": "Power", "value": "Rechargeable battery operation" }
       ]
     },
     {
       "name": "Included Accessories",
       "value": [
-        {
-          "value": "pH and DO probes"
-        },
-        {
-          "value": "Buffer solutions"
-        },
-        {
-          "value": "Membrane refill kit"
-        },
-        {
-          "value": "Hard carrying case"
-        }
+        { "key": "Probes", "value": "pH and DO probes included" },
+        { "key": "Buffers", "value": "pH buffer solutions supplied" },
+        { "key": "Consumables", "value": "Membrane refill kit provided" },
+        { "key": "Storage", "value": "Hard carrying case included" }
       ]
     }
   ],

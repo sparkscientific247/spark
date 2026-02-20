@@ -82,61 +82,28 @@
     {
       "name": "ORP Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "±1999.9 mV"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.1% F.S."
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/1"
-        },
-        {
-          "value": "Wide measurement capability"
-        }
+         { "key": "Measurement Range", "value": "±1999.9 mV" },
+        { "key": "Accuracy", "value": "±0.1% F.S." },
+        { "key": "Resolution", "value": "0.1 mV / 1 mV selectable" },
+        { "key": "Capability", "value": "Wide-range ORP measurement" }
       ]
     },
     {
       "name": "DO Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.00–20.00 mg/L"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.30 mg/L"
-        },
-        {
-          "key": "Saturation",
-          "value": "0.0–200.0%"
-        },
-        {
-          "value": "Automatic pressure compensation"
-        }
+        { "key": "Measurement Range", "value": "0.00–20.00 mg/L" },
+        { "key": "Accuracy", "value": "±0.30 mg/L" },
+        { "key": "Saturation Range", "value": "0.0–200.0%" },
+        { "key": "Compensation", "value": "Automatic pressure compensation" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature Range",
-          "value": "0.0–100.0°C"
-        },
-        {
-          "key": "Data Export",
-          "value": "Flash disk/Printer"
-        },
-        {
-          "key": "Power Supply",
-          "value": "DC 12V"
-        },
-        {
-          "value": "Complete probe and solution kit"
-        }
+       { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Data Export", "value": "Flash disk and printer support" },
+        { "key": "Power Supply", "value": "DC 12 V input" },
+        { "key": "Package", "value": "Complete probe and solution kit included" }
       ]
     }
   ],

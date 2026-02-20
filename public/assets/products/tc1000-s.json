@@ -68,61 +68,68 @@
       ]
     },
     {
-      "name": "Capacity",
-      "value": [
-        {
-          "key": "Sample Capacity",
-          "value": "96 x 0.2 mL PCR tubes, 8 x 12 PCR plate or 96-well plate"
-        },
-        {
-          "value": "Supports standard PCR consumables"
-        },
-        {
-          "value": "Flexible use for research and teaching labs"
-        },
-        {
-          "value": "Suitable for routine PCR and RT-PCR tasks"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Max. Heating/Cooling Rate",
-          "value": "3°C/sec"
-        },
-        {
-          "value": "Clear LCD for monitoring parameters"
-        },
-        {
-          "key": "Display",
-          "value": "7\" LCD, 800x480"
-        },
-        {
-          "key": "Input",
-          "value": "Touch Panel"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240 V, 50/60 Hz"
-        },
-        {
-          "value": "Reliable heating system for long-term use"
-        },
-        {
-          "value": "Built-in safety and electrical protection"
-        },
-        {
-          "value": "Power-off protection"
-        }
-      ]
-    }
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Sample Capacity",
+        "value": "96 × 0.2 mL PCR tubes, 8 × 12 PCR plate, or 96-well plate"
+      },
+      {
+        "key": "Compatibility",
+        "value": "Supports standard PCR consumables"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Suitable for research and teaching laboratories"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for routine PCR and RT-PCR tasks"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Heating/Cooling Rate",
+        "value": "Max. 3°C/sec"
+      },
+      {
+        "key": "Monitoring",
+        "value": "Clear LCD for parameter display"
+      },
+      {
+        "key": "Display",
+        "value": "7\" LCD, 800 × 480"
+      },
+      {
+        "key": "Input Method",
+        "value": "Touch panel interface"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240 V, 50/60 Hz"
+      },
+      {
+        "key": "System Reliability",
+        "value": "Long-term stable heating performance"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Built-in electrical and operational protection"
+      },
+      {
+        "key": "Protection",
+        "value": "Power-off protection included"
+      }
+    ]
+  }
   ],
   "id": "tc1000-s",
   "sub_category_id": "thermal-cyclers"

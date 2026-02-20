@@ -5,7 +5,7 @@
     "keywords": "TopPette, Digital TopPette, Micropette pipettor, lab pipette , dlab, pipettes for lab, pipette, Mechanical Pipettes, Liquid Handling, laboratory equipment, laboratory instruments"
   },
   "heading": "TopPette",
-  "sub_heading": "Manual Pipette",
+  "sub_heading": "Mechanical Pipette",
   "overview": [
     "The TopPette is a high-end pipette for lab from DLAB that is made for accurately and efficiently handling liquids in a variety of scientific settings.  As a proven Micropette pipettor in the Mechanical Pipettes series, it guarantees great precision, comfort for the user, and long-lasting dependability.  The Digital TopPette has a comfortable shape, a smooth piston mechanism, and an easy way to change the volume for accurate operation. ",
     "The TopPette pipette is used a lot in academic labs, clinical diagnostics, and molecular biology. It gives results that can be repeated and trusted.  This pipette is known as one of the most reliable for the lab. It is a vital piece of lab equipment and tools for professionals that need accuracy and performance in their everyday pipetting operations. "
@@ -46,77 +46,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Temperature Control",
-      "value": [
-        {
-          "key": "Autoclavable",
-          "value": "Fully autoclavable at 121°C for 20 min"
-        },
-        {
-          "value": "Resistant to chemical corrosion"
-        },
-        {
-          "value": "Sterilization ensures safe reuse"
-        },
-        {
-          "value": "Maintains durability after repeated cycles"
-        }
-      ]
-    },
-    {
-      "name": "Pipetting Performance",
-      "value": [
-        {
-          "key": "Volume Range",
-          "value": "0.1 µL to 10 mL"
-        },
-        {
-          "value": "Digital display clearly reads volume setting"
-        },
-        {
-          "key": "Precision",
-          "value": "CV ≤ 0.2% – 0.6%"
-        },
-        {
-          "value": "ISO8655-2 compliant"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "value": "Lightweight ergonomic design"
-        },
-        {
-          "value": "Clear digital volume display"
-        },
-        {
-          "value": "Easy to calibrate and maintain with supplied tool"
-        },
-        {
-          "value": "Built for long-term laboratory use"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "value": "Manual operation, no external power required"
-        },
-        {
-          "value": "Secure volume locking mechanism"
-        },
-        {
-          "value": "Safe for clinical and research labs"
-        },
-        {
-          "value": "Manufactured under international standards"
-        }
-      ]
-    }
+   {
+    "name": "Temperature Control",
+    "value": [
+      {
+        "key": "Autoclavable",
+        "value": "Fully sterilizable at 121°C for 20 minutes"
+      },
+      {
+        "key": "Chemical Resistance",
+        "value": "Withstands corrosive reagents"
+      },
+      {
+        "key": "Safety",
+        "value": "Sterilization ensures safe reuse"
+      },
+      {
+        "key": "Durability",
+        "value": "Maintains integrity after repeated cycles"
+      }
+    ]
+  },
+  {
+    "name": "Pipetting Performance",
+    "value": [
+      {
+        "key": "Volume Lock",
+        "value": "Secure locking mechanism prevents accidental changes"
+      },
+      {
+        "key": "Digital Display",
+        "value": "Clear and easy-to-read volume setting"
+      },
+      {
+        "key": "Precision",
+        "value": "CV ≤ 0.2% – 0.6%"
+      },
+      {
+        "key": "Compliance",
+        "value": "ISO8655-2 certified"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Design",
+        "value": "Lightweight and ergonomic"
+      },
+      {
+        "key": "Display",
+        "value": "Clear digital volume readout"
+      },
+      {
+        "key": "Maintenance",
+        "value": "Easy calibration with supplied tool"
+      },
+      {
+        "key": "Usability",
+        "value": "Designed for comfortable long-term use"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Micro Volumes",
+        "value": "0.1–2.5 μL, 0.5–10 μL, 2–20 μL"
+      },
+      {
+        "key": "Low Volumes",
+        "value": "5–50 μL, 10–100 μL, 20–200 μL, 50–200 μL"
+      },
+      {
+        "key": "Medium Volumes",
+        "value": "100–1000 μL, 200–1000 μL, 500–5000 μL, 1000–5000 μL"
+      },
+      {
+        "key": "High Volumes",
+        "value": "1000–10000 μL, 2000–10000 μL, 2000–20000 μL"
+      }
+    ]
+  }
   ],
   "id": "toppette",
   "sub_category_id": "mechanical-pipettes"

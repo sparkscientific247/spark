@@ -5,7 +5,7 @@
     "keywords": "DPO10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH / Conductivity / DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
   },
   "heading": "DPO10",
-  "sub_heading": "Portable Multi-Parameter Meter",
+  "sub_heading": "Portable Multiple Parameter",
   "overview": [
     "The DPO10 sets a new benchmark in precision as a dedicated Portable Multi-Parameter Meter, measuring pH and ORP with ultra-precision. This handheld multi-parameter tester is designed for the most demanding lab applications, with ±0.002 pH accuracy and an ORP range of ±1999.9 mV. The DPO10 is ideal for critical applications in water treatment, labs, and environmental testing, offering a specialized portable Water quality analyzer approach. An Intelligent operating system, auto-timing data logger, and IP57 design provide the reliability of a lab Multi-parameter instrument in a portable design with USB-C charging."
   ],
@@ -53,81 +53,41 @@
       ]
     }
   ],
-  "specifications": [
+ "specifications": [
     {
       "name": "pH Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "-2.000~20.000 pH"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/0.01/0.001"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.002 pH"
-        },
-        {
-          "value": "3-point automatic calibration"
-        }
+        { "key": "Measurement Range", "value": "−2.000 to 20.000 pH" },
+        { "key": "Resolution", "value": "0.1 / 0.01 / 0.001 pH selectable" },
+        { "key": "Accuracy", "value": "±0.002 pH" },
+        { "key": "Calibration", "value": "3-point automatic calibration" }
       ]
     },
     {
       "name": "ORP Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "-1999.9~+1999.9 mV"
-        },
-        {
-          "key": "Resolution",
-          "value": "0.1/1"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.03% F.S."
-        },
-        {
-          "value": "Wide measurement capability"
-        }
+        { "key": "Measurement Range", "value": "−1999.9 to +1999.9 mV" },
+        { "key": "Resolution", "value": "0.1 mV / 1 mV selectable" },
+        { "key": "Accuracy", "value": "±0.03% F.S." },
+        { "key": "Capability", "value": "Wide-range ORP measurement" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Temperature range",
-          "value": "0.0~100.0°C"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "value": "IP57 protection rating"
-        },
-        {
-          "value": "Type-C charging"
-        }
+        { "key": "Temperature Range", "value": "0.0–100.0°C" },
+        { "key": "Temperature Accuracy", "value": "±0.2°C" },
+        { "key": "Protection", "value": "IP57-rated dust and water resistance" },
+        { "key": "Charging", "value": "Type-C charging interface" }
       ]
     },
     {
       "name": "Included Accessories",
       "value": [
-        {
-          "value": "pH and ORP probes"
-        },
-        {
-          "value": "Temperature probe"
-        },
-        {
-          "value": "Buffer solutions"
-        },
-        {
-          "value": "Standard ORP solution"
-        }
+        { "key": "Probes", "value": "pH and ORP probes included" },
+        { "key": "Temperature", "value": "Temperature probe provided" },
+        { "key": "Calibration", "value": "pH buffer solutions supplied" },
+        { "key": "Standards", "value": "ORP standard solution included" }
       ]
     }
   ],

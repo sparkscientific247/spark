@@ -82,63 +82,31 @@
     {
       "name": "Compensation Features",
       "value": [
-        {
-          "key": "Temperature ATC",
-          "value": "0.0~50.0°C"
-        },
-        {
-          "key": "Pressure Compensation",
-          "value": "0~200.0 kPa"
-        },
-        {
-          "key": "Salinity Compensation",
-          "value": "0~45 ppt (Manual)"
-        },
-        {
-          "value": "Comprehensive compensation for accuracy"
-        }
+        { "key": "Temperature ATC", "value": "0.0–50.0°C" },
+        { "key": "Pressure Compensation", "value": "0–200.0 kPa" },
+        { "key": "Salinity Compensation", "value": "0–45 ppt (manual)" },
+        { "key": "Accuracy", "value": "Comprehensive compensation for reliable measurements" }
       ]
     },
     {
       "name": "Temperature Performance",
       "value": [
-        {
-          "key": "Range",
-          "value": "0.0~100.0°C / 32.0~212.0°F"
-        },
-        {
-          "key": "Accuracy",
-          "value": "±0.2°C"
-        },
-        {
-          "value": "Wide measurement capability"
-        },
-        {
-          "value": "Dual unit display"
-        }
+        { "key": "Measurement Range", "value": "0.0–100.0°C / 32.0–212.0°F" },
+        { "key": "Accuracy", "value": "±0.2°C" },
+        { "key": "Capability", "value": "Wide temperature measurement range" },
+        { "key": "Display", "value": "Dual temperature unit display (°C/°F)" }
       ]
     },
     {
       "name": "General Specifications",
       "value": [
-        {
-          "key": "Data Export",
-          "value": "Flash disk / Printer"
-        },
-        {
-          "key": "Power Supply",
-          "value": "DC 12V"
-        },
-        {
-          "key": "Probe",
-          "value": "Polarographic DO Probe (2m cable)"
-        },
-        {
-          "key": "Accessories",
-          "value": "Full maintenance kit included"
-        }
+        { "key": "Data Export", "value": "Flash disk and printer support" },
+        { "key": "Power Supply", "value": "DC 12 V input" },
+        { "key": "Probe", "value": "Polarographic DO probe with 2 m cable" },
+        { "key": "Accessories", "value": "Full maintenance kit included" }
       ]
     }
+
   ],
   "id": "ddo100",
   "sub_category_id": "benchtop-classical-series-single-parameter"

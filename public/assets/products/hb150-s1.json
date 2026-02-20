@@ -116,21 +116,10 @@
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "110/220V, 50/60Hz"
-        },
-        {
-          "key": "Protection",
-          "value": "Over-temperature safeguard"
-        },
-        {
-          "key": "Operating Temperature",
-          "value": "10–40°C"
-        },
-        {
-          "value": "Designed for continuous operation"
-        }
+         { "key": "Power Supply", "value": "110/220V, 50/60Hz" },
+        { "key": "Protection", "value": "Over-temperature safeguard" },
+        { "key": "Operating Temp", "value": "10–40°C" },
+        { "key": "Operation", "value": "Designed for continuous use" }
       ]
     }
   ],

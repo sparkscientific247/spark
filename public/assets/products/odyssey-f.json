@@ -43,20 +43,21 @@
         {
           "key": "Detectors",
           "value": "Silicon avalanche photodiodes"
-        }
-      ]
-    },
-    {
-      "name": "Laser & Light Sources",
-      "value": [
-        {
+        },
+         {
           "key": "Laser Lifetime",
           "value": "40,000 hours of operation"
         },
         {
           "key": "Class",
           "value": "Class 1 Laser Product"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Laser & Light Sources",
+      "value": [
+
         {
           "key": "Light Sources",
           "value": "488 nm diode laser (4 channels, 10-channel model only); 520 nm diode laser (3 channels, 10-channel model only); 685 nm diode laser (2 channels); 785 nm diode laser"

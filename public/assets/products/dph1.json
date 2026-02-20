@@ -4,7 +4,7 @@
     "description": "DPH1 Pocket Tester from Spark Scientific Pvt Ltd offers quick and accurate pH measurement for field and lab use.",
     "keywords": "DPH1, Pocket Testers, Portable water tester, Replaceable probe tester, Multi-parameter tester, pH pocket tester, Conductivity tester, TDS tester, laboratory equipment, laboratory instruments"
   },
-  "heading": "DPH1+",
+  "heading": "DPH1",
   "sub_heading": "Pocket pH & Multi-Parameter Tester",
   "overview": [
     "DPH1 is a high-precision Portable Water Tester designed to meet the expectations of professionals who require a balance of accuracy and convenience. This advanced Pocket Tester offers dual function testing, both pH and ORP with temperature compensation, which establishes it as a Multi-Parameter Tester appropriate for field and laboratory testing. The DPH1 is equipped with automatic calibration and a clear backlit display, plus a strong Replaceable Probe Tester system. It is the clear choice and the most reliable system to test water quality, aquaculture, and environmental monitoring. Provided with buffers, sample vials, and a hard carrying case, the DPH1 is the ideal laboratory instrument where rapid fertilizer and nutrient testing is required on-site."
@@ -63,33 +63,69 @@
         { "key": "Calibration Points", "value": "1, 2, 3 automatic" }
       ]
     },
-    {
-      "name": "ORP Parameters",
-      "value": [
-        { "key": "Measurement Range", "value": "-1000.0 to +1000.0 mV" },
-        { "key": "Resolution", "value": "0.1/1 mV" },
-        { "key": "Accuracy", "value": "±0.1% F.S. ±1 digit" }
-      ]
-    },
-    {
-      "name": "Temperature Parameters",
-      "value": [
-        { "key": "Measurement Range", "value": "0–60°C (32–140°F)" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "key": "ATC Range", "value": "0–60°C" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "key": "Meter Pre-installed DPH1-S probe" },
-        { "key": "pH Buffers 4.00, 7.00, 10.01" },
-        { "key": "KCl Solution 3.0 mol, 10 mL" },
-        { "key": "Sample Vials 30 mL × 3" },
-        { "key": "Batteries 4 × AAA, pre-installed" },
-        { "key": "Other Accessories Lanyard and hard carrying case" }
-      ]
-    }
+   {
+    "name": "ORP Parameters",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 mV / 1 mV selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.1% F.S. ±1 digit"
+      },
+      {
+        "key": "Application",
+        "value": "Reliable ORP measurement for laboratory analysis"
+      }
+    ]
+  },
+  {
+    "name": "Temperature Parameters",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "ATC Range",
+        "value": "0–60°C"
+      },
+      {
+        "key": "Performance",
+        "value": "Ensures temperature-compensated measurements"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "Meter with pre-installed DPH1-S probe"
+      },
+      {
+        "key": "Calibration",
+        "value": "pH buffer solutions (4.00, 7.00, 10.01)"
+      },
+      {
+        "key": "Solutions & Vials",
+        "value": "KCl solution (3.0 mol, 10 mL) and 30 mL sample vials (×3)"
+      },
+      {
+        "key": "Extras",
+        "value": "4× AAA batteries (pre-installed), lanyard, and hard carrying case"
+      }
+    ]
+  }
   ],
   "id": "dph1",
   "sub_category_id": "pocket-testers"

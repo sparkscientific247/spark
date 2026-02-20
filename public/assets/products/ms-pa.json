@@ -5,7 +5,7 @@
         "keywords": "MS-PA, Magnetic Stirrers (Non-Heating), MS-PA Magnetic Stirrer, Magnetic Stirrer Without Heating, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer MS-PA, laboratory equipment, laboratory instruments"
     },
     "heading": "MS-PA",
-    "sub_heading": "Digital Magnetic Hotplate Stirrer",
+    "sub_heading": "Magnetic Stirrer (Non-Heating)",
     "overview": [
         "The MS-PA Magnetic Stirrer is a top-of-the-line model from the Magnetic Stirrers (Non-Heating) line. It is made for precise and effective mixing in the lab.  It is a reliable Magnetic Stirrer Without Heating that works smoothly, steadily, and quietly for many different uses in research, education, and everyday lab work. ",
         " The MS-PA Magnetic Stirrer is built to last, with solid construction and reliable performance for long-term use.  This small and easy-to-use Laboratory Magnetic Stirrer gives you consistent results with exact control.  The Digital Magnetic Stirrer MS-PA is an important piece of modern lab equipment and a reliable lab tool."
@@ -46,82 +46,41 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Temperature Control",
-            "value": [
-                {
-                    "value": "Heating function: Not applicable"
-                },
-                {
-                    "value": "Non-heating magnetic stirrer design"
-                },
-                {
-                    "value": "Stable digital speed adjustment"
-                },
-                {
-                    "value": "Reliable performance for daily use"
-                }
-            ]
-        },
-        {
-            "name": "Stirring Performance",
-            "value": [
-                {
-                    "key": "Speed Range",
-                    "value": "200–1500 rpm"
-                },
-                {
-                    "key": "Max Stirring Volume",
-                    "value": "3 L (H₂O)"
-                },
-                {
-                    "key": "Motor Type",
-                    "value": "Brushless DC motor"
-                },
-                {
-                    "value": "Consistent speed stability"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Work Plate Material",
-                    "value": "Stainless steel"
-                },
-                {
-                    "key": "Plate Size",
-                    "value": "135 mm diameter (5 inch)"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "150 × 260 × 80 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "1.8 kg"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "100–240V, 50/60Hz"
-                },
-                {
-                    "value": "Safety: Overload protection"
-                },
-                {
-                    "key": "Certification",
-                    "value": "IP42 Protection class"
-                },
-                {
-                    "value": "Reliable for continuous operation"
-                }
-            ]
+     {
+      "name": "Temperature Control",
+      "value": [
+        { "key": "Heating Function", "value": "Not applicable" },
+        { "key": "Design", "value": "Non-heating magnetic stirrer" },
+        { "key": "Speed Adjustment", "value": "Stable digital speed control" },
+        { "key": "Reliability", "value": "Suitable for daily laboratory use" }
+      ]
+    },
+    {
+      "name": "Stirring Performance",
+      "value": [
+        { "key": "Speed Range", "value": "200–1500 rpm" },
+        { "key": "Stirring Volume", "value": "Up to 3 L (H₂O)" },
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Stability", "value": "Consistent speed stability" }
+      ]
+    },
+    {
+      "name": "Physical Specifications",
+      "value": [
+        { "key": "Work Plate Material", "value": "Stainless steel" },
+        { "key": "Plate Size", "value": "135 mm diameter (5 inch)" },
+        { "key": "Dimensions", "value": "150 × 260 × 80 mm" },
+        { "key": "Weight", "value": "1.8 kg" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety Feature", "value": "Overload protection" },
+        { "key": "Protection Class", "value": "IP42 certified" },
+        { "key": "Operation", "value": "Reliable for continuous laboratory use" }
+      ]
         }
     ],
     "id": "ms-pa",

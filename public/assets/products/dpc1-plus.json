@@ -61,44 +61,92 @@
       ]
     }
   ],
-  "specifications": [
-    {
-      "name": "pH Performance",
-      "value": [
-        { "key": "Range", "value": "-2.00 to 16.00 pH" },
-        { "key": "Resolution", "value": "0.1/0.01 pH" },
-        { "key": "Accuracy", "value": "±0.01 pH" },
-        { "value": "3-point automatic calibration" }
-      ]
-    },
-    {
-      "name": "ORP & Conductivity Performance",
-      "value": [
-        { "key": "ORP Range", "value": "-1000.0 to +1000.0 mV" },
-        { "key": "Conductivity", "value": "0-19.99 mS/cm" },
-        { "key": "TDS", "value": "0.0 mg/L-10.0 g/L" },
-        { "value": "High accuracy across all parameters" }
-      ]
-    },
-    {
-      "name": "Temperature & Smart Features",
-      "value": [
-        { "key": "Range", "value": "0-60°C (32-140°F)" },
-        { "key": "Accuracy", "value": "±0.2°C" },
-        { "value": "Automatic data logging" },
-        { "value": "Sample ID classification" }
-      ]
-    },
-    {
-      "name": "Included Accessories",
-      "value": [
-        { "value": "DPC1-S multi-parameter probe" },
-        { "value": "pH buffer solutions (4.00/7.00)" },
-        { "value": "KCl soaking solution" },
-        { "value": "Hard carrying case & vials" }
-      ]
-    }
-  ],
+ "specifications": [
+  {
+    "name": "pH Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "−2.00 to 16.00 pH"
+      },
+      {
+        "key": "Resolution",
+        "value": "0.1 pH / 0.01 pH selectable"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.01 pH"
+      },
+      {
+        "key": "Calibration",
+        "value": "3-point automatic calibration"
+      }
+    ]
+  },
+  {
+    "name": "ORP & Conductivity Performance",
+    "value": [
+      {
+        "key": "ORP Range",
+        "value": "−1000.0 to +1000.0 mV"
+      },
+      {
+        "key": "Conductivity Range",
+        "value": "0–19.99 mS/cm"
+      },
+      {
+        "key": "TDS Range",
+        "value": "0.0 mg/L to 10.0 g/L"
+      },
+      {
+        "key": "Performance",
+        "value": "High accuracy across all parameters"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Smart Features",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0–60°C (32–140°F)"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Data Handling",
+        "value": "Automatic data logging"
+      },
+      {
+        "key": "Identification",
+        "value": "Sample ID classification"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "DPC1-S multi-parameter probe"
+      },
+      {
+        "key": "Buffers",
+        "value": "pH buffer solutions (4.00 and 7.00)"
+      },
+      {
+        "key": "Solution",
+        "value": "KCl soaking solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Hard carrying case and sample vials"
+      }
+    ]
+  }
+],
   "id": "dpc1-plus",
   "sub_category_id": "pocket-testers-bluetooth"
 }

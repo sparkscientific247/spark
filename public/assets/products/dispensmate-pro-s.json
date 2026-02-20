@@ -45,90 +45,90 @@
         }
     ],
     "specifications": [
-        {
-            "name": "Dispensing Range",
-            "value": [
-                {
-                    "key": "Autoclavable",
-                    "value": "Fully autoclavable at 121ºC"
-                },
-                {
-                    "key": "Accuracy",
-                    "value": "Accurate, repeatable delivery"
-                },
-                {
-                    "key": "Temperature",
-                    "value": "Maximum 40ºC"
-                },
-                {
-                    "key": "Application",
-                    "value": "Suitable for high-precision dosing"
-                }
-            ]
-        },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Bottle Compatibility",
-                    "value": "Fits standard laboratory bottles"
-                },
-                {
-                    "key": "Applications",
-                    "value": "Ideal for teaching and industrial labs"
-                },
-                {
-                    "key": "Flexibility",
-                    "value": "Handles different sample volumes"
-                },
-                {
-                    "key": "Tasks",
-                    "value": "Supports routine and high-demand tasks"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Vapor Pressure",
-                    "value": "Maximum 500 mbar"
-                },
-                {
-                    "key": "Viscosity",
-                    "value": "Maximum 500 mm²/s"
-                },
-                {
-                    "key": "Operation",
-                    "value": "Smooth, reliable operation"
-                },
-                {
-                    "key": "Maintenance",
-                    "value": "Easy to maintain and clean"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power Supply",
-                    "value": "Manual operation, no power required"
-                },
-                {
-                    "key": "Durability",
-                    "value": "Long-lasting performance and stability"
-                },
-                {
-                    "key": "Density",
-                    "value": "Maximum 2.2 g/cm³"
-                },
-                {
-                    "key": "Certification",
-                    "value": "Certified as dependable laboratory equipment"
-                }
-            ]
-        }
+      {
+    "name": "Dispensing Range",
+    "value": [
+      {
+        "key": "Autoclavable",
+        "value": "Fully autoclavable at 121°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "Accurate and repeatable liquid delivery"
+      },
+      {
+        "key": "Temperature Limit",
+        "value": "Maximum operating temperature of 40°C"
+      },
+      {
+        "key": "Applications",
+        "value": "Suitable for high-precision dosing tasks"
+      }
+    ]
+  },
+  {
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Bottle Compatibility",
+        "value": "Fits standard laboratory bottles"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for teaching and industrial laboratories"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Handles a wide range of sample volumes"
+      },
+      {
+        "key": "Workload",
+        "value": "Supports routine and high-demand dispensing tasks"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Vapor Pressure",
+        "value": "Maximum 500 mbar"
+      },
+      {
+        "key": "Viscosity",
+        "value": "Maximum 500 mm²/s"
+      },
+      {
+        "key": "Operation",
+        "value": "Smooth and reliable dispensing mechanism"
+      },
+      {
+        "key": "Maintenance",
+        "value": "Easy to clean and maintain"
+      }
+    ]
+  },
+  {
+    "name": "Volume Range",
+    "value": [
+      {
+        "key": "Standard Volumes",
+        "value": "0.5–5 mL, 1.0–10 mL, 2.5–25 mL, 5.0–50 mL, 10.0–100 mL"
+      },
+      {
+        "key": "Glass Piston Options",
+        "value": "0.5–5 mL, 1.0–10 mL, 2.5–25 mL"
+      },
+      {
+        "key": "Flexibility",
+        "value": "Multiple configurations for varied applications"
+      },
+      {
+        "key": "Coverage",
+        "value": "Suitable for low to high-volume dispensing"
+      }
+    ]
+  }
     ],
     "id": "dispensmate-pro-s",
     "sub_category_id": "bottle-top-dispensers"

@@ -71,23 +71,12 @@
   ],
   "specifications": [
     {
-      "name": "Control System",
+      "name": "Speed & Control",
       "value": [
-        {
-          "key": "Speed Control",
-          "value": "40–200 rpm"
-        },
-        {
-          "key": "Timer",
-          "value": "1 min–99 h 59 min"
-        },
-        {
-          "key": "Display",
-          "value": "LED"
-        },
-        {
-          "value": "Easy-to-use settings"
-        }
+         { "key": "Speed Range", "value": "40–200 rpm" },
+        { "key": "Timer", "value": "1 min–99 h 59 min" },
+        { "key": "Display", "value": "Clear LED screen" },
+        { "key": "Operation", "value": "Easy-to-use settings" }
       ]
     },
     {
@@ -114,39 +103,19 @@
     {
       "name": "Physical Specifications",
       "value": [
-        {
-          "key": "Max Load Capacity",
-          "value": "2 kg"
-        },
-        {
-          "value": "Durable, laboratory-grade construction"
-        },
-        {
-          "value": "Lightweight and portable"
-        },
-        {
-          "key": "Weight",
-          "value": "3.1 kg"
-        }
+           { "key": "Load Capacity", "value": "Supports up to 2 kg" },
+        { "key": "Build", "value": "Durable, laboratory-grade construction" },
+        { "key": "Portability", "value": "Lightweight and portable" },
+        { "key": "Weight", "value": "3.1 kg" }
       ]
     },
     {
       "name": "Power & Safety",
       "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "key": "Safety Features",
-          "value": "Overload protection system"
-        },
-        {
-          "value": "Energy-efficient performance"
-        },
-        {
-          "value": "International safety certified"
-        }
+         { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+        { "key": "Safety", "value": "Overload protection system" },
+        { "key": "Efficiency", "value": "Energy-efficient performance" },
+        { "key": "Certification", "value": "International safety compliant" }
       ]
     }
   ],

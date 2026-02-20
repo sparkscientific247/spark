@@ -58,85 +58,85 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Stirring Control",
-      "value": [
-        {
-          "key": "Speed Range",
-          "value": "50 – 2200 rpm"
-        },
-        {
-          "key": "Max Torque",
-          "value": "40 N cm"
-        },
-        {
-          "key": "Max Viscosity",
-          "value": "10,000 mPa·s"
-        },
-        {
-          "key": "Display",
-          "value": "LED"
-        }
-      ]
-    },
-    {
-      "name": "Stirring Capacity",
-      "value": [
-        {
-          "key": "Max Stirring Volume",
-          "value": "20 L (H₂O)"
-        },
-        {
-          "key": "Power",
-          "value": "70W"
-        },
-        {
-          "value": "Overload detection system"
-        },
-        {
-          "value": "Stable, quiet operation"
-        }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        {
-          "key": "Dimensions",
-          "value": "83 × 220 × 186 mm"
-        },
-        {
-          "key": "Weight",
-          "value": "2.8 kg"
-        },
-        {
-          "key": "Chuck Range",
-          "value": "0.5 – 10 mm"
-        },
-        {
-          "value": "Space-saving compact design"
-        }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        {
-          "key": "Power Supply",
-          "value": "100–240V, 50/60Hz"
-        },
-        {
-          "value": "Safety: Overload protection"
-        },
-        {
-          "key": "Certification",
-          "value": "IP21 Protection class"
-        },
-        {
-          "value": "Reliable for continuous use"
-        }
-      ]
-    }
+     {
+                "name": "Stirring Control",
+                "value": [
+                    {
+                        "key": "Speed Range",
+                        "value": "50 – 2200 rpm"
+                    },
+                    {
+                        "key": "Max Torque",
+                        "value": "40 N cm"
+                    },
+                    {
+                        "key": "Max Viscosity",
+                        "value": "10,000 mPa·s"
+                    },
+                    {
+                        "key": "Display",
+                        "value": "LED"
+                    }
+                ]
+            },
+  {
+    "name": "Stirring Capacity",
+    "value": [
+      {
+        "key": "Max Volume",
+        "value": "20 L (H₂O)"
+      },
+      {
+        "key": "Power",
+        "value": "70 W"
+      },
+      {
+        "value": "Overload detection system"
+      },
+      {
+        "value": "Stable, quiet operation"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "83 × 220 × 186 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "2.8 kg"
+      },
+      {
+        "key": "Chuck Range",
+        "value": "0.5–10 mm"
+      },
+      {
+        "value": "Space-saving compact structure"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "100–240V, 50/60Hz"
+      },
+      {
+        "value": "Overload protection"
+      },
+      {
+        "key": "Protection Class",
+        "value": "IP21 certified"
+      },
+      {
+        "value": "Reliable for continuous use"
+      }
+    ]
+  }
   ],
   "id": "os20-s",
   "sub_category_id": "overhead-stirrers-20-40-70l"

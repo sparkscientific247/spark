@@ -75,61 +75,68 @@
             ]
         },
         {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Cuvettes",
-                    "value": "Standard cuvette compatibility"
-                },
-                {
-                    "value": "Ideal for UV-Vis analysis"
-                },
-                {
-                    "value": "Flexible for routine testing"
-                },
-                {
-                    "value": "Supports quantitative/qualitative work"
-                }
-            ]
-        },
-        {
-            "name": "Physical Specifications",
-            "value": [
-                {
-                    "key": "Weight",
-                    "value": "14.6 kg"
-                },
-                {
-                    "key": "Display",
-                    "value": "Dot Matrix LCD"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "475 × 360 × 225 mm"
-                },
-                {
-                    "value": "Easy-to-read digital display"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Power",
-                    "value": "110/220V AC, 50/60Hz, 80W"
-                },
-                {
-                    "value": "Energy-efficient system"
-                },
-                {
-                    "value": "Built-in safety protections"
-                },
-                {
-                    "value": "Certified for laboratory use"
-                }
-            ]
-        }
+    "name": "Capacity",
+    "value": [
+      {
+        "key": "Cuvette Compatibility",
+        "value": "Standard cuvettes supported"
+      },
+      {
+        "key": "Applications",
+        "value": "Ideal for UV-Vis analysis"
+      },
+      {
+        "key": "Versatility",
+        "value": "Flexible for routine testing"
+      },
+      {
+        "key": "Analysis",
+        "value": "Supports quantitative and qualitative workflows"
+      }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      {
+        "key": "Weight",
+        "value": "14.6 kg"
+      },
+      {
+        "key": "Display",
+        "value": "Dot Matrix LCD"
+      },
+      {
+        "key": "Dimensions",
+        "value": "475 × 360 × 225 mm"
+      },
+      {
+        "key": "Readability",
+        "value": "Easy-to-read digital interface"
+      }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      {
+        "key": "Power Supply",
+        "value": "110/220 V AC, 50/60 Hz, 80 W"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient operation"
+      },
+      {
+        "key": "Safety Features",
+        "value": "Built-in system protections"
+      },
+      {
+        "key": "Certification",
+        "value": "Approved for laboratory use"
+      }
+    ]
+  }
     ],
     "id": "sp-uv1100",
     "sub_category_id": "spectrophotometer"

@@ -55,51 +55,89 @@
   ],
   "specifications": [
     {
-      "name": "Motion & Control",
-      "value": [
-        {
-          "value": "High-speed circumferential vortex and oscillation"
-        },
-        { "value": "4mm orbital diameter" },
-        { "value": "0-3000 rpm adjustable speed" },
-        { "value": "Scale speed display" }
-      ]
-    },
-    {
-      "name": "Power & Dimensions",
-      "value": [
-        { "value": "60W power consumption" },
-        { "value": "200-240V/100-120V voltage" },
-        { "value": "50/60 Hz frequency" },
-        { "value": "127×130×160mm compact size" }
-      ]
-    },
-    {
-      "name": "Physical & Weight",
-      "value": [
-        {
-          "value": " 2.0kg lightweight design "
-        },
-        {
-          "value": "Compact footprint "
-        },
-        {
-          "value": "Portable and space-saving "
-        },
-        {
-          "value": "Easy to store and move"
-        }
-      ]
-    },
-    {
-      "name": "Applications",
-      "value": [
-        { "value": "Disrupts cells, yeast, bacteria, algae, fungi" },
-        { "value": "Prepares cell lysates for processing" },
-        { "value": "Maintains sample integrity" },
-        { "value": "Ideal for research laboratories" }
-      ]
-    }
+    "name": "Motion & Control",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "High-speed circumferential vortex and oscillation"
+      },
+      {
+        "key": "Orbital Diameter",
+        "value": "4 mm"
+      },
+      {
+        "key": "Speed Range",
+        "value": "0–3000 rpm adjustable speed"
+      },
+      {
+        "key": "Speed Display",
+        "value": "Scale-based speed display"
+      }
+    ]
+  },
+  {
+    "name": "Power & Dimensions",
+    "value": [
+      {
+        "key": "Power Consumption",
+        "value": "60 W"
+      },
+      {
+        "key": "Operating Voltage",
+        "value": "200–240V / 100–120V"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz"
+      },
+      {
+        "key": "Dimensions",
+        "value": "127 × 130 × 160 mm"
+      }
+    ]
+  },
+  {
+    "name": "Physical & Weight",
+    "value": [
+      {
+        "key": "Weight",
+        "value": "2.0 kg"
+      },
+      {
+        "key": "Footprint",
+        "value": "Compact, space-saving"
+      },
+      {
+        "key": "Portability",
+        "value": "Portable and easy to move"
+      },
+      {
+        "key": "Bench-top Storage",
+        "value": "Convenient for bench-top storage"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "value": [
+      {
+        "key": "Cell & Sample Prep",
+        "value": "Effective for disrupting cells, yeast, bacteria, algae & fungi"
+      },
+      {
+        "key": "Lysate Prep",
+        "value": "Suitable for preparing cell lysates for processing"
+      },
+      {
+        "key": "Sample Integrity",
+        "value": "Ensures sample integrity during mixing"
+      },
+      {
+        "key": "Lab Use",
+        "value": "Ideal for research and molecular biology laboratories"
+      }
+    ]
+  }
   ],
   "id": "mx-c",
   "sub_category_id": "vortex-mixers"

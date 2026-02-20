@@ -55,42 +55,90 @@
     }
   ],
  "specifications": [
-    {
-      "name": "Vacuum Performance",
-      "value": [
-        { "key": "Vacuum range", "value": "0-500mbar" },
-        { "key": "Aspirating speed", "value": "15L/min (air)" },
-        { "key": "Liquid flow rate", "value": "17mL/s" },
-        { "value": "Adjustable vacuum control" }
-      ]
-    },
-    {
-      "name": "Design & Capacity",
-      "value": [
-        { "value": "Standard 2L collection bottle" },
-        { "value": "Optional 1L bottle available" },
-        { "value": "Compact dimensions: 180x240x340mm" },
-        { "value": "Lightweight at 2.8kg" }
-      ]
-    },
-    {
-      "name": "Motor & Power",
-      "value": [
-        { "value": "Brushless motor technology" },
-        { "value": "100-220VAC power input" },
-        { "value": "50/60Hz compatibility" },
-        { "value": "Energy efficient operation" }
-      ]
-    },
-    {
-      "name": "Safety & Maintenance",
-      "value": [
-        { "value": "Hydrophobic filter protection" },
-        { "value": "Autoclavable components" },
-        { "value": "Easy cleaning" },
-        { "value": "Durable construction" }
-      ]
-    }
+   {
+    "name": "Vacuum Performance",
+    "value": [
+      {
+        "key": "Vacuum Range",
+        "value": "0–500 mbar"
+      },
+      {
+        "key": "Aspirating Speed",
+        "value": "15 L/min (air)"
+      },
+      {
+        "key": "Liquid Flow Rate",
+        "value": "17 mL/s"
+      },
+      {
+        "key": "Control",
+        "value": "Adjustable vacuum regulation"
+      }
+    ]
+  },
+  {
+    "name": "Design & Capacity",
+    "value": [
+      {
+        "key": "Collection Bottle",
+        "value": "Standard 2 L bottle"
+      },
+      {
+        "key": "Optional Bottle",
+        "value": "1 L bottle available"
+      },
+      {
+        "key": "Dimensions",
+        "value": "180 × 240 × 340 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "Lightweight design at 2.8 kg"
+      }
+    ]
+  },
+  {
+    "name": "Motor & Power",
+    "value": [
+      {
+        "key": "Motor Type",
+        "value": "Brushless motor technology"
+      },
+      {
+        "key": "Power Input",
+        "value": "100–220 VAC"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz compatibility"
+      },
+      {
+        "key": "Efficiency",
+        "value": "Energy-efficient operation"
+      }
+    ]
+  },
+  {
+    "name": "Safety & Maintenance",
+    "value": [
+      {
+        "key": "Protection",
+        "value": "Hydrophobic filter protection"
+      },
+      {
+        "key": "Sterilization",
+        "value": "Autoclavable components"
+      },
+      {
+        "key": "Maintenance",
+        "value": "Easy cleaning and servicing"
+      },
+      {
+        "key": "Build Quality",
+        "value": "Durable construction for long-term use"
+      }
+    ]
+  }
   ],
   "id": "ecovac",
   "sub_category_id": "vacuum-aspiration-system"

@@ -55,83 +55,44 @@
 ],
 
   "specifications": [
-    {
-      "name": "Performance",
-      "value": [
-        {
-          "key": "Maximum Vacuum",
-          "value": "13 mbar"
-        },
-        {
-          "key": "Power",
-          "value": "95W"
-        },
-        {
-          "key": "Nozzle Size",
-          "value": "8mm"
-        },
-        {
-          "key": "Motor Speed",
-          "value": "1450 rpm"
-        },
-        {
-          "key": "Noise Level",
-          "value": "50 dB"
-        },
-        {
-          "key": "Work Mode",
-          "value": "Continuous Operation"
-        }
-      ]
-    },
-    {
-      "name": "Flow Rate Performance",
-      "value": [
-        {
-          "key": "Pressure (mbar)",
-          "value": "1000, 880, 750, 600, 480, 280"
-        },
-        {
-          "key": "Flow Rate (L/min)",
-          "value": "25, 22, 20, 12, 7.5, 5"
-        }
-      ]
-    },
-    {
-      "name": "Material Specifications",
-      "value": [
-        {
-          "key": "Construction Materials",
-          "value": "PVDF, PTFE, ABS, Borosilicate Glass, Stainless Steel"
-        },
-        {
-          "key": "Seal Materials",
-          "value": "PTFE with Viton"
-        }
-      ]
-    },
-    {
-      "name": "Accessory Compatibility",
-      "value": [
-        {
-          "value": "Vacuum seals and evaporation bottle springs"
-        },
-        {
-          "value": "Multiple evaporation flask clips (NS24/40, NS29/32, NS29/42)"
-        },
-        {
-          "value": "Cooling water silicone hose lines"
-        },
-        {
-          "value": "Secondary condenser components"
-        },
-        {
-          "value": "Rotary evaporator protective shields for RE100-Pro & RE100-S"
-        }
-      ]
-    }
+   {
+    "name": "Performance",
+    "value": [
+      { "key": "Maximum Vacuum", "value": "13 mbar" },
+      { "key": "Power Consumption", "value": "95 W" },
+      { "key": "Motor Speed", "value": "1450 rpm" },
+      { "key": "Operation Mode", "value": "Continuous operation" }
+    ]
+  },
+  {
+    "name": "Flow Rate Performance",
+    "value": [
+      { "key": "Flow Rates", "value": "25–5 L/min across decreasing pressures" },
+      { "key": "Pressure Levels", "value": "1000 to 280 mbar" },
+      { "key": "Performance Curve", "value": "Stable flow under varying loads" },
+      { "key": "Suitability", "value": "Ideal for controlled vacuum applications" }
+    ]
+  },
+  {
+    "name": "Material Specifications",
+    "value": [
+      { "key": "Construction Materials", "value": "PVDF, PTFE, ABS, Borosilicate Glass, Stainless Steel" },
+      { "key": "Seal Materials", "value": "PTFE with Viton" },
+      { "key": "Durability", "value": "Chemical-resistant build" },
+      { "key": "Reliability", "value": "Designed for long-term lab use" }
+    ]
+  },
+  {
+    "name": "Accessory Compatibility",
+    "value": [
+      { "key": "Evaporation Components", "value": "Vacuum seals & bottle springs" },
+      { "key": "Flask Clips", "value": "NS24/40, NS29/32, NS29/42" },
+      { "key": "Hose Lines", "value": "Compatible with silicone cooling water hoses" },
+      { "key": "Protective Shields", "value": "Suitable for RE100-Pro & RE100-S" }
+    ]
+  }
   ],
 
-  "id": "vc410",
+  "id": "c410",
   "sub_category_id": "vacuum-controller"
 }

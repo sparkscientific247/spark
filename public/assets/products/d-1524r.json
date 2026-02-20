@@ -75,65 +75,34 @@
                 }
             ]
         },
-        {
-            "name": "Capacity",
-            "value": [
-                {
-                    "key": "Run Time",
-                    "value": "30s-99 min"
-                },
-                {
-                    "key": "Rotor Type",
-                    "value": "Fixed angle rotor"
-                },
-                {
-                    "value": "Suitable for molecular biology and clinical samples"
-                },
-                {
-                    "value": "Consistent performance in high-speed separation"
-                }
-            ]
-        },
-        {
-            "name": "Refrigeration & Physical Specs",
-            "value": [
-                {
-                    "key": "Motor Type",
-                    "value": "Brushless DC Motor"
-                },
-                {
-                    "key": "Dimensions",
-                    "value": "332 × 553 × 283 mm"
-                },
-                {
-                    "key": "Weight",
-                    "value": "30 kg"
-                },
-                {
-                    "value": "Compact refrigerated footprint"
-                }
-            ]
-        },
-        {
-            "name": "Power & Safety",
-            "value": [
-                {
-                    "key": "Acceleration/Deceleration Time",
-                    "value": "25s ↑ / 25s ↓"
-                },
-                {
-                    "key": "Safety Features",
-                    "value": "Dual door lock, over-speed detection, over-temperature detection with internal diagnosis system"
-                },
-                {
-                    "key": "Noise Level",
-                    "value": "<=56 dB"
-                },
-                {
-                    "value": "Built for reliable long-term operation"
-                }
-            ]
-        }
+           {
+      "name": "Capacity",
+      "value": [
+        { "key": "Run Time", "value": "30 s–99 min" },
+        { "key": "Rotor Type", "value": "Fixed angle rotor" },
+        { "key": "Applications", "value": "Suitable for molecular biology and clinical samples" },
+        { "key": "Performance", "value": "Consistent high-speed separation" }
+      ]
+    },
+    {
+      "name": "Refrigeration & Physical Specs",
+      "value": [
+        { "key": "Motor Type", "value": "Brushless DC motor" },
+        { "key": "Dimensions", "value": "332 × 553 × 283 mm" },
+        { "key": "Weight", "value": "30 kg" },
+        { "key": "Design", "value": "Compact refrigerated footprint" }
+      ]
+    },
+    {
+      "name": "Power & Safety",
+      "value": [
+        { "key": "Accel/Decel Time", "value": "25 s ↑ / 25 s ↓" },
+        { "key": "Safety Features", "value": "Dual door lock, over-speed & over-temperature detection with internal diagnostic system" },
+        { "key": "Noise Level", "value": "≤56 dB" },
+        { "key": "Operation", "value": "Built for reliable long-term use" }
+      ]
+    }
+
     ],
     "id": "d-1524r",
     "sub_category_id": "high-speed-centrifuges"

@@ -90,42 +90,90 @@
     }
   ],
   "specifications": [
-    {
-      "name": "Motion & Control",
-      "value": [
-        { "value": "Vortex motion type" },
-        { "value": "4.5mm orbital diameter" },
-        { "value": "100-3000rpm speed range" },
-        { "value": "IR & continuous operation" }
-      ]
-    },
-    {
-      "name": "Power & Motor",
-      "value": [
-        { "value": "Brushless DC motor" },
-        { "value": "24W power input" },
-        { "value": "100-240V voltage" },
-        { "value": "50/60Hz frequency" }
-      ]
-    },
-    {
-      "name": "Physical Details",
-      "value": [
-        { "value": "160×145×145mm dimensions" },
-        { "value": "3.9kg weight" },
-        { "value": "LCD display" },
-        { "value": "IP21 protection class" }
-      ]
-    },
-    {
-      "name": "Environment",
-      "value": [
-        { "value": "5-40°C temperature range" },
-        { "value": "≤80% humidity" },
-        { "value": "Quiet operation" },
-        { "value": "Lab-safe design" }
-      ]
-    }
+   {
+    "name": "Motion & Control",
+    "value": [
+      {
+        "key": "Motion Type",
+        "value": "Vortex mixing"
+      },
+      {
+        "key": "Orbital Diameter",
+        "value": "4.5 mm"
+      },
+      {
+        "key": "Speed Range",
+        "value": "100–3000 rpm"
+      },
+      {
+        "key": "Operation Modes",
+        "value": "IR activation & continuous mode"
+      }
+    ]
+  },
+  {
+    "name": "Power & Motor",
+    "value": [
+      {
+        "key": "Motor Type",
+        "value": "Brushless DC motor"
+      },
+      {
+        "key": "Power Input",
+        "value": "24 W"
+      },
+      {
+        "key": "Voltage",
+        "value": "100–240V"
+      },
+      {
+        "key": "Frequency",
+        "value": "50/60 Hz"
+      }
+    ]
+  },
+  {
+    "name": "Physical Details",
+    "value": [
+      {
+        "key": "Dimensions",
+        "value": "160 × 145 × 145 mm"
+      },
+      {
+        "key": "Weight",
+        "value": "3.9 kg"
+      },
+      {
+        "key": "Display",
+        "value": "LCD interface"
+      },
+      {
+        "key": "Protection",
+        "value": "IP21 rating"
+      }
+    ]
+  },
+  {
+    "name": "Environment",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "5–40°C"
+      },
+      {
+        "key": "Humidity",
+        "value": "≤80% RH"
+      },
+      {
+        "key": "Noise Level",
+        "value": "Quiet operation"
+      },
+      {
+        "key": "Safety",
+        "value": "Lab-safe design"
+      }
+    ]
+  }
   ],
   "id": "mx-pro",
   "sub_category_id": "vortex-mixers"
