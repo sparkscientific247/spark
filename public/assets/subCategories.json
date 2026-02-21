@@ -207,14 +207,14 @@
   {
     "id": "thermal-cyclers",
     "name": "Thermal Cyclers",
-    "category_id": "thermal-cyclers-rt-pcr",
-    "category_name": "Thermal Cyclers & RT-PCR"
+    "category_id": "thermal-cyclers",
+    "category_name": "Thermal Cyclers"
   },
   {
     "id": "spectrophotometer",
     "name": "Spectrophotometer",
     "category_id": "spectrophotometer-gelsmart",
-    "category_name": "Spectrophotometer & GelSmart"
+    "category_name": "Spectrophotometer"
   },
   {
     "id": "mechanical-pipettes",

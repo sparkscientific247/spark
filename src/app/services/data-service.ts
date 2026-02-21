@@ -95,7 +95,7 @@ export class DataService {
               (category: any) => category.id == product.sub_category_id
             );
             return [
-              { id: subCategory.category_id == 'instruments' ? `/${subCategory.category_id}` :`/${subCategory.id}`, name: subCategory.name },
+              { id: subCategory.category_id == 'instruments' ? `/${subCategory.category_id}` :`/${subCategory.id}`, name: subCategory.name , subcategoryID: subCategory.id, productId: product.id},
               { id: null, name: product.name },
             ];
           })

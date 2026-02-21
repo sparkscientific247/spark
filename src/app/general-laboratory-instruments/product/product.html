@@ -13,7 +13,7 @@
                 [ngClass]="{'active': $last || breadCumb.id === null}"
               >
                 @if(breadCumb.id) {
-                <a [routerLink]="[breadCumb.id]" class="breadcrumb-link"
+                <a (click)="goToUrl(breadCumb)" class="breadcrumb-link"
                   >{{breadCumb.name}}</a
                 >
                 }@else { {{breadCumb.name}} }

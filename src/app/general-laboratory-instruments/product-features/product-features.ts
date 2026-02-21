@@ -9,18 +9,22 @@ import { Router } from '@angular/router';
   styleUrl: './product-features.scss'
 })
 export class ProductFeatures implements OnInit {
-//  @Input() features: { name?: string, value: string[] }[] = [];
+  //  @Input() features: { name?: string, value: string[] }[] = [];
   @Input() features: { name?: string, value: (string | { key: string, value: string })[] }[] = [];
 
   @Input() isTaijiProduct: boolean = false;
 
   isApplicationPage: boolean = false;
-
-  constructor(private router: Router) {}
+  showTable: boolean = false;
+  constructor(private router: Router) { }
 
   ngOnInit(): void {
+    console.log('Features:', this.features, this.router.url);
     const slug = this.router.url;
-     if (
+    if (slug == '/rwd/c100-c100-se-automated-cell-counter') {
+      this.showTable = true;
+    }
+    if (
       slug.includes('licorbio-reagents-antibodies-consumables') ||
       slug.includes('pearl-triology-invivo-small-animal-imager') ||
       slug.includes('c-digit-blot-scanner') ||

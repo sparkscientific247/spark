@@ -75,15 +75,15 @@
   },
 
   {
-    "id": "thermal-cyclers-rt-pcr",
-    "name": "Thermal Cyclers & RT-PCR",
+    "id": "thermal-cyclers",
+    "name": "Thermal Cyclers",
     "img_path": "Thermal-Cyclers-RT-PCR.svg",
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"
   },
   {
     "id": "spectrophotometer-gelsmart",
-    "name": "Spectrophotometer & GelSmart",
+    "name": "Spectrophotometer",
     "img_path": "Spectrophotometer-GelSmart.svg",
     "type": "General Lab Instruments",
     "type_id": "general-lab-instruments"

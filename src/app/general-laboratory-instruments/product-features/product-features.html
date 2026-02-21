@@ -1,39 +1,46 @@
-<div
-  class="key-features-section py-4"
-  data-aos="zoom-in"
-  data-aos-delay="300"
->
-<h2 class="text-center h2_20 mb-5">
-  {{ isApplicationPage ? 'Applications' : 'Key Features' }}
-</h2>
+<div class="key-features-section py-4" data-aos="zoom-in" data-aos-delay="300">
+  <h2 class="text-center h2_20 mb-5">
+    {{ isApplicationPage ? 'Applications' : 'Key Features' }}
+  </h2>
   <div class="container">
+    @if(!showTable) {
     <div class="row text-start">
       <ng-container *ngIf="features?.length">
-        <div
-          *ngFor="let feature of features"
-          class="{{ features.length === 4 ? 'col-lg-3' : 'col-lg-4' }}"
-        >
+        <div *ngFor="let feature of features" class="{{ features.length === 4 ? 'col-lg-3' : 'col-lg-4' }}">
           <!-- Check if feature has a name -->
           <h3 *ngIf="feature.name" class="h4_20">{{ feature.name }}</h3>
           <!-- <ul class="feature-list">
             <li *ngFor="let v of feature.value">{{ v }}</li>
           </ul> -->
-<ul class="feature-list">
-  <li *ngFor="let v of feature.value">
-    <!-- Type guard to check if v is an object -->
-    <ng-container *ngIf="v && typeof v !== 'string'; else simpleValue">
-      <strong>{{ v.key }}:</strong> {{ v.value }}
-    </ng-container>
-    <ng-template #simpleValue>
-      {{ v }}
-    </ng-template>
-  </li>
-</ul>
+          <ul class="feature-list">
+            <li *ngFor="let v of feature.value">
+              <!-- Type guard to check if v is an object -->
+              <ng-container *ngIf="v && typeof v !== 'string'; else simpleValue">
+                <strong>{{ v.key }}:</strong> {{ v.value }}
+              </ng-container>
+              <ng-template #simpleValue>
+                {{ v }}
+              </ng-template>
+            </li>
+          </ul>
 
         </div>
       </ng-container>
     </div>
-
+    } @else {
+    <div class="table-responsive">
+      <table class="separation-table table table-bordered table-striped table-hover">
+        <tbody>
+          <tr *ngFor="let feature of features">
+            <td>{{ feature.name }}</td>
+            <td *ngFor="let v of feature.value">
+              {{v}}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    }
     <!-- Show table ONLY for Taiji Small Animal Anesthesia Machine -->
     <div *ngIf="isTaijiProduct" class="product-table-wrapper">
       <table class="features-table table table-bordered">

@@ -73,6 +73,15 @@ export class Product implements OnInit, AfterViewInit {
     this.initializeSliders();
   }
 
+  goToUrl(breadcumb: any) {
+    this.router.navigate([breadcumb.id], {
+      state: {
+        selectedBrand: breadcumb.subcategoryID,
+        highlightProductId: breadcumb.productId
+      },
+    });
+  }
+
   getProductBreadCumbs() {
     this.dataService
       .getProductBreadCumbs(this.product_slug)

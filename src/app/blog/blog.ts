@@ -10,13 +10,13 @@ import { Seo } from '../services/seo';
 })
 export class Blog implements OnInit {
   blogPosts = [
-    {
-      id: 1,
-      title: 'Organoids and Spheroids',
-      subtitle: 'Powerful 3D Cell Culture Models Revolutionizing Modern Biology',
-      date: 'Feb 21, 2026',
-      slug: 'organoids-and-spheroids-powerful-3D-cell-culture-models-revolutionizing-modern-biology'
-    },
+    // {
+    //   id: 1,
+    //   title: 'Organoids and Spheroids',
+    //   subtitle: 'Powerful 3D Cell Culture Models Revolutionizing Modern Biology',
+    //   date: 'Feb 21, 2026',
+    //   slug: 'organoids-and-spheroids-powerful-3D-cell-culture-models-revolutionizing-modern-biology'
+    // },
     {
       id: 2,
       title: 'Western Blot Reproducibility Issues',

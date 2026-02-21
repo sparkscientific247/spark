@@ -80,6 +80,7 @@ loadLifeScienceBrands(highlightProductId?: string) {
     // Emit the expanded brand name (or empty string if collapsed)
     const expanded = selectedBrand.open ? selectedBrand.name : '';
     this.brandExpanded.emit(expanded);
+    setTimeout(() => this.productSelected.emit(selectedBrand.products[0]?.id || ''), 0);
   }
 
 
