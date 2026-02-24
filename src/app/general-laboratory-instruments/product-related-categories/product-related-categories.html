@@ -1,7 +1,9 @@
 <div class="our-products" data-aos="zoom-in" data-aos-delay="300">
-  <div class="container">
-    <h2 class="h3_20 mb-4 text-center">Our Products</h2>
-  </div>
+  @if((isLifeSciencePage && lifeScienceProducts?.length) || (!isLifeSciencePage && filteredCategories?.length)) {
+    <div class="container">
+      <h2 class="h3_20 mb-4 text-center">Our Products</h2>
+    </div>
+  }
 
   <div class="container product-slider">
     <ng-container *ngIf="!isLifeSciencePage">
