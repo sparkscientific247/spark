@@ -15,7 +15,7 @@ constructor(private router: Router, private renderer: Renderer2) {
   this.router.events.subscribe((event) => {
     if (event instanceof NavigationEnd) {
       const url = event.urlAfterRedirects || event.url;
-      console.log('Current route:', url);
+      // console.log('Current route:', url);
 
 
       /*  REMOVE OLD SCHEMA */

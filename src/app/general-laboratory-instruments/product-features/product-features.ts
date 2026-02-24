@@ -19,7 +19,7 @@ export class ProductFeatures implements OnInit {
   constructor(private router: Router) { }
 
   ngOnInit(): void {
-    console.log('Features:', this.features, this.router.url);
+    // console.log('Features:', this.features, this.router.url);
     const slug = this.router.url;
     if (slug == '/rwd/c100-c100-se-automated-cell-counter') {
       this.showTable = true;

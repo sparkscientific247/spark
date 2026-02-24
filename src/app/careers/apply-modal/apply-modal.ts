@@ -27,6 +27,7 @@ export class ApplyModal {
       fullName: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
       phone: ['', Validators.required],
+      companyName: ['', Validators.required],
       designation: ['', Validators.required],
       department: ['', Validators.required],
       experience: ['', Validators.required],

@@ -37,6 +37,15 @@
             </small>
           </div>
 
+          <!-- companyName -->
+          <div class="mb-3">
+            <label>Current Company or Institution *</label>
+            <input class="form-control" formControlName="companyName" placeholder="Enter your current company or institution"/>
+            <small class="text-danger" *ngIf="applyForm.get('companyName')?.touched && applyForm.get('companyName')?.invalid">
+              Company or Institution is required
+            </small>
+          </div>
+
           <!-- Designation -->
           <div class="mb-3">
             <label>Current Designation *</label>

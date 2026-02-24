@@ -2,23 +2,26 @@
   <ul class="list-unstyled">
     <li *ngFor="let brand of lifeScienceBrands" [ngClass]="{'active-brand': brand.open}">
       <div class="brand-title" (click)="toggleBrand(brand)">
-        <h6 class="m-0" >{{ brand.name }}</h6>
-        <img *ngIf="brand.products?.length"
-             src="images/vertical/vertical-categ-icons/arrow-icon-black.svg"
-             alt="arrow"
-             class="arrow"
-             [ngClass]="{ rotate: brand.open }" />
+        <h6 class="m-0">{{ brand.name }}</h6>
+        <img *ngIf="brand.products?.length" src="images/vertical/vertical-categ-icons/arrow-icon-black.svg" alt="arrow"
+          class="arrow" [ngClass]="{ rotate: brand.open }" />
       </div>
 
       <ul *ngIf="brand.open">
-        <li *ngFor="let product of brand.products"
-            class="brand-product"
-            [ngClass]="{ active: product.active }"
-            (click)="goToProduct(product.id, $event)">
+        @for (product of brand.products; track $index) {
+        @if (product.id) {
+        <li class="brand-product" [ngClass]="{ active: product.active }" (click)="goToProduct(product.id, $event)">
           <a href="javascript:void(0)" class="text-dark text-decoration-none">
             {{ product.name }}
           </a>
         </li>
+        } @else {
+        <li class="brand-product" (click)="openDownloadModal(product.file)">
+          <a href="javascript:void(0)" class="text-dark text-decoration-none">
+            Accessories
+          </a>
+          }
+          }
       </ul>
     </li>
   </ul>
