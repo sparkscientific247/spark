@@ -27,7 +27,7 @@ export class CompanyProfileModal {
       fullName: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
       phone: ['', Validators.required],
-      companyName: [''],
+      companyName: ['', Validators.required],
       city: [''],
     });
   }

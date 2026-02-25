@@ -42,8 +42,12 @@
 
                     <!-- Company Name -->
                     <div class="mb-3">
-                        <label>Company Name</label>
+                        <label>Company Name *</label>
                         <input class="form-control" formControlName="companyName" placeholder="Enter your Company Name" />
+                         <small class="text-danger"
+                            *ngIf="companyProfileForm.get('companyName')?.touched && companyProfileForm.get('companyName')?.invalid">
+                            Company Name is required
+                        </small>
                     </div>
 
                     <!-- City Name -->
