@@ -4,35 +4,34 @@
       <!-- Banner Slider -->
       <!-- Hero Slider using Slick -->
       <div class="hero-slider">
-        <ngx-slick-carousel
-          #slickModal="slick-carousel"
-          [config]="slickConfig"
-          (init)="onSlickInit()"
-          (afterChange)="onAfterChange($event)"
-        >
-          <div ngxSlickItem *ngFor="let slide of heroSlides" class="slide-item">
-            <div
-              class="banner"
-              [style.backgroundImage]="'url(' + (isMobile ? slide.mobile.bg : slide.desktop.bg) + ')'"
-            >
-              <img
-                [src]="isMobile ? slide.mobile.img : slide.desktop.img"
-                [attr.data-animation]="isMobile ? slide.mobile.animation : slide.desktop.animation"
-                alt="Hero Slide"
-              />
-            </div>
-            <button
-              *ngIf="(isMobile ? slide.mobile.button : slide.desktop.button)"
-              class="hero-btn"
-              [ngClass]="isMobile ? slide.mobile.animation : slide.desktop.animation"
-              [routerLink]="isMobile ? slide.mobile.route : slide.desktop.route"
-              data-aos="pulse"
-              data-aos-delay="500"
-            >
-              {{ isMobile ? slide.mobile.button : slide.desktop.button }}
-            </button>
-          </div>
-        </ngx-slick-carousel>
+     <ngx-slick-carousel class="hero-slider" [config]="slickConfig">
+
+  <div ngxSlickItem *ngFor="let slide of heroSlides">
+    <div class="hero-slide">
+
+      <img
+        *ngIf="!isMobile"
+        [src]="slide.desktop.img"
+        class="hero-img"
+      />
+
+      <img
+        *ngIf="isMobile"
+        [src]="slide.mobile.img"
+        class="hero-img"
+      />
+
+      <a
+        [routerLink]="slide.desktop.route"
+        class="hero-btn"
+      >
+        {{ slide.desktop.button }}
+      </a>
+
+    </div>
+  </div>
+
+</ngx-slick-carousel>
       </div>
     </div>
   </div>

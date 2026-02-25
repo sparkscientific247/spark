@@ -160,15 +160,6 @@
         font-weight: bold;
       }
 
-      .featured-title {
-        font-size: 2rem;
-        margin: 15px 0 5px 0;
-      }
-      .featured-subtitle {
-        font-size: 1rem;
-        margin-bottom: 20px;
-        color: #d1d1e6;
-      }
 
       .read-full-story-btn {
         display: inline-block;
@@ -183,6 +174,24 @@
 
       .read-full-story-btn:hover {
         background-color: #ff0000;
+      }
+      .featured-head{
+        position: absolute;
+        top: 2%;
+          left: 0;
+        right: 0;
+        padding: 30px;
+          .featured-title {
+        font-size: 2rem;
+           color: #fff;
+        margin: 15px 0 5px 0;
+      }
+      .featured-subtitle {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        color: #d1d1e6;
+      }
+
       }
     }
   }

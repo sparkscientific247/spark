@@ -1,1 +1,15 @@
 @import url(../../../blog.scss);
+
+img.banner {
+  height: 550px ;
+
+  margin: auto;
+  width: 100%;
+}
+@media (max-width: 768px) {
+  img.banner {
+    height: 300px;
+    margin: auto;
+    width: 100%;
+  }
+}

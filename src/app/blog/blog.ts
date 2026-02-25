@@ -20,7 +20,7 @@ export class Blog implements OnInit {
     {
       id: 2,
       title: 'Western Blot Reproducibility Issues',
-      subtitle: '2. Why Results Vary and How to Address Them',
+      subtitle: 'Why Results Vary and How to Address Them',
       date: 'Feb 21, 2026',
       slug: 'western-blot-reproducibility-issues-why-results-vary-and-how-to-address-them'
     },

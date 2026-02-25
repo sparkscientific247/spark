@@ -429,54 +429,48 @@
   }
 }
 
-.hero-slider {
+
+.hero-slide {
+  position: relative;
+.hero-img {
   width: 100%;
-  overflow: hidden;
-
-  .banner {
-    height: 500px;
-    width: 100%;
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    overflow: hidden;
-
-    img {
-      position: absolute;
-      bottom: 10%;
-      left: 7%;
-      width: 85%;
-      opacity: 0; // start invisible
-      filter: blur(40px); // start blurred
-      transform: scale(1.1);
-      z-index: 2;
-      pointer-events: none;
-
-      &.animate.blur-top {
-        animation: blurTopFade 3s ease forwards;
-      }
-      &.animate.blur-bottom {
-        animation: blurBottomFade 3s ease forwards;
-      }
-      &.animate.blur-left {
-        animation: blurLeftFade 3s ease forwards;
-      }
-      &.animate.blur-right {
-        animation: blurRightFade 3s ease forwards;
-      }
-    }
-  }
-
-
-
-}
-.hero-slider .slick-active img {
-  opacity: 1;
+  display: block;
 }
 
+.hero-btn {
+  position: absolute;
+  bottom:6%;
+  left:5%;
+  background: #000;
+      text-transform: uppercase;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 44px;
+  text-decoration: none;
+}
+}
+/* Slick dots styling with ::ng-deep for Angular view encapsulation */
+:host ::ng-deep .slick-dots {
+  bottom: 15px !important;
+  display: flex !important;
+  justify-content: center;
+  gap: 0px;
+  margin-top: 20px;
+}
+:host ::ng-deep .slick-dots li{
+      margin: 0 0px;
+}
+:host ::ng-deep .slick-dots li button:before {
+  font-size: 13px !important;
+  color: #000; /* default color */
+}
+
+:host ::ng-deep .slick-dots li.slick-active button:before {
+  color:#ff0020 !important; /* active dot color */
+}
+.slick-dots li button:before{
+  font-size: 13px;
+}
 /* Slick slider next arrow */
 .slick-next.slick-arrow {
   right: 20px !important; /* Move arrow 20px from the right edge */
@@ -503,7 +497,7 @@
 }
 
 ::ng-deep .slick-next {
-  right: 20px;
+  right: 10px;
 }
 ::ng-deep .slick-prev:before,
 ::ng-deep .slick-next:before {
@@ -513,116 +507,14 @@
 }
 
 ::ng-deep .slick-prev {
-  left: 20px;
-}
-.hero-btn {
-  position: absolute;
-  bottom: 9%;
-  left: 11%;
-  background-color: #333;
-  color: #fff;
-  font-size: 16px;
-  border: none;
-  font-weight: 300;
-  padding: 9px 28px;
-  z-index: 3;
-  text-transform: uppercase;
-  border-radius: 20px;
-  cursor: pointer;
-
-  /* Start invisible */
-  opacity: 0;
-
-  /* Smooth hover effect */
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  left: 10px;
 }
 
-.hero-btn.animate {
-  /* Slow entrance: 2.5s duration + smooth easing + small delay */
-  animation: buttonFadeInUp 2.5s cubic-bezier(0.25, 1, 0.5, 1) 0.3s forwards;
-}
 
-@keyframes buttonFadeInUp {
-  0% {
-    opacity: 0;
-    transform: translateY(100px); /* start lower for more dramatic effect */
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-.hero-btn:hover {
-  transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
-}
-
-/* Animations */
-@keyframes blurTopFade {
-  0% {
-    opacity: 0;
-    transform: translateY(-150px) scale(1.1);
-    filter: blur(40px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0);
-  }
-}
-
-@keyframes blurBottomFade {
-  0% {
-    opacity: 0;
-    transform: translateY(150px) scale(1.1);
-    filter: blur(40px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0);
-  }
-}
-
-@keyframes blurLeftFade {
-  0% {
-    opacity: 0;
-    transform: translateX(-150px) scale(1.1);
-    filter: blur(40px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateX(0) scale(1);
-    filter: blur(0);
-  }
-}
-
-@keyframes blurRightFade {
-  0% {
-    opacity: 0;
-    transform: translateX(150px) scale(1.1);
-    filter: blur(40px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateX(0) scale(1);
-    filter: blur(0);
-  }
-}
 
 /* Responsive */
-@media (max-width: 768px) {
-  .hero-slider .banner {
-    height: 350px;
 
-    img {
-      bottom: 10%;
-      left: 2%;
-      width: 90%;
-    }
-  }
-}
 
 @media (max-width: 480px) {
   .barnds-logos .slick-slide img {

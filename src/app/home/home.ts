@@ -14,103 +14,94 @@ declare var $: any; // jQuery
 export class Home implements OnInit {
   isMobile: boolean = window.innerWidth <= 768;
 
-  // ================= HERO SLIDES =================
-  heroSlides = [
+heroSlides = [
     {
       desktop: {
-        bg: 'images/h-slider/spark_bg_01.png',
-        img: 'images/h-slider/spark_info_01.png',
-        animation: 'blur-top',
+        img: 'images/home-banners 24-02/Spark Banner_0001.png',
         button: 'Know More',
         route: '/general-lab-instruments',
       },
       mobile: {
-        bg: 'images/h-slider/spark_bg-mobile_01.png',
-        img: 'images/h-slider/spark_info_mobile_01.png',
-        animation: 'blur-top',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0001.png',
         button: 'Know More',
         route: '/general-lab-instruments',
       },
     },
     {
       desktop: {
-        bg: 'images/h-slider/spark_bg_02.png',
-        img: 'images/h-slider/spark_info_02.png',
-        animation: 'blur-left',
-        button: 'Know More',
-        route: '/columns-and-consumables',
-      },
-      mobile: {
-        bg: 'images/h-slider/spark_bg-mobile_02.png',
-        img: 'images/h-slider/spark_info_mobile_02.png',
-        animation: 'blur-top',
-        button: 'Know More',
-        route: '/columns-and-consumables',
-      },
-    },
-    {
-      desktop: {
-        bg: 'images/h-slider/spark_bg_03.png',
-        img: 'images/h-slider/spark_info_03.png',
-        animation: 'blur-right',
+        img: 'images/home-banners 24-02/Spark_Banners_0002.png',
         button: 'Know More',
         route: '/life-sciences',
       },
       mobile: {
-        bg: 'images/h-slider/spark_bg-mobile_03.png',
-        img: 'images/h-slider/spark_info_mobile_03.png',
-        animation: 'blur-top',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0002.png',
         button: 'Know More',
         route: '/life-sciences',
       },
     },
     {
       desktop: {
-        bg: 'images/h-slider/spark_bg_04.png',
-        img: 'images/h-slider/spark_info_04.png',
-        animation: 'blur-bottom',
+        img: 'images/home-banners 24-02/Spark_Banner_0003.png',
+        button: 'Know More',
+       route: '/columns-and-consumables',
+      },
+      mobile: {
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0003.png',
+        button: 'Know More',
+        route: '/columns-and-consumables',
+
+      },
+    },
+    {
+      desktop: {
+        img: 'images/home-banners 24-02/Spark_Banner_0004.png',
         button: 'Know More',
         route: '/bulk-media',
       },
       mobile: {
-        bg: 'images/h-slider/spark_bg-mobile_04.png',
-        img: 'images/h-slider/spark_info_mobile_04.png',
-        animation: 'blur-top',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0004.png',
         button: 'Know More',
         route: '/bulk-media',
       },
     },
     {
       desktop: {
-        bg: 'images/home-page/banners/ly-bg.png',
-        img: 'images/home-page/banners/ly-content.png',
-        animation: 'blur-left',
+        img: 'images/home-banners 24-02/Spark Banner -0000.png',
         button: 'Know More',
         route: '/lyo-series',
       },
       mobile: {
-        bg: 'images/home-page/banners/ly-bg-m.png',
-        img: 'images/home-page/banners/ly-content-m.png',
-        animation: 'blur-top',
+        img: 'images/home-banners 24-02/Spark banner Mobile -0000.png',
         button: 'Know More',
         route: '/lyo-series',
       },
-    },
+    }
   ];
 
-  // ================= HERO SLICK CONFIG =================
-  slickConfig = {
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    autoplay: true,
-    autoplaySpeed: 9000,
-    dots: false,
-    arrows: true,
-    infinite: true,
-    fade: true,
-    pauseOnHover: false,
-    cssEase: 'ease-in-out',
-  };
+ slickConfig = {
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  autoplay: true,
+  autoplaySpeed: 9000,
+  infinite: true,
+  fade: true,
+  pauseOnHover: false,
+  cssEase: 'ease-in-out',
+
+  // Default (Desktop)
+  dots: true,
+  arrows: false,
+
+  responsive: [
+    {
+      breakpoint: 768, // Mobile
+      settings: {
+        dots: false,
+        arrows: true
+      }
+    }
+  ]
+};
 
   // ================= BRAND SLIDERS =================
   topBrands: string[] = [
@@ -194,33 +185,10 @@ export class Home implements OnInit {
   // ================= HERO SLICK EVENTS =================
   onSlickInit(): void {
     setTimeout(() => {
-      this.animateCurrentSlide(0);
     }, 100);
   }
 
-  onAfterChange(event: any): void {
-    this.animateCurrentSlide(event.currentSlide);
-  }
 
-  // ================= HERO ANIMATION =================
-  private animateCurrentSlide(index: number): void {
-    // Animate images
-    const images = document.querySelectorAll<HTMLImageElement>('.hero-slider img');
-    images.forEach((img, i) => {
-      img.classList.remove('animate', 'blur-top', 'blur-left', 'blur-right', 'blur-bottom');
-      if (i === index) {
-        const animation = img.getAttribute('data-animation');
-        if (animation) img.classList.add('animate', animation);
-      }
-    });
-
-    // Animate buttons
-    const buttons = document.querySelectorAll<HTMLButtonElement>('.hero-btn');
-    buttons.forEach((btn, i) => {
-      btn.classList.remove('animate'); // reset all buttons
-      if (i === index) btn.classList.add('animate'); // animate current slide's button
-    });
-  }
 
   // ================= ROUTING =================
   goToNewsEvents(): void {

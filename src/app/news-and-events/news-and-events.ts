@@ -33,6 +33,30 @@ export class NewsAndEvents implements OnInit {
   items: NewsEvent[] = [
     {
       id: 1,
+      title: 'PHARMALAB CHEM EXPO - INDORE',
+      category: 'General Lab Instruments',
+      date: ' Feb 5-7, 2026',
+      image: '/images/news-and-events-expo/Pharma chem expo indore-58.jpeg',
+      location: 'Indore',
+    },
+    {
+      id: 2,
+      title: 'PHARMALAB CHEM EXPO - INDORE',
+      category: 'Columns & Consumables',
+      date: 'Feb 5-7, 2026',
+      image: '/images/news-and-events-expo/Pharma chem expo indore-59.jpeg',
+      location: 'Indore',
+    },
+    {
+      id: 3,
+      title: 'PHARMALAB CHEM EXPO - INDORE',
+      category: 'Lifesciences',
+      date: 'Feb 5-7, 2026',
+      image: '/images/news-and-events-expo/Pharma chem expo indore-60.jpeg',
+      location: 'Indore',
+    },
+    {
+      id: 4,
       title: 'PHARMALAB CHEM EXPO - VIZAG',
       category: 'General Lab Instruments',
       date: 'Jan 6-8, 2026',
@@ -40,25 +64,23 @@ export class NewsAndEvents implements OnInit {
       location: 'Vizag',
     },
     {
-      id: 2,
+      id: 5,
       title: 'PHARMALAB CHEM EXPO - VIZAG',
       category: 'Lifesciences',
       date: 'Jan 6–8, 2026',
       image: '/images/news-and-events-expo/Vizag Pharmalab Chem Expo - 1.jpg',
       location: 'Vizag',
-
     },
     {
-      id: 3,
+      id: 6,
       title: 'PHARMALAB CHEM EXPO - VIZAG',
       category: 'Columns & Consumables',
       date: 'Jan 6–8, 2026',
       image: '/images/news-and-events-expo/Vizag Pharmalab Chem Expo - 2.jpg',
       location: 'Vizag',
-
     },
     {
-      id: 4,
+      id: 7,
       title: 'SPSI MACRO 2025',
       category: 'General Lab Instruments',
       date: 'Dec 15–18, 2025',
@@ -66,7 +88,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Kolkata',
     },
     {
-      id: 5,
+      id: 8,
       title: 'CELL BIOLOGY CONFERENCE & SYMPOSIUM',
       category: 'Lifesciences',
       date: 'Dec 7–9, 2025',
@@ -75,7 +97,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Uttar Pradesh',
     },
     {
-      id: 6,
+      id: 9,
       title: 'PURIFY 25',
       category: 'Columns & Consumables',
       date: 'Dec 5, 2025',
@@ -83,7 +105,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Hyderabad',
     },
     {
-      id: 6,
+      id: 10,
       title: 'CPHI PMEC',
       category: 'General Lab Instruments',
       date: 'Nov 25–27, 2025',
@@ -91,7 +113,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Delhi',
     },
     {
-      id: 7,
+      id: 11,
       title: 'CPHI PMEC',
       category: 'Lifesciences',
       date: 'Nov 25–27, 2025',
@@ -99,7 +121,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Delhi',
     },
     {
-      id: 8,
+      id: 12,
       title: 'CPHI PMEC',
       category: 'Columns & Consumables',
       date: 'Nov 25–27, 2025',
@@ -107,7 +129,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Delhi',
     },
     {
-      id: 9,
+      id: 13,
       title: 'IISc Table Show',
       category: 'General Lab Instruments',
       date: 'Nov 20, 2025',
@@ -115,7 +137,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Bangalore',
     },
     {
-      id: 10,
+      id: 14,
       title: 'PHARMALAB CHEM EXPO - VAPI',
       category: 'General Lab Instruments',
       date: 'Nov 6–8, 2025',
@@ -123,7 +145,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Gujarat',
     },
     {
-      id: 11,
+      id: 15,
       title: 'PHARMALAB CHEM EXPO - VAPI',
       category: 'Columns & Consumables',
       date: 'Nov 6–8, 2025',
@@ -131,7 +153,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Gujarat',
     },
     {
-      id: 12,
+      id: 16,
       title: 'PHARMALAB CHEM EXPO - VAPI',
       category: 'Lifesciences',
       date: 'Nov 6–8, 2025',
@@ -139,7 +161,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Gujarat',
     },
     {
-      id: 13,
+      id: 17,
       title: 'ANALYTICA LAB INDIA',
       category: 'Columns & Consumables',
       date: 'Sep 18–20, 2025',
@@ -147,7 +169,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Hyderabad',
     },
     {
-      id: 14,
+      id: 18,
       title: 'ANALYTICA LAB INDIA',
       category: 'General Lab Instruments',
       date: 'Sep 18–20, 2025',
@@ -155,7 +177,7 @@ export class NewsAndEvents implements OnInit {
       location: 'Hyderabad',
     },
     {
-      id: 15,
+      id: 19,
       title: 'ANALYTICA LAB INDIA',
       category: 'Lifesciences',
       date: 'Sep 18–20, 2025',
@@ -164,21 +186,19 @@ export class NewsAndEvents implements OnInit {
     },
   ];
 
- constructor(
+  constructor(
     private router: Router,
-    private seoService: Seo
+    private seoService: Seo,
   ) {}
-
-
 
   ngOnInit(): void {
     // seo
     this.seoService.updateSeo(
-  'News & Events | Spark Scientific Updates & Exhibitions',
-  'Stay updated on the latest news, product launches, trade shows, and industry events featuring Spark Scientific and its scientific equipment solutions.',
-  'scientific events, lab industry news, Spark Scientific updates, exhibitions India, Spark Scientific',
-  'https://sparksci.in/news-and-events'
-);
+      'News & Events | Spark Scientific Updates & Exhibitions',
+      'Stay updated on the latest news, product launches, trade shows, and industry events featuring Spark Scientific and its scientific equipment solutions.',
+      'scientific events, lab industry news, Spark Scientific updates, exhibitions India, Spark Scientific',
+      'https://sparksci.in/news-and-events',
+    );
 
     // Initialize AOS
 
@@ -218,12 +238,12 @@ export class NewsAndEvents implements OnInit {
       .filter(
         (i) =>
           this.selectedCategory === 'all' ||
-          i.category === this.selectedCategory
+          i.category === this.selectedCategory,
       )
       .filter(
         (i) =>
           i.title.toLowerCase().includes(text) ||
-          i.category.toLowerCase().includes(text)
+          i.category.toLowerCase().includes(text),
       );
   }
 

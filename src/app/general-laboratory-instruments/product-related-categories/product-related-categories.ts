@@ -13,8 +13,8 @@ declare var $: any;
 export class ProductRelatedCategories implements AfterViewInit {
   @Input() categories: any[] = [];
   @Input() isLifeSciencePage: boolean = false;
-  lifeScienceProducts: any[] = [];
-  filteredCategories: any[] = [];  // ✅ filtered list for General Lab
+ lifeScienceProducts: any[] = [];
+filteredCategories: any[] = [];
 
   constructor(private router: Router,
     private route: ActivatedRoute,

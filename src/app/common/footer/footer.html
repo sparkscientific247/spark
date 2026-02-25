@@ -117,11 +117,10 @@
         <ul class="list-unstyled">
           <li>
             <p class="mb-1 my-class">
-                Plot No - 5A/10-11, 2nd Floor,
-               IDA Nacharam Road No. 1,<br />
-                Nacharam - Chilka Nagar Road<br />
-                Hyderabad – 500076<br />
-                Telangana
+              Plot No - 5A/10-11, 2nd Floor, IDA Nacharam Road No. 1,<br />
+              Nacharam - Chilka Nagar Road<br />
+              Hyderabad – 500076<br />
+              Telangana
             </p>
           </li>
           <li>
@@ -158,20 +157,19 @@
       </div>
     </div>
 
-    <div class="floating-contact">
-      <a
-        href="https://wa.me/918121248484"
-        target="_blank"
-        class="icon whatsapp"
-        aria-label="WhatsApp"
-      >
-        <i class="fab fa-whatsapp"></i>
-      </a>
+  <div class="floating-contact" [class.scrolled]="scrolled">
+  <a href="https://wa.me/918121248484" target="_blank" class="icon whatsapp" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
-      <a href="tel:+918121248484" class="icon phone" aria-label="Call">
-        <i class="fas fa-phone"></i>
-      </a>
-    </div>
+  <a href="tel:+918121248484" class="icon phone" aria-label="Call">
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <button class="back-to-top" (click)="scrollToTop()" >
+    <i class="fas fa-arrow-up"></i>
+  </button>
+</div>
   </div>
 </footer>
 <div class="bottom-footer">

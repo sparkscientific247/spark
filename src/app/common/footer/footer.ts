@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, HostListener} from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { NotificationService } from '../../services/notification-service';
 import { FormService } from '../../services/form-service';
@@ -41,6 +41,31 @@ export class Footer {
     link.href = '/images/SSPL-Company-Profile-file.pdf';
     link.download = 'SSPL-Company-Profile-file.pdf';
     link.click();
+  }
+
+   showButton = false;
+  scrolled = false; // controls floating-contact move
+  // Show button when scrolled down
+  @HostListener('window:scroll', [])
+  onWindowScroll() {
+    const floatingDiv = document.querySelector('.floating-contact') as HTMLElement;
+    const backToTopBtn = document.querySelector('.floating-contact .back-to-top') as HTMLElement;
+
+    if (floatingDiv) {
+      // Move div up by 60px when user scrolls
+      floatingDiv.style.bottom = window.pageYOffset > 40 ? '80px' : '20px';
+    }
+
+    if (backToTopBtn) {
+      // Show Back-to-Top button after 40px scroll
+      backToTopBtn.style.display = window.pageYOffset > 40 ? 'flex' : 'none';
+    }
+  }
+
+
+  // Scroll to top smoothly
+  scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
 }
