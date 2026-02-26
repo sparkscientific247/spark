@@ -19,6 +19,7 @@ constructor(
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -56,5 +57,11 @@ constructor(
         });
       }
     });
+  }
+   setSEO() {
+    const title = 'Nano-Micro Chromatography Columns | Spark Scientific';
+    const description = 'Discover Nano-Micro HPLC and specialty chromatography columns. Spark Scientific offers authentic products with professional technical assistance.';
+    const keywords = 'ChromCore reversed-phase columns, ChromCore C18 columns, ChromCore AQ C18 column, ChromCore Polar C18 column, ChromCore 120 C18-T column,Normal phase HILIC columns, ChromCore NH2 HILIC column, High-purity porous silica particles, High-efficiency HPLC columns, Preparative chromatography columns, Semi-preparative LC columns, Chiral LC columns for enantiomer separation, Coated chiral chromatography column, Bonded chiral chromatography column, Sample preparation SPE products, Solid-phase extraction (SPE) columns';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

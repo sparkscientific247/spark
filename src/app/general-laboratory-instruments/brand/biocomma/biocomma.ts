@@ -21,6 +21,7 @@ export class Biocomma {
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
     this.dataService.setCanonicalUrl(window.location.href);
+   this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -58,5 +59,12 @@ export class Biocomma {
         });
       }
     });
+  }
+
+   setSEO() {
+    const title = 'Biocomma Chromatography Columns Supplier | Spark Scientific';
+    const description = 'Buy Biocomma ion exchange and protein purification columns from Spark Scientific. Trusted supplier for research and industrial laboratories.';
+    const keywords = 'Lab Filtration Consumables, Sample Preparation Products, SPE QuEChERS Kits, Nucleic Acid Extraction Columns, Oligonucleotide Synthesis Solutions, Chromatography Mass Spectrometry Columns, Proteomics Consumables, Bioprocess Consumables, Laboratory Filtration Products, Disposable Erlenmeyer Flasks, Microporous Filtration Membranes, Solid Phase Extraction Cartridges, Biological Sample Collection Kits, Gene Detection Consumables, Protein Purification Columns';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

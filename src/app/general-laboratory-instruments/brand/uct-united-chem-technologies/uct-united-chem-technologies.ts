@@ -20,6 +20,7 @@ export class UctUnitedChemTechnologies {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -57,5 +58,11 @@ export class UctUnitedChemTechnologies {
         });
       }
     });
+  }
+   setSEO() {
+    const title = 'UCT SPE Columns & Sample Prep Solutions | Spark Scientific';
+    const description = 'Order UCT solid phase extraction (SPE) columns and sample prep products. Spark Scientific ensures reliable supply and expert lab support.';
+    const keywords = 'HPLC columns from UCT, Vacuum extraction manifolds, Positive pressure sample prep manifold, PFAS extraction solutions, Derivatization reagents for sample prep, GC liners deactivated with silane, Selectra HPLC columns, Beta-glucuronidase enzyme (SelectraZyme), Forensic toxicology testing kits, Analytical toxicology kits, Environmental sample preparation, Clinical sample prep solutions, Forensic analytical chemistry, Agricultural residue testing, Specialty chemical manufacturing, Organosilane chemistry';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

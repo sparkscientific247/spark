@@ -15,6 +15,7 @@ export class VDSOptilab {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -31,5 +32,11 @@ export class VDSOptilab {
 
   scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+   setSEO() {
+    const title = 'VDS Optilab RI Detectors & Solutions | Spark Scientific';
+    const description = 'Get high-performance VDS Optilab refractive index detectors for precise analysis. Spark Scientific provides trusted chromatography instruments and support.';
+    const keywords = 'VDS Optilab, VDS Optilab HPLC columns, VDSpher silica gel columns, VDSpher Classic phase, VDSpher PUR phase, OptiAqua columns, Preparative chromatography columns VDS Optilab, Semi-preparative HPLC columns VDS Optilab, Analytical HPLC columns VDS Optilab, Ion exchange chromatography VDSpher, Normal phase chromatography VDS Optilab';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

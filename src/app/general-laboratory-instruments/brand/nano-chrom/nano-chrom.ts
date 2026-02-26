@@ -15,6 +15,7 @@ export class NanoChrom {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO() ;
   }
 
   scrollTo(sectionId: string) {
@@ -31,5 +32,12 @@ export class NanoChrom {
 
   scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+   setSEO() {
+    const title = 'NanoChrom HPLC Columns Supplier | Spark Scientific';
+    const description = 'Get NanoChrom high-performance HPLC columns from Spark Scientific. Premium chromatography solutions for research and pharma labs.';
+    const keywords = 'NanoChrom Technologies, NanoChrom chromatography consumables, HPLC column manufacturer, UHPLC column supplier, ChromCore LC columns, ChromCore reversed-phase columns, ChromCore normal phase columns, ChromCore HILIC columns, ChromCore ion exchange columns, ChromCore application-specific columns, ChromCore UHPLC columns, ChromCore silica columns, ChromCore NH2 columns, ChromCore sugar columns, BioCore chromatography columns, Biopharmaceutical separation columns, Protein, peptide, oligonucleotide separation';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

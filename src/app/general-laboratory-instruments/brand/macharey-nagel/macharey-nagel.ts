@@ -19,6 +19,7 @@ export class MachareyNagel {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -56,5 +57,11 @@ export class MachareyNagel {
         });
       }
     });
+  }
+   setSEO() {
+    const title = 'Macherey-Nagel Columns & Consumables | Spark Scientific';
+    const description = 'Explore Macherey-Nagel chromatography columns and lab consumables. Spark Scientific delivers authentic products with reliable technical assistance.';
+    const keywords = 'MACHEREY-NAGEL, MACHEREY-Nagel analytical chemistry, Filtration products MACHEREY-NAGEL, Chromatography consumables, HPLC columns MACHEREY-NAGEL, GC columns MACHEREY-NAGEL, SPE columns MN-net, Filter membranes MN-net, Test strips water analysis MACHEREY-NAGEL, Rapid test papers MACHEREY-NAGEL, Bioanalysis kits MACHEREY-NAGEL, DNA purification kits, Protein purification, Water analysis test kits';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

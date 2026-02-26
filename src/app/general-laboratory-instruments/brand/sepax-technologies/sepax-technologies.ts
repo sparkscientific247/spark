@@ -21,6 +21,7 @@ constructor(
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this. setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -58,5 +59,11 @@ constructor(
         });
       }
     });
+  }
+   setSEO() {
+    const title = 'Sepex Technologies HPLC Columns | Spark Scientific';
+    const description = 'Explore Sepex Technologies chromatography columns for accurate analysis. Spark Scientific delivers premium lab solutions with expert service.';
+    const keywords = 'Bioseparation, Chromatography Columns, HPLC Columns, Process Chromatography, Preparative Chromatography, Analytical Chromatography, Bulk Chromatography Media, Resin Manufacturing, Size Exclusion Chromatography (SEC), Ion Exchange Chromatography (IEX), Hydrophobic Interaction Chromatography (HIC), Affinity Chromatography, Mixed-Mode Chromatography, Reversed Phase (RP) Chromatography, Surface Chemistry, Ligand Immobilization';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

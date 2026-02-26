@@ -15,6 +15,7 @@ export class PolyLc {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -31,5 +32,11 @@ export class PolyLc {
 
   scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+   setSEO() {
+    const title = 'PolyLC HPLC Columns & Consumables | Spark Scientific';
+    const description = 'Get PolyLC specialty HPLC columns for advanced separations. Spark Scientific offers genuine products with fast response and technical support.';
+    const keywords = 'PolyLC, HPLC columns, Bioseparation columns, Hydrophilic interaction chromatography (HILIC), Hydrophobic interaction chromatography (HIC), Ion exchange chromatography, Size exclusion chromatography (SEC), Chromatography resins, Portable HPLC system, On-site HPLC, Hemoglobin variant analysis ,PolyLC, Peptide mapping, Protein purification, Monoclonal antibody characterization, Oligonucleotide / DNA analysis';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }

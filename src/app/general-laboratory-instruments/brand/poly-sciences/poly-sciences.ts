@@ -14,6 +14,7 @@ export class PolySciences {
     this.dataService.setCanonicalUrl(window.location.href);
     // Scroll to top when the component loads
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.setSEO();
   }
 
   scrollTo(sectionId: string) {
@@ -30,5 +31,11 @@ export class PolySciences {
 
   scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+   setSEO() {
+    const title = 'Poly Sciences Laboratory Products | Spark Scientific';
+    const description = 'Shop Poly Sciences analytical and laboratory consumables at Spark Scientific. Quality products for research, pharma, and industrial labs.';
+    const keywords = 'Polysciences, Inc, Specialty chemicals, Fine chemicals manufacturer, Custom synthesis, Contract manufacturing, Laboratory reagents, High purity monomers, High purity polymers, Microspheres & particles, Polymer microspheres, Fluorescent microspheres, Polystyrene microspheres , Silica microspheres , Carboxylate microspheres, Sulfate microspheres , Amino-functional microspheres , Magnetic microparticles ,Fluoresbrite® fluorescent particles , Biodegradable polymers,Polysciences, Specialty monomer synthesis';
+    this.dataService.updatemeta(title, description, keywords);
   }
 }
