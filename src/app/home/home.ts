@@ -15,40 +15,52 @@ export class Home implements OnInit {
   isMobile: boolean = window.innerWidth <= 768;
 
 heroSlides = [
-    {
+  {
       desktop: {
-        img: 'images/home-banners 24-02/Spark Banner_0001.png',
+        img: 'images/home-banners 24-02/Spark Banner -0000.png',
         button: 'Know More',
-        route: '/general-lab-instruments',
+        route: '/lyo-series',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0001.png',
+        img: 'images/home-banners 24-02/Spark banner Mobile -0000 (2).png',
         button: 'Know More',
-        route: '/general-lab-instruments',
+        route: '/lyo-series',
       },
     },
     {
       desktop: {
         img: 'images/home-banners 24-02/Spark_Banners_0002.png',
         button: 'Know More',
-        route: '/life-sciences',
+        route: '/general-lab-instruments',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0002.png',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_011.png',
         button: 'Know More',
-        route: '/life-sciences',
+        route: '/general-lab-instruments',
       },
     },
     {
       desktop: {
         img: 'images/home-banners 24-02/Spark_Banner_0003.png',
         button: 'Know More',
-       route: '/columns-and-consumables',
+         route: '/columns-and-consumables',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0003.png',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_012.png',
         button: 'Know More',
-        route: '/columns-and-consumables',
+         route: '/columns-and-consumables',
+      },
+    },
+    {
+      desktop: {
+        img: 'images/home-banners 24-02/Spark Banner_0001.png',
+        button: 'Know More',
+      route: '/life-sciences',
+      },
+      mobile: {
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0001.png',
+        button: 'Know More',
+        route: '/life-sciences',
 
       },
     },
@@ -59,21 +71,9 @@ heroSlides = [
         route: '/bulk-media',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0004.png',
+        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0014.png',
         button: 'Know More',
         route: '/bulk-media',
-      },
-    },
-    {
-      desktop: {
-        img: 'images/home-banners 24-02/Spark Banner -0000.png',
-        button: 'Know More',
-        route: '/lyo-series',
-      },
-      mobile: {
-        img: 'images/home-banners 24-02/Spark banner Mobile -0000.png',
-        button: 'Know More',
-        route: '/lyo-series',
       },
     }
   ];
@@ -92,15 +92,15 @@ heroSlides = [
   dots: true,
   arrows: false,
 
-  responsive: [
-    {
-      breakpoint: 768, // Mobile
-      settings: {
-        dots: false,
-        arrows: true
-      }
-    }
-  ]
+  // responsive: [
+  //   {
+  //     breakpoint: 768, // Mobile
+  //     settings: {
+  //       dots: false,
+  //       arrows: true
+  //     }
+  //   }
+  // ]
 };
 
   // ================= BRAND SLIDERS =================
