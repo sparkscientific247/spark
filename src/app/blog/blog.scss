@@ -219,3 +219,24 @@
 }
 
 }
+
+@media (max-width: 602px) {
+       .blog-list-item .post-date{
+          width: 100% !important;
+        }
+        .featured-image-container {
+          height: 350px !important;
+        }
+        .featured-title{
+          font-size: 22px !important;
+        }
+        .featured-content{
+              bottom: 24px !important;
+        }
+        .featured-image{
+          height: 350px !important;
+        }
+        .featured-blog-post{
+          margin-bottom: 50px !important;
+        }
+      }

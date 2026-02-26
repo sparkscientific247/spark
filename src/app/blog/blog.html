@@ -31,7 +31,7 @@
       </div>
       <div class="blog-content">
       <div class="row">
-        <div class="col-lg-5 col-md-12">
+        <div class="col-lg-5 col-md-12 order-2 order-lg-1">
           <div class="blog-list">
             <div
               *ngFor="let post of paginatedPosts"
@@ -79,7 +79,7 @@
           <!-- End Pagination -->
         </div>
 
-        <div class="col-lg-7 col-md-12">
+        <div class="col-lg-7 col-md-12 order-1 order-lg-2">
           <div *ngIf="featuredPost" class="featured-blog-post">
             <div class="featured-image-container">
                 <a [routerLink]="['/blog', 'organoids-and-spheroids-powerful-3D-cell-culture-models-revolutionizing-modern-biology']" >
