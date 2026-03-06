@@ -79,62 +79,31 @@
                     }
                 ]
             },
-  {
+{
     "name": "Stirring Capacity",
     "value": [
-      {
-        "key": "Max Volume",
-        "value": "20 L (H₂O)"
-      },
-      {
-        "key": "Power",
-        "value": "70 W"
-      },
-      {
-        "value": "Overload detection system"
-      },
-      {
-        "value": "Stable, quiet operation"
-      }
+      { "key": "Max Volume", "value": "20 L (H₂O)" },
+    { "key": "Power", "value": "70 W" },
+    { "key": "Protection", "value": "Overload detection system" },
+    { "key": "Performance", "value": "Stable, quiet operation" }
     ]
   },
   {
     "name": "Physical Specifications",
     "value": [
-      {
-        "key": "Dimensions",
-        "value": "83 × 220 × 186 mm"
-      },
-      {
-        "key": "Weight",
-        "value": "2.8 kg"
-      },
-      {
-        "key": "Chuck Range",
-        "value": "0.5–10 mm"
-      },
-      {
-        "value": "Space-saving compact structure"
-      }
+     { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
+    { "key": "Weight", "value": "2.8 kg" },
+    { "key": "Chuck Range", "value": "0.5–10 mm" },
+    { "key": "Design", "value": "Space-saving compact structure" }
     ]
   },
   {
     "name": "Power & Safety",
     "value": [
-      {
-        "key": "Power Supply",
-        "value": "100–240V, 50/60Hz"
-      },
-      {
-        "value": "Overload protection"
-      },
-      {
-        "key": "Protection Class",
-        "value": "IP21 certified"
-      },
-      {
-        "value": "Reliable for continuous use"
-      }
+       { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+    { "key": "Safety Feature", "value": "Overload protection" },
+    { "key": "Protection Class", "value": "IP21 certified" },
+    { "key": "Operation", "value": "Reliable for continuous use" }
     ]
   }
   ],

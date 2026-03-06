@@ -79,36 +79,34 @@
                     }
                 ]
             },
-    {
-      "name": "Stirring Capacity",
-      "value": [
-        { "key": "Max Volume", "value": "20 L (H₂O)" },
-        { "key": "Speed Accuracy", "value": "±3 rpm" },
-        { "key": "Protection", "value": "Overload detection system" },
-        { "key": "Performance", "value": "Quiet and stable operation" }
-      ]
-    },
-    {
-      "name": "Physical Specifications",
-      "value": [
-        { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
-        { "key": "Weight", "value": "2.8 kg" },
-        { "key": "Chuck Range", "value": "0.5–10 mm" },
-        { "key": "Design", "value": "Compact, space-saving structure" }
-      ]
-    },
-    {
-      "name": "Power & Safety",
-      "value": [
-        { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
-        {
-          "key": "Safety Features",
-          "value": "Overload and overheating protection"
-        },
-        { "key": "Protection Class", "value": "IP21 certified" },
-        { "key": "Operation", "value": "Designed for continuous safe use" }
-      ]
-    }
+{
+    "name": "Stirring Capacity",
+    "value": [
+      { "key": "Max Volume", "value": "20 L (H₂O)" },
+      { "key": "Speed Accuracy", "value": "±3 rpm" },
+      { "key": "Protection", "value": "Overload detection system" },
+      { "key": "Performance", "value": "Quiet and stable operation" }
+    ]
+  },
+  {
+    "name": "Physical Specifications",
+    "value": [
+      { "key": "Dimensions", "value": "83 × 220 × 186 mm" },
+      { "key": "Weight", "value": "2.8 kg" },
+      { "key": "Chuck Range", "value": "0.5–10 mm" },
+      { "key": "Design", "value": "Compact, space-saving structure" }
+    ]
+  },
+  {
+    "name": "Power & Safety",
+    "value": [
+      { "key": "Power Supply", "value": "100–240V, 50/60Hz" },
+      { "key": "Safety Features", "value": "Overload and overheating protection" },
+      { "key": "Protection Class", "value": "IP21 certified" },
+      { "key": "Operation", "value": "Designed for continuous safe use" }
+    ]
+  }
+
   ],
   "id": "os20-pro",
   "sub_category_id": "overhead-stirrers-20-40-70l"

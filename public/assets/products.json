@@ -1379,33 +1379,7 @@
     "keywords": "MX-C, MX-C Cell Disruptor, Microplate Mixer for Laboratory, Lab Microplate Shaker, Digital Microplate Mixer, Microplate Mixer, Mixers & Rotators laboratory equipment, laboratory instruments",
     "description": "The MX-C Cell Disruptor is a flexible Digital Microplate Mixer that is an effective cell disruption "
   },
-  {
-    "id": "sk-r30s-e-tube-rotators",
-    "name": "SK-R30S-E",
-    "sub_category_id": "tube-rotators",
-    "img_path": "SK-R30S-E.jpeg",
-    "alt": "SK-R30S-E",
-    "keywords": "SK-R30S-E , SK-R30S-E Short Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
-    "description": "The SK-R30S-E Short Deck Rocking Rotator is a precision-engineered Tube Rotator designed for "
-  },
-  {
-    "id": "sk-R30l-e-tube-rotators",
-    "name": "SK-R30L-E",
-    "sub_category_id": "tube-rotators",
-    "img_path": "SK-R30L-E.jpeg",
-    "alt": "SK-R30L-E",
-    "keywords": "SK-R30L-E, SK-R30L-E Long Deck Rocking Rotator, Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
-    "description": "The SK-R30L-E Long Deck Rocking Rotator is a versatile Digital Tube Rotator engineered "
-  },
-  {
-    "id": "sk-r30d-e-tube-rotators",
-    "name": "SK-R30D-E",
-    "sub_category_id": "tube-rotators",
-    "img_path": "SK-R30D-E.jpeg",
-    "alt": "SK-R30D-E ",
-    "keywords": "SK-R30D-E, SK-R30D-E Long Deck Double Layer Rocking Rotator, Long Deck Double Layer Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments",
-    "description": "The SK-R30D-E Long Deck Double Layer Rocking Rotator is a high-capacity Digital Tube Rotator "
-  },
+
   {
     "id": "tc2000-g1",
     "name": "TC2000-G1",
@@ -2083,7 +2057,7 @@
   },
   {
     "id": "smart-ib",
-    "name": "Smart+IB",
+    "name": "SmART+IB",
     "sub_category_id": "precision-x-ray",
     "img_path": "Smart-IB.png",
     "alt": "Smart+IB",

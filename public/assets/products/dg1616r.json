@@ -87,11 +87,10 @@
     {
       "name": "Applications",
       "value": [
-      { "value": "Research and Clinical Laboratories"},
-        { "value": "Biomedical Sample Processing" },
-        { "value": "Pharmaceutical Development" },
-        { "value": "Industrial Separation Processes" }
-
+      { "key": "Laboratory Applications", "value": "Research and clinical laboratories" },
+    { "key": "Sample Analysis", "value": "Biomedical sample processing" },
+    { "key": "Drug Development", "value": "Pharmaceutical development" },
+    { "key": "Process Separation", "value": "Industrial separation processes" }
       ]
     }
   ],

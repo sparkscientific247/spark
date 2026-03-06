@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "DDO10 (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
-    "description": "DDO10 Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
-    "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+    "title": " DDO₁₀ (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
+    "description": " DDO₁₀ Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
+    "keywords": " DDO₁₀(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
   },
-  "heading": "DDO10 (Polarographic Type)",
+  "heading": " DDO₁₀ (Polarographic Type)",
   "sub_heading": "Portable Single Parameter",
   "overview": [
-    "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
+    "The DDO₁₀ (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO₁₀ is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO₁₀ features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
   ],
   "product_images": [
     {
@@ -140,6 +140,6 @@
   }
 ]
 ,
-  "id": "ddo10-polarographic",
+  "id": "ddo10-polarographic-type",
   "sub_category_id": "portable-meters-single-parameter"
 }

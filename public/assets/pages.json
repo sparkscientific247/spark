@@ -4857,150 +4857,151 @@
         "id": "dcp-5",
         "sub_category_id": "low-temperature-cooling-circulator"
     },
+   {
+  "meta": {
+    "title": " DDO₁₀ (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
+    "description": " DDO₁₀ Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
+    "keywords": " DDO₁₀(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+  },
+  "heading": " DDO₁₀ (Polarographic Type)",
+  "sub_heading": "Portable Single Parameter",
+  "overview": [
+    "The  DDO₁₀ (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
+  ],
+  "product_images": [
     {
-        "meta": {
-            "title": "DDO10 (Polarographic Type) - Portable Meter | Spark Scientific Pvt Ltd",
-            "description": "DDO10 Portable Dissolved Oxygen Meter (Polarographic) by Spark Scientific Pvt Ltd provides fast and precise oxygen measurement for water testing.",
-            "keywords": "DDO10(Polarographic Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
-        },
-        "heading": "DDO10 (Polarographic Type)",
-        "sub_heading": "Portable Single Parameter",
-        "overview": [
-            "The DDO10 (Polarographic Type) establishes a new standard for Portable Meters (Single Parameter), offering outstanding levels of accuracy specific to the measurement of dissolved oxygen. This advanced handheld laboratory meter is purposefully designed for industry professionals operating in the field of aquaculture, commercial and municipal wastewater treatment, and environmental science looking for the most reliable data as possible when outside the laboratory. The DDO10 is designed for a single parameter and boasts automatic temperature and barometric pressure compensation to bring laboratory-quality precision with you, anywhere. The DDO10 features an IP rating of 57, USB-C for charging, and is designed with a user-friendly interface to operate seamlessly as an intelligent portable meter, striking the ideal balance of laboratory accuracy and field-ready durability."
-        ],
-        "product_images": [
-            {
-                "src": "DDO10.png",
-                "alt": "DDO10"
-            }
-        ],
-        "features": [
-            {
-                "name": "Precision DO Measurement",
-                "value": [
-                    "Wide DO and saturation range",
-                    "Automatic pressure compensation",
-                    "Automatic temperature compensation",
-                    "Manual salinity compensation"
-                ]
-            },
-            {
-                "name": "User-Friendly Operation",
-                "value": [
-                    "Large color display",
-                    "Intuitive menu navigation",
-                    "Easy calibration process",
-                    "Simple data management"
-                ]
-            },
-            {
-                "name": "Advanced System Features",
-                "value": [
-                    "Type-C charging port",
-                    "Long-life battery",
-                    "Data storage function",
-                    "Automatic compensation"
-                ]
-            },
-            {
-                "name": "Robust & Portable Design",
-                "value": [
-                    "IP57 protection rating",
-                    "Complete probe kit",
-                    "Hard carrying case",
-                    "Field-ready construction"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "DO Performance",
-                "value": [
-                    {
-                        "key": "Measurement Range",
-                        "value": "0.00–20.00 mg\/L"
-                    },
-                    {
-                        "key": "Saturation Range",
-                        "value": "0.0–200.0%"
-                    },
-                    {
-                        "key": "Accuracy",
-                        "value": "±0.30 mg\/L"
-                    },
-                    {
-                        "key": "Compensation",
-                        "value": "Comprehensive measurement compensation"
-                    }
-                ]
-            },
-            {
-                "name": "Measurement Performance",
-                "value": [
-                    {
-                        "key": "Pressure",
-                        "value": "Automatic pressure compensation"
-                    },
-                    {
-                        "key": "Temperature",
-                        "value": "Automatic temperature compensation"
-                    },
-                    {
-                        "key": "Salinity",
-                        "value": "Manual salinity compensation"
-                    },
-                    {
-                        "key": "Operation",
-                        "value": "Wide operating measurement range"
-                    }
-                ]
-            },
-            {
-                "name": "Temperature & Power",
-                "value": [
-                    {
-                        "key": "Temperature Range",
-                        "value": "0.0–100.0°C"
-                    },
-                    {
-                        "key": "Accuracy",
-                        "value": "±0.2°C"
-                    },
-                    {
-                        "key": "Charging",
-                        "value": "Type-C charging interface"
-                    },
-                    {
-                        "key": "Power Source",
-                        "value": "Rechargeable battery"
-                    }
-                ]
-            },
-            {
-                "name": "Included Accessories",
-                "value": [
-                    {
-                        "key": "Probe",
-                        "value": "Polarographic DO probe"
-                    },
-                    {
-                        "key": "Consumables",
-                        "value": "Membrane refill solution"
-                    },
-                    {
-                        "key": "Accessories",
-                        "value": "Sensor caps included"
-                    },
-                    {
-                        "key": "Storage",
-                        "value": "Hard carrying case provided"
-                    }
-                ]
-            }
-        ],
-        "id": "ddo10-polarographic",
-        "sub_category_id": "portable-meters-single-parameter"
+      "src": "DDO10.png",
+      "alt": "DDO10"
+    }
+  ],
+  "features": [
+    {
+      "name": "Precision DO Measurement",
+      "value": [
+        "Wide DO and saturation range",
+        "Automatic pressure compensation",
+        "Automatic temperature compensation",
+        "Manual salinity compensation"
+      ]
     },
+    {
+      "name": "User-Friendly Operation",
+      "value": [
+        "Large color display",
+        "Intuitive menu navigation",
+        "Easy calibration process",
+        "Simple data management"
+      ]
+    },
+    {
+      "name": "Advanced System Features",
+      "value": [
+        "Type-C charging port",
+        "Long-life battery",
+        "Data storage function",
+        "Automatic compensation"
+      ]
+    },
+    {
+      "name": "Robust & Portable Design",
+      "value": [
+        "IP57 protection rating",
+        "Complete probe kit",
+        "Hard carrying case",
+        "Field-ready construction"
+      ]
+    }
+  ],
+"specifications": [
+  {
+    "name": "DO Performance",
+    "value": [
+      {
+        "key": "Measurement Range",
+        "value": "0.00–20.00 mg/L"
+      },
+      {
+        "key": "Saturation Range",
+        "value": "0.0–200.0%"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.30 mg/L"
+      },
+      {
+        "key": "Compensation",
+        "value": "Comprehensive measurement compensation"
+      }
+    ]
+  },
+  {
+    "name": "Measurement Performance",
+    "value": [
+      {
+        "key": "Pressure",
+        "value": "Automatic pressure compensation"
+      },
+      {
+        "key": "Temperature",
+        "value": "Automatic temperature compensation"
+      },
+      {
+        "key": "Salinity",
+        "value": "Manual salinity compensation"
+      },
+      {
+        "key": "Operation",
+        "value": "Wide operating measurement range"
+      }
+    ]
+  },
+  {
+    "name": "Temperature & Power",
+    "value": [
+      {
+        "key": "Temperature Range",
+        "value": "0.0–100.0°C"
+      },
+      {
+        "key": "Accuracy",
+        "value": "±0.2°C"
+      },
+      {
+        "key": "Charging",
+        "value": "Type-C charging interface"
+      },
+      {
+        "key": "Power Source",
+        "value": "Rechargeable battery"
+      }
+    ]
+  },
+  {
+    "name": "Included Accessories",
+    "value": [
+      {
+        "key": "Probe",
+        "value": "Polarographic DO probe"
+      },
+      {
+        "key": "Consumables",
+        "value": "Membrane refill solution"
+      },
+      {
+        "key": "Accessories",
+        "value": "Sensor caps included"
+      },
+      {
+        "key": "Storage",
+        "value": "Hard carrying case provided"
+      }
+    ]
+  }
+]
+,
+  "id": "ddo10-polarographic-type",
+  "sub_category_id": "portable-meters-single-parameter"
+},
     {
         "meta": {
             "title": "DDO100 - Benchtop Classical (Single Parameter) | Spark Scientific Pvt Ltd",
@@ -5295,14 +5296,14 @@
     },
     {
         "meta": {
-            "title": "DDOPRO10 (Optical Type) - Portable Meter | Spark Scientific Pvt Ltd",
-            "description": "DDOPRO10 Optical Dissolved Oxygen Meter from Spark Scientific Pvt Ltd ensures accurate DO readings with low maintenance optical sensors.",
-            "keywords": "DDOPRO10(Optical Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
+            "title": "DDOPRO₁₀ (Optical Type) - Portable Meter | Spark Scientific Pvt Ltd",
+            "description": "DDOPRO10₁₀ Optical Dissolved Oxygen Meter from Spark Scientific Pvt Ltd ensures accurate DO readings with low maintenance optical sensors.",
+            "keywords": "DDOPRO₁₀(Optical Type), Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
         },
-        "heading": "DDOPRO10 (Optical Type)",
+        "heading": "DDOPRO₁₀ (Optical Type)",
         "sub_heading": "Portable Optical Dissolved Oxygen Meter",
         "overview": [
-            "The DDOPRO10 (Optical Type) embodies the highest level of optical dissolved oxygen sensing in Portable Meters (Single Parameter). This advanced handheld laboratory instrument utilizes optical technology to deliver better accuracy of ±0.20 mg\/L, in addition to not requiring membrane changes or electrolyte refills. The DDOPRO10 is designed for reliability and a maintenance-free experience and is suitable for researchers, aquaculturists, and environmental monitoring professionals. This intelligent portable meter accounts for automatic temperature compensation and barometric pressure, features IP57 protection, and is rechargeable via USB-C. The DDOPRO10 has brought precision optical laboratory instruments into the field and is the smartest way to measure DO where conditions are challenging."
+            "The DDOPRO₁₀ (Optical Type) embodies the highest level of optical dissolved oxygen sensing in Portable Meters (Single Parameter). This advanced handheld laboratory instrument utilizes optical technology to deliver better accuracy of ±0.20 mg\/L, in addition to not requiring membrane changes or electrolyte refills. The DDOPRO10 is designed for reliability and a maintenance-free experience and is suitable for researchers, aquaculturists, and environmental monitoring professionals. This intelligent portable meter accounts for automatic temperature compensation and barometric pressure, features IP57 protection, and is rechargeable via USB-C. The DDOPRO10 has brought precision optical laboratory instruments into the field and is the smartest way to measure DO where conditions are challenging."
         ],
         "product_images": [
             {
@@ -5438,7 +5439,7 @@
                 ]
             }
         ],
-        "id": "ddopro10-optical",
+        "id": "ddopro10-optical-type",
         "sub_category_id": "portable-meters-single-parameter"
     },
     {
@@ -5715,7 +5716,7 @@
             "keywords": "Dec10, Portable Meters (Single Parameter), Portable Meters, Single parameter meter, Handheld laboratory meter, Easy operation lab meter,Intelligent portable meter, laboratory equipment, laboratory instruments"
         },
         "heading": "DEC10",
-        "sub_heading": "Portable Conductivity Meter",
+        "sub_heading": "Portable Single Parameter",
         "overview": [
             "The DEC10 establishes a new accuracy level in Portable Meters (Single Parameter) and provides a metric for precision readings of conductivity, TDS, salinity, and resistivity. This intelligent handheld laboratory meter has been designed for professionals in water treatment, environmental science, and industry that need trusted data in the field. The DEC10 is a dedicated single parameter meter truly unique in accuracy at ±0.5%, and range, up to 2000 mS\/cm. The DEC10 provides an IP57 rating, USB-C charging, and user-friendly functionality which contribute excellent performance as an intelligent portable meter by combining laboratory equipment accuracy with field appropriate durability."
         ],
@@ -6970,18 +6971,10 @@
             {
                 "name": "Applications",
                 "value": [
-                    {
-                        "value": "Research and Clinical Laboratories"
-                    },
-                    {
-                        "value": "Biomedical Sample Processing"
-                    },
-                    {
-                        "value": "Pharmaceutical Development"
-                    },
-                    {
-                        "value": "Industrial Separation Processes"
-                    }
+                   { "key": "Laboratory Applications", "value": "Research and clinical laboratories" },
+    { "key": "Sample Analysis", "value": "Biomedical sample processing" },
+    { "key": "Drug Development", "value": "Pharmaceutical development" },
+    { "key": "Process Separation", "value": "Industrial separation processes" }
                 ]
             }
         ],
@@ -11825,12 +11818,12 @@
     },
     {
         "meta": {
-            "title": "DPC10 - Portable Meter (Multi Parameter) | Spark Scientific Pvt Ltd",
+            "title": "DPC10 - Portable Multiple Parameter | Spark Scientific Pvt Ltd",
             "description": "DPC10 Multi-Parameter Portable Meter by Spark Scientific Pvt Ltd measures multiple water parameters with high precision and digital display.",
             "keywords": "DPC10, Portable Meters, Portable Multi-Parameter Meter, Handheld multi-parameter tester, pH \/ Conductivity \/ DO meter portable, Dissolved oxygen portable meter, Water quality portable analyzer, Intelligent operating system meter, Auto timing data logger meter, Multi-parameter lab instrument"
         },
         "heading": "DPC10",
-        "sub_heading": "Portable Multi-Parameter Meter",
+        "sub_heading": "Portable Multiple Parameter",
         "overview": [
             "The DPC10 is a new level of field testing for the best in class Portable Multi-Parameter Meter, and is also a Single Device for high-precision pH, ORP, and conductivity measurement. This advanced Handheld multi-parameter tester combines high performance with ease of use, providing multiple levels of accuracy and precision with a resolution up to ±0.002 pH and conductivity measurement of up to 2000 mS\/cm. Designed as a fully featured Water quality portable analyzer utilizing an Intelligent operating system, Auto timing data logger, and a robust, colorful 3.5\" display. Equipped with IP57 protection and USB-C charging. The DPC10 has all the benefits of a Multi-parameter testing capability wherever you need it."
         ],
@@ -19467,7 +19460,7 @@
             "keywords": " Levo E Pipette Controller ensures advanced control and reliability for professional laboratory use."
         },
         "heading": "Levo E",
-        "sub_heading": "Electronic Pipette Filler \/ Pipette Controller",
+        "sub_heading": "Pipette Controller",
         "overview": [
             "The Levo E Pipette Filler is an Electronic Pipette Controller with accuracy and ease combined for Liquid Handling applications in the lab. The Levo E is compatible with both glass and plastic pipettes which create ease of aspiration and dispensing, while also minimizing user fatigue over prolonged use in the lab. Its ergonomic design and size, along with its durable construction make it great for research, clinical, or education applications. ",
             "The Levo E Pipette Filler, as an electronic Pipette Filler, provides consistent, reproducible results for sensitive experiments or regular workflows. Necessary lab equipment, the Levo E Pipette Controller improves efficiency, accuracy, and safety, thus it is a trusted instrument in professional laboratory instruments."
@@ -25433,12 +25426,12 @@
     },
     {
         "meta": {
-            "title": "MS-M-S4 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+            "title": "MS-M-S4 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
             "description": "MS-M-S4 Magnetic Hotplate Stirrer (Non-Heating) by Spark Scientific Pvt Ltd delivers efficient lab mixing for research and testing needs.",
             "keywords": "MS-M-S4,, Digital Magnetic Hotplate Stirrer, MS-M-S4 Magnetic Stirrer, MS-M-S4 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
         },
         "heading": "MS-M-S4",
-        "sub_heading": "Digital Magnetic Hotplate Stirrer",
+        "sub_heading": "Magnetic Stirrers (Non-Heating)",
         "overview": [
             "The MS-M-S4 4-Channel LCD Magnetic Stirrer is very efficient for labs that need to mix a lot of things at once. This high-tech digital magnetic stirrer has four separate stations, each with a strong ceramic-coated aluminium plate that works well at high temperatures. This laboratory magnetic stirrer can easily handle up to 3L per channel and lets you set the speed of each location from 200 to 1500 rpm. The vivid LCD screens let you see all the parameters in real time, and the brushless DC motors make sure the machine runs quietly and doesn't need any maintenance. The MS-M-S4 Design Magnetic Stirrer is great for pharmaceutical research, quality control, and academic labs that need to process multiple samples at the same time."
         ],
@@ -25576,12 +25569,12 @@
     },
     {
         "meta": {
-            "title": "MS-M-S6 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+            "title": "MS-M-S6 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
             "description": "Compact MS-M-S6 Magnetic Stirrer (Non-Heating) from Spark Scientific Pvt Ltd ensures accurate and dependable lab stirring.",
             "keywords": "MS-M-S6, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-M-S6 Magnetic Stirrer, MS-M-S6 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
         },
         "heading": "MS-M-S6",
-        "sub_heading": "Digital Magnetic Hotplate Stirrer",
+        "sub_heading": "Magnetic Stirrers (Non-Heating)",
         "overview": [
             "The MS-M-S6 6-Channel LCD Magnetic Stirrer provides maximum efficiency for high-throughput laboratory mixing needs. This LCD Digital Magnetic Stirrer will have six stations separated and covered by a temperature resistant ceramic coated aluminum plate designed to provide excellent chemical resistance and durability. Each channel provides independent speed control from 200-1500 rpm and manages a comfortable 3L volume. The LCD displays are clear, allowing real time monitoring for all parameters, while the brushless DC motors ensure a quiet and maintenance free operation. Ideal for parallel processing, the MS-M-S6 Design Magnetic Stirrer is the ideal laboratory magnetic stirrer for pharmaceuticals research, quality control or academic laboratories requiring reliable multi-sample processing."
         ],
@@ -26270,12 +26263,12 @@
     },
     {
         "meta": {
-            "title": "MS-T-S15 - Digital Magnetic Hotplate Stirrer | Spark Scientific Pvt Ltd",
+            "title": "MS-T-S15 - Magnetic Stirrers (Non-Heating) | Spark Scientific Pvt Ltd",
             "description": "MS-T-S15 Magnetic Stirrer (Non-Heating) by Spark Scientific Pvt Ltd offers durable and efficient mixing for laboratory work.",
             "keywords": "MS-T-S15, Magnetic Stirrer, Digital Magnetic Hotplate Stirrer, MS-T-S15  Magnetic Stirrer, MS-T-S15 Design Magnetic Stirrer, Laboratory Magnetic Stirrer, Digital Magnetic Stirrer, temperature resistant"
         },
         "heading": "MS-T-S15",
-        "sub_heading": "Digital Magnetic Hotplate Stirrer",
+        "sub_heading": "Magnetic Stirrers (Non-Heating)",
         "overview": [
             "The MS-T-S15 15-Position LCD Magnetic Stirrer transforms lab productivity with high-volume parallel processing. This magnetic stirrer features fifteen stirring positions organized into three independently regulated groups, each with heat-resistant aluminum work plates. The magnetic stirrer features easy speed adjustment in 0.1 increments, with room temperatures up to 80 °C. With a stirring capacity of up to 0.4L per position, this laboratory stirrer accommodates several samples for retrieval at the same time! The LCD screen displays the real-time speed of the stirring, timer, and operational status. The DC brushless motors provide ultra-quiet operation and offer maintenance free usage. The MS-T-S15 Magnetic Stirrer is perfect for pharmaceutical labs, control quality labs, and schools working with several (low-throughput) samples, with consistent performance."
         ],
@@ -30855,7 +30848,7 @@
     },
     {
         "meta": {
-            "title": "OS20-Pro | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
+            "title": "OS20-S | Overhead Stirrers | Spark Scientific Pvt. Ltd.",
             "description": "OS20-S Overhead Stirrer from Spark Scientific Pvt. Ltd. is a cost-effective, durable solution for 20L mixing, offering stable speed and dependable performance.",
             "keywords": "OS20-S, OS20-S overhead stirrer, digital LCD overhead stirrer, LED overhead stirrer, laboratory equipment, laboratory instruments"
         },
@@ -34739,154 +34732,7 @@
             "Vials for samples include SIELC 2mL vials suitable for all HPLC applications, featuring clear glass vials with a screw top cap and a white writing label, with each vial supplied with a cap and silicone rubber septa with PTFE liner. Specifications include a volume of 2 mL, dimensions of 32 mm height x 12 mm diameter, material of clear glass, septa of silicate rubber with PTFE liner, and features including volume markings and universal autosampler compatibility, making them perfect for most HPLC and GC autosampler trays."
         ]
     },
-    {
-        "meta": {
-            "title": "SK-R30L-E - Tube Rotator | Spark Scientific Pvt Ltd",
-            "description": "SK-R30L-E Tube Rotator from Spark Scientific Pvt Ltd provides efficient rotation for test tubes and vials. Reliable choice for biological and chemical labs.",
-            "keywords": "SK-R30L-E, SK-R30L-E Long Deck Rocking Rotator, Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
-        },
-        "heading": "SK-R30L-E",
-        "sub_heading": "Tube Rotator",
-        "overview": [
-            "The SK-R30L-E Long Deck Rocking Rotator is a versatile Digital Tube Rotator engineered for efficient sample processing in laboratory environments. This extended-length Deck Rocking Rotator features a precise 30° tilt angle and smooth rocking motion, making it an ideal Tube Rotator for Laboratory applications requiring gentle yet thorough mixing. With its reliable brushless DC motor and adjustable speed range of 0-30 rpm, the SK-R30L-E ensures consistent performance across various tube types and sizes. As an essential component of our Mixers & Rotators lineup, this robust Laboratory Tube Rotator represents fundamental laboratory equipment and reliable laboratory instruments for research and clinical workflows."
-        ],
-        "product_images": [
-            {
-                "src": "SK-R30L-E.jpeg",
-                "alt": "Tube Rotator"
-            },
-            {
-                "src": "SK-R30L-E.png",
-                "alt": "Tube Rotator"
-            }
-        ],
-        "features": [
-            {
-                "name": "Enhanced Mixing Capacity",
-                "value": [
-                    "Extended deck design for multiple samples",
-                    "30° tilt angle for optimal mixing efficiency",
-                    "Gentle rocking motion preserves sample integrity",
-                    "Suitable for various tube configurations"
-                ]
-            },
-            {
-                "name": "Precision Performance",
-                "value": [
-                    "0–30 rpm adjustable speed range",
-                    "Brushless DC motor for reliable operation",
-                    "Consistent speed maintenance",
-                    "Smooth and quiet performance"
-                ]
-            },
-            {
-                "name": "User-Friendly Design",
-                "value": [
-                    "Continuous operation capability",
-                    "Simple speed adjustment",
-                    "Easy-to-clean surfaces",
-                    "Low maintenance requirements"
-                ]
-            },
-            {
-                "name": "Laboratory Optimized",
-                "value": [
-                    "Essential Tube Rotator for daily use",
-                    "Fits standard lab environments",
-                    "Reliable laboratory equipment",
-                    "Durable construction for long-term use"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Motion & Capacity",
-                "value": [
-                    {
-                        "key": "Motion Type",
-                        "value": "Rocking rotator mixer"
-                    },
-                    {
-                        "key": "Tilt Angle",
-                        "value": "30 ± 3°"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "0–30 rpm"
-                    },
-                    {
-                        "key": "Load Capacity",
-                        "value": "Maximum 1 kg"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Motor",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor"
-                    },
-                    {
-                        "key": "Power Consumption",
-                        "value": "15 W"
-                    },
-                    {
-                        "key": "Voltage Range",
-                        "value": "100–240 V"
-                    },
-                    {
-                        "key": "Frequency",
-                        "value": "50\/60 Hz compatible"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Dimensions",
-                "value": [
-                    {
-                        "key": "Dimensions (D×W×H)",
-                        "value": "405 × 160 × 120 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "2 kg"
-                    },
-                    {
-                        "key": "Deck Design",
-                        "value": "Extended deck length"
-                    },
-                    {
-                        "key": "Profile",
-                        "value": "Compact and space-efficient"
-                    }
-                ]
-            },
-            {
-                "name": "Operating Environment",
-                "value": [
-                    {
-                        "key": "Ambient Temperature",
-                        "value": "5–40°C"
-                    },
-                    {
-                        "key": "Humidity Tolerance",
-                        "value": "Up to 80% RH"
-                    },
-                    {
-                        "key": "Operation Mode",
-                        "value": "Continuous run capability"
-                    },
-                    {
-                        "key": "Construction",
-                        "value": "Laboratory-grade build"
-                    }
-                ]
-            }
-        ],
-        "id": "sk-R30l-e-tube-rotators",
-        "sub_category_id": "tube-rotators"
-    },
+
     {
         "meta": {
             "title": "SK-D1810-S - 3D Shaker | Spark Scientific Pvt Ltd",
@@ -36331,154 +36177,7 @@
         "id": "sk-r1807-s",
         "sub_category_id": "rocking-shakers"
     },
-    {
-        "meta": {
-            "title": "SK-R30D-E - Tube Rotator | Spark Scientific Pvt Ltd",
-            "description": "SK-R30D-E Tube Rotator by Spark Scientific Pvt Ltd delivers precise rotation for uniform sample mixing. Compact, durable, and easy to operate.",
-            "keywords": "SK-R30D-E, SK-R30D-E Long Deck Double Layer Rocking Rotator, Long Deck Double Layer Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
-        },
-        "heading": "SK-R30D-E",
-        "sub_heading": "Tube Rotators",
-        "overview": [
-            "The SK-R30D-E Long Deck Double Layer Rocking Rotator is a high-capacity Digital Tube Rotator designed for laboratories requiring efficient sample processing. This innovative Long Deck Double Layer Rocking Rotator features a 40° tilt angle and dual-platform design, doubling mixing capacity while maintaining a compact footprint. As part of the advanced Tube Rotators series, this Laboratory Tube Rotator MX-RD-Pro equivalent delivers gentle yet thorough mixing with its precise 0-30 rpm speed range and brushless DC motor. Ideal for various Tube Rotator for Laboratory applications, the SK-R30D-E stands as essential laboratory equipment in the Mixers & Rotators category, providing researchers with reliable laboratory instruments for consistent results."
-        ],
-        "product_images": [
-            {
-                "src": "SK-R30D-E.jpeg",
-                "alt": "SK-R30D-E"
-            },
-            {
-                "src": "SK-R30D-E.png",
-                "alt": "SK-R30D-E"
-            }
-        ],
-        "features": [
-            {
-                "name": "Enhanced Mixing Capacity",
-                "value": [
-                    "Double-layer design for maximum throughput",
-                    "40° tilt angle for optimal mixing efficiency",
-                    "Gentle rocking motion for sample integrity",
-                    "Handles multiple tubes simultaneously"
-                ]
-            },
-            {
-                "name": "Precision Performance",
-                "value": [
-                    "0-30 rpm adjustable speed range",
-                    "Brushless DC motor reliability",
-                    "Consistent rocking motion",
-                    "Maintenance-free operation"
-                ]
-            },
-            {
-                "name": "User-Friendly Design",
-                "value": [
-                    "Continuous operation capability",
-                    "Easy-to-clean surfaces",
-                    "Simple speed adjustment",
-                    "Space-efficient footprint"
-                ]
-            },
-            {
-                "name": "Laboratory Optimized",
-                "value": [
-                    "Essential Tube Rotator for busy labs",
-                    "Reliable laboratory equipment",
-                    "Versatile for various applications",
-                    "Durable construction"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Motion & Capacity",
-                "value": [
-                    {
-                        "key": "Motion Type",
-                        "value": "Rocking Rotator Mixer"
-                    },
-                    {
-                        "key": "Tilt Angle",
-                        "value": "40 ± 3°"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "0–30 rpm"
-                    },
-                    {
-                        "key": "Load Capacity",
-                        "value": "Maximum 1 kg"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Motor",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor"
-                    },
-                    {
-                        "key": "Power Consumption",
-                        "value": "15 W"
-                    },
-                    {
-                        "key": "Voltage Range",
-                        "value": "100–240 V"
-                    },
-                    {
-                        "key": "Frequency",
-                        "value": "50\/60 Hz"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Dimensions",
-                "value": [
-                    {
-                        "key": "Size",
-                        "value": "405 × 160 × 160 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "2.2 kg"
-                    },
-                    {
-                        "key": "Design",
-                        "value": "Compact construction"
-                    },
-                    {
-                        "key": "Platform",
-                        "value": "Double-layer platform"
-                    }
-                ]
-            },
-            {
-                "name": "Operating Environment",
-                "value": [
-                    {
-                        "key": "Temperature Range",
-                        "value": "5–40°C"
-                    },
-                    {
-                        "key": "Humidity Tolerance",
-                        "value": "Up to 80% RH"
-                    },
-                    {
-                        "key": "Operation",
-                        "value": "Suitable for continuous use"
-                    },
-                    {
-                        "key": "Construction",
-                        "value": "Laboratory-grade build"
-                    }
-                ]
-            }
-        ],
-        "id": "sk-r30d-e-tube-rotators",
-        "sub_category_id": "tube-rotators"
-    },
+
     {
         "meta": {
             "title": "SK-R30D-E - Deck Rocking Shakers | Spark Scientific Pvt. Ltd.",
@@ -36751,154 +36450,7 @@
         "id": "sk-r30l-e",
         "sub_category_id": "deck-rocking-shakers"
     },
-    {
-        "meta": {
-            "title": "SK-R30S-E- Tube Rotator | Spark Scientific Pvt Ltd",
-            "description": "SK-R30S-E Tube Rotator by Spark Scientific Pvt Ltd ensures gentle, thorough mixing for biological samples. Ideal for immunoprecipitation and extraction.",
-            "keywords": "SK-R30S-E , SK-R30S-E Short Deck Rocking Rotator, Tube Rotators, Laboratory Tube Rotator MX-RD-Pro, Tube Rotators, Tube Rotator for Laboratory, Digital Tube Rotator, Mixers & Rotators, laboratory equipment, laboratory instruments"
-        },
-        "heading": "SK-R30S-E",
-        "sub_heading": "Tube Rotators",
-        "overview": [
-            "The SK-R30S-E Short Deck Rocking Rotator is a precision-engineered Tube Rotator designed for gentle yet effective sample mixing in laboratory settings. This compact Digital Tube Rotator features a unique 30° tilt angle and smooth rocking motion, providing optimal mixing for various tube types and applications. With its brushless DC motor and adjustable speed range of 0-30 rpm, the SK-R30S-E ensures consistent performance while maintaining sample integrity. As part of our comprehensive Mixers & Rotators collection, this reliable Tube Rotator for Laboratory use represents essential laboratory equipment for any research facility seeking dependable laboratory instruments for their daily workflows."
-        ],
-        "product_images": [
-            {
-                "src": "SK-R30S-E.jpeg",
-                "alt": "SK-R30S-E"
-            },
-            {
-                "src": "SK-R30S-E.png",
-                "alt": "SK-R30S-E"
-            }
-        ],
-        "features": [
-            {
-                "name": "Precision Motion Control",
-                "value": [
-                    "30° tilt angle for optimal mixing efficiency",
-                    "Smooth rocking motion for gentle sample handling",
-                    "0–30 rpm adjustable speed range",
-                    "Brushless DC motor for consistent performance"
-                ]
-            },
-            {
-                "name": "User-Friendly Operation",
-                "value": [
-                    "Simple speed adjustment for various applications",
-                    "Continuous run mode for extended operations",
-                    "Compact design saves bench space",
-                    "Easy-to-clean surface maintenance"
-                ]
-            },
-            {
-                "name": "Reliable Performance",
-                "value": [
-                    "1kg maximum load capacity",
-                    "Stable operation at all speeds",
-                    "Low power consumption (15W)",
-                    "Maintenance-free motor design"
-                ]
-            },
-            {
-                "name": "Versatile Applications",
-                "value": [
-                    "Ideal for various tube types and sizes",
-                    "Suitable for clinical and research applications",
-                    "Essential laboratory equipment for sample preparation",
-                    "Perfect Tube Rotator for mixing and blending"
-                ]
-            }
-        ],
-        "specifications": [
-            {
-                "name": "Motion & Capacity",
-                "value": [
-                    {
-                        "key": "Motion Type",
-                        "value": "Rocking rotator mixer"
-                    },
-                    {
-                        "key": "Tilt Angle",
-                        "value": "30 ± 3°"
-                    },
-                    {
-                        "key": "Speed Range",
-                        "value": "0–30 rpm"
-                    },
-                    {
-                        "key": "Load Capacity",
-                        "value": "Maximum 1 kg"
-                    }
-                ]
-            },
-            {
-                "name": "Power & Motor",
-                "value": [
-                    {
-                        "key": "Motor Type",
-                        "value": "Brushless DC motor"
-                    },
-                    {
-                        "key": "Power Consumption",
-                        "value": "15 W"
-                    },
-                    {
-                        "key": "Voltage Range",
-                        "value": "100–240 V"
-                    },
-                    {
-                        "key": "Frequency",
-                        "value": "50\/60 Hz compatible"
-                    }
-                ]
-            },
-            {
-                "name": "Physical Dimensions",
-                "value": [
-                    {
-                        "key": "Size",
-                        "value": "295 × 160 × 120 mm"
-                    },
-                    {
-                        "key": "Weight",
-                        "value": "1.8 kg"
-                    },
-                    {
-                        "key": "Design",
-                        "value": "Space-saving footprint"
-                    },
-                    {
-                        "key": "Portability",
-                        "value": "Easy to position and move"
-                    }
-                ]
-            },
-            {
-                "name": "Environmental Specifications",
-                "value": [
-                    {
-                        "key": "Operating Temperature",
-                        "value": "5–40°C"
-                    },
-                    {
-                        "key": "Humidity Tolerance",
-                        "value": "Up to 80% RH"
-                    },
-                    {
-                        "key": "Operation Mode",
-                        "value": "Suitable for continuous use"
-                    },
-                    {
-                        "key": "Build Quality",
-                        "value": "Laboratory-grade construction"
-                    }
-                ]
-            }
-        ],
-        "id": "sk-r30s-e-tube-rotators",
-        "sub_category_id": "tube-rotators"
-    },
+
     {
         "meta": {
             "title": "SK-R30S-E - Deck Rocking Shakers | Spark Scientific Pvt Ltd",
@@ -37398,7 +36950,7 @@
             "description": "Spark Scientific Pvt Ltd provides the SmART+ IB, a high-precision image-guided irradiator that delivers targeted X-ray therapy with integrated imaging for advanced biological research.",
             "keywords": "Smart+IB, Precision X-Ray Smart+IB, small animal irradiation system, x-ray + CBCT imaging, translational radiobiology equipment, FLASH radiation research system, animal radiotherapy imaging system, imaging and treatment planning, Spark Scientific Pvt Ltd"
         },
-        "heading": "Smart+IB",
+        "heading": "SmART+IB",
         "sub_heading": "Precision X-Ray Systems",
         "overview": [
             "The Smart+IB is a systems advancement in translational radiobiology equipment from Spark Scientific in partnership with Precision X-Ray. This dynamic animal radiotherapy system combines high-performance imaging through CBCT technology with x-ray irradiation on a single platform. The Smart+IB animal radiotherapy imaging system introduces advanced imaging and treatment planning, to potentially a superb isolation of the tumors while sparing the nearby healthy tissue. It introduces unique beamline integration for side by side comparisons of conventional and FLASH radiation research. The Smart+IB small animal irradiation system introduces near-reality in clinical radiotherapy to enhance the degree of dose conformity that encourages and enables pre-clinical research to compare photon vs. particle therapy while linking the ''bench' (laboratory research) to the 'bedside' (clinical research)."

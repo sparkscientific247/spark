@@ -59,11 +59,11 @@
     {
       "name": "Applications",
       "value": [
-        { "value": "Ideal for chemical synthesis, academic research, and industrial labs" },
-        { "value": "Efficient for solution heating, reagent preparation, and sample mixing" },
-        { "value": "Supports experiments requiring precise temperature stability" },
-        { "value": "Designed for both routine and advanced laboratory processes" }
-      ]
+  { "key": "Lab Use", "value": "Ideal for chemical synthesis, academic research, and industrial labs" },
+    { "key": "Efficiency", "value": "Great for heating solutions, preparing reagents, and mixing samples" },
+    { "key": "Precision", "value": "Supports experiments needing stable temperature control" },
+    { "key": "Workflow", "value": "Designed for routine and advanced lab processes" }
+   ]
     },
     {
       "name": "Physical Structure",
@@ -80,7 +80,7 @@
         { "key": "Motor Type", "value": "Brushless DC motor for quiet, long-lasting operation" },
         { "key": "Over-Temperature Protection", "value": "Integrated system with error detection" },
         { "key": "Residual Heat Warning", "value": "‘HOT’ indicator when surface exceeds 50°C" },
-        { "value": "Safe for continuous daily laboratory use" }
+        { "key":"Daily Safety", "value": "Safe for continuous daily laboratory use" }
       ]
     }
   ],
