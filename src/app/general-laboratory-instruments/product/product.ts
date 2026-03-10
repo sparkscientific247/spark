@@ -36,8 +36,10 @@ export class Product implements OnInit, AfterViewInit {
     Aos.init({
       duration: 1000,
       once: true,
-      mirror: true,
-      easing: 'ease-out-cubic',
+  mirror: false,
+  startEvent: 'DOMContentLoaded'
+      // mirror: true,
+      // easing: 'ease-out-cubic',
     });
 
     if (
@@ -188,7 +190,7 @@ export class Product implements OnInit, AfterViewInit {
       width: '80%', // Optional: set width to 100% to ensure it grows on smaller screens
       maxWidth: '800px', // Set the maximum width
       // or set to 'none' to remove any maximum width constraint
-      // maxWidth: 'none', 
+      // maxWidth: 'none',
     };
     const dialogRef = this.dialog.open(DownloadBrochureModal, dialogConfig);
     dialogRef.afterClosed().subscribe(result => {

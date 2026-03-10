@@ -17,9 +17,10 @@
 
   .future {
     swiper-container {
-      --swiper-navigation-color: #fff; // arrows
-      // --swiper-pagination-color: #fff;
-      --swiper-theme-color: #fff;
+       --swiper-navigation-color: #ff0000; /* arrow color */
+  --swiper-pagination-color: #ffffff; /* pagination bullets color */
+  --swiper-theme-color: #ffffff; /* default theme color (used by arrows/pagination if not overridden) */
+  --swiper-navigation-size: 44px; /* base size for arrow container (default 44px) */
     }
 
     .swiper-pagination-bullet {
@@ -49,7 +50,7 @@
     }
     ::ng-deep swiper-container {
       --swiper-navigation-color: #ff0000;
-      --swiper-navigation-size: 24px;
+      --swiper-navigation-size: 18px;
     }
 
     .product-card {
@@ -512,15 +513,11 @@
 
 
 
-
-/* Responsive */
-
-
 @media (max-width: 480px) {
   .barnds-logos .slick-slide img {
     max-height: 50px;
   }
-  .hero-swiper .banner img {
+  .hero-slide .banner img {
     opacity: 1 !important;
     filter: blur(0) !important;
     transform: translateY(0) scale(1) !important;

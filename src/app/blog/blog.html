@@ -4,9 +4,7 @@
            <img
         src="/images/new-banner/blog-page-bg.jpg"
         width="100%"
-        alt=""
-        data-aos="zoom-in"
-        data-aos-delay="300"
+
         class="d-none d-md-block desktop-banner"
         alt="blog"
       />
@@ -17,21 +15,22 @@
         width="100%"
         class="d-block d-md-none"
         alt="blog"
-        data-aos="zoom-in"
-        data-aos-delay="300"
+
       />
 
     </div>
 
       <div class="container-fluid">
     <div class="latest-news container">
-      <div class="text-center mt_20 mt_15">
+      <div class="text-center mt_20 mt_15" data-aos="zoom-in"
+        data-aos-delay="300">
         <p>EXCITING UPDATES</p>
         <h1 class="h2_20 mb-5">Stay Informed with Latest News</h1>
       </div>
       <div class="blog-content">
       <div class="row">
-        <div class="col-lg-5 col-md-12 order-2 order-lg-1">
+        <div class="col-lg-5 col-md-12 order-2 order-lg-1"  data-aos="zoom-in"
+        data-aos-delay="300">
           <div class="blog-list">
             <div
               *ngFor="let post of paginatedPosts"
@@ -79,7 +78,8 @@
           <!-- End Pagination -->
         </div>
 
-        <div class="col-lg-7 col-md-12 order-1 order-lg-2">
+        <div class="col-lg-7 col-md-12 order-1 order-lg-2"  data-aos="zoom-in"
+        data-aos-delay="300">
           <div *ngIf="featuredPost" class="featured-blog-post">
             <div class="featured-image-container">
                 <a [routerLink]="['/blog', 'organoids-and-spheroids-powerful-3D-cell-culture-models-revolutionizing-modern-biology']" >

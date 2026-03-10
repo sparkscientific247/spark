@@ -1,19 +1,6 @@
-<!-- <div
-  class="card h-100 product-card p-3"
-  [ngClass]="{'active-card': activeProductId === product.id}"
-  (click)="goToProduct(product, $event)"
-  style="cursor: pointer"
-> -->
-<!-- <img
-    [src]="'images/products/'+ product.id + '/' +product.img_path"
-    [alt]="product.alt"
-    class="card-img-top mb-3 rounded-3 mx-auto"
-    [ngStyle]="getImageStyle()"
-  /> -->
-
 <div
   class="card h-100 product-card p-3"
-  [ngClass]="{'active-card': activeProductId === product.id}"
+  [ngClass]="{'active-card': activeProductId === product.id && isPageLoaded}"
   (click)="!hiddenSubCategories.includes(product.sub_category_id) && goToProduct(product, $event)"
   [style.cursor]="
     hiddenSubCategories.includes(product.sub_category_id) ? 'default' : 'pointer'

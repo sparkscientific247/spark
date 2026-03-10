@@ -82,25 +82,14 @@ heroSlides = [
   slidesToShow: 1,
   slidesToScroll: 1,
   autoplay: true,
-  autoplaySpeed: 9000,
+  autoplaySpeed: 4000, // faster smooth scrolling
   infinite: true,
-  fade: true,
+  fade: false,          // remove fade animation
+  cssEase: 'linear',    // smooth continuous scrolling effect
+  speed: 1000,          // controls slide transition speed
   pauseOnHover: false,
-  cssEase: 'ease-in-out',
-
-  // Default (Desktop)
   dots: true,
   arrows: false,
-
-  // responsive: [
-  //   {
-  //     breakpoint: 768, // Mobile
-  //     settings: {
-  //       dots: false,
-  //       arrows: true
-  //     }
-  //   }
-  // ]
 };
 
   // ================= BRAND SLIDERS =================
