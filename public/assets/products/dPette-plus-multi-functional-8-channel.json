@@ -69,42 +69,93 @@
       ]
     }
   ],
-  "specifications": [
+   "specifications": [
     {
       "name": "Technical Parameters",
       "value": [
-        "Channels: 8-channel configuration",
-        "Volume Ranges: 0.5-10μL, 10-100μL, 15-300μL, 30-300μL",
-        "Increment: 0.01μL to 1μL depending on model",
-        "Systematic Error: ±0.08μL to ±1.80μL",
-        "Random Error: ±0.05μL to ±0.90μL"
+        {
+          "key": "Channels",
+          "value": "8-channel configuration"
+        },
+        {
+          "key": "Volume Ranges",
+          "value": "0.5–10 μL, 10–100 μL, 15–300 μL, 30–300 μL"
+        },
+        {
+          "key": "Increment",
+          "value": "0.01 μL to 1 μL depending on model"
+        },
+        {
+          "key": "Systematic Error",
+          "value": "±0.08 μL to ±1.80 μL"
+        },
+        {
+          "key": "Random Error",
+          "value": "±0.05 μL to ±0.90 μL"
+        }
       ]
     },
     {
       "name": "Operation & Control",
       "value": [
-        "Function wheel for mode selection",
-        "Parameter knob for settings adjustment",
-        "Digital motor-driven system",
-        "360° rotation capability"
+        {
+          "key": "Mode Selection",
+          "value": "Function wheel"
+        },
+        {
+          "key": "Settings Adjustment",
+          "value": "Parameter knob"
+        },
+        {
+          "key": "System",
+          "value": "Digital motor-driven system"
+        },
+        {
+          "key": "Rotation",
+          "value": "360° rotation capability"
+        }
       ]
     },
     {
       "name": "Power & Connectivity",
       "value": [
-        "Dual charging: USB and charging stand",
-        "Computer connectivity for calibration",
-        "Free software for automatic calibration",
-        "Long-lasting battery performance"
+        {
+          "key": "Charging",
+          "value": "USB and charging stand"
+        },
+        {
+          "key": "Computer Connectivity",
+          "value": "For calibration"
+        },
+        {
+          "key": "Software",
+          "value": "Free software for automatic calibration"
+        },
+        {
+          "key": "Battery",
+          "value": "Long-lasting battery performance"
+        }
       ]
     },
     {
       "name": "Compliance & Standards",
       "value": [
-        "Meets ISO 8655 industrial standards",
-        "User calibration capability",
-        "Quality construction for reliable use",
-        "Professional laboratory equipment grade"
+        {
+          "key": "Standards",
+          "value": "Meets ISO 8655 industrial standards"
+        },
+        {
+          "key": "Calibration",
+          "value": "User calibration capability"
+        },
+        {
+          "key": "Construction",
+          "value": "Quality construction for reliable use"
+        },
+        {
+          "key": "Grade",
+          "value": "Professional laboratory equipment grade"
+        }
       ]
     }
   ],
