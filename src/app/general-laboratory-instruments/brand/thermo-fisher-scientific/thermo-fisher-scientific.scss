@@ -31,3 +31,16 @@
     margin-top: 10px;
   }
 }
+.de-crimper-36 img{
+  width: 500px;
+  display: flex;
+  margin: auto;
+}
+@media (max-width: 768px) {
+  .de-crimper-36 img{
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    margin: auto;
+  }
+}
