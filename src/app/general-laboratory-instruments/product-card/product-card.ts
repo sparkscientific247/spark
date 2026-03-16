@@ -76,9 +76,9 @@ hiddenSubCategories = [
   isPageLoaded = false;
 
 ngAfterViewInit() {
-  setTimeout(() => {
+
     this.isPageLoaded = true;
-  });
+
 }
 }
 

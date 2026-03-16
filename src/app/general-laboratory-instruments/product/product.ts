@@ -67,13 +67,11 @@ export class Product implements OnInit, AfterViewInit {
       this.router.url.startsWith('/zybio');
   }
 
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh(); // Recalculate AOS after view init
-    }, 100);
-    this.initializeSliders();
-  }
+ ngAfterViewInit(): void {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  Aos.refresh();
+  this.initializeSliders();
+}
 
   goToUrl(breadcumb: any) {
     this.router.navigate([breadcumb.id], {

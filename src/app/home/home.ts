@@ -29,12 +29,12 @@ heroSlides = [
     },
     {
       desktop: {
-        img: 'images/home-banners 24-02/Spark_Banners_0002.png',
+        img: 'images/home-banners 24-02/spark-new2.jpeg',
         button: 'Know More',
         route: '/general-lab-instruments',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_011.png',
+        img: 'images/home-banners 24-02/spark-new1.jpeg',
         button: 'Know More',
         route: '/general-lab-instruments',
       },
@@ -53,7 +53,7 @@ heroSlides = [
     },
     {
       desktop: {
-        img: 'images/home-banners 24-02/Spark Banner_0001.png',
+        img: 'images/home-banners 24-02/spark-banner-03.png',
         button: 'Know More',
       route: '/life-sciences',
       },

@@ -1,7 +1,15 @@
-<div
+<!-- <div
   class="card h-100 product-card p-3"
   [ngClass]="{'active-card': activeProductId === product.id && isPageLoaded}"
   (click)="!hiddenSubCategories.includes(product.sub_category_id) && goToProduct(product, $event)"
+  [style.cursor]="
+    hiddenSubCategories.includes(product.sub_category_id) ? 'default' : 'pointer'
+  "
+> -->
+<div
+  class="card h-100 product-card p-3"
+  [ngClass]="{'active-card': activeProductId === product.id && isPageLoaded}"
+  [routerLink]="!hiddenSubCategories.includes(product.sub_category_id) ? ['/', product.sub_category_id, product.id] : null"
   [style.cursor]="
     hiddenSubCategories.includes(product.sub_category_id) ? 'default' : 'pointer'
   "
@@ -43,10 +51,10 @@
          product.sub_category_id === 'rotary-evaporators-accessories'
     )"
       class="read-more-link text-decoration-none mt-2"
-      (click)="goToProduct(product, $event); $event.stopPropagation();"
       style="cursor: pointer"
-    >
+      >
       Read More
     </a>
+    <!-- (click)="goToProduct(product, $event); $event.stopPropagation();" -->
   </div>
 </div>
