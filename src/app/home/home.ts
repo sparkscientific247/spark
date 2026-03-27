@@ -156,7 +156,7 @@ heroSlides = [
       'Laboratory Instruments & Scientific Solutions in India | Spark Scientific Pvt Ltd',
       'Discover high-quality general lab instruments, HPLC consumables, life sciences solutions, and diagnostic products by Spark Scientific Pvt Ltd, serving research & clinical labs across India.',
       'lab instruments India, scientific instruments supplier, HPLC columns, life sciences solutions, general lab equipment, Spark Scientific',
-      'https://sparksci.in/home'
+      'https://sparksci.in/'
     );
 
     Aos.init({

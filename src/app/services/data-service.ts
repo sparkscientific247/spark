@@ -66,14 +66,14 @@ export class DataService {
             );
             if (id == 'instruments' && category.type_id === 'life-sciences') {
               return [
-                { id: '/home', name: 'Home' },
+                { id: '/', name: 'Home' },
                 { id: `/${category.type_id}`, name: category.type },
                 // { id: `/${category.type_id}`, name: category.name },
                 { id: null, name: subCategory.name },
               ];
             }
             return [
-              { id: '/home', name: 'Home' },
+              { id: '/', name: 'Home' },
               { id: `/${category.type_id}`, name: category.type },
               { id: `/${category.type_id}`, name: category.name },
               { id: null, name: subCategory.name },

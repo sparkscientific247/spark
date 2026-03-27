@@ -34,10 +34,10 @@ import { LyoSeries } from './lyo-series/lyo-series';
 
 const routes: Routes = [
 
-  {
-    path: 'home',
-    component: Home,
-  },
+  // {
+  //   path: '',
+  //   component: Home,
+  // },
   {
     path: 'lyo-series',
     component: LyoSeries,
@@ -134,8 +134,9 @@ const routes: Routes = [
 
   {
     path: '',
-    redirectTo: 'home',
-    pathMatch: 'full',
+    component: Home
+    // redirectTo: 'home',
+    // pathMatch: 'full',
   },
   {
     path: '**',
