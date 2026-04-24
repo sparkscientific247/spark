@@ -1570,10 +1570,11 @@
     },
     {
         "meta": {
-            "title": "",
-            "description": "",
-            "keywords": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd"
-        },
+            "title": "CellRad Plus Precision X-Ray System | Spark Scientific",
+    "description": "CellRad Plus from Spark Scientific offers advanced precision X-ray solutions for life sciences research and controlled irradiation applications.",
+    "keywords": "CellRad+, Compact benchtop irradiator, Cabinet X-ray irradiator, Benchtop X-ray cell irradiator, Laboratory irradiator, Benchtop irradiation system, Spark Scientific Pvt Ltd"
+
+  },
         "heading": "CellRad+",
         "sub_heading": "Compact Benchtop Irradiator",
         "overview": [
@@ -38200,9 +38201,9 @@
     {
         "meta": {
             "title": "SP-V1000 - Spectrophotometer | Spark Scientific Pvt. Ltd.",
-            "keywords": "SP-V1000, SP-V1000 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments",
-            "description ": "The SP-V1000 Spectrophotometer from Spark Scientific Pvt. Ltd. provides accurate readings with advanced usability features."
-        },
+        "description ": "The SP-V1000 Spectrophotometer from Spark Scientific Pvt. Ltd. provides accurate readings with advanced usability features.",
+        "keywords": "SP-V1000, SP-V1000 Spectrophotometer, Spectrophotometer ,Laboratory Spectrophotometer, Digital Spectrophotometer for Labs, laboratory equipment, laboratory instruments"
+      },
         "heading": "SP-V1000",
         "sub_heading": "Digital Spectrophotometer for Labs",
         "overview": [
@@ -40248,8 +40249,8 @@
     {
         "meta": {
             "title": "TRiCAM | Life Sciences | Spark Scientific Pvt Ltd",
-            "description": "",
-            "keywords": "TRiCAM, Intensified low-light imaging CMOS camera with ultra-short gating, TRiCAM Modulated Camera, Time-Resolved Imaging Camera, Compact FLIM Camera, Modulated Light Imaging, Lambert Instruments TRiCAM, Scientific Modulation Camera, Spark Scientific Pvt Ltd"
+    "description": "TRiCAM by Spark Scientific Pvt Ltd offers advanced life sciences solutions with precision, reliability, and innovative research support.",
+    "keywords": "TRiCAM, Intensified low-light imaging CMOS camera with ultra-short gating, TRiCAM Modulated Camera, Time-Resolved Imaging Camera, Compact FLIM Camera, Modulated Light Imaging, Lambert Instruments TRiCAM, Scientific Modulation Camera, Spark Scientific Pvt Ltd"
         },
         "heading": "TRiCAM",
         "sub_heading": "Spark Scientific Pvt Ltd",
