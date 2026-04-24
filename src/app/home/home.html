@@ -13,12 +13,14 @@
         *ngIf="!isMobile"
         [src]="slide.desktop.img"
         class="hero-img"
+        loading="eager"
       />
 
       <img
         *ngIf="isMobile"
         [src]="slide.mobile.img"
         class="hero-img"
+        loading="eager"
       />
 
       <a
@@ -106,6 +108,7 @@
                   <img
                     src="/images/home-page/banners/GLI 3.jpg"
                     alt="General Lab Instruments"
+                    loading="eager"
                   />
                 </div>
                 <div
@@ -127,7 +130,7 @@
                 class="text-decoration-none"
               >
                 <div class="card-image-section">
-                  <img src="/images/Columns.jpg" alt="Columns & Consumables" />
+                  <img src="/images/Columns.jpg" alt="Columns & Consumables" loading="eager" />
                 </div>
                 <div
                   class="card-text py-3"
@@ -145,7 +148,7 @@
             <div class="vertical-card">
               <a [routerLink]="'/life-sciences'" class="text-decoration-none">
                 <div class="card-image-section">
-                  <img src="/images/Life Science.jpg" alt=" Life Sciences" />
+                  <img src="/images/Life Science.jpg" alt=" Life Sciences" loading="eager" />
                 </div>
                 <div
                   class="card-text py-3"
@@ -210,6 +213,7 @@
                     <img
                       src="/images/home-page/featured/UF__DMS5-280-120 -.png"
                       alt="DMS5-280/120"
+                      loading="eager"
                     />
                   </div>
                   <h3>DMS5-280/120</h3>
@@ -225,6 +229,7 @@
                     <img
                       src="/images/home-page/featured/UF__Hicatt (Lambert Instruments) -.png"
                       alt="Hicatt"
+                      loading="eager"
                     />
                   </div>
                   <h3>Hicatt</h3>
@@ -240,6 +245,7 @@
                     <img
                       src="/images/home-page/featured/UF__Macharey Nagel - Nucleosil C18.png"
                       alt="Macharey Nagel"
+                      loading="eager"
                     />
                   </div>
                   <h3>Macharey Nagel</h3>
@@ -255,6 +261,7 @@
                     <img
                       src="/images/home-page/featured/UF__Mini Pipette -.png"
                       alt="Mini Pipette"
+                      loading="eager"
                     />
                   </div>
                   <h3>Mini Pipette</h3>
@@ -270,6 +277,7 @@
                     <img
                       src="/images/home-page/featured/UF__Odyssey M (LicorBio) -.png"
                       alt="Odyssey® M"
+                      loading="eager"
                     />
                   </div>
                   <h3>Odyssey® M</h3>
@@ -285,6 +293,7 @@
                     <img
                       src="/images/home-page/featured/UF__RE1000-E -.png"
                       alt="RE1000-E"
+                      loading="eager"
                     />
                   </div>
                   <h3>RE1000-E</h3>
@@ -300,6 +309,7 @@
                     <img
                       src="/images/home-page/featured/UF__Shodex - IEC QA - 825.png"
                       alt="Shodex"
+                      loading="eager"
                     />
                   </div>
                   <h3>Shodex</h3>
@@ -314,6 +324,7 @@
                     <img
                       src="/images/home-page/featured/UF__Smart + (Precision X Ray) -.png"
                       alt="Smart + (Precision X Ray)"
+                      loading="eager"
                     />
                   </div>
                   <h3>Smart +</h3>
@@ -329,6 +340,7 @@
                     <img
                       src="/images/home-page/featured/UF__TAIJI .png"
                       alt="TAIJI"
+                      loading="eager"
                     />
                   </div>
                   <h3>TAIJI</h3>
@@ -342,6 +354,7 @@
                     <img
                       src="/images/home-page/featured/UF__TC2000-G3 .png"
                       alt="TC2000-G3"
+                      loading="eager"
                     />
                   </div>
                   <h3>TC2000-G3</h3>
@@ -357,6 +370,7 @@
                     <img
                       src="/images/home-page/featured/UF__Ultra High Definition Focused & Whole Body PET (MI Labs).png"
                       alt="Ultra-High-Definition"
+                      loading="eager"
                     />
                   </div>
                   <h3>Ultra-High-Definition</h3>
@@ -377,7 +391,7 @@
       <ngx-slick-carousel class="brand-slider" [config]="topSliderConfig">
         <div ngxSlickItem *ngFor="let brand of topBrands">
           <div class="brand-item">
-            <img [src]="brand" alt="Brand" />
+            <img [src]="brand" alt="Brand" loading="eager" />
           </div>
         </div>
       </ngx-slick-carousel>
@@ -388,7 +402,7 @@
       >
         <div ngxSlickItem *ngFor="let brand of bottomBrands">
           <div class="brand-item">
-            <img [src]="brand" alt="Brand" />
+            <img [src]="brand" alt="Brand" loading="eager"/>
           </div>
         </div>
       </ngx-slick-carousel>
@@ -407,6 +421,7 @@
                 src="/images/new-banner/Home_Page_newsevent small image.jpg"
                 width="100%"
                 alt="News & Events"
+                loading="eager"
               />
             </div>
           </div>
@@ -483,6 +498,7 @@
       data-aos-delay="300"
       height="400"
       alt="LinkedIn Image"
+      loading="eager"
     >
       <div class="row">
         <div class="col-12">
