@@ -22,7 +22,7 @@ heroSlides = [
         route: '/lyo-series',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark banner Mobile -0000 (2).png',
+        img: 'images/home-page/webp/Spark_20banner_20Mobile_20-0000_20(2).webp',
         button: 'Know More',
         route: '/lyo-series',
       },
@@ -46,7 +46,7 @@ heroSlides = [
          route: '/columns-and-consumables',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_012.png',
+      img: 'images/home-page/webp/Spark_Banners_Mobile_012.webp',
         button: 'Know More',
          route: '/columns-and-consumables',
       },
@@ -58,7 +58,7 @@ heroSlides = [
       route: '/life-sciences',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0001.png',
+        img: 'images/home-page/webp/Spark_Banners_Mobile_0001.webp',
         button: 'Know More',
         route: '/life-sciences',
 
@@ -71,7 +71,7 @@ heroSlides = [
         route: '/bulk-media',
       },
       mobile: {
-        img: 'images/home-banners 24-02/Spark_Banners_Mobile_0014.png',
+        img: 'images/home-page/webp/Spark_Banners_Mobile_0014.webp',
         button: 'Know More',
         route: '/bulk-media',
       },
