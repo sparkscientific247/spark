@@ -1,0 +1,167 @@
+{
+    "meta": {
+        "title": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle | Spark Scientific",
+        "description": "Explore the MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle, designed for efficient magnetic stirring and heating applications in laboratories.",
+        "keywords": "Magnetic Hotplate Stirrer, Magnetic Stirrer , Digital Magnetic Stirrer, LCD Digital Magnetic Stirrer Heating Mantle, MS-H380-F100 Magnetic Stirrer, MS-H380-F250 Magnetic Stirrer, MS-H380-F500 Magnetic Stirrer, MS-H380-F1000 Magnetic Stirrer, MS-H380-F2000 Magnetic Stirrer, Digital Magnetic Stirrer Heating Mantle"
+    },
+    "heading": "MS-H380-F100/250/500/1000/2000",
+    "sub_heading": "Digital Magnetic Stirrer Heating Mantle",
+    "product_models": [
+        "MS-H380-F100",
+        "MS-H380-F250",
+        "MS-H380-F500",
+        "MS-H380-F1000",
+        "MS-H380-F2000"
+    ],
+
+    "overview": [
+        "The DLAB MS-H380-F series, Supplied by Spark Scientific, is made to provide accurate controlled heating and reliable stirring in a wide range of laboratory applications. This LCD digital magnetic stirrer heating mantle is available in five capacities, including the MS-H380-F100 Magnetic Stirrer, the MS-H380-F250 Magnetic Stirrer, the MS-H380-F500 Magnetic Stirrer, the MS-H380-F1000 Magnetic Stirrer and the MS-H380-F2000 Magnetic Stirrer. Unlike a standard magnetic hotplate stirrer that heats only the base of the flask, the DLAB MS-H380-F Digital Magnetic Stirrer Heating Mantle surrounds the flask to provide uniform and efficient heating, with a corrosion resistant metal housing and an insulated glass-fibre sleeve. It also comes equipped with a high-powered brushless dc motor, and provides precise control over speed, temperature and time with an LCD display screen. With its array of safety features, including independent safety circuits, thermal cut-outs, a safety lock and a residual heat indicator the MS-H380-F heating mantle is ideal for laboratory procedures requiring precise synthesis, melting, dissolution, extraction and preparation."
+    ],
+
+    "product_images": [{
+            "src": "MS-H380-F-1.webp",
+            "alt": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle"
+        },
+        {
+            "src": "MS-H380-F-2.webp",
+            "alt": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle"
+        },
+        {
+            "src": "MS-H380-F-3.webp",
+            "alt": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle"
+        },
+        {
+            "src": "MS-H380-F-4.webp",
+            "alt": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle"
+        },
+        {
+            "src": "MS-H380-F-5.webp",
+            "alt": "MS-H380-F100/F250/F500/F1000/F2000 Digital Magnetic Stirrer Heating Mantle"
+        }
+    ],
+    "features": [{
+            "name": "Performance",
+            "value": [
+                "Brushless DC motor",
+                "Speed: 100 to 1500 rpm",
+                "Heating: 25 - 380°C",
+                "Temperature Display: LCD"
+            ]
+        },
+        {
+            "name": "Design",
+            "value": [
+                "LCD temperature and speed display",
+                "Five capacities: 100–2000 mL",
+                "Metal casing resistant to corrosion",
+                "Insulating glass fibre casing"
+            ]
+        },
+        {
+            "name": "Safety",
+            "value": [
+                "Double safety devices",
+                "Display of HOT condition after switching off",
+                "Over-heat cut out",
+                "Safety switch"
+            ]
+        },
+        {
+            "name": "Control & Connectivity",
+            "value": [
+                "PT1000 with an accuracy of ±0.2°C",
+                "Timer function: 1min-99h59min",
+                "Data connector: RS232 port",
+                "Protection class IP21"
+            ]
+        }
+    ],
+
+    "specifications": [{
+            "name": "Temperature Control",
+            "value": [{
+                    "key": "Temperatures",
+                    "value": "25°C to 380°C"
+                },
+                {
+                    "key": "Accuracy of Control",
+                    "value": "±1°C (<100°C), 1% (>100°C)"
+                },
+                {
+                    "key": "Accuracy of Display",
+                    "value": "±0.1°C"
+                },
+                {
+                    "key": "Over-heat Cut Out",
+                    "value": "500°C"
+                }
+            ]
+        },
+        {
+            "name": "Speed Control",
+            "value": [{
+                    "key": "Speed",
+                    "value": "100 to 1500 rpm"
+                },
+                {
+                    "key": "Type of Motor",
+                    "value": "Brushless DC"
+                },
+                {
+                    "key": "Motor Rating Output",
+                    "value": "5 W"
+                },
+                {
+                    "key": "Display of Speed",
+                    "value": "LCD"
+                }
+            ]
+        },
+        {
+            "name": "Electrical and Operating Conditions",
+            "value": [{
+                    "key": "Power",
+                    "value": "100-120 V/60 Hz or 200-240 V/50 Hz"
+                },
+                {
+                    "key": "Operating Temperature",
+                    "value": "5 to 40°C"
+                },
+                {
+                    "key": "Relative Humidity",
+                    "value": "80%"
+                },
+                {
+                    "key": "HOT Display",
+                    "value": "Displays HOT from 50°C"
+                }
+            ]
+        },
+        {
+            "name": "Model Specifications",
+            "value": [{
+                    "key": "Model F100 (100 mL)",
+                    "value": "110 W, 267 x 227 x 169 mm, 3.8 kg"
+                },
+                {
+                    "key": "Model F250 (250 mL)",
+                    "value": "150 W, 267 x 227 x 169 mm, 3.8 kg"
+                },
+                {
+                    "key": "Model F500 (500 mL)",
+                    "value": "330 W, 267 x 227 x 169 mm, 3.8 kg"
+                },
+                {
+                    "key": "Model F1000 (1000 mL)",
+                    "value": "430 W, 302 x 260 x 189 mm, 4.7 kg"
+                },
+                {
+                    "key": "Model F2000 (2000 mL)",
+                    "value": "630 W, 337 x 300 x 214 mm, 6.1 kg"
+                }
+            ]
+        }
+    ],
+    "id": "ms-h380-f",
+    "sub_category_id": "magnetic-hotplate-stirrer"
+}

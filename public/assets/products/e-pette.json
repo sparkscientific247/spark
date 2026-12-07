@@ -1,0 +1,137 @@
+{
+    "meta": {
+        "title": "E-Pette Digital Electronic Pipette | Precision Liquid Handling | Spark Scientific.",
+        "description": "Explore the E-Pette Digital Electronic Pipette, designed for accurate, precise, and convenient liquid handling in laboratory applications.",
+        "keywords": "Electronic Pipette, E-Pette Electronic Pipette, Digital Electronic Pipette, Electronic pipette for PCR setup"
+    },
+    "heading": "E-Pette",
+    "sub_heading": "Digital Electronic Pipette",
+
+    "overview": [
+        "The DLAB E-Pette Electronic Pipette, supplied by Spark Scientific, is a digital electronic pipette with a single channel. It is ideal for accurate and comfortable liquid handling, especially in labs with a busy workload. It has nine different volume ranges that allow volumes to be measured between 0.5–10 µL, to 1000–20,000 µL. Precision of the movement, and the pipette itself, is achieved through the use of a high-precision motor. The motor ensures there is minimal error when aspirating and dispensing. Additionally, one-touch tip ejection is provided which lessens the load on the hands during extended use. A touchscreen, measuring 2.1 inches, provides an app-style interface and the ability to set up and configure functions. This product can carry out pipetting, reverse pipetting, dispense, mix and dilute, auto-dispensing, and multiple-dispensing. With its precise low-volume ranges and multiple-dispensing mode, it is also an excellent electronic pipette for PCR setup, where many small, repeatable volumes are needed."
+    ],
+    "product_images": [{
+            "src": "E-Pette-1.webp",
+            "alt": "E-Pette Digital Electronic Pipette | Precision Liquid Handling | Spark Scientific"
+        },
+        {
+            "src": "E-Pette-2.webp",
+            "alt": "E-Pette Digital Electronic Pipette | Precision Liquid Handling | Spark Scientific"
+        },
+        {
+            "src": "E-Pette-3.webp",
+            "alt": "E-Pette Digital Electronic Pipette | Precision Liquid Handling | Spark Scientific"
+        }
+    ],
+    "features": [{
+            "name": "Performance",
+            "value": [
+                "High-precision motor for accurate pipetting",
+                "Reduces errors during aspiration and dispensing",
+                "Electric drive delivers stable and effortless operation",
+                "Improves repeatability and laboratory throughput"
+            ]
+        },
+        {
+            "name": "Product Design",
+            "value": [
+                "2.1-inch HD OLED touchscreen",
+                "Intuitive, app-like interface for easy operation",
+                "One-touch ambidextrous tip ejection reduces hand strain",
+                "Digital single-channel electronic pipette"
+            ]
+        },
+        {
+            "name": "Smart Features",
+            "value": [
+                "Smart management with data traceability",
+                "Built-in periodic calibration reminders",
+                "Pipetting, reverse pipetting, dilution, titration and mixing functions",
+                "Auto, multi, sequential and custom dispensing options"
+            ]
+        }
+    ],
+    "specifications": [{
+            "name": "Pipetting Performance",
+            "value": [{
+                    "key": "Volume Ranges",
+                    "value": "9 models, from 0.5–10 µL to 1,000–20,000 µL"
+                },
+                {
+                    "key": "Increment",
+                    "value": "0.01 µL to 10 µL, depending on the volume range"
+                },
+                {
+                    "key": "Systematic Error",
+                    "value": "±0.6% to ±5.0%"
+                },
+                {
+                    "key": "Random Error",
+                    "value": "≤0.15% to ≤1.8%"
+                }
+            ]
+        },
+        {
+            "name": "Operating Modes",
+            "value": [{
+                    "key": "Pipetting",
+                    "value": "Standard, reverse and manual"
+                },
+                {
+                    "key": "Dispensing",
+                    "value": "Auto, multi, sequential and custom"
+                },
+                {
+                    "key": "Test Volumes",
+                    "value": "Three test volumes per range"
+                },
+                {
+                    "key": "Other Functions",
+                    "value": "Dilution and titration"
+                }
+            ]
+        },
+        {
+            "name": "Physical Specifications",
+            "value": [{
+                    "key": "Display Screen",
+                    "value": "2.1-inch HD OLED touchscreen"
+                },
+                {
+                    "key": "Tip Ejection",
+                    "value": "One-touch, ambidextrous"
+                },
+                {
+                    "key": "Channels",
+                    "value": "Single-channel"
+                },
+                {
+                    "key": "Calibration",
+                    "value": "Built-in calibration reminders"
+                }
+            ]
+        },
+        {
+            "name": "Volume Range",
+            "value": [{
+                    "key": "Micro Volumes",
+                    "value": "0.5–10 µL, 1–20 µL"
+                },
+                {
+                    "key": "Low Volumes",
+                    "value": "5–100 µL, 10–200 µL, 15–300 µL"
+                },
+                {
+                    "key": "Medium Volumes",
+                    "value": "50–1000 µL"
+                },
+                {
+                    "key": "High Volumes",
+                    "value": "200–5000 µL, 500–10000 µL, 1000–20000 µL"
+                }
+            ]
+        }
+    ],
+    "id": "dpette",
+    "sub_category_id": "electronic-pipettes"
+}
