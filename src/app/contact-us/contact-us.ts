@@ -8,6 +8,7 @@ import { environment } from '../../environments/environment';
 import { ReCaptchaV3Service } from 'ng-recaptcha';
 import { FormService } from '../services/form-service';
 import { Seo } from '../services/seo';
+import { Title, Meta } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-contact-us',
@@ -224,6 +225,8 @@ export class ContactUs implements OnInit, AfterViewInit {
     private formService: FormService,
     private router: Router,
     private seoService: Seo,
+    private titleService: Title,
+    private metaService: Meta,
   ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -248,12 +251,47 @@ export class ContactUs implements OnInit, AfterViewInit {
   // }
 
   ngOnInit(): void {
-    this.seoService.updateSeo(
+    this.titleService.setTitle(
       'Contact Spark Scientific | Scientific Instruments Supplier India',
-      'Contact Spark Scientific for laboratory instruments, HPLC consumables, life sciences solutions and diagnostic products. Reach our team for enquiries and support.',
-      'Contact Spark Scientific, Laboratory Instruments, Scientific Instruments Supplier, HPLC Consumables',
-      'https://sparksci.in/contact-us',
     );
+
+    this.metaService.updateTag({
+      name: 'description',
+      content:
+        'Contact Spark Scientific for laboratory instruments, HPLC consumables, life sciences solutions and diagnostic products. Reach our team for enquiries and support.',
+    });
+
+    this.metaService.updateTag({
+      name: 'keywords',
+      content:
+        'Contact Spark Scientific, Laboratory Instruments, Scientific Instruments Supplier, HPLC Consumables',
+    });
+
+    this.metaService.updateTag({
+      property: 'og:title',
+      content: 'Contact Spark Scientific',
+    });
+
+    this.metaService.updateTag({
+      property: 'og:description',
+      content:
+        'Get in touch with Spark Scientific for scientific instruments and laboratory solutions.',
+    });
+
+    this.metaService.updateTag({
+      property: 'og:url',
+      content: 'https://sparksci.in/contact-us',
+    });
+
+    this.metaService.updateTag({
+      property: 'og:type',
+      content: 'website',
+    });
+
+    this.metaService.updateTag({
+      name: 'robots',
+      content: 'index, follow',
+    });
 
     Aos.init({
       duration: 1000,
