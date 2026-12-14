@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit, AfterViewInit } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import Aos from 'aos';
 import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
@@ -15,7 +15,7 @@ import { Seo } from '../services/seo';
   templateUrl: './contact-us.html',
   styleUrl: './contact-us.scss',
 })
-export class ContactUs {
+export class ContactUs implements OnInit, AfterViewInit {
   contactForm: FormGroup;
   isLoading: boolean = false;
   countries: string[] = [
@@ -222,7 +222,8 @@ export class ContactUs {
     private notificationService: NotificationService,
     private recaptchaV3Service: ReCaptchaV3Service,
     private formService: FormService,
-    private seo: Seo,
+    private router: Router,
+    private seoService: Seo,
   ) {
     this.contactForm = this.fb.group({
       fullName: ['', Validators.required],
@@ -248,7 +249,7 @@ export class ContactUs {
 
   ngOnInit(): void {
     // SEO
-    this.seo.updateSeo(
+    this.seoService.updateSeo(
       'Spark Scientific Contact Us | Laboratory Equipment Suppliers',
       'Contact Spark Scientific for enquiries about laboratory equipment, scientific instruments, life science products and solutions. Get in touch with our team for product information and support.',
       'Laboratory Equipment Suppliers, Scientific Instruments Suppliers, Life Science Instruments, Laboratory Instruments',
@@ -266,7 +267,7 @@ export class ContactUs {
   ngAfterViewInit(): void {
     setTimeout(() => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh();
+      Aos.refresh(); // Refresh AOS after view loads
     }, 100);
   }
 
