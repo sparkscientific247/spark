@@ -30,12 +30,20 @@
           <div class="row d-flex justify-content-between">
             <div class="col-12 p-0 p-md-3 col-md-6">
               <div class="product-cont text-center text-white">
-                <h1
-                  class="display-4 text-start mb-5"
-                >
-                  {{productData?.heading}} <br />
-                  <span>{{productData?.sub_heading}}</span>
-                </h1>
+                <div class="d-flex align-items-center gap-3 mb-5">
+                  <h1 class="display-4 text-start mb-0">
+                    {{productData?.heading}} <br />
+                    <span>{{productData?.sub_heading}}</span>
+                  </h1>
+
+                  <img
+                    *ngIf="!isLifeSciencePage"
+                    src="/images/dlab/dlab.svg"
+                    alt="DLAB"
+                    style="height: 30px; width: auto"
+                  />
+                </div>
+
                 <!-- Tabs -->
 
                 <ng-container
@@ -78,59 +86,53 @@
                   </h2>
 
                   @for(overview of productData?.overview; track overview;) {
-                  <p
-
-                    style="text-align: justify"
-                  >
-                    {{overview}}
-                  </p>
+                  <p style="text-align: justify">{{overview}}</p>
                   }
                 </div>
                 <div class="button-group mt-5 d-flex flex-wrap gap-3">
-  <!-- Show these buttons only if product type is NOT general-lab-instruments OR specific sub_category_ids -->
-  <ng-container
-    *ngIf="
+                  <!-- Show these buttons only if product type is NOT general-lab-instruments OR specific sub_category_ids -->
+                  <ng-container
+                    *ngIf="
       productData?.type_id === 'general-lab-instruments' ||
       productData?.sub_category_id === 'boditech-med' ||
       productData?.sub_category_id === 'rwd' ||
       productData?.sub_category_id === 'huayon-biotech'
     "
-  >
-    <button
-      class="btn px-4 py-2"
-      [ngClass]="{ 'active-red': activeBtn === 'demo' }"
-      (click)="setActiveBtn('demo');"
-      *ngIf="productData?.type_id === 'general-lab-instruments'"
-    >
-      Request Demo
-    </button>
+                  >
+                    <button
+                      class="btn px-4 py-2"
+                      [ngClass]="{ 'active-red': activeBtn === 'demo' }"
+                      (click)="setActiveBtn('demo');"
+                      *ngIf="productData?.type_id === 'general-lab-instruments'"
+                    >
+                      Request Demo
+                    </button>
 
-    <button
-      class="btn px-4 py-2"
-      [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
-      (click)="setActiveBtn('pricing')"
-    >
-     Enquire
-    </button>
-  </ng-container>
+                    <button
+                      class="btn px-4 py-2"
+                      [ngClass]="{ 'active-red': activeBtn === 'pricing' }"
+                      (click)="setActiveBtn('pricing')"
+                    >
+                      Enquire
+                    </button>
+                  </ng-container>
 
-  <!-- Download Brochure button is removed for specific sub_category_ids -->
-   <div>
-
-     <button
-       *ngIf="
+                  <!-- Download Brochure button is removed for specific sub_category_ids -->
+                  <div>
+                    <button
+                      *ngIf="
          productData?.sub_category_id !== 'boditech-med' &&
          productData?.sub_category_id !== 'rwd' &&
          productData?.sub_category_id !== 'huayon-biotech'
        "
-       class="btn px-4 py-2"
-       [ngClass]="{ 'active-red': activeBtn === 'download' }"
-       (click)="openDownloadModal()"
-     >
-       Download Brochure
-     </button>
-   </div>
-</div>
+                      class="btn px-4 py-2"
+                      [ngClass]="{ 'active-red': activeBtn === 'download' }"
+                      (click)="openDownloadModal()"
+                    >
+                      Download Brochure
+                    </button>
+                  </div>
+                </div>
 
                 <!-- <div class="button-group mt-5 d-flex flex-wrap gap-3">
 
@@ -173,10 +175,10 @@
                 [product_slug]="product_slug"
               ></app-product-slider>
               } -->
-                       <app-product-slider
-  [productData]="productData"
-  [product_slug]="product_slug"
-></app-product-slider>
+              <app-product-slider
+                [productData]="productData"
+                [product_slug]="product_slug"
+              ></app-product-slider>
 
               <!-- Previous hardcoded slider code -->
               <!-- <div class="main-slider">
@@ -221,22 +223,22 @@
             *ngIf="!hasApplicationsFeature()"
             [features]="productData.features"
           ></app-product-features> -->
-       <app-product-features
-  *ngIf="!hasApplicationsFeature()"
-  [features]="productData.features"
-  [isTaijiProduct]="isTaijiProduct"
-></app-product-features>
-      </div>
+          <app-product-features
+            *ngIf="!hasApplicationsFeature()"
+            [features]="productData.features"
+            [isTaijiProduct]="isTaijiProduct"
+          ></app-product-features>
+        </div>
 
-      <!-- ✅ TECHNICAL SPECIFICATIONS SECTION -->
-      <div id="specifications">
-        <app-product-specs
-          [specifications]="productData?.specifications || []"
-          [subCategoryId]="productData?.sub_category_id"
-        ></app-product-specs>
-      </div>
+        <!-- ✅ TECHNICAL SPECIFICATIONS SECTION -->
+        <div id="specifications">
+          <app-product-specs
+            [specifications]="productData?.specifications || []"
+            [subCategoryId]="productData?.sub_category_id"
+          ></app-product-specs>
+        </div>
 
-      <!-- @if(productData?.specifications) {
+        <!-- @if(productData?.specifications) {
       <div id="specifications">
         <app-product-specs
           [specifications]="productData.specifications"
@@ -244,28 +246,29 @@
       </div>
       } -->
 
-      <!-- our product-->
-      <!-- @if(product_related_categories.length){
+        <!-- our product-->
+        <!-- @if(product_related_categories.length){
       <app-product-related-categories
         [categories]="product_related_categories"
       ></app-product-related-categories>
       } -->
-      @if(product_related_categories.length) {
-      <app-product-related-categories
-        [categories]="product_related_categories"
-        [isLifeSciencePage]="isLifeSciencePage"
-      ></app-product-related-categories>
-      }
+        @if(product_related_categories.length) {
+        <app-product-related-categories
+          [categories]="product_related_categories"
+          [isLifeSciencePage]="isLifeSciencePage"
+        ></app-product-related-categories>
+        }
+      </div>
     </div>
   </div>
-</div>
 
-<!-- Enquiry Form Modal -->
-<div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
-  @if(modalTitle && productData?.heading) {
-  <app-enquiry-form
-    [modalTitle]="modalTitle"
-    [product]="productData?.heading"
-  ></app-enquiry-form>
-  }
+  <!-- Enquiry Form Modal -->
+  <div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
+    @if(modalTitle && productData?.heading) {
+    <app-enquiry-form
+      [modalTitle]="modalTitle"
+      [product]="productData?.heading"
+    ></app-enquiry-form>
+    }
+  </div>
 </div>

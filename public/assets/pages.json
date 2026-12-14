@@ -24472,21 +24472,33 @@
             "description": "Explore the MS7-H550 Pro Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a brushless DC motor, digital LCD control, 550°C max temperature, and 20L stirring capacity. Ideal for precise laboratory mixing and heating.",
             "keywords": "MS7-H550 Pro, Magnetic hotplate stirrer, Digital magnetic stirrer, Laboratory hotplate mixer, Lab stirrer with temperature control, Brushless DC motor stirrer, LCD hotplate stirrer, PT1000 temperature sensor, 20L magnetic stirrer, Chemical-resistant hotplate, chemical analysis"
         },
-        "heading": "MS–H–550-Pro",
+        "heading": "MS7–H550-Pro",
         "sub_heading": "Digital Magnetic Hotplate Stirrer",
         "overview": [
             "The MS7-H550 Pro Magnetic Hotplate Stirrer is a powerful and reliable laboratory hotplate mixer designed for precision and durability. This digital magnetic stirrer is equipped with a high-performance brushless DC motor stirrer, supporting up to 20L magnetic stirring for demanding laboratory tasks. Featuring an advanced lab stirrer with temperature control, the PT1000 temperature sensor ensures precise and consistent heating. Its LCD hotplate stirrer interface allows easy operation and monitoring, while the chemical-resistant hotplate guarantees long-lasting use in harsh environments. Compact yet robust, the MS7-H550 Pro is ideal for research, education, industry, and chemical analysis applications requiring reliable performance"
         ],
         "product_images": [{
-                "src": "ms-h550-1.png",
+                "src": "magnetic-stirrer-beaker-900kb.webp",
                 "alt": "ms7-h550 pro magnetic hotplate stirrer "
             },
             {
-                "src": "ms-h550-2.png",
+                "src": "magnetic-stirrer-front-900kb.webp",
                 "alt": "ms7-h550 pro magnetic hotplate stirrer "
             },
             {
-                "src": "ms-h550-3.png",
+                "src": "magnetic-stirrer-hotplate.webp",
+                "alt": "ms7-h550 pro magnetic hotplate stirrer "
+            },
+            {
+                "src": "magnetic-stirrer-plate-900kb.webp",
+                "alt": "ms7-h550 pro magnetic hotplate stirrer "
+            },
+            {
+                "src": "magnetic-stirrer-pot-900kb.webp",
+                "alt": "ms7-h550 pro magnetic hotplate stirrer "
+            },
+            {
+                "src": "magnetic-stirrer-shield-900kb.webp",
                 "alt": "ms7-h550 pro magnetic hotplate stirrer "
             }
         ],
@@ -24608,34 +24620,22 @@
             "description": "Discover the MS7-H550-S Magnetic Hotplate Stirrer from Spark Scientific Pvt Ltd, featuring a shaded pole motor, LED digital control, 550°C max temperature, and 10L stirring capacity. Ideal for precise laboratory mixing and heating. ",
             "keywords": "MS7-H550-S, Magnetic hotplate stirrer, LED magnetic stirrer, Laboratory hotplate mixer, MS7-H550-S LED Digital Magnetic Hotplate Stirrer, Lab stirrer with temperature control, Shaded pole motor stirrer, LED hotplate stirrer, PT1000 temperature sensor, 10L magnetic stirrer, Chemical-resistant hotplate, science equipment"
         },
-        "heading": "MS–H–550-S",
+        "heading": "MS7–H550-S",
         "sub_heading": "Digital Magnetic Hotplate Stirrer",
         "overview": [
             "The MS7-H550-S LED Digital Magnetic Hotplate Stirrer is a dependable and effective lab hotplate mixer that is made for accuracy in everyday lab tasks.  This modern magnetic hotplate stirrer has a long-lasting shaded pole motor stirrer that can handle up to 10L of magnetic stirring, so you can be sure of reliable and consistent results.  It has an easy-to-use LED hotplate stirrer interface and a built-in lab stirrer with temperature control, so it can heat things up for a wide range of experiments. ",
             "The PT1000 temperature sensor makes monitoring easier, and the hotplate is chemical-resistant, so it will last for a long time.  The MS7-H550-S is the best science tool for schools, research, and chemical analysis since it is small, flexible, and works well."
         ],
         "product_images": [{
-                "src": "Ms7-H550-Pro.png",
+                "src": "beaker-hotplate-digital-900kb.webp",
                 "alt": "ms7-h550-s magnetic hotplate stirrer "
             },
             {
-                "src": "ms7-h550-s-1.png",
+                "src": "flask-heating-block-900kb.webp",
                 "alt": "ms7-h550-s magnetic hotplate stirrer "
             },
             {
-                "src": "ms7-h550-s-2.png",
-                "alt": "ms7-h550-s magnetic hotplate stirrer "
-            },
-            {
-                "src": "ms7-h550-s-3.png",
-                "alt": "ms7-h550-s magnetic hotplate stirrer "
-            },
-            {
-                "src": "ms7-h550-s-4.png",
-                "alt": "ms7-h550-s magnetic hotplate stirrer "
-            },
-            {
-                "src": "ms7-h550-s-5.png",
+                "src": "magnetic-stirrer-vortex-900kb.webp",
                 "alt": "ms7-h550-s magnetic hotplate stirrer "
             }
         ],
