@@ -1,20 +1,16 @@
 <div class="product-page">
-  <div class="container-fluid">
-    <div class="product-detail-page">
-      <div class="bg-color">
-        <!-- Top Navigation Tabs -->
-        <!--  BREADCRUMB SECTION -->
-        <div class="breadcrumb-section">
-          <nav aria-label="breadcrumb">
-            <ol class="breadcrumb mb-0">
-              @for(breadCumb of breadCumbs; track breadCumb;) {
-              <li
-                class="breadcrumb-item"
-                [ngClass]="{'active': $last || breadCumb.id === null}"
-              >
-                @if(breadCumb.id) {
-                <a (click)="goToUrl(breadCumb)" class="breadcrumb-link"
-                  >{{breadCumb.name}}</a
+    <div class="container-fluid">
+        <div class="product-detail-page">
+            <div class="bg-color">
+                <!-- Top Navigation Tabs -->
+                <!--  BREADCRUMB SECTION -->
+                <div class="breadcrumb-section">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            @for(breadCumb of breadCumbs; track breadCumb;) {
+                            <li class="breadcrumb-item" [ngClass]="{'active': $last || breadCumb.id === null}">
+                                @if(breadCumb.id) {
+                                <a (click)="goToUrl(breadCumb)" class="breadcrumb-link">{{breadCumb.name}}</a
                 >
                 }@else { {{breadCumb.name}} }
               </li>
@@ -43,7 +39,6 @@
                     style="height: 30px; width: auto"
                   />
                 </div>
-
                 <!-- Tabs -->
 
                 <ng-container
