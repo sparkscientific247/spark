@@ -247,16 +247,13 @@ export class ContactUs {
   // }
 
   ngOnInit(): void {
+    // SEO
     this.seo.updateSeo(
       'Spark Scientific Contact Us | Laboratory Equipment Suppliers',
       'Contact Spark Scientific for enquiries about laboratory equipment, scientific instruments, life science products and solutions. Get in touch with our team for product information and support.',
       'Laboratory Equipment Suppliers, Scientific Instruments Suppliers, Life Science Instruments, Laboratory Instruments',
       'https://sparksci.in/contact-us',
     );
-
-    this.seo.setCanonical('https://sparksci.in/contact-us');
-
-    console.log('ContactUs component initialized', environment.apiUrl);
 
     Aos.init({
       duration: 1000,
