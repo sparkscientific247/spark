@@ -248,11 +248,10 @@ export class ContactUs implements OnInit, AfterViewInit {
   // }
 
   ngOnInit(): void {
-    // SEO
     this.seoService.updateSeo(
-      'Spark Scientific Contact Us | Laboratory Equipment Suppliers',
-      'Contact Spark Scientific for enquiries about laboratory equipment, scientific instruments, life science products and solutions. Get in touch with our team for product information and support.',
-      'Laboratory Equipment Suppliers, Scientific Instruments Suppliers, Life Science Instruments, Laboratory Instruments',
+      'Contact Spark Scientific | Scientific Instruments Supplier India',
+      'Contact Spark Scientific for laboratory instruments, HPLC consumables, life sciences solutions and diagnostic products. Reach our team for enquiries and support.',
+      'Contact Spark Scientific, Laboratory Instruments, Scientific Instruments Supplier, HPLC Consumables',
       'https://sparksci.in/contact-us',
     );
 
@@ -262,13 +261,6 @@ export class ContactUs implements OnInit, AfterViewInit {
       mirror: true,
       easing: 'ease-out-cubic',
     });
-  }
-
-  ngAfterViewInit(): void {
-    setTimeout(() => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      Aos.refresh(); // Refresh AOS after view loads
-    }, 100);
   }
 
   onSubmit() {
@@ -301,5 +293,12 @@ export class ContactUs implements OnInit, AfterViewInit {
 
   sendEmail(email: string, department: string) {
     window.location.href = `mailto:${email}?subject=Inquiry about ${department}`;
+  }
+
+  ngAfterViewInit(): void {
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      Aos.refresh(); // Refresh AOS after view loads
+    }, 100);
   }
 }
